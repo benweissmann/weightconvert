@@ -1,11 +1,15 @@
 # Deployment
 
 The app deploys to **GitHub Pages** at `convert.fuzzy.codes` on every push to `main`.  
-Static data and model files are served from **S3** to keep the Pages bundle small.
+Static data and model files are served from **S3 behind CloudFront** at
+`convert-assets.fuzzy.codes`, to keep the Pages bundle small.
 
-## S3 layout
+## Asset layout
 
-The bucket is `codes.fuzzy.convert`. The current deployed prefix is `dist-v1/`:
+The bucket is `convert-assets-fuzzy-codes`, reachable through CloudFront at
+`https://convert-assets.fuzzy.codes`.
+
+The current deployed prefix is `dist-v1/`:
 
 ```
 dist-v1/
@@ -29,33 +33,32 @@ dist-v1/
 
 Upload data files after re-scraping or updating aliases:
 ```bash
-aws s3 sync data/ s3://codes.fuzzy.convert/dist-v1/data/ \
+aws s3 sync data/ s3://convert-assets-fuzzy-codes/dist-v1/data/ \
+  --profile Websites:AdministratorAccess \
   --exclude "*" --include "ingredients.json" --include "units.json" --include "aliases.json"
 ```
 
 Upload model files after re-running conversion (see [FINETUNE.md](FINETUNE.md)):
 ```bash
-aws s3 sync finetune/mlc-model/ s3://codes.fuzzy.convert/dist-v1/model/resolve/main/
+aws s3 sync finetune/mlc-model/ s3://convert-assets-fuzzy-codes/dist-v1/model/resolve/main/ \
+  --profile Websites:AdministratorAccess
 ```
 
-## S3 CORS configuration
+After uploading, invalidate the CloudFront cache or the old files keep serving
+for up to a day:
 
-The Pages domain needs cross-origin read access to the bucket.  
-In the AWS Console → S3 → `codes.fuzzy.convert` → Permissions → CORS:
+```bash
+aws cloudfront create-invalidation --distribution-id <id> --paths '/dist-v1/*' \
+  --profile Websites:AdministratorAccess
+```
 
-```json
-[
-  {
-    "AllowedHeaders": ["*"],
-    "AllowedMethods": ["GET", "HEAD"],
-    "AllowedOrigins": [
-      "https://convert.fuzzy.codes",
-      "http://localhost:5173"
-    ],
-    "ExposeHeaders": [],
-    "MaxAgeSeconds": 86400
-  }
-]
+## CORS
+
+The following domains must be permitted via CORS:
+
+```
+https://convert.fuzzy.codes
+http://localhost:5173
 ```
 
 ## GitHub repo configuration
@@ -82,8 +85,8 @@ convert.fuzzy.codes  CNAME  benweissmann.github.io
 
 | Name | Value |
 |---|---|
-| `VITE_DATA_BASE_URL` | `https://s3.us-east-1.amazonaws.com/codes.fuzzy.convert/dist-v1` |
-| `VITE_MODEL_BASE_URL` | `https://s3.us-east-1.amazonaws.com/codes.fuzzy.convert/dist-v1/model` |
+| `VITE_DATA_BASE_URL` | `https://convert-assets.fuzzy.codes/dist-v1` |
+| `VITE_MODEL_BASE_URL` | `https://convert-assets.fuzzy.codes/dist-v1/model` |
 
 Note: `VITE_MODEL_BASE_URL` points at the `model/` subdirectory. The worker appends `/resolve/main/` automatically (required by web-llm's URL handling), so model files must be uploaded to `dist-v1/model/resolve/main/` on S3.
 
@@ -97,7 +100,7 @@ Select **Read and write permissions** (or at minimum allow the `pages: write` pe
 ## Deploying a new model version
 
 1. Retrain and convert: `bash finetune/convert_to_mlc.sh`
-2. Upload to a new S3 prefix, e.g. `dist-v2/model/`
+2. Upload to a new prefix, e.g. `dist-v2/model/`
 3. Update `VITE_MODEL_BASE_URL` in repo variables to point at the new prefix
 4. Push any change to `main` to trigger a rebuild, or use **workflow_dispatch**
 
