@@ -1,0 +1,33 @@
+{"id":"dev-voice-0","input":"two cups of brown -- wait no white sugar","quantity":2,"unit":"cup","ingredient":"Sugar (granulated white)","grams":396,"tags":["self-correction"],"source":"human","split":"dev"}
+{"id":"dev-voice-1","input":"two cups of brown wait no white sugar","quantity":2,"unit":"cup","ingredient":"Sugar (granulated white)","grams":396,"tags":["self-correction"],"source":"human","split":"dev"}
+{"id":"dev-voice-2","input":"a cup of sugar, actually make that two","quantity":2,"unit":"cup","ingredient":"Sugar (granulated white)","grams":396,"tags":["self-correction"],"source":"human","split":"dev"}
+{"id":"dev-voice-3","input":"three tablespoons, sorry, teaspoons of salt","quantity":3,"unit":"teaspoon","ingredient":"Salt (table)","grams":18,"tags":["self-correction"],"source":"human","split":"dev"}
+{"id":"dev-voice-4","input":"one cup white sugar I mean brown sugar","quantity":1,"unit":"cup","ingredient":"Brown sugar (dark or light, packed)","grams":213,"tags":["self-correction"],"source":"human","split":"dev"}
+{"id":"dev-voice-5","input":"half a cup of butter no wait a whole cup","quantity":1,"unit":"cup","ingredient":"Butter","grams":225.99,"tags":["self-correction"],"source":"human","split":"dev"}
+{"id":"dev-voice-6","input":"two teaspoons baking soda scratch that baking powder","quantity":2,"unit":"teaspoon","ingredient":"Baking powder","grams":8,"tags":["self-correction"],"source":"human","split":"dev"}
+{"id":"dev-voice-7","input":"a cup, no, two cups of flour","quantity":2,"unit":"cup","ingredient":"All-Purpose Flour","grams":239.99,"tags":["self-correction"],"source":"human","split":"dev"}
+{"id":"dev-voice-8","input":"um about a cup and a half of flour","quantity":1.5,"unit":"cup","ingredient":"All-Purpose Flour","grams":180,"tags":["filler","compound-quantity"],"source":"human","split":"dev"}
+{"id":"dev-voice-9","input":"uh so like a cup of flour I guess","quantity":1,"unit":"cup","ingredient":"All-Purpose Flour","grams":120,"tags":["filler"],"source":"human","split":"dev"}
+{"id":"dev-voice-10","input":"two and a half cups bread flour","quantity":2.5,"unit":"cup","ingredient":"Artisan Bread Flour","grams":299.99,"tags":["compound-quantity"],"source":"human","split":"dev"}
+{"id":"dev-voice-11","input":"one and three quarters cups of milk","quantity":1.75,"unit":"cup","ingredient":"Milk (fresh)","grams":397.26,"tags":["compound-quantity"],"source":"human","split":"dev"}
+{"id":"dev-voice-12","input":"1 cup flour plus 2 tablespoons","quantity":1.125,"unit":"cup","ingredient":"All-Purpose Flour","grams":135,"tags":["compound-quantity"],"source":"human","split":"dev"}
+{"id":"dev-voice-13","input":"one cup plus two tablespoons of sugar","quantity":1.125,"unit":"cup","ingredient":"Sugar (granulated white)","grams":222.75,"tags":["compound-quantity"],"source":"human","split":"dev"}
+{"id":"dev-voice-14","input":"a heaping tablespoon of cocoa","quantity":1,"unit":"tablespoon","ingredient":"Cocoa (unsweetened)","grams":5.25,"tags":["filler"],"source":"human","split":"dev"}
+{"id":"dev-voice-15","input":"too cups flower","quantity":2,"unit":"cup","ingredient":"All-Purpose Flour","grams":239.99,"tags":["asr-noise"],"source":"human","split":"dev"}
+{"id":"dev-voice-16","input":"for tablespoons of butter","quantity":4,"unit":"tablespoon","ingredient":"Butter","grams":56.5,"tags":["asr-noise"],"source":"human","split":"dev"}
+{"id":"dev-voice-17","input":"three tea spoons vanilla","quantity":3,"unit":"teaspoon","ingredient":"Vanilla Extract","grams":14,"tags":["asr-noise"],"source":"human","split":"dev"}
+{"id":"dev-voice-18","input":"have a cup of honey","quantity":0.5,"unit":"cup","ingredient":"Honey","grams":168,"tags":["asr-noise"],"source":"human","split":"dev"}
+{"id":"dev-voice-19","input":"a quart her cup of oil","quantity":0.25,"unit":"cup","ingredient":"Vegetable oil","grams":49.5,"tags":["asr-noise"],"source":"human","split":"dev"}
+{"id":"dev-voice-20","input":"how much does a cup of flour weigh","quantity":1,"unit":"cup","ingredient":"All-Purpose Flour","grams":120,"tags":["conversational"],"source":"human","split":"dev"}
+{"id":"dev-voice-21","input":"I need 3/4 cup butter for this recipe","quantity":0.75,"unit":"cup","ingredient":"Butter","grams":169.49,"tags":["conversational"],"source":"human","split":"dev"}
+{"id":"dev-voice-22","input":"the recipe calls for two cups of rolled oats","quantity":2,"unit":"cup","ingredient":"Oats (old-fashioned or quick-cooking)","grams":178.01,"tags":["conversational"],"source":"human","split":"dev"}
+{"id":"dev-voice-23","input":"Two cups all purpose flour period","quantity":2,"unit":"cup","ingredient":"All-Purpose Flour","grams":239.99,"tags":["voice"],"source":"human","split":"dev"}
+{"id":"dev-voice-24","input":"flour, two cups","quantity":2,"unit":"cup","ingredient":"All-Purpose Flour","grams":239.99,"tags":["reorder"],"source":"human","split":"dev"}
+{"id":"dev-voice-25","input":"half a cup of chocolate chips","quantity":0.5,"unit":"cup","ingredient":"Chocolate Chips","grams":84.99,"tags":["voice"],"source":"human","split":"dev"}
+{"id":"dev-voice-26","input":"three quarters of a cup of brown sugar","quantity":0.75,"unit":"cup","ingredient":"Brown sugar (dark or light, packed)","grams":159.75,"tags":["voice"],"source":"human","split":"dev"}
+{"id":"dev-voice-27","input":"a quarter teaspoon of salt","quantity":0.25,"unit":"teaspoon","ingredient":"Salt (table)","grams":1.5,"tags":["voice"],"source":"human","split":"dev"}
+{"id":"dev-voice-28","input":"twenty five grams of butter","quantity":25,"unit":"gram","ingredient":"Butter","grams":25,"tags":["voice"],"source":"human","split":"dev"}
+{"id":"dev-voice-29","input":"a couple tablespoons of honey","quantity":2,"unit":"tablespoon","ingredient":"Honey","grams":42,"tags":["voice"],"source":"human","split":"dev"}
+{"id":"dev-voice-30","input":"two eggs","quantity":2,"unit":null,"ingredient":"Egg (fresh)","grams":100,"tags":["voice"],"source":"human","split":"dev"}
+{"id":"dev-voice-31","input":"two cups of unobtanium","quantity":null,"unit":null,"ingredient":null,"grams":null,"tags":["out-of-db"],"source":"human","split":"dev"}
+{"id":"dev-voice-32","input":"a pinch of love","quantity":null,"unit":null,"ingredient":null,"grams":null,"tags":["out-of-db"],"source":"human","split":"dev"}
