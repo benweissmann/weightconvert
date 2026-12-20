@@ -1,0 +1,61 @@
+{
+  "project": "weightconvert-ml",
+  "region": "us-east-1",
+  "budget_usd": 50.0,
+  "resources": {
+    "bucket": "weightconvert-ml-257259765677-64741f",
+    "role": "weightconvert-ml-instance",
+    "instance_profile": "weightconvert-ml-instance",
+    "security_group": "sg-02d1888cdfc0e1ff2",
+    "vpc": "vpc-0ddd287e6f40eb961"
+  },
+  "runs": [
+    {
+      "run": "20261220-231348",
+      "instance": "i-05c5fd174037a8580",
+      "type": "g6.xlarge",
+      "job": "train/jobs/smoke.sh",
+      "market": "spot",
+      "usd_per_hour": 0.7534,
+      "az": "us-east-1b",
+      "launched": "2026-12-20T23:13:55+00:00",
+      "max_hours": 0.75,
+      "ended": null
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-12-20T23:13:28+00:00",
+      "what": "created bucket",
+      "bucket": "weightconvert-ml-257259765677-64741f"
+    },
+    {
+      "at": "2026-12-20T23:13:29+00:00",
+      "what": "created role",
+      "role": "weightconvert-ml-instance"
+    },
+    {
+      "at": "2026-12-20T23:13:30+00:00",
+      "what": "created instance profile",
+      "name": "weightconvert-ml-instance"
+    },
+    {
+      "at": "2026-12-20T23:13:41+00:00",
+      "what": "created security group (no inbound rules)",
+      "group": "sg-02d1888cdfc0e1ff2"
+    },
+    {
+      "at": "2026-12-20T23:13:41+00:00",
+      "what": "could not activate cost allocation tag",
+      "error": "An error occurred (AccessDeniedException) when calling the UpdateCostAllocationTagsStatus operation: User: arn:aws:iam::257259765677:user/smokescreen-aws-cloud-agent is not authorized to perform: ce:UpdateCostAllocationTagsStatus on resource: arn:aws:ce:us-east-1:257259765677:/UpdateCostAllocationTagsStatus with an explicit deny in a service control policy: arn:aws:organizations::503726127125:policy/o-bm2cwotkqa/service_control_policy/p-dgd9kxjz"
+    },
+    {
+      "at": "2026-12-20T23:13:55+00:00",
+      "what": "launched instance",
+      "run": "20261220-231348",
+      "instance": "i-05c5fd174037a8580",
+      "usd_per_hour": 0.7534
+    }
+  ],
+  "account": "257259765677"
+}
