@@ -91,10 +91,18 @@ def exact_rate(preds, rows):
     return ok / len(rows)
 
 
-def export_onnx(model, tok, out_dir, device):
-    """fp32 ONNX, then dynamic int8 weights. Returns file sizes in MB."""
+def export_onnx(model, tok, out_dir, device, base_name):
+    """fp32 ONNX, then dynamic int8 weights. Returns file sizes in MB.
+
+    Exports from a fresh CPU copy with eager attention: on CUDA, transformers may swap in
+    hub kernels (e.g. a CUDA-only rotary op) that stay attached after .to("cpu") and break tracing.
+    """
     from onnxruntime.quantization import QuantType, quantize_dynamic
-    model.eval().to("cpu").float()
+    state = {k: v.detach().cpu().float() for k, v in model.state_dict().items()}
+    base = AutoModel.from_pretrained(base_name, attn_implementation="eager")
+    model = Parser(base, model.ing.out_features, model.unit.out_features, model.qty.out_features)
+    model.load_state_dict(state)
+    model.eval()
     enc = tok(["two cups of flour"], return_tensors="pt")
     fp32 = out_dir / "model.onnx"
     torch.onnx.export(model, (enc["input_ids"], enc["attention_mask"]), str(fp32),
@@ -103,7 +111,6 @@ def export_onnx(model, tok, out_dir, device):
                       opset_version=17, dynamo=False)
     q8 = out_dir / "model.int8.onnx"
     quantize_dynamic(str(fp32), str(q8), weight_type=QuantType.QInt8)
-    model.to(device)
     return {"fp32_mb": round(fp32.stat().st_size / 1e6, 1), "int8_mb": round(q8.stat().st_size / 1e6, 1)}
 
 
@@ -205,7 +212,7 @@ def main():
     json.dump(summary, open(out / "summary.json", "w"), indent=2)
     if not a.no_export:
         try:
-            summary["onnx"] = export_onnx(model, tok, out, device)
+            summary["onnx"] = export_onnx(model, tok, out, device, a.model)
             summary["onnx"].update(check_onnx(out / "model.int8.onnx", tok, splits["test"][:300], test_preds[:300], labels))
         except Exception as e:  # keep the accuracy results even if export breaks
             summary["onnx"] = {"error": repr(e)[:500]}
