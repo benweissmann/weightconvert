@@ -1,0 +1,660 @@
+{
+ "id": "pasta-sauce",
+ "name": "Marinara/pasta sauce",
+ "gPerMl": 1.0915,
+ "scale": "king-arthur",
+ "cluster_values": {
+  "label": 1.0648,
+  "usda": 1.1116
+ },
+ "agreement_pct": 2.5,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "Jarred tomato pasta sauce.",
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Spaghetti sauce with poultry",
+   "measure": "1 cup",
+   "grams": 260.0,
+   "gPerMl": 1.099,
+   "snippet": "\"295242\",\"2706422\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"260.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Spaghetti sauce with poultry and added vegetables",
+   "measure": "1 cup",
+   "grams": 260.0,
+   "gPerMl": 1.099,
+   "snippet": "\"295244\",\"2706423\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"260.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Spaghetti sauce with seafood",
+   "measure": "1 cup",
+   "grams": 260.0,
+   "gPerMl": 1.099,
+   "snippet": "\"295354\",\"2706453\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"260.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Spaghetti sauce with seafood and added vegetables",
+   "measure": "1 cup",
+   "grams": 260.0,
+   "gPerMl": 1.099,
+   "snippet": "\"295356\",\"2706454\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"260.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Spaghetti sauce",
+   "measure": "1 cup",
+   "grams": 260.0,
+   "gPerMl": 1.099,
+   "snippet": "\"308134\",\"2709745\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"260.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Spaghetti sauce with added vegetables",
+   "measure": "1 cup",
+   "grams": 260.0,
+   "gPerMl": 1.099,
+   "snippet": "\"308136\",\"2709746\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"260.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Spaghetti sauce, reduced sodium",
+   "measure": "1 cup",
+   "grams": 260.0,
+   "gPerMl": 1.099,
+   "snippet": "\"308138\",\"2709747\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"260.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Spaghetti sauce, fat free",
+   "measure": "1 cup",
+   "grams": 260.0,
+   "gPerMl": 1.099,
+   "snippet": "\"308140\",\"2709748\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"260.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (CT1) - NFY0905GR",
+   "measure": "0.5 cup",
+   "grams": 116.0,
+   "gPerMl": 0.9806,
+   "snippet": "\"121345\",\"331970\",\"\",\"0.5\",\"1000\",\"\",\"\",\"116.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (CO2) - NFY0905G8",
+   "measure": "0.5 cup",
+   "grams": 112.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"121347\",\"331971\",\"\",\"0.5\",\"1000\",\"\",\"\",\"112.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (MO1) - NFY0905GF",
+   "measure": "0.5 cup",
+   "grams": 151.0,
+   "gPerMl": 1.2765,
+   "snippet": "\"121349\",\"331986\",\"\",\"0.5\",\"1000\",\"\",\"\",\"151.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (FL1) - NFY0905FZ",
+   "measure": "0.5 cup",
+   "grams": 154.0,
+   "gPerMl": 1.3018,
+   "snippet": "\"121351\",\"331987\",\"\",\"0.5\",\"1000\",\"\",\"\",\"154.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (NY1) - NFY0905KY",
+   "measure": "0.5 cup",
+   "grams": 133.0,
+   "gPerMl": 1.1243,
+   "snippet": "\"121353\",\"331994\",\"\",\"0.5\",\"1000\",\"\",\"\",\"133.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (IN1) - NFY0905DP",
+   "measure": "0.5 cup",
+   "grams": 116.0,
+   "gPerMl": 0.9806,
+   "snippet": "\"121355\",\"332000\",\"\",\"0.5\",\"1000\",\"\",\"\",\"116.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (CA1) - NFY0905K2",
+   "measure": "0.5 cup",
+   "grams": 130.0,
+   "gPerMl": 1.099,
+   "snippet": "\"121357\",\"332005\",\"\",\"0.5\",\"1000\",\"\",\"\",\"130.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (AL1) - NFY0905JI",
+   "measure": "0.5 cup",
+   "grams": 124.0,
+   "gPerMl": 1.0482,
+   "snippet": "\"121359\",\"332010\",\"\",\"0.5\",\"1000\",\"\",\"\",\"124.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (CA2) - NFY0905KK",
+   "measure": "0.5 cup",
+   "grams": 118.0,
+   "gPerMl": 0.9975,
+   "snippet": "\"121361\",\"332014\",\"\",\"0.5\",\"1000\",\"\",\"\",\"118.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (NC1) - NFY0905K5",
+   "measure": "0.5 cup",
+   "grams": 138.0,
+   "gPerMl": 1.1666,
+   "snippet": "\"121363\",\"332018\",\"\",\"0.5\",\"1000\",\"\",\"\",\"138.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (OK1) - NFY0905JO",
+   "measure": "0.5 cup",
+   "grams": 139.0,
+   "gPerMl": 1.175,
+   "snippet": "\"121365\",\"332050\",\"\",\"0.5\",\"1000\",\"\",\"\",\"139.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (MI1) - NFY0905KM",
+   "measure": "0.5 cup",
+   "grams": 135.0,
+   "gPerMl": 1.1412,
+   "snippet": "\"121367\",\"332060\",\"\",\"0.5\",\"1000\",\"\",\"\",\"135.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (CA1) - NFY0905K0",
+   "measure": "0.5 cup",
+   "grams": 130.0,
+   "gPerMl": 1.099,
+   "snippet": "\"121369\",\"332069\",\"\",\"0.5\",\"1000\",\"\",\"\",\"130.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (AL1) - NFY0905JK",
+   "measure": "0.5 cup",
+   "grams": 134.0,
+   "gPerMl": 1.1328,
+   "snippet": "\"121371\",\"332070\",\"\",\"0.5\",\"1000\",\"\",\"\",\"134.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (NY1) - NFY0905KU",
+   "measure": "0.5 cup",
+   "grams": 130.0,
+   "gPerMl": 1.099,
+   "snippet": "\"121373\",\"332077\",\"\",\"0.5\",\"1000\",\"\",\"\",\"130.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (IN1) - NFY0905DR",
+   "measure": "0.5 cup",
+   "grams": 141.0,
+   "gPerMl": 1.1919,
+   "snippet": "\"121375\",\"332078\",\"\",\"0.5\",\"1000\",\"\",\"\",\"141.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (NC1) - NFY0905K7",
+   "measure": "0.5 cup",
+   "grams": 141.0,
+   "gPerMl": 1.1919,
+   "snippet": "\"121377\",\"332085\",\"\",\"0.5\",\"1000\",\"\",\"\",\"141.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (CA2) - NFY0905KG",
+   "measure": "0.5 cup",
+   "grams": 140.0,
+   "gPerMl": 1.1835,
+   "snippet": "\"121379\",\"332086\",\"\",\"0.5\",\"1000\",\"\",\"\",\"140.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (FL1) - NFY0905G2",
+   "measure": "0.5 cup",
+   "grams": 147.0,
+   "gPerMl": 1.2427,
+   "snippet": "\"121381\",\"332093\",\"\",\"0.5\",\"1000\",\"\",\"\",\"147.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (MO1) - NFY0905LM",
+   "measure": "0.5 cup",
+   "grams": 134.0,
+   "gPerMl": 1.1328,
+   "snippet": "\"121383\",\"332094\",\"\",\"0.5\",\"1000\",\"\",\"\",\"134.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (OK1) - NFY0905JQ",
+   "measure": "0.5 cup",
+   "grams": 131.0,
+   "gPerMl": 1.1074,
+   "snippet": "\"121385\",\"332101\",\"\",\"0.5\",\"1000\",\"\",\"\",\"131.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (MI1) - NFY0905KO",
+   "measure": "0.5 cup",
+   "grams": 145.0,
+   "gPerMl": 1.2258,
+   "snippet": "\"121387\",\"332102\",\"\",\"0.5\",\"1000\",\"\",\"\",\"145.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (CO2) - NFY0905GC",
+   "measure": "0.5 cup",
+   "grams": 121.0,
+   "gPerMl": 1.0229,
+   "snippet": "\"121389\",\"332129\",\"\",\"0.5\",\"1000\",\"\",\"\",\"121.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (CO2) - NFY0905G5",
+   "measure": "0.5 cup",
+   "grams": 126.0,
+   "gPerMl": 1.0651,
+   "snippet": "\"121391\",\"332142\",\"\",\"0.5\",\"1000\",\"\",\"\",\"126.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (CT1) - NFY0905GX",
+   "measure": "0.5 cup",
+   "grams": 146.0,
+   "gPerMl": 1.2342,
+   "snippet": "\"121393\",\"332143\",\"\",\"0.5\",\"1000\",\"\",\"\",\"146.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, PREGO 100% Natural Italian, Traditional, bottled spaghetti sauce, 24 oz container (CT1) - NFY0905GV",
+   "measure": "0.5 cup",
+   "grams": 131.0,
+   "gPerMl": 1.1074,
+   "snippet": "\"121395\",\"332155\",\"\",\"0.5\",\"1000\",\"\",\"\",\"131.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (NY1) - NFY0905GL",
+   "measure": "0.5 cup",
+   "grams": 139.0,
+   "gPerMl": 1.175,
+   "snippet": "\"121397\",\"332183\",\"\",\"0.5\",\"1000\",\"\",\"\",\"139.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (IN1) - NFY0905DU",
+   "measure": "0.5 cup",
+   "grams": 146.0,
+   "gPerMl": 1.2342,
+   "snippet": "\"121399\",\"332184\",\"\",\"0.5\",\"1000\",\"\",\"\",\"146.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (FL1) - NFY0905FW",
+   "measure": "0.5 cup",
+   "grams": 123.0,
+   "gPerMl": 1.0398,
+   "snippet": "\"121401\",\"332191\",\"\",\"0.5\",\"1000\",\"\",\"\",\"123.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (MO1) - NFY0905GI",
+   "measure": "0.5 cup",
+   "grams": 126.0,
+   "gPerMl": 1.0651,
+   "snippet": "\"121403\",\"332192\",\"\",\"0.5\",\"1000\",\"\",\"\",\"126.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (AL1) - NFY0905JF",
+   "measure": "0.5 cup",
+   "grams": 138.0,
+   "gPerMl": 1.1666,
+   "snippet": "\"121405\",\"332228\",\"\",\"0.5\",\"1000\",\"\",\"\",\"138.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (CA1) - NFY0905JX",
+   "measure": "0.5 cup",
+   "grams": 143.0,
+   "gPerMl": 1.2089,
+   "snippet": "\"121407\",\"332233\",\"\",\"0.5\",\"1000\",\"\",\"\",\"143.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (NC1) - NFY0905KB",
+   "measure": "0.5 cup",
+   "grams": 149.0,
+   "gPerMl": 1.2596,
+   "snippet": "\"121409\",\"332239\",\"\",\"0.5\",\"1000\",\"\",\"\",\"149.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (OK1) - NFY0905JU",
+   "measure": "0.5 cup",
+   "grams": 140.0,
+   "gPerMl": 1.1835,
+   "snippet": "\"121411\",\"332264\",\"\",\"0.5\",\"1000\",\"\",\"\",\"140.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (MI1) - NFY0905KS",
+   "measure": "0.5 cup",
+   "grams": 147.0,
+   "gPerMl": 1.2427,
+   "snippet": "\"121413\",\"332269\",\"\",\"0.5\",\"1000\",\"\",\"\",\"147.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (CA2) - NFY0905KE",
+   "measure": "0.5 cup",
+   "grams": 141.0,
+   "gPerMl": 1.1919,
+   "snippet": "\"121415\",\"332278\",\"\",\"0.5\",\"1000\",\"\",\"\",\"141.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Sauce, pasta, spaghetti/marinara, ready-to-serve, low sodium",
+   "measure": "1 cup",
+   "grams": 257.0,
+   "gPerMl": 1.0863,
+   "snippet": "\"89051\",\"171597\",\"2\",\"1\",\"9999\",\"\",\"cup\",\"257\",\"1\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 1542,
+  "median_gPerMl": 1.0417,
+  "iqr": [
+   1.025,
+   1.0417
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Spaghetti sauce",
+    "serving": "0.5 cup (125 g)",
+    "grams": 125.0,
+    "snippet": "code=00098939 serving_size=0.5 cup (125 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pasta sauce",
+    "serving": "0.5 cup (125 g)",
+    "grams": 125.0,
+    "snippet": "code=0011110824943 serving_size=0.5 cup (125 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Traditional pasta sauce",
+    "serving": "0.5 cup (128 g)",
+    "grams": 128.0,
+    "snippet": "code=0011110824967 serving_size=0.5 cup (128 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Classic marinara sauce",
+    "serving": "0.5 cup (125 g)",
+    "grams": 125.0,
+    "snippet": "code=0011150084017 serving_size=0.5 cup (125 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Roundy's, chunky pasta sauce, tomato, onion & garlic",
+    "serving": "0.5 cup (127 g)",
+    "grams": 127.0,
+    "snippet": "code=0011150084062 serving_size=0.5 cup (127 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Roundy's, pasta sauce, roasted garlic",
+    "serving": "0.5 cup (123 g)",
+    "grams": 123.0,
+    "snippet": "code=0011150086646 serving_size=0.5 cup (123 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Spartan, pasta sauce, tomato, basil & garlic",
+    "serving": "0.5 cup (128 g)",
+    "grams": 128.0,
+    "snippet": "code=0011213014463 serving_size=0.5 cup (128 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Spartan, pasta sauce, mashroom",
+    "serving": "0.5 cup (128 g)",
+    "grams": 128.0,
+    "snippet": "code=0011213021751 serving_size=0.5 cup (128 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Taco traditional sauce",
+    "serving": "1 Tbsp (16 g)",
+    "grams": 16.0,
+    "snippet": "code=0011213186269 serving_size=1 Tbsp (16 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Marinara pasta sauce",
+    "serving": "0.5 cup (120 g)",
+    "grams": 120.0,
+    "snippet": "code=0011225098581 serving_size=0.5 cup (120 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Arrabiata pasta sauce",
+    "serving": "0.5 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0011225098611 serving_size=0.5 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Traditional pasta sauce, traditional",
+    "serving": "1/2 cup (126 g)",
+    "grams": 126.0,
+    "snippet": "code=0011225101342 serving_size=1/2 cup (126 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Robert rothschild farm, roma & sun-dried tomato pasta sauce",
+    "serving": "0.5 cup (118 g)",
+    "grams": 118.0,
+    "snippet": "code=0011246189596 serving_size=0.5 cup (118 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Premium marinara suace",
+    "serving": "0.5 cup (124 g)",
+    "grams": 124.0,
+    "snippet": "code=0014886500011 serving_size=0.5 cup (124 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Premium marinara sauce",
+    "serving": "0.5 cup (124 g)",
+    "grams": 124.0,
+    "snippet": "code=0014886500059 serving_size=0.5 cup (124 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato Basil Marinara",
+    "serving": "0.5 cup (125 g)",
+    "grams": 125.0,
+    "snippet": "code=00101110 serving_size=0.5 cup (125 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Marinara pasta sauce",
+    "serving": "0.5 cup (125 g)",
+    "grams": 125.0,
+    "snippet": "code=0020662000200 serving_size=0.5 cup (125 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sockarooni Pasta Sauce",
+    "serving": "0.5 cup (123 g)",
+    "grams": 123.0,
+    "snippet": "code=0020662000224 serving_size=0.5 cup (123 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato & basil pasta sauce",
+    "serving": "0.5 cup (123 g)",
+    "grams": 123.0,
+    "snippet": "code=0020662000286 serving_size=0.5 cup (123 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Newman's own, pasta sauce, roasted garlic",
+    "serving": "0.5 cup (126 g)",
+    "grams": 126.0,
+    "snippet": "code=0020662002655 serving_size=0.5 cup (126 g)"
+   }
+  ]
+ }
+}

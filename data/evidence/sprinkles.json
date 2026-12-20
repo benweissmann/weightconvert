@@ -1,0 +1,176 @@
+{
+ "id": "sprinkles",
+ "name": "Sprinkles (jimmies)",
+ "gPerMl": 0.7146,
+ "scale": "king-arthur",
+ "cluster_values": {
+  "label": 0.7743,
+  "usda": 0.6674
+ },
+ "agreement_pct": 8.4,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "Rod-shaped sprinkles assumed (sources say only \"sprinkles\").",
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Candy, sprinkles",
+   "measure": "1 cup",
+   "grams": 160.0,
+   "gPerMl": 0.6763,
+   "snippet": "\"310192\",\"2710334\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"160.0\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 261,
+  "median_gPerMl": 0.8,
+  "iqr": [
+   0.8,
+   0.8
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "So chocolate jimmies, so chocolate",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0011225113048 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Royal purple jimmies",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0011225130816 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Ocean blue jimmies",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0011225130830 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chocolate sprinkles, chocolate",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0036800315297 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Real bacon sprinkles",
+    "serving": "1 Tbsp (7 g)",
+    "grams": 7.0,
+    "snippet": "code=0037600242646 serving_size=1 Tbsp (7 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chocolate Sprinkles Decors",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0052100000558 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sprinkles Rainbow",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0052100000589 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chocolate Sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070506072405 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Spice farms, rainbow sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070506072412 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070896020888 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070896033420 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070896055330 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Jimmies chocolate sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070896101686 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070896106599 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sprinkles Spring Sugars",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070896142146 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070896220875 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wilton, sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070896221353 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wilton, red sugar sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070896231307 serving_size=1 tsp (4 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Cinnamon drops sprinkles",
+    "serving": "1 tsp (6 g)",
+    "grams": 6.0,
+    "snippet": "code=0070896231444 serving_size=1 tsp (6 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sprinkles",
+    "serving": "1 tsp (4 g)",
+    "grams": 4.0,
+    "snippet": "code=0070896326300 serving_size=1 tsp (4 g)"
+   }
+  ]
+ }
+}

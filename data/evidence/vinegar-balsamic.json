@@ -1,0 +1,190 @@
+{
+ "id": "vinegar-balsamic",
+ "name": "Balsamic vinegar",
+ "gPerMl": 1.0387,
+ "scale": "physical",
+ "cluster_values": {
+  "label": 1.0,
+  "usda": 1.0778
+ },
+ "agreement_pct": 3.9,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Vinegar, balsamic",
+   "measure": "5 ml",
+   "grams": 5.408,
+   "gPerMl": 1.0816,
+   "snippet": "6196,6,439,5.408,2006-12-13"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Vinegar, balsamic",
+   "measure": "15 ml",
+   "grams": 16.216,
+   "gPerMl": 1.0811,
+   "snippet": "6196,6,385,16.216,2006-12-13"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Vinegar, balsamic",
+   "measure": "250 ml",
+   "grams": 269.442,
+   "gPerMl": 1.0778,
+   "snippet": "6196,6,415,269.442,2006-12-13"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Vinegar, balsamic",
+   "measure": "125 ml",
+   "grams": 134.721,
+   "gPerMl": 1.0778,
+   "snippet": "6196,6,383,134.721,2006-12-13"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Vinegar, balsamic",
+   "measure": "100 ml",
+   "grams": 107.777,
+   "gPerMl": 1.0778,
+   "snippet": "6196,6,341,107.777,2006-12-13"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Vinegar, balsamic",
+   "measure": "1 tbsp",
+   "grams": 16.0,
+   "gPerMl": 1.082,
+   "snippet": "\"90145\",\"172241\",\"1\",\"1\",\"9999\",\"\",\"tbsp\",\"16\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Vinegar, balsamic",
+   "measure": "1 cup",
+   "grams": 255.0,
+   "gPerMl": 1.0778,
+   "snippet": "\"90146\",\"172241\",\"2\",\"1\",\"9999\",\"\",\"cup\",\"255\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Vinegar, balsamic",
+   "measure": "1 tsp",
+   "grams": 5.3,
+   "gPerMl": 1.0753,
+   "snippet": "\"90147\",\"172241\",\"3\",\"1\",\"9999\",\"\",\"tsp\",\"5.3\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 11,
+  "median_gPerMl": 1.0,
+  "iqr": [
+   0.9667,
+   1.0
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Balsamic Vinegar",
+    "serving": "1 Tbsp (15 g)",
+    "grams": 15.0,
+    "snippet": "code=0020038008168 serving_size=1 Tbsp (15 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Balsamic Vinegar",
+    "serving": "1 Tbsp (15 g)",
+    "grams": 15.0,
+    "snippet": "code=0099482438166 serving_size=1 Tbsp (15 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Balsamic Vinegar",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0786969030028 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Grand reserve balsamic vinegar",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0786969030080 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Napa Valley Naturals, Organic Balsamic Vinegar",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0786969030226 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Balsamic vinegar of modena",
+    "serving": "1 tbsp (15 g)",
+    "grams": 15.0,
+    "snippet": "code=20008895 serving_size=1 tbsp (15 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Balsamic vinegar of Modena",
+    "serving": "1 tbsp (15 g)",
+    "grams": 15.0,
+    "snippet": "code=8002210125070 serving_size=1 tbsp (15 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Balsamic Vinegar",
+    "serving": "1 Tbsp (15 ml) (15 g)",
+    "grams": 15.0,
+    "snippet": "code=0041196101072 serving_size=1 Tbsp (15 ml) (15 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Balsamic vinegar",
+    "serving": "1 Tbsp (16 g)",
+    "grams": 16.0,
+    "snippet": "code=0652878001070 serving_size=1 Tbsp (16 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Balsamic Vinegar of Modena",
+    "serving": "1 tablespoon (15 g)",
+    "grams": 15.0,
+    "snippet": "code=0646670316708 serving_size=1 tablespoon (15 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Balsamic Vinegar Of Modena",
+    "serving": "1 Tbsp (15 g)",
+    "grams": 15.0,
+    "snippet": "code=0011110142078 serving_size=1 Tbsp (15 g)"
+   }
+  ]
+ }
+}

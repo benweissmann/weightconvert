@@ -1,0 +1,159 @@
+{
+ "id": "date-syrup",
+ "name": "Date syrup",
+ "gPerMl": 1.3322,
+ "scale": "physical",
+ "cluster_values": {
+  "ausnut": 1.33,
+  "label": 1.3334
+ },
+ "agreement_pct": 0.2,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Syrup, date",
+   "measure": "density",
+   "grams": 1.33,
+   "gPerMl": 1.33,
+   "snippet": "27102005 | F010991 | Syrup, date | 49636 | 1 | density |  |  |  | 1.33 | 0"
+  },
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Syrup, date",
+   "measure": "cup",
+   "grams": 332.5,
+   "gPerMl": 1.33,
+   "snippet": "27102005 | F010991 | Syrup, date | 49637 | 1 | cup |  |  |  | 332.5 | 250"
+  }
+ ],
+ "labels": {
+  "products": 16,
+  "median_gPerMl": 1.3333,
+  "iqr": [
+   1.3333,
+   1.3333
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Date lady, pure date syrup",
+    "serving": "1 Tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=0713757650526 serving_size=1 Tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pure Date Syrup",
+    "serving": "1 Tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=0852078006060 serving_size=1 Tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Date Syrup",
+    "serving": "1 Tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=7290011154288 serving_size=1 Tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Date Syrup",
+    "serving": "1 tsp (7 g)",
+    "grams": 7.0,
+    "snippet": "code=0865174000337 serving_size=1 tsp (7 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Date lady organic pure date syrup",
+    "serving": "1 Tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=0852078006008 serving_size=1 Tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Date Syrup",
+    "serving": "1 tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=0852078006541 serving_size=1 tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Date Syrup",
+    "serving": "1 Tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=0850006428007 serving_size=1 Tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Nunature Organic Date Syrup",
+    "serving": "1 Tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=0850006428014 serving_size=1 Tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Date Syrup",
+    "serving": "1 tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=0860005793112 serving_size=1 tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Silan 100% Dates",
+    "serving": "1 tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=7290011154868 serving_size=1 tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Date Syrup, Date",
+    "serving": "1 Tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=6297000361819 serving_size=1 Tbsp (20 g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "ORGANIC CALIFORNIA DATES SYRUP",
+    "serving": "1 Tbsp",
+    "grams": 20.0,
+    "snippet": "fdc_id=1121157 serving_size=20.0g household=1 Tbsp"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "ORGANIC MEDJOOL DATES SYRUP",
+    "serving": "1 Tbsp",
+    "grams": 20.0,
+    "snippet": "fdc_id=1837193 serving_size=20.0g household=1 Tbsp"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "DATE SYRUP, DATE",
+    "serving": "1 Tbs",
+    "grams": 20.0,
+    "snippet": "fdc_id=2412031 serving_size=20.0g household=1 Tbs"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "PURE SILAN 100% DATE SYRUP",
+    "serving": "2 Tbs (40g)",
+    "grams": 40.0,
+    "snippet": "fdc_id=2566049 serving_size=40.0GRM household=2 Tbs (40g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "SILAN PURE DATE SYRUP",
+    "serving": "1 tbsp (20g)",
+    "grams": 20.0,
+    "snippet": "fdc_id=2591520 serving_size=20.0GRM household=1 tbsp (20g)"
+   }
+  ]
+ }
+}

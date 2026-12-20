@@ -1,0 +1,37 @@
+{
+ "id": "yeast-cake-small",
+ "name": "Fresh yeast (0.6 oz cake)",
+ "gramsEach": 17.0,
+ "cluster_values": {
+  "fleischmanns": 17.0,
+  "usda": 17.0
+ },
+ "agreement_pct": 0.0,
+ "rule": ">=2 independent origins, all within ±10% of consensus",
+ "note": "Compressed yeast cake, 0.6 oz.",
+ "observations": [
+  {
+   "source": "fleischmanns",
+   "cluster": "fleischmanns",
+   "tier": 1,
+   "url": "https://www.fleischmannsyeast.com/frequently-asked-questions/",
+   "ingredient": "fresh yeast",
+   "measure": "0.6-ounce household cake",
+   "grams": 17.01,
+   "gPerMl": null,
+   "snippet": "Yeast is available in two different sizes: 0.6-ounce and 2-ounce household cakes."
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Leavening agents, yeast, baker's, compressed",
+   "measure": "1 cake (0.6 oz)",
+   "grams": 17.0,
+   "gPerMl": null,
+   "snippet": "\"95488\",\"175042\",\"1\",\"1\",\"9999\",\"\",\"cake (0.6 oz)\",\"17\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}

@@ -1,0 +1,187 @@
+{
+ "id": "prunes",
+ "name": "Prunes (pitted)",
+ "gPerMl": 0.6722,
+ "scale": "king-arthur",
+ "cluster_values": {
+  "label": 0.6452,
+  "usda": 0.696
+ },
+ "agreement_pct": 4.2,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "Dried pitted prunes, whole. Rows not stating pitted (UMN, UCANR \"whole\", AUSNUT) excluded.",
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Prune, dried",
+   "measure": "1 cup",
+   "grams": 160.0,
+   "gPerMl": 0.6763,
+   "snippet": "\"306051\",\"2709211\",\"2\",\"\",\"9999\",\"1 cup\",\"10205\",\"160.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Plums, dried (prunes), uncooked",
+   "measure": "1 cup, pitted",
+   "grams": 174.0,
+   "gPerMl": 0.7355,
+   "snippet": "\"82582\",\"168162\",\"1\",\"1\",\"9999\",\"\",\"cup, pitted\",\"174\",\"24\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 67,
+  "median_gPerMl": 0.6667,
+  "iqr": [
+   0.6667,
+   0.6667
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Pitted prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0011822584494 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "California Pitted Prunes Dried Plums",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0041143299081 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pitted Prunes, Dried Plums",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0041303019153 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0049022870475 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pitted Prunes Dried Plums",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0070044100103 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pitted Prunes Dried Plums",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0070044100158 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Key food, dried plums",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0073296674798 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pitted prunes dried plums",
+    "serving": "1/4 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0085239097076 serving_size=1/4 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Ahold, california pitted prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0688267114809 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pitted Prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0688267114816 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Pitted Prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0725439940115 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Prunes",
+    "serving": "0.25 CUP | ABOUT (30 g)",
+    "grams": 30.0,
+    "snippet": "code=0788709633193 serving_size=0.25 CUP | ABOUT (30 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pitted Whole Prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0824779107124 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pitted prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0886926120608 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pitted Prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0021130286997 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pitted Prunes",
+    "serving": "0.25 Cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0060383057909 serving_size=0.25 Cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pitted prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0021130287000 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Dried plums, pitted prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0708820556898 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Dried plums, pitted prunes",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0041303069165 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Dried plums",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0041303069158 serving_size=0.25 cup (40 g)"
+   }
+  ]
+ }
+}

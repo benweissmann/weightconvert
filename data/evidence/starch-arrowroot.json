@@ -1,0 +1,164 @@
+{
+ "id": "starch-arrowroot",
+ "name": "Arrowroot (starch)",
+ "gPerMl": 0.5131,
+ "scale": "king-arthur",
+ "cluster_values": {
+  "ausnut": 0.4951,
+  "bobsredmill": 0.5326,
+  "label": 0.5132,
+  "usda": 0.5097
+ },
+ "agreement_pct": 3.8,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Flour, arrowroot",
+   "measure": "density",
+   "grams": 0.51,
+   "gPerMl": 0.51,
+   "snippet": "12103002 | F003983 | Flour, arrowroot | 41352 | 1 | density |  |  |  | 0.51 | 0"
+  },
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Flour, arrowroot",
+   "measure": "tablespoon",
+   "grams": 10.2,
+   "gPerMl": 0.51,
+   "snippet": "12103002 | F003983 | Flour, arrowroot | 41353 | 1 | tablespoon |  |  |  | 10.2 | 20"
+  },
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Flour, arrowroot",
+   "measure": "cup",
+   "grams": 127.5,
+   "gPerMl": 0.51,
+   "snippet": "12103002 | F003983 | Flour, arrowroot | 41354 | 1 | cup |  |  |  | 127.5 | 250"
+  },
+  {
+   "source": "bobsredmill",
+   "cluster": "bobsredmill",
+   "tier": 1,
+   "url": "https://bobsredmill.com/articles/bobs-red-mill-flour-weight-chart",
+   "ingredient": "Arrowroot Starch",
+   "measure": "1/4 cup",
+   "grams": 36.0,
+   "gPerMl": 0.6087,
+   "snippet": "Arrowroot Starch 36 g 144 g"
+  },
+  {
+   "source": "bobsredmill",
+   "cluster": "bobsredmill",
+   "tier": 1,
+   "url": "https://bobsredmill.com/articles/bobs-red-mill-flour-weight-chart",
+   "ingredient": "Arrowroot Starch",
+   "measure": "1 cup",
+   "grams": 144.0,
+   "gPerMl": 0.6087,
+   "snippet": "Arrowroot Starch 36 g 144 g"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Grains, arrowroot flour",
+   "measure": "100 ml",
+   "grams": 54.1,
+   "gPerMl": 0.541,
+   "snippet": "4410,6,341,54.1,1997-05-01"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Grains, arrowroot flour",
+   "measure": "250 ml",
+   "grams": 135.249,
+   "gPerMl": 0.541,
+   "snippet": "4410,6,415,135.249,2003-08-14"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Arrowroot flour",
+   "measure": "1 cup",
+   "grams": 128.0,
+   "gPerMl": 0.541,
+   "snippet": "\"87080\",\"170684\",\"1\",\"1\",\"9999\",\"\",\"cup\",\"128\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 7,
+  "median_gPerMl": 0.5333,
+  "iqr": [
+   0.5333,
+   0.6
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Arrowroot Starch/Flour",
+    "serving": "0.25 cup (32 g)",
+    "grams": 32.0,
+    "snippet": "code=0039978015051 serving_size=0.25 cup (32 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Arrowroot Starch",
+    "serving": "0.25 cup (32 g)",
+    "grams": 32.0,
+    "snippet": "code=0850403000332 serving_size=0.25 cup (32 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Arrowroot Starch",
+    "serving": "0.25 cup (32 g)",
+    "grams": 32.0,
+    "snippet": "code=0850403000325 serving_size=0.25 cup (32 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Premium quality arrowroot starch/flour",
+    "serving": "1 tbsp (9 g)",
+    "grams": 9.0,
+    "snippet": "code=0039978025050 serving_size=1 tbsp (9 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic arrowroot",
+    "serving": "1 Tbsp (10 g)",
+    "grams": 10.0,
+    "snippet": "code=0043182005418 serving_size=1 Tbsp (10 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Arrowroot",
+    "serving": "1 1/3 Tbsp (10 g)",
+    "grams": 10.0,
+    "snippet": "code=0017324002061 serving_size=1 1/3 Tbsp (10 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Arrowroot Starch/Flour",
+    "serving": "1 tbsp (9 g)",
+    "grams": 9.0,
+    "snippet": "code=0041220192496 serving_size=1 tbsp (9 g)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "flour-cake",
+ "name": "Cake Flour (bleached)",
+ "gPerMl": 0.5242,
+ "scale": "king-arthur",
+ "cluster_values": {
+  "label": 0.505,
+  "usda": 0.5455
+ },
+ "agreement_pct": 4.1,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "Unsifted. Generic US cake flour (predominantly bleached, e.g. Swans Down). msstate \"Flour, cake\" excluded (sifted status unknown).",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Grains, wheat flour, white, cake flour",
+   "measure": "250 ml unsifted",
+   "grams": 144.759,
+   "gPerMl": 0.579,
+   "snippet": "4446,6,1340,144.759,2003-08-22"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Grains, wheat flour, white, cake flour",
+   "measure": "100 ml unsifted",
+   "grams": 57.904,
+   "gPerMl": 0.579,
+   "snippet": "4446,6,377,57.904,2023-05-26"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Grains, wheat flour, white, cake flour",
+   "measure": "125 ml unsifted",
+   "grams": 72.38,
+   "gPerMl": 0.579,
+   "snippet": "4446,6,1440,72.38,2007-08-22"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Wheat flour, white, cake, enriched",
+   "measure": "1 cup unsifted, dipped",
+   "grams": 137.0,
+   "gPerMl": 0.5791,
+   "snippet": "\"85397\",\"169723\",\"1\",\"1\",\"9999\",\"\",\"cup unsifted, dipped\",\"137\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 5,
+  "median_gPerMl": 0.5333,
+  "iqr": [
+   0.5,
+   0.5333
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Enriched Cake Flour Bleached",
+    "serving": "0.25 cup (32g)",
+    "grams": 32.0,
+    "snippet": "code=0013300606810 serving_size=0.25 cup (32g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "ENRICHED BLEACHED CAKE FLOUR",
+    "serving": "0.25 cup",
+    "grams": 32.0,
+    "snippet": "fdc_id=1307630 serving_size=32.0g household=0.25 cup"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "ENRICHED, BLEACHED CAKE FLOUR",
+    "serving": "1/4 cup",
+    "grams": 32.0,
+    "snippet": "fdc_id=2276012 serving_size=32.0g household=1/4 cup"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "Morrison's Hi Ratio Cake Flour",
+    "serving": "1/4 cup",
+    "grams": 30.0,
+    "snippet": "fdc_id=2371612 serving_size=30.0g household=1/4 cup"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "Gold Medal Purasnow Bakers Hi-Ratio Cake Flour",
+    "serving": "1/4 cup",
+    "grams": 30.0,
+    "snippet": "fdc_id=2682340 serving_size=30.0GRM household=1/4 cup"
+   }
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "id": "gelatin-envelope",
+ "name": "Gelatin (1 envelope, unflavored)",
+ "gramsEach": 7.0,
+ "cluster_values": {
+  "knox": 7.0,
+  "usda": 7.0
+ },
+ "agreement_pct": 0.0,
+ "rule": ">=2 independent origins, all within ±10% of consensus",
+ "note": "Unflavored gelatin envelope (~7 g, ~2-1/4 tsp). USDA \"1 package (1 oz)\" is a multi-envelope box, excluded.",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Sweets, gelatin, dry powder, unsweetened",
+   "measure": "1 envelope",
+   "grams": 7.0,
+   "gPerMl": null,
+   "snippet": "4234,6,95,7,1997-05-01"
+  },
+  {
+   "source": "knox",
+   "cluster": "knox",
+   "tier": 1,
+   "url": "https://knoxgelatine.com/products",
+   "ingredient": "Knox Unflavoured Gelatine",
+   "measure": "individual packet",
+   "grams": 7.0,
+   "gPerMl": null,
+   "snippet": "The Original Pure Unflavoured Gelatine 28g = 4 individual packets, each containing 7g of Knox® Unflavoured Gelatine"
+  },
+  {
+   "source": "knox",
+   "cluster": "knox",
+   "tier": 1,
+   "url": "https://knoxgelatine.com/products",
+   "ingredient": "Knox Unflavoured Gelatine",
+   "measure": "individual packet",
+   "grams": 7.0,
+   "gPerMl": null,
+   "snippet": "The Original Pure Unflavoured Gelatine 84g = 12 individual packets, each containing 7g of Knox® Unflavoured Gelatine"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Gelatins, dry powder, unsweetened",
+   "measure": "1 envelope (1 tbsp)",
+   "grams": 7.0,
+   "gPerMl": null,
+   "snippet": "\"85198\",\"169599\",\"1\",\"1\",\"9999\",\"\",\"envelope (1 tbsp)\",\"7\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}

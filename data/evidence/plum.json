@@ -1,0 +1,59 @@
+{
+ "id": "plum",
+ "name": "Plum (fresh)",
+ "gramsEach": 68.2,
+ "cluster_values": {
+  "ausnut": 70.5,
+  "usda": 66.0
+ },
+ "agreement_pct": 3.4,
+ "rule": ">=2 independent origins, all within ±10% of consensus",
+ "note": "",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Plum, raw",
+   "measure": "plum",
+   "grams": 70.5,
+   "gPerMl": null,
+   "snippet": "16403005 | F006832 | Plum, raw | 44533 | 1 | plum |  |  |  | 70.5 | 0"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Plum, raw",
+   "measure": "1 fruit (5.4cm dai)",
+   "grams": 66.0,
+   "gPerMl": null,
+   "snippet": "1740,6,1451,66,2004-02-05"
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Plum, raw",
+   "measure": "1 fruit",
+   "grams": 75.0,
+   "gPerMl": null,
+   "snippet": "\"306269\",\"2709265\",\"1\",\"\",\"9999\",\"1 fruit\",\"60813\",\"75.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Plums, raw",
+   "measure": "1 fruit (2-1/8\" dia)",
+   "grams": 66.0,
+   "gPerMl": null,
+   "snippet": "\"85735\",\"169949\",\"2\",\"1\",\"9999\",\"\",\"fruit (2-1/8\"\" dia)\",\"66\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}

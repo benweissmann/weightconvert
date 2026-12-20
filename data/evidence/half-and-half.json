@@ -1,0 +1,115 @@
+{
+ "id": "half-and-half",
+ "name": "Half-and-half",
+ "gPerMl": 1.009,
+ "scale": "physical",
+ "cluster_values": {
+  "label": 1.0,
+  "usda": 1.0178
+ },
+ "agreement_pct": 0.9,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "Plain half-and-half.",
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Cream, half and half",
+   "measure": "1 cup",
+   "grams": 240.0,
+   "gPerMl": 1.0144,
+   "snippet": "\"291165\",\"2705594\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"240.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Cream, half and half",
+   "measure": "1 fl oz",
+   "grams": 30.0,
+   "gPerMl": 1.0144,
+   "snippet": "\"291166\",\"2705594\",\"2\",\"\",\"9999\",\"1 fl oz\",\"30000\",\"30.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Cream, fluid, half and half",
+   "measure": "1 fl oz",
+   "grams": 30.2,
+   "gPerMl": 1.0212,
+   "snippet": "\"88290\",\"171255\",\"1\",\"1\",\"9999\",\"\",\"fl oz\",\"30.2\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Cream, fluid, half and half",
+   "measure": "1 tbsp",
+   "grams": 15.0,
+   "gPerMl": 1.0144,
+   "snippet": "\"88291\",\"171255\",\"2\",\"1\",\"9999\",\"\",\"tbsp\",\"15\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Cream, fluid, half and half",
+   "measure": "1 cup",
+   "grams": 242.0,
+   "gPerMl": 1.0229,
+   "snippet": "\"88292\",\"171255\",\"3\",\"1\",\"9999\",\"\",\"cup\",\"242\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 5,
+  "median_gPerMl": 1.0,
+  "iqr": [
+   1.0,
+   1.0
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Half & Half",
+    "serving": "2 tbsp (30 g)",
+    "grams": 30.0,
+    "snippet": "code=0078742122960 serving_size=2 tbsp (30 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Premium Half & Half",
+    "serving": "2 tbsp (30 g)",
+    "grams": 30.0,
+    "snippet": "code=0072730274112 serving_size=2 tbsp (30 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Half & Half",
+    "serving": "2 Tbsp (30 g)",
+    "grams": 30.0,
+    "snippet": "code=0075450097351 serving_size=2 Tbsp (30 g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "HALF & HALF",
+    "serving": "2 Tbsp",
+    "grams": 30.0,
+    "snippet": "fdc_id=601696 serving_size=30.0g household=2 Tbsp"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "HALF & HALF ULTRA- PASTEURIZED GRADE A MILK",
+    "serving": "2 Tbsp",
+    "grams": 30.0,
+    "snippet": "fdc_id=1749656 serving_size=30.0g household=2 Tbsp"
+   }
+  ]
+ }
+}

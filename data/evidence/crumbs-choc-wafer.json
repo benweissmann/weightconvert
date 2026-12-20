@@ -1,0 +1,121 @@
+{
+ "id": "crumbs-choc-wafer",
+ "name": "Chocolate wafer crumbs",
+ "gPerMl": 0.488,
+ "scale": "king-arthur",
+ "cluster_values": {
+  "label": 0.4863,
+  "usda": 0.489
+ },
+ "agreement_pct": 0.3,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "Crushed chocolate wafer cookies.",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Cookie, chocolate wafer",
+   "measure": "100 ml crumbs",
+   "grams": 47.337,
+   "gPerMl": 0.4734,
+   "snippet": "3810,6,345,47.337,1997-05-01"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Cookie, chocolate wafer",
+   "measure": "250 ml crumbs",
+   "grams": 118.343,
+   "gPerMl": 0.4734,
+   "snippet": "3810,6,1373,118.343,2003-10-22"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Cookies, chocolate wafers",
+   "measure": "1 cup, crumbs",
+   "grams": 112.0,
+   "gPerMl": 0.4734,
+   "snippet": "\"91166\",\"172714\",\"2\",\"1\",\"9999\",\"\",\"cup, crumbs\",\"112\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 9,
+  "median_gPerMl": 0.45,
+  "iqr": [
+   0.45,
+   0.4833
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Oreo ingredients crumbs 1x1600 lb",
+    "serving": "1/4 cup (27 g) (27 g)",
+    "grams": 27.0,
+    "snippet": "code=0044000032050 serving_size=1/4 cup (27 g) (27 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Oreo basecake grind crumbs 1x35 lb",
+    "serving": "1/4 cup (32 g) (32 g)",
+    "grams": 32.0,
+    "snippet": "code=0019320029400 serving_size=1/4 cup (32 g) (32 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Oreo ingredients crumbs 1x1300 lb",
+    "serving": "1/3 cup (33 g) (33 g)",
+    "grams": 33.0,
+    "snippet": "code=0044000032067 serving_size=1/3 cup (33 g) (33 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Oreo cookie crumbs medium cookie pieces 1x25 lb",
+    "serving": "1/4 cup (27 g) (27 g)",
+    "grams": 27.0,
+    "snippet": "code=0019320029561 serving_size=1/4 cup (27 g) (27 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Oreo cookie crumbs small pieces 1x1.000 lb",
+    "serving": "0.25 cup (29 g)",
+    "grams": 29.0,
+    "snippet": "code=0019320034718 serving_size=0.25 cup (29 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Nabisco oreo cookie crumbs crumbs 1x25.000 lb",
+    "serving": "1/4 cup (29 g)",
+    "grams": 29.0,
+    "snippet": "code=0019320001468 serving_size=1/4 cup (29 g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "OREO COOKIE PIECES",
+    "serving": "2 Tbsp",
+    "grams": 18.0,
+    "snippet": "fdc_id=585521 serving_size=18.0g household=2 Tbsp"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "OREO COOKIE CRUMBS MEDIUM COOKIE PIECES 1X1 LB",
+    "serving": "1/4 cup (27g)",
+    "grams": 27.0,
+    "snippet": "fdc_id=763752 serving_size=27.0g household=1/4 cup (27g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "NABISCO OREO COOKIE CRUMBS MEDIUM COOKIE PIECES 1X2.5 LB",
+    "serving": "1/4 cup (27g)",
+    "grams": 27.0,
+    "snippet": "fdc_id=767120 serving_size=27.0g household=1/4 cup (27g)"
+   }
+  ]
+ }
+}

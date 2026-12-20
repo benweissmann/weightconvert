@@ -1,0 +1,81 @@
+{
+ "id": "peach-small",
+ "name": "Peach (small)",
+ "gramsEach": 128.2,
+ "cluster_values": {
+  "ausnut": 126.5,
+  "usda": 130.0
+ },
+ "agreement_pct": 1.4,
+ "rule": ">=2 independent origins, all within ±10% of consensus",
+ "note": "Raw peach, edible portion (pit removed). AUSNUT \"small/medium\" counted as small, \"large/extra large\" as large.",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Peach, white, unpeeled, raw",
+   "measure": "peach, small/medium",
+   "grams": 134.0,
+   "gPerMl": null,
+   "snippet": "16401005 | F006571 | Peach, white, unpeeled, raw | 44411 | 1 | peach | small/medium\n |  |  | 134 | 0"
+  },
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Peach, yellow, unpeeled, raw",
+   "measure": "peach, small/medium",
+   "grams": 119.0,
+   "gPerMl": null,
+   "snippet": "16401004 | F006573 | Peach, yellow, unpeeled, raw | 44408 | 1 | peach | small/medium\n |  |  | 119 | 0"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Peach, raw",
+   "measure": "1 small (5cm dia)",
+   "grams": 130.0,
+   "gPerMl": null,
+   "snippet": "1728,6,1118,130,2014-07-31"
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG",
+   "measure": "1.0 fruit small (2-1/2\" dia)",
+   "grams": 147.0,
+   "gPerMl": null,
+   "snippet": "\"119277\",\"325415\",\"\",\"1.0\",\"1028\",\"\",\"small (2-1/2\"\" dia)\",\"147.0\",\"14\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Peaches, yellow, raw",
+   "measure": "1.0 fruit small (2-1/2\" dia)",
+   "grams": 147.0,
+   "gPerMl": null,
+   "snippet": "\"119283\",\"325430\",\"2\",\"1.0\",\"1028\",\"\",\"small (2-1/2\"\" dia)\",\"147.0\",\"14\",\"\",\"2001\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Peaches, yellow, raw",
+   "measure": "1 small (2-1/2\" dia)",
+   "grams": 130.0,
+   "gPerMl": null,
+   "snippet": "\"85698\",\"169928\",\"2\",\"1\",\"9999\",\"\",\"small (2-1/2\"\" dia)\",\"130\",\"20\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}

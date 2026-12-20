@@ -1,0 +1,60 @@
+{
+ "id": "egg-whole-dried",
+ "name": "Dried whole egg powder",
+ "gPerMl": 0.3438,
+ "scale": "physical",
+ "cluster_values": {
+  "fao-density": 0.35,
+  "usda": 0.3381
+ },
+ "agreement_pct": 1.8,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "Unsifted.",
+ "observations": [
+  {
+   "source": "fao-density",
+   "cluster": "fao-density",
+   "tier": 1,
+   "url": "https://www.fao.org/fileadmin/templates/food_composition/documents/density_DB_v2_0_final-1__1_.xlsx",
+   "ingredient": "Eggs, powdered",
+   "measure": "Density in g/ml (including mass and bulk density)",
+   "grams": 0.35,
+   "gPerMl": 0.35,
+   "snippet": "Eggs, powdered | 0.35 |  | ASI"
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Egg, whole, dried",
+   "measure": "1.0 tablespoon",
+   "grams": 5.0,
+   "gPerMl": 0.3381,
+   "snippet": "\"119691\",\"329490\",\"3\",\"1.0\",\"1001\",\"\",\"\",\"5.0\",\"1\",\"\",\"2017\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Egg, whole, dried",
+   "measure": "1 tbsp",
+   "grams": 5.0,
+   "gPerMl": 0.3381,
+   "snippet": "\"90054\",\"172188\",\"2\",\"1\",\"9999\",\"\",\"tbsp\",\"5\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Egg, whole, dried, stabilized, glucose reduced",
+   "measure": "1 tbsp",
+   "grams": 5.0,
+   "gPerMl": 0.3381,
+   "snippet": "\"92502\",\"173425\",\"2\",\"1\",\"9999\",\"\",\"tbsp\",\"5\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}

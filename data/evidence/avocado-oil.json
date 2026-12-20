@@ -1,0 +1,264 @@
+{
+ "id": "avocado-oil",
+ "name": "Avocado oil",
+ "gPerMl": 0.9273,
+ "scale": "physical",
+ "cluster_values": {
+  "label": 0.9333,
+  "usda": 0.9214
+ },
+ "agreement_pct": 0.7,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Oil, avocado",
+   "measure": "density",
+   "grams": 0.92,
+   "gPerMl": 0.92,
+   "snippet": "14402002 | F010968 | Oil, avocado | 49606 | 1 | density |  |  |  | 0.92 | 1"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Vegetable oil, avocado",
+   "measure": "100 ml",
+   "grams": 92.139,
+   "gPerMl": 0.9214,
+   "snippet": "450,6,341,92.139,1999-06-03"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Vegetable oil, avocado",
+   "measure": "15 ml",
+   "grams": 14.189,
+   "gPerMl": 0.9459,
+   "snippet": "450,6,385,14.189,2003-03-24"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Vegetable oil, avocado",
+   "measure": "250 ml",
+   "grams": 230.347,
+   "gPerMl": 0.9214,
+   "snippet": "450,6,415,230.347,2003-03-24"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Vegetable oil, avocado",
+   "measure": "5 ml",
+   "grams": 4.592,
+   "gPerMl": 0.9184,
+   "snippet": "450,6,439,4.592,2003-03-24"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Vegetable oil, avocado",
+   "measure": "10 ml",
+   "grams": 9.214,
+   "gPerMl": 0.9214,
+   "snippet": "450,6,1352,9.214,2004-07-08"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Oil, avocado",
+   "measure": "1 tbsp",
+   "grams": 14.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"92854\",\"173573\",\"1\",\"1\",\"9999\",\"\",\"tbsp\",\"14\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Oil, avocado",
+   "measure": "1 cup",
+   "grams": 218.0,
+   "gPerMl": 0.9214,
+   "snippet": "\"92855\",\"173573\",\"2\",\"1\",\"9999\",\"\",\"cup\",\"218\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Oil, avocado",
+   "measure": "1 tsp",
+   "grams": 4.5,
+   "gPerMl": 0.913,
+   "snippet": "\"92856\",\"173573\",\"3\",\"1\",\"9999\",\"\",\"tsp\",\"4.5\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 38,
+  "median_gPerMl": 0.9333,
+  "iqr": [
+   0.9333,
+   0.9333
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Expeller Pressed Refined Avocado Oil",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0672890876401 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Avocado oil",
+    "serving": "1 tbsp. (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0696859027390 serving_size=1 tbsp. (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Avocado Oil",
+    "serving": "1 tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0811497001070 serving_size=1 tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Avocado Oil",
+    "serving": "2 tsp (10 g)",
+    "grams": 10.0,
+    "snippet": "code=0850073005316 serving_size=2 tsp (10 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Extra Virgin Avocado Oil",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0857190000088 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Extra virgin avocado oil",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0895996002004 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Bella vado, california avocado oil, plain",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0895996002455 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "PURE AVOCADO OIL",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0863699000191 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Extra Virgin Avocado Oil",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0830811001879 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Delicate avocado oil",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0857190000828 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Cold Pressed Extra Virgin Avocado Oil",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0869952000137 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Extra Virgin Avocado Oil",
+    "serving": "1 tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0021333420051 serving_size=1 tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Avocado Oil, Extra Virgin",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0850073005408 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Avocado Oil",
+    "serving": "1 tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0851371007125 serving_size=1 tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pure Avocado Oil",
+    "serving": "1 tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0193968479534 serving_size=1 tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Avocado Oil",
+    "serving": "1 tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0851371007163 serving_size=1 tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Classic Avocado Oil",
+    "serving": "1 tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0851371007170 serving_size=1 tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "100% Pure Avocado Oil",
+    "serving": "1 tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0004126819567 serving_size=1 tbsp (14 g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "AVOCADO OIL",
+    "serving": "1 Tbsp",
+    "grams": 14.0,
+    "snippet": "fdc_id=1131181 serving_size=14.0g household=1 Tbsp"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "VIRGIN AVOCADO OIL",
+    "serving": "1 Tbsp",
+    "grams": 14.0,
+    "snippet": "fdc_id=1134294 serving_size=14.0g household=1 Tbsp"
+   }
+  ]
+ }
+}

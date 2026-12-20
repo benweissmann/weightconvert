@@ -1,0 +1,132 @@
+{
+ "id": "black-walnuts",
+ "name": "Black walnuts (chopped)",
+ "gPerMl": 0.5038,
+ "scale": "king-arthur",
+ "cluster_values": {
+  "label": 0.4839,
+  "usda": 0.5214
+ },
+ "agreement_pct": 4.1,
+ "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "note": "",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Nuts, walnuts, black, dried",
+   "measure": "100 ml chopped",
+   "grams": 52.832,
+   "gPerMl": 0.5283,
+   "snippet": "2589,6,343,52.832,1997-05-01"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Nuts, walnuts, black, dried",
+   "measure": "60 ml chopped",
+   "grams": 31.699,
+   "gPerMl": 0.5283,
+   "snippet": "2589,6,1324,31.699,2003-08-07"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Nuts, walnuts, black, dried",
+   "measure": "125 ml chopped",
+   "grams": 66.04,
+   "gPerMl": 0.5283,
+   "snippet": "2589,6,1031,66.04,2003-08-07"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Nuts, walnuts, black, dried",
+   "measure": "1 cup, chopped",
+   "grams": 125.0,
+   "gPerMl": 0.5283,
+   "snippet": "\"86198\",\"170186\",\"1\",\"1\",\"9999\",\"\",\"cup, chopped\",\"125\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 9,
+  "median_gPerMl": 0.5,
+  "iqr": [
+   0.5,
+   0.5
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Black Walnuts Recipe Ready",
+    "serving": "0.25 cup (30 g)",
+    "grams": 30.0,
+    "snippet": "code=0074936000137 serving_size=0.25 cup (30 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Black Walnuts Fancy Large",
+    "serving": "0.25 cup (30 g)",
+    "grams": 30.0,
+    "snippet": "code=0074936020210 serving_size=0.25 cup (30 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Black Walnuts Fancy Large",
+    "serving": "0.25 cup (30 g)",
+    "grams": 30.0,
+    "snippet": "code=0074936000014 serving_size=0.25 cup (30 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Black Walnuts",
+    "serving": "0.25 cup (30 g)",
+    "grams": 30.0,
+    "snippet": "code=0074936020319 serving_size=0.25 cup (30 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Black walnuts",
+    "serving": "0.25 cup (30 g)",
+    "grams": 30.0,
+    "snippet": "code=0074936020313 serving_size=0.25 cup (30 g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "BLACK WALNUTS",
+    "serving": "1/4 cup",
+    "grams": 30.0,
+    "snippet": "fdc_id=1134139 serving_size=30.0g household=1/4 cup"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "FANCY LARGE BLACK WALNUTS",
+    "serving": "0.25 cup",
+    "grams": 30.0,
+    "snippet": "fdc_id=523516 serving_size=30.0g household=0.25 cup"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "BLACK WALNUTS",
+    "serving": "1/4 Cup",
+    "grams": 30.0,
+    "snippet": "fdc_id=2280060 serving_size=30.0g household=1/4 Cup"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "BLACK WALNUTS, BLACK",
+    "serving": "1/4 Cup",
+    "grams": 30.0,
+    "snippet": "fdc_id=2633196 serving_size=30.0GRM household=1/4 Cup"
+   }
+  ]
+ }
+}

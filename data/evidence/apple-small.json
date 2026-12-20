@@ -1,0 +1,202 @@
+{
+ "id": "apple-small",
+ "name": "Apple (small, with skin, cored)",
+ "gramsEach": 150.4,
+ "cluster_values": {
+  "ausnut": 146.2,
+  "usda": 154.7
+ },
+ "agreement_pct": 2.9,
+ "rule": ">=2 independent origins, all within ±10% of consensus",
+ "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry.",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Apple, green skin, unpeeled, raw",
+   "measure": "apple, small",
+   "grams": 156.4,
+   "gPerMl": null,
+   "snippet": "16101005 | F000098 | Apple, green skin, unpeeled, raw | 44112 | 1 | apple | small |  |  | 156.4 | 0"
+  },
+  {
+   "source": "ausnut",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Apple, red skin, unpeeled, raw",
+   "measure": "apple, small",
+   "grams": 156.4,
+   "gPerMl": null,
+   "snippet": "16101011 | F000110 | Apple, red skin, unpeeled, raw | 44124 | 1 | apple | small |  |  | 156.4 | 0"
+  },
+  {
+   "source": "ausnut",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Apple, unpeeled, raw, not further defined",
+   "measure": "apple, small",
+   "grams": 156.4,
+   "gPerMl": null,
+   "snippet": "16101014 | F000114 | Apple, unpeeled, raw, not further defined | 44144 | 1 | apple | small |  |  | 156.4 | 0"
+  },
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Apple, raw, not further defined",
+   "measure": "apple, small",
+   "grams": 146.2,
+   "gPerMl": null,
+   "snippet": "16101015 | F000106 | Apple, raw, not further defined | 44150 | 1 | apple | small |  |  | 146.2 | 0"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Apple, raw, with skin",
+   "measure": "1 small fruit (6.9cm dia)",
+   "grams": 149.0,
+   "gPerMl": null,
+   "snippet": "1696,6,502600,149,2014-07-02"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Apple, Golden Delicious, raw, with skin",
+   "measure": "1 small",
+   "grams": 129.0,
+   "gPerMl": null,
+   "snippet": "7126,6,553,129,2013-03-26"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Apple, Red Delicious, raw, with skin",
+   "measure": "1 small",
+   "grams": 158.0,
+   "gPerMl": null,
+   "snippet": "7214,6,553,158,2014-02-24"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Apple, Granny Smith, raw, with skin",
+   "measure": "1 small",
+   "grams": 144.0,
+   "gPerMl": null,
+   "snippet": "7215,6,553,144,2014-02-24"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Apple, Gala, raw, with skin",
+   "measure": "1 small",
+   "grams": 157.0,
+   "gPerMl": null,
+   "snippet": "7216,6,553,157,2014-02-24"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Apple, Fuji, raw, with skin",
+   "measure": "1 small",
+   "grams": 158.0,
+   "gPerMl": null,
+   "snippet": "7218,6,553,158,2014-02-24"
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Apple, raw",
+   "measure": "1 small",
+   "grams": 165.0,
+   "gPerMl": null,
+   "snippet": "\"306063\",\"2709215\",\"1\",\"\",\"9999\",\"1 small\",\"62015\",\"165.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small",
+   "grams": 158.0,
+   "gPerMl": null,
+   "snippet": "\"81989\",\"167793\",\"4\",\"1\",\"9999\",\"\",\"small\",\"158\",\"23\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, red delicious, with skin (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small",
+   "grams": 158.0,
+   "gPerMl": null,
+   "snippet": "\"82655\",\"168201\",\"4\",\"1\",\"9999\",\"\",\"small\",\"158\",\"22\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, golden delicious, with skin",
+   "measure": "1 small",
+   "grams": 129.0,
+   "gPerMl": null,
+   "snippet": "\"82659\",\"168202\",\"4\",\"1\",\"9999\",\"\",\"small\",\"129\",\"23\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small",
+   "grams": 144.0,
+   "gPerMl": null,
+   "snippet": "\"82663\",\"168203\",\"4\",\"1\",\"9999\",\"\",\"small\",\"144\",\"22\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, gala, with skin (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small",
+   "grams": 157.0,
+   "gPerMl": null,
+   "snippet": "\"82667\",\"168204\",\"4\",\"1\",\"9999\",\"\",\"small\",\"157\",\"23\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small (2-3/4\" dia)",
+   "grams": 149.0,
+   "gPerMl": null,
+   "snippet": "\"89194\",\"171688\",\"5\",\"1\",\"9999\",\"\",\"small (2-3/4\"\" dia)\",\"149\",\"113\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}

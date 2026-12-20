@@ -1,0 +1,59 @@
+{
+ "id": "lime",
+ "name": "Lime (whole)",
+ "gramsEach": 69.0,
+ "cluster_values": {
+  "ausnut": 71.0,
+  "usda": 67.0
+ },
+ "agreement_pct": 3.0,
+ "rule": ">=2 independent origins, all within ±10% of consensus",
+ "note": "One lime (~2\" dia).",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Lime, peeled, raw",
+   "measure": "lime",
+   "grams": 71.0,
+   "gPerMl": null,
+   "snippet": "16302004 | F005199 | Lime, peeled, raw | 44319 | 1 | lime |  |  |  | 71 | 0"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Lime, raw",
+   "measure": "1 fruit (5 cm dia)",
+   "grams": 67.0,
+   "gPerMl": null,
+   "snippet": "1593,6,115,67,1997-05-01"
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Lime, raw",
+   "measure": "1 fruit",
+   "grams": 65.0,
+   "gPerMl": null,
+   "snippet": "\"305868\",\"2709170\",\"1\",\"\",\"9999\",\"1 fruit\",\"60813\",\"65.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Limes, raw",
+   "measure": "1 fruit (2\" dia)",
+   "grams": 67.0,
+   "gPerMl": null,
+   "snippet": "\"82570\",\"168155\",\"1\",\"1\",\"9999\",\"\",\"fruit (2\"\" dia)\",\"67\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}
