@@ -20,6 +20,20 @@
       "az": "us-east-1b",
       "launched": "2026-12-20T23:13:55+00:00",
       "max_hours": 0.75,
+      "ended": "2026-12-20T23:29:24+00:00",
+      "state": "terminated",
+      "end_reason": "User initiated"
+    },
+    {
+      "run": "20261220-233346",
+      "instance": "i-0eaccbb8fcc969737",
+      "type": "g6.xlarge",
+      "job": "train/jobs/all.sh",
+      "market": "spot",
+      "usd_per_hour": 0.7534,
+      "az": "us-east-1b",
+      "launched": "2026-12-20T23:33:53+00:00",
+      "max_hours": 3.0,
       "ended": null
     }
   ],
@@ -55,7 +69,15 @@
       "run": "20261220-231348",
       "instance": "i-05c5fd174037a8580",
       "usd_per_hour": 0.7534
+    },
+    {
+      "at": "2026-12-20T23:33:53+00:00",
+      "what": "launched instance",
+      "run": "20261220-233346",
+      "instance": "i-0eaccbb8fcc969737",
+      "usd_per_hour": 0.7534
     }
   ],
-  "account": "257259765677"
+  "account": "257259765677",
+  "spend_estimate_usd": 0.25
 }
