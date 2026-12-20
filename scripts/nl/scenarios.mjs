@@ -59,6 +59,8 @@ const CORRECTION_KINDS = [['ingredient', 3], ['quantity', 2], ['unit', 2]];
 // Quantities people actually say.
 const VOLUME_QTYS = [[0.25, 3], [1 / 3, 2], [0.5, 4], [2 / 3, 2], [0.75, 3], [1, 6], [1.25, 1], [1.5, 3], [1.75, 1], [2, 4], [2.5, 2], [3, 2], [4, 1]];
 const SPOON_QTYS = [[0.125, 1], [0.25, 3], [0.5, 4], [0.75, 2], [1, 6], [1.5, 2], [2, 4], [3, 3], [4, 1]];
+const TBSP_QTYS = [[0.5, 2], [1, 6], [1.5, 2], [2, 5], [3, 3], [4, 2], [6, 1]];
+const SMALL_CUP_QTYS = [[0.25, 3], [1 / 3, 1], [0.5, 2]];
 const MASS_G = [[5, 1], [10, 1], [15, 1], [25, 2], [50, 2], [100, 3], [125, 1], [150, 2], [200, 2], [250, 2], [300, 1], [500, 2], [1000, 1]];
 const MASS_OZ = [[1, 2], [2, 2], [3, 1], [4, 2], [6, 1], [8, 2], [12, 1], [16, 1]];
 const COUNT = [[1, 3], [2, 4], [3, 3], [4, 2], [6, 1]];
@@ -83,33 +85,57 @@ const WORDS = new Map(ingredients.map(i => [i.name, new Set(i.name.toLowerCase()
 function confusable(target) {
   const tw = WORDS.get(target);
   const cands = ingredients.filter(i => i.name !== target && [...WORDS.get(i.name)].some(w => tw.has(w)));
-  return cands.length ? pick(cands).name : pick(ingredients.filter(i => i.name !== target)).name;
+  return cands.length ? pick(cands).name : null;
 }
 
 // Ingredient weights: everything appears, staples appear more.
 const STAPLE = /^(All-Purpose Flour|Sugar \(granulated white\)|Brown sugar|Butter|Salt \(table\)|Milk \(fresh\)|Baking soda|Baking powder|Vanilla Extract|Honey|Water|Vegetable oil|Cocoa|Chocolate Chips|Oats|Confectioners|Egg \(fresh\)|Artisan Bread Flour|Whole Wheat Flour|Cream \(heavy|Sour cream|Cream cheese|Yeast \(instant\)|Cornstarch|Molasses|Peanut butter|Raisins|Walnuts|Pecans|Olive oil)/;
 const ING_WEIGHTS = ingredients.map(i => [i.name, STAPLE.test(i.name) ? 6 : 1]);
 
+// Realistic amounts: units follow how King Arthur lists the ingredient, and
+// weights stay within a plausible range of one reference portion.
+function refKind(ing) {
+  if (ing.perItem) return 'count';
+  if (/tablespoon|teaspoon/.test(ing.volume)) return 'spoon';
+  return 'cup';
+}
 function unitFor(ing) {
-  if (ing.perItem) return weighted([[null, 6], ['gram', 1]]);
-  const spoon = SPOON_LIKELY.test(ing.name);
+  const kind = refKind(ing);
+  if (kind === 'count') return weighted([[null, 8], ['gram', 1]]);
+  const spoon = kind === 'spoon' || SPOON_LIKELY.test(ing.name);
   return weighted([
-    ['cup', spoon ? 1 : 8], ['tablespoon', spoon ? 5 : 2], ['teaspoon', spoon ? 6 : 1],
-    ['gram', 2], ['ounce', 1], ['stick', /^Butter$/.test(ing.name) ? 4 : 0], ['pound', 0.3], ['milliliter', 0.3], ['fluid_ounce', 0.2],
+    ['cup', spoon ? 0.5 : 8], ['tablespoon', spoon ? 5 : 1.5], ['teaspoon', spoon ? 5 : 0],
+    ['gram', 2], ['ounce', 1], ['stick', /^Butter$/.test(ing.name) ? 4 : 0], ['pound', spoon ? 0 : 0.3],
+    ['milliliter', /(milk|water|juice|oil|cream|syrup|extract)/i.test(ing.name) ? 1 : 0], ['fluid_ounce', /(milk|water|juice|cream)/i.test(ing.name) ? 0.5 : 0],
   ].filter(([, w]) => w > 0));
 }
-function qtyFor(unit) {
+// grams of one cup (or one listed portion) of the ingredient
+const cupGrams = ing => (ing.gPerMl ? ing.gPerMl * 236.588 : ing.grams);
+const roundNice = g => (g < 20 ? Math.max(1, Math.round(g)) : g < 100 ? Math.round(g / 5) * 5 : g < 500 ? Math.round(g / 25) * 25 : Math.round(g / 50) * 50);
+function qtyFor(unit, ing) {
   switch (unit) {
-    case 'cup': return weighted(VOLUME_QTYS);
-    case 'tablespoon': case 'teaspoon': return weighted(SPOON_QTYS);
-    case 'gram': case 'milliliter': return weighted(MASS_G);
-    case 'ounce': case 'fluid_ounce': return weighted(MASS_OZ);
+    case 'cup': return weighted(ing && refKind(ing) === 'spoon' ? SMALL_CUP_QTYS : VOLUME_QTYS);
+    case 'tablespoon': return weighted(TBSP_QTYS);
+    case 'teaspoon': return weighted(SPOON_QTYS);
+    case 'gram': { // 1 tsp to 4 cups worth, rounded the way people say it
+      const ref = ing ? cupGrams(ing) : 120;
+      const portion = refKind(ing ?? {}) === 'spoon' ? ref / 16 : ref;
+      return roundNice(portion * weighted([[0.1, 1], [0.25, 2], [0.5, 3], [1, 3], [2, 2], [3, 1]]));
+    }
+    case 'milliliter': return weighted([[5, 1], [15, 1], [30, 1], [60, 1], [100, 2], [125, 1], [250, 2], [500, 1]]);
+    case 'ounce': {
+      const oz = (ing ? cupGrams(ing) / (refKind(ing) === 'spoon' ? 8 : 1) : 120) / 28.35;
+      return Math.max(0.5, Math.round(oz * weighted([[0.25, 1], [0.5, 2], [1, 2], [2, 1]]) * 2) / 2);
+    }
+    case 'fluid_ounce': return weighted([[1, 1], [2, 2], [4, 2], [8, 2], [16, 1]]);
     case 'stick': return weighted([[0.5, 2], [1, 4], [2, 2]]);
     case 'pound': return weighted([[0.5, 1], [1, 3], [2, 1]]);
     default: return weighted(COUNT);
   }
 }
-const OTHER_UNIT = { cup: 'tablespoon', tablespoon: 'teaspoon', teaspoon: 'tablespoon', gram: 'ounce', ounce: 'gram', stick: 'tablespoon', pound: 'ounce', milliliter: 'teaspoon', fluid_ounce: 'cup' };
+// Amounts that people actually say as compounds ("a cup and a half", "a cup plus two tablespoons").
+const COMPOUND_QTYS = { cup: [[1.5, 4], [1.25, 2], [1.75, 2], [2.5, 2], [1.125, 2], [0.625, 1], [2.25, 1]], tablespoon: [[1.5, 3], [2.5, 1]], pound: [[1.5, 1]], ounce: [[1.5, 1], [2.5, 1]], stick: [[1.5, 1]] };
+const OTHER_UNIT = { tablespoon: 'teaspoon', teaspoon: 'tablespoon', cup: 'tablespoon' };
 
 // ─── Sample ──────────────────────────────────────────────────────────────────
 const out = [];
@@ -131,18 +157,24 @@ for (let k = 0; k < N; k++) {
   const ingName = weighted(ING_WEIGHTS);
   const ing = byName.get(ingName);
   const unit = unitFor(ing);
-  const quantity = qtyFor(unit);
+  let quantity = qtyFor(unit, ing);
   const phenomena = [weighted(PHENOMENA)];
   if (rand() < 0.3) { const p2 = weighted(PHENOMENA); if (!phenomena.includes(p2)) phenomena.push(p2); }
-  if (phenomena.includes('compound-quantity') && !['cup', 'tablespoon', 'ounce', 'pound'].includes(unit)) phenomena.splice(phenomena.indexOf('compound-quantity'), 1, 'spoken-number');
+  if (phenomena.length > 1 && phenomena.includes('clean')) phenomena.splice(phenomena.indexOf('clean'), 1);
+  if (phenomena.includes('compound-quantity')) {
+    if (COMPOUND_QTYS[unit]) quantity = weighted(COMPOUND_QTYS[unit]);
+    else phenomena.splice(phenomena.indexOf('compound-quantity'), 1, 'spoken-number');
+  }
 
   const sc = { id, kind: 'labelled', label: { ingredient: ingName, quantity, unit }, phenomena, persona };
   if (phenomena.includes('self-correction')) {
-    const kind = weighted(CORRECTION_KINDS);
-    if (kind === 'ingredient') sc.correction = { kind, discarded: confusable(ingName) };
-    else if (kind === 'quantity') { let q; do { q = qtyFor(unit); } while (q === quantity); sc.correction = { kind, discarded: q }; }
-    else if (unit && OTHER_UNIT[unit]) sc.correction = { kind, discarded: OTHER_UNIT[unit] };
-    else sc.correction = { kind: 'ingredient', discarded: confusable(ingName) };
+    let kind = weighted(CORRECTION_KINDS);
+    const distractor = kind === 'ingredient' && unit ? confusable(ingName) : null;
+    if (kind === 'ingredient' && !distractor) kind = 'quantity';
+    if (kind === 'unit' && !(unit && OTHER_UNIT[unit] && !(unit === 'cup' && quantity > 0.5))) kind = 'quantity';
+    if (kind === 'ingredient') sc.correction = { kind, discarded: distractor };
+    else if (kind === 'quantity') { let q, tries = 0; do { q = qtyFor(unit, ing); } while ((q === quantity || q > quantity * 4 || q < quantity / 4) && ++tries < 50); sc.correction = { kind, discarded: q === quantity ? quantity * 2 : q }; }
+    else sc.correction = { kind, discarded: OTHER_UNIT[unit] };
   }
   // Hold-out: test persona, or the (ingredient, main phenomenon) pair hashes into the test bucket.
   sc.split = testPersona || hashFrac(`${ingName}|${phenomena[0]}`) < 0.08 ? 'test' : 'train';

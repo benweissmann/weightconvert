@@ -7,6 +7,7 @@ Read the scenario file, then write the output file as JSONL with one object per 
 ## The label
 
 - `label.ingredient` is a canonical name from King Arthur's ingredient weight chart. Refer to it the way a home cook naturally would, as long as a careful listener would still pick exactly this entry and not a sibling (for "Brown sugar (dark or light, packed)" say "brown sugar" or "packed brown sugar"; for "Sugar (granulated white)" say "sugar", "white sugar" or "granulated sugar"). Don't copy parenthetical names verbatim unless people really say them. Product names like "Instant Clearjel" are said as-is.
+- House defaults: `data/aliases.json` maps everyday words to one entry ("rolled oats" means "Oats (old-fashioned or quick-cooking)", "dry milk powder" means the Baker's Special entry). If the short name you'd use maps to a different entry than the label, say something more specific that only fits the label ("king arthur rolled oats", "nonfat dry milk").
 - `label.quantity` is the final intended amount. Say it the way people do: "half", "a third", "one and a half", "2 1/2", "a couple" only when it is exactly 2. Never change the amount.
 - `label.unit` is the final intended unit (`cup`, `tablespoon`, `teaspoon`, `stick`, `gram`, `ounce`, `pound`, `milliliter`, `fluid_ounce`). `null` means a count of whole items ("two eggs"). Abbreviations are fine ("tbsp", "c", "oz", "g").
 
@@ -27,5 +28,6 @@ Read the scenario file, then write the output file as JSONL with one object per 
 
 - `persona` describes who is speaking; let it shape word choice.
 - Spoken input (everything except `typo`) reads like phone dictation: mostly lowercase, little punctuation, no emoji, numbers sometimes as digits and sometimes as words.
+- Asides to other people ("stop that", "hang on") are fine, but never use correction words (no, wait, sorry, actually, I mean) in an aside; those words are reserved for real self-corrections.
 - Keep each utterance under 25 words. One ingredient per utterance (plus the discarded one in a correction).
 - Never mention grams conversions, the app, or the label fields.
