@@ -1,0 +1,398 @@
+{"id": "b21-0", "variant": "-", "ingredient": "Water", "quantity": 2, "unit": "ounce"}
+{"id": "b21-1", "variant": "-", "ingredient": "Water", "quantity": 2, "unit": "ounce"}
+{"id": "b21-2", "variant": "-", "ingredient": "Whole Wheat Pastry Flour / Graham Flour", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-3", "variant": "-", "ingredient": "Cheese (Feta)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-4", "variant": "-", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 425, "unit": "gram"}
+{"id": "b21-5", "variant": "-", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-6", "variant": "-", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 45, "unit": "gram"}
+{"id": "b21-7", "variant": "-", "ingredient": "Maple syrup", "quantity": 22, "unit": "ounce"}
+{"id": "b21-8", "variant": "-", "ingredient": "Salt (table)", "quantity": 4, "unit": "tablespoon"}
+{"id": "b21-9", "variant": "-", "ingredient": "Molasses", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-10", "variant": "-", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 4, "unit": "tablespoon"}
+{"id": "b21-11", "variant": "-", "ingredient": "Harvest Grains Blend", "quantity": 2.5, "unit": "ounce"}
+{"id": "b21-12", "variant": "-", "ingredient": "Buttermilk Biscuit Flour Blend", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-13", "variant": "-", "ingredient": "Baking powder", "quantity": 12, "unit": "gram"}
+{"id": "b21-14", "variant": "-", "ingredient": "Onions (fresh, diced)", "quantity": 2, "unit": "cup"}
+{"id": "b21-15", "variant": "-", "ingredient": "Pecans (whole)", "quantity": 100, "unit": "gram"}
+{"id": "b21-16", "variant": "-", "ingredient": "Lard", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-17", "variant": "-", "ingredient": "Cashews (chopped)", "quantity": 4, "unit": "ounce"}
+{"id": "b21-18", "variant": "-", "ingredient": "Shallots (peeled and sliced)", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-19", "variant": "-", "ingredient": "Cream cheese", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-20", "variant": "-", "ingredient": "Salt (table)", "quantity": 35, "unit": "gram"}
+{"id": "b21-21", "variant": "-", "ingredient": "Oats (King Arthur Rolled)", "quantity": 2, "unit": "cup"}
+{"id": "b21-22", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-23", "variant": "-", "ingredient": "Medium Rye Flour", "quantity": 25, "unit": "gram"}
+{"id": "b21-24", "variant": "-", "ingredient": "Dried whole milk (powdered)", "quantity": 1, "unit": "teaspoon"}
+{"id": "b21-25", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-26", "variant": "-", "ingredient": "Baker's Cinnamon Filling", "quantity": 2, "unit": "teaspoon"}
+{"id": "b21-27", "variant": "-", "ingredient": "Better Cheddar Cheese Powder", "quantity": 125, "unit": "gram"}
+{"id": "b21-28", "variant": "-", "ingredient": "Breadcrumbs (dried)", "quantity": 1, "unit": "ounce"}
+{"id": "b21-29", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-30", "variant": "-", "ingredient": "Sugar (granulated white)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-31", "variant": "-", "ingredient": "Dried Blueberry Powder", "quantity": 1, "unit": "teaspoon"}
+{"id": "b21-32", "variant": "-", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-33", "variant": "-", "ingredient": "Buckwheat Flour", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-34", "variant": "-", "ingredient": "Cheese (Ricotta)", "quantity": 3, "unit": "cup"}
+{"id": "b21-35", "variant": "-", "ingredient": "Buttermilk", "quantity": 2, "unit": "tablespoon"}
+{"id": "b21-36", "variant": "-", "ingredient": "Nutella", "quantity": 150, "unit": "gram"}
+{"id": "b21-37", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-38", "variant": "-", "ingredient": "Millet (whole)", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-39", "variant": "-", "ingredient": "Fruitcake Fruit Blend", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-40", "variant": "-", "ingredient": "Walnuts (chopped)", "quantity": 1, "unit": "cup"}
+{"id": "b21-41", "variant": "-", "ingredient": "Cream cheese", "quantity": 1, "unit": "pound"}
+{"id": "b21-42", "variant": "-", "ingredient": "Keto Wheat Flour", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-43", "variant": "-", "ingredient": "Cheese (Ricotta)", "quantity": 3, "unit": "cup"}
+{"id": "b21-44", "variant": "-", "ingredient": "Tapioca (quick cooking)", "quantity": 3, "unit": "gram", "note": "bare 'tapioca' read as house default quick-cooking tapioca"}
+{"id": "b21-45", "variant": "-", "ingredient": "Peanuts (whole, shelled)", "quantity": 1.5, "unit": "pound"}
+{"id": "b21-46", "variant": "-", "ingredient": "Chocolate Chunks", "quantity": 4, "unit": "tablespoon"}
+{"id": "b21-47", "variant": "-", "ingredient": "Molasses", "quantity": 0.625, "unit": "cup"}
+{"id": "b21-48", "variant": "-", "ingredient": "Pumpkin purée", "quantity": 1.75, "unit": "cup"}
+{"id": "b21-49", "variant": "-", "ingredient": "Cocoa (unsweetened)", "quantity": 1, "unit": "teaspoon"}
+{"id": "b21-50", "variant": "-", "ingredient": "Flaxseed", "quantity": 2, "unit": "cup"}
+{"id": "b21-51", "variant": "-", "ingredient": "Breadcrumbs (dried)", "quantity": 2, "unit": "pound"}
+{"id": "b21-52", "variant": "-", "ingredient": "Butter", "quantity": 1, "unit": "tablespoon"}
+{"id": "b21-53", "variant": "-", "ingredient": "Blueberries (fresh or frozen)", "quantity": 5.5, "unit": "ounce"}
+{"id": "b21-54", "variant": "-", "ingredient": "Salt (Kosher, Diamond Crystal)", "quantity": 2, "unit": "tablespoon"}
+{"id": "b21-55", "variant": "-", "ingredient": "Coconut Milk Powder", "quantity": 2.5, "unit": "ounce"}
+{"id": "b21-56", "variant": "-", "ingredient": "Vanilla Extract", "quantity": 1.5, "unit": "tablespoon"}
+{"id": "b21-57", "variant": "-", "ingredient": "Oats (King Arthur Rolled)", "quantity": 225, "unit": "gram"}
+{"id": "b21-58", "variant": "-", "ingredient": "Italian-Style Flour", "quantity": 1, "unit": "cup"}
+{"id": "b21-59", "variant": "-", "ingredient": "Honey", "quantity": 0.75, "unit": "teaspoon"}
+{"id": "b21-60", "variant": "-", "ingredient": "Pecans (diced)", "quantity": 3, "unit": "cup"}
+{"id": "b21-61", "variant": "-", "ingredient": "Peaches (peeled and diced)", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-62", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-63", "variant": "-", "ingredient": "Sunflower seeds", "quantity": 0.5, "unit": "teaspoon"}
+{"id": "b21-64", "variant": "-", "ingredient": "Molasses", "quantity": 35, "unit": "gram"}
+{"id": "b21-65", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-66", "variant": "-", "ingredient": "Pecans (diced)", "quantity": 3, "unit": "cup"}
+{"id": "b21-67", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-68", "variant": "-", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-69", "variant": "-", "ingredient": "Cashews (chopped)", "quantity": 4, "unit": "ounce"}
+{"id": "b21-70", "variant": "-", "ingredient": "Jammy Bits", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-71", "variant": "-", "ingredient": "White Rye Flour", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-72", "variant": "-", "ingredient": "Whole Grain Flour Blend", "quantity": 2, "unit": "cup"}
+{"id": "b21-73", "variant": "-", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-74", "variant": "-", "ingredient": "Sugar (granulated white)", "quantity": 0.5, "unit": "cup"}
+{"id": "b21-75", "variant": "-", "ingredient": "Coconut (toasted)", "quantity": 175, "unit": "gram"}
+{"id": "b21-76", "variant": "-", "ingredient": "Vanilla Extract", "quantity": 6, "unit": "tablespoon"}
+{"id": "b21-77", "variant": "-", "ingredient": "Brown rice (cooked)", "quantity": 1.5, "unit": "tablespoon"}
+{"id": "b21-78", "variant": "-", "ingredient": "Molasses", "quantity": 35, "unit": "gram"}
+{"id": "b21-79", "variant": "-", "ingredient": "Cream cheese", "quantity": 1.25, "unit": "cup"}
+{"id": "b21-80", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-81", "variant": "-", "ingredient": "Teff flour", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-82", "variant": "-", "ingredient": "Cranberries (fresh or frozen)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-83", "variant": "-", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "quantity": 6, "unit": "tablespoon"}
+{"id": "b21-84", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-85", "variant": "-", "ingredient": "Hazelnut Praline Paste", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-86", "variant": "-", "ingredient": "Teff flour", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-87", "variant": "-", "ingredient": "All-Purpose Flour", "quantity": 1.75, "unit": "cup"}
+{"id": "b21-88", "variant": "-", "ingredient": "Brown rice (cooked)", "quantity": 0.5, "unit": "tablespoon"}
+{"id": "b21-89", "variant": "-", "ingredient": "Onions (fresh, diced)", "quantity": 2, "unit": "cup"}
+{"id": "b21-90", "variant": "-", "ingredient": "All-Purpose Flour", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-91", "variant": "-", "ingredient": "Sweetened condensed milk", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-92", "variant": "-", "ingredient": "Marzipan", "quantity": 1.5, "unit": "tablespoon"}
+{"id": "b21-93", "variant": "-", "ingredient": "Hazelnut Praline Paste", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-94", "variant": "-", "ingredient": "Oats (prepared)", "quantity": 1.25, "unit": "cup"}
+{"id": "b21-95", "variant": "-", "ingredient": "Mini Diced Ginger", "quantity": 1.5, "unit": "tablespoon"}
+{"id": "b21-96", "variant": "-", "ingredient": "Vanilla Extract", "quantity": 0.5, "unit": "tablespoon"}
+{"id": "b21-97", "variant": "-", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-98", "variant": "-", "ingredient": "Cream cheese", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-99", "variant": "-", "ingredient": "Lard", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-100", "variant": "-", "ingredient": "Keto Wheat Flour", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-101", "variant": "-", "ingredient": "Onions (fresh, diced)", "quantity": 2, "unit": "cup"}
+{"id": "b21-102", "variant": "-", "ingredient": "Cranberries (fresh or frozen)", "quantity": 3, "unit": "cup"}
+{"id": "b21-103", "variant": "-", "ingredient": "Agave syrup", "quantity": 0.125, "unit": "teaspoon"}
+{"id": "b21-104", "variant": "-", "ingredient": "Sprouted Wheat Flour", "quantity": 0.5, "unit": "cup"}
+{"id": "b21-105", "variant": "-", "ingredient": "Egg (fresh)", "quantity": 1, "unit": null}
+{"id": "b21-106", "variant": "-", "ingredient": "The Works Bread Topping", "quantity": 2, "unit": "cup"}
+{"id": "b21-107", "variant": "-", "ingredient": "Salt (table)", "quantity": 4, "unit": "tablespoon"}
+{"id": "b21-108", "variant": "-", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-109", "variant": "-", "ingredient": "Peanut butter", "quantity": 9.5, "unit": "ounce"}
+{"id": "b21-110", "variant": "-", "ingredient": "Cherries (frozen)", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-111", "variant": "-", "ingredient": "Oats (King Arthur Rolled)", "quantity": 2, "unit": "cup"}
+{"id": "b21-112", "variant": "-", "ingredient": "Breadcrumbs (fresh)", "quantity": 1.5, "unit": "ounce"}
+{"id": "b21-113", "variant": "-", "ingredient": "All-Purpose Flour", "quantity": 1.75, "unit": "cup"}
+{"id": "b21-114", "variant": "-", "ingredient": "Buttermilk Biscuit Flour Blend", "quantity": 55, "unit": "gram"}
+{"id": "b21-115", "variant": "-", "ingredient": "Pumpkin purée", "quantity": 1.75, "unit": "cup"}
+{"id": "b21-116", "variant": "-", "ingredient": "Cranberries (fresh or frozen)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-117", "variant": "-", "ingredient": "Shallots (peeled and sliced)", "quantity": 11, "unit": "ounce"}
+{"id": "b21-118", "variant": "-", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-119", "variant": "-", "ingredient": "Olive oil", "quantity": 1.5, "unit": "tablespoon"}
+{"id": "b21-120", "variant": "-", "ingredient": "Coconut (sweetened, shredded)", "quantity": 0.625, "unit": "cup"}
+{"id": "b21-121", "variant": "-", "ingredient": "Cherries (frozen)", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-122", "variant": "-", "ingredient": "Matcha powder", "quantity": 1, "unit": "teaspoon"}
+{"id": "b21-123", "variant": "-", "ingredient": "Bananas (mashed)", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-124", "variant": "-", "ingredient": "Olive oil", "quantity": 1.5, "unit": "tablespoon"}
+{"id": "b21-125", "variant": "-", "ingredient": "Breadcrumbs (dried)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-126", "variant": "-", "ingredient": "Walnuts (chopped)", "quantity": 1, "unit": "cup"}
+{"id": "b21-127", "variant": "-", "ingredient": "Brown rice (cooked)", "quantity": 0.5, "unit": "tablespoon"}
+{"id": "b21-128", "variant": "-", "ingredient": "Pizza Dough Flavor", "quantity": 1, "unit": "tablespoon"}
+{"id": "b21-129", "variant": "-", "ingredient": "Raisins (loose)", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-130", "variant": "-", "ingredient": "Pizza Dough Flavor", "quantity": 1, "unit": "tablespoon"}
+{"id": "b21-131", "variant": "-", "ingredient": "Sparkling Sugar", "quantity": 125, "unit": "gram"}
+{"id": "b21-132", "variant": "-", "ingredient": "Whole Grain Flour Blend", "quantity": 2, "unit": "cup"}
+{"id": "b21-133", "variant": "-", "ingredient": "Yogurt", "quantity": 6, "unit": "tablespoon"}
+{"id": "b21-134", "variant": "-", "ingredient": "Butter", "quantity": 1, "unit": "tablespoon"}
+{"id": "b21-135", "variant": "-", "ingredient": "Baking Sugar Alternative", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-136", "variant": "-", "ingredient": "Pumpernickel Flour", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-137", "variant": "-", "ingredient": "Pecans (whole)", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-138", "variant": "-", "ingredient": "Buttermilk Biscuit Flour Blend", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-139", "variant": "-", "ingredient": "Pecans (whole)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-140", "variant": "-", "ingredient": "Corn (popped)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-141", "variant": "-", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 55, "unit": "gram"}
+{"id": "b21-142", "variant": "-", "ingredient": "Macadamia nuts (whole)", "quantity": 1.5, "unit": "ounce"}
+{"id": "b21-143", "variant": "-", "ingredient": "Cheese (grated Parmesan)", "quantity": 25, "unit": "gram"}
+{"id": "b21-144", "variant": "-", "ingredient": "Cream cheese", "quantity": 3, "unit": "tablespoon"}
+{"id": "b21-145", "variant": "-", "ingredient": "Pecans (diced)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-146", "variant": "-", "ingredient": "Pecan Meal", "quantity": 2, "unit": "cup"}
+{"id": "b21-147", "variant": "-", "ingredient": "Yeast (instant)", "quantity": 2, "unit": "gram"}
+{"id": "b21-148", "variant": "-", "ingredient": "Cranberries (fresh or frozen)", "quantity": 3, "unit": "cup"}
+{"id": "b21-149", "variant": "-", "ingredient": "Cream cheese", "quantity": 450, "unit": "gram"}
+{"id": "b21-150", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-151", "variant": "-", "ingredient": "Pecans (whole)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-152", "variant": "-", "ingredient": "Pecans (whole)", "quantity": 2, "unit": "cup"}
+{"id": "b21-153", "variant": "-", "ingredient": "Demerara sugar", "quantity": 2, "unit": "tablespoon"}
+{"id": "b21-154", "variant": "-", "ingredient": "Buttermilk Biscuit Flour Blend", "quantity": 3, "unit": "tablespoon"}
+{"id": "b21-155", "variant": "-", "ingredient": "Oats (prepared)", "quantity": 75, "unit": "gram"}
+{"id": "b21-156", "variant": "-", "ingredient": "Tapioca starch or flour", "quantity": 2, "unit": "teaspoon"}
+{"id": "b21-157", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-158", "variant": "-", "ingredient": "Chocolate (chopped)", "quantity": 4, "unit": "tablespoon"}
+{"id": "b21-159", "variant": "-", "ingredient": "Sugar (granulated white)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-160", "variant": "-", "ingredient": "Fruitcake Fruit Blend", "quantity": 2.25, "unit": "cup"}
+{"id": "b21-161", "variant": "-", "ingredient": "Gluten-Free All-Purpose Flour", "quantity": 1.75, "unit": "cup"}
+{"id": "b21-162", "variant": "-", "ingredient": "Mashed potatoes", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-163", "variant": "-", "ingredient": "Rye Flour Blend", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-164", "variant": "-", "ingredient": "Tapioca starch or flour", "quantity": 2, "unit": "teaspoon"}
+{"id": "b21-165", "variant": "-", "ingredient": "Corn (popped)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-166", "variant": "-", "ingredient": "Hazelnuts (whole)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-167", "variant": "-", "ingredient": "Buttermilk powder", "quantity": 2.5, "unit": "ounce"}
+{"id": "b21-168", "variant": "-", "ingredient": "Pecans (diced)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-169", "variant": "-", "ingredient": "Pecans (diced)", "quantity": 1, "unit": "tablespoon"}
+{"id": "b21-170", "variant": "-", "ingredient": "Matcha powder", "quantity": 1, "unit": "teaspoon"}
+{"id": "b21-171", "variant": "-", "ingredient": "Yeast (instant)", "quantity": 2, "unit": "gram"}
+{"id": "b21-172", "variant": "-", "ingredient": "Dried whole milk (powdered)", "quantity": 1, "unit": "teaspoon"}
+{"id": "b21-173", "variant": "-", "ingredient": "Jam or preserves", "quantity": 0.5, "unit": "cup"}
+{"id": "b21-174", "variant": "-", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 4, "unit": "tablespoon"}
+{"id": "b21-175", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-176", "variant": "-", "ingredient": "Breadcrumbs (dried)", "quantity": 1, "unit": "ounce"}
+{"id": "b21-177", "variant": "-", "ingredient": "Sour cream", "quantity": 1, "unit": "cup"}
+{"id": "b21-178", "variant": "-", "ingredient": "Millet (whole)", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-179", "variant": "-", "ingredient": "Sour cream", "quantity": 700, "unit": "gram"}
+{"id": "b21-180", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-181", "variant": "-", "ingredient": "Coconut (unsweetened, shredded)", "quantity": 55, "unit": "gram"}
+{"id": "b21-182", "variant": "-", "ingredient": "Pumpernickel Flour", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-183", "variant": "-", "ingredient": "Coconut (unsweetened, shredded)", "quantity": 55, "unit": "gram"}
+{"id": "b21-184", "variant": "-", "ingredient": "Gluten-Free All-Purpose Flour", "quantity": 1.75, "unit": "cup"}
+{"id": "b21-185", "variant": "-", "ingredient": "Mashed potatoes", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-186", "variant": "-", "ingredient": "Cherries (dried)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-187", "variant": "-", "ingredient": "All-Purpose Baking Mix", "quantity": 60, "unit": "gram"}
+{"id": "b21-188", "variant": "-", "ingredient": "Hazelnut Praline Paste", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-189", "variant": "-", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 1, "unit": "cup"}
+{"id": "b21-190", "variant": "-", "ingredient": "Buttermilk Biscuit Flour Blend", "quantity": 8, "unit": "fluid_ounce"}
+{"id": "b21-191", "variant": "-", "ingredient": "Sugar (granulated white)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-192", "variant": "-", "ingredient": "Cheese (grated Parmesan)", "quantity": 25, "unit": "gram"}
+{"id": "b21-193", "variant": "-", "ingredient": "Buckwheat Flour", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-194", "variant": "-", "ingredient": "Harvest Grains Blend", "quantity": 2.5, "unit": "ounce"}
+{"id": "b21-195", "variant": "-", "ingredient": "Chocolate (chopped)", "quantity": 4, "unit": "tablespoon"}
+{"id": "b21-196", "variant": "-", "ingredient": "Peanuts (whole, shelled)", "quantity": 1.5, "unit": "pound"}
+{"id": "b21-197", "variant": "-", "ingredient": "Coconut Milk Powder", "quantity": 2.5, "unit": "ounce"}
+{"id": "b21-198", "variant": "-", "ingredient": "Almond meal", "quantity": 40, "unit": "gram"}
+{"id": "b21-199", "variant": "-", "ingredient": "Pecans (whole)", "quantity": 0.5, "unit": "cup"}
+{"id": "b21-200", "variant": "-", "ingredient": "Unbleached Cake Flour", "quantity": 2, "unit": "cup"}
+{"id": "b21-201", "variant": "-", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-202", "variant": "-", "ingredient": "Gluten-Free All-Purpose Baking Mix", "quantity": 60, "unit": "gram"}
+{"id": "b21-203", "variant": "-", "ingredient": "Egg (fresh)", "quantity": 1, "unit": null}
+{"id": "b21-204", "variant": "-", "ingredient": "Sour cream", "quantity": 450, "unit": "gram"}
+{"id": "b21-205", "variant": "-", "ingredient": "Coconut cream (unsweetened)", "quantity": 5, "unit": "milliliter"}
+{"id": "b21-206", "variant": "-", "ingredient": "Fruitcake Fruit Blend", "quantity": 2.25, "unit": "cup"}
+{"id": "b21-207", "variant": "-", "ingredient": "Oats (prepared)", "quantity": 150, "unit": "gram"}
+{"id": "b21-208", "variant": "-", "ingredient": "Rye Flour Blend", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-209", "variant": "-", "ingredient": "Espresso Powder", "quantity": 2, "unit": "gram"}
+{"id": "b21-210", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-211", "variant": "-", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 1, "unit": "cup"}
+{"id": "b21-212", "variant": "-", "ingredient": "Cream cheese", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-213", "variant": "-", "ingredient": "Buttermilk Biscuit Flour Blend", "quantity": 8, "unit": "fluid_ounce"}
+{"id": "b21-214", "variant": "-", "ingredient": "Pecans (whole)", "quantity": 2, "unit": "cup"}
+{"id": "b21-215", "variant": "-", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-216", "variant": "-", "ingredient": "Pasta Flour Blend", "quantity": 0.5, "unit": "cup"}
+{"id": "b21-217", "variant": "-", "ingredient": "Coconut cream (unsweetened)", "quantity": 5, "unit": "milliliter"}
+{"id": "b21-218", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-219", "variant": "-", "ingredient": "Pecans (whole)", "quantity": 0.5, "unit": "cup"}
+{"id": "b21-220", "variant": "-", "ingredient": "Buttermilk", "quantity": 2, "unit": "cup"}
+{"id": "b21-221", "variant": "-", "ingredient": "Sugar (granulated white)", "quantity": 0.5, "unit": "cup"}
+{"id": "b21-222", "variant": "-", "ingredient": "Cream cheese", "quantity": 1.25, "unit": "cup"}
+{"id": "b21-223", "variant": "-", "ingredient": "Peanut butter", "quantity": 1, "unit": "pound"}
+{"id": "b21-224", "variant": "-", "ingredient": "Mini Diced Ginger", "quantity": 1.5, "unit": "tablespoon"}
+{"id": "b21-225", "variant": "-", "ingredient": "Buttermilk Biscuit Flour Blend", "quantity": 55, "unit": "gram"}
+{"id": "b21-226", "variant": "-", "ingredient": "Agave syrup", "quantity": 0.125, "unit": "teaspoon"}
+{"id": "b21-227", "variant": "-", "ingredient": "The Works Bread Topping", "quantity": 2, "unit": "cup"}
+{"id": "b21-228", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-229", "variant": "-", "ingredient": "Cherries (frozen)", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-230", "variant": "-", "ingredient": "Baking Sugar Alternative", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-231", "variant": "-", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 55, "unit": "gram"}
+{"id": "b21-232", "variant": "-", "ingredient": "Marzipan", "quantity": 1.5, "unit": "tablespoon"}
+{"id": "b21-233", "variant": "-", "ingredient": "Bread Flour", "quantity": 125, "unit": "gram"}
+{"id": "b21-234", "variant": "-", "ingredient": "Breadcrumbs (dried)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-235", "variant": "-", "ingredient": "Sour cream", "quantity": 1, "unit": "cup"}
+{"id": "b21-236", "variant": "-", "ingredient": "Buttermilk", "quantity": 0.5, "unit": "tablespoon"}
+{"id": "b21-237", "variant": "-", "ingredient": "Quinoa flour", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-238", "variant": "-", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 45, "unit": "gram"}
+{"id": "b21-239", "variant": "-", "ingredient": "Golden Wheat Flour", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-240", "variant": "-", "ingredient": "Baker's Cinnamon Filling", "quantity": 2, "unit": "teaspoon"}
+{"id": "b21-241", "variant": "-", "ingredient": "Chocolate Chips", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-242", "variant": "-", "ingredient": "Buttermilk", "quantity": 125, "unit": "gram"}
+{"id": "b21-243", "variant": "-", "ingredient": "Sugar (granulated white)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-244", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-245", "variant": "-", "ingredient": "Oats (King Arthur Rolled)", "quantity": 225, "unit": "gram"}
+{"id": "b21-246", "variant": "-", "ingredient": "Bread Flour", "quantity": 125, "unit": "gram"}
+{"id": "b21-247", "variant": "-", "ingredient": "Sugar (granulated white)", "quantity": 3, "unit": "cup"}
+{"id": "b21-248", "variant": "-", "ingredient": "Unbleached Cake Flour", "quantity": 2, "unit": "cup"}
+{"id": "b21-249", "variant": "-", "ingredient": "Olive oil", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-250", "variant": "-", "ingredient": "Lemon Crumbles", "quantity": 6.5, "unit": "ounce"}
+{"id": "b21-251", "variant": "-", "ingredient": "Vegetable shortening", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-252", "variant": "-", "ingredient": "Demerara sugar", "quantity": 2, "unit": "tablespoon"}
+{"id": "b21-253", "variant": "-", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 55, "unit": "gram"}
+{"id": "b21-254", "variant": "-", "ingredient": "Pecans (diced)", "quantity": 1, "unit": "cup"}
+{"id": "b21-255", "variant": "-", "ingredient": "Sugar (granulated white)", "quantity": 3, "unit": "cup"}
+{"id": "b21-256", "variant": "-", "ingredient": "Cream cheese", "quantity": 1, "unit": "pound"}
+{"id": "b21-257", "variant": "-", "ingredient": "Golden Wheat Flour", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-258", "variant": "-", "ingredient": "Dried Blueberry Powder", "quantity": 1, "unit": "teaspoon"}
+{"id": "b21-259", "variant": "-", "ingredient": "Pecans (diced)", "quantity": 1, "unit": "cup"}
+{"id": "b21-260", "variant": "-", "ingredient": "'00' Pizza Flour", "quantity": 30, "unit": "gram"}
+{"id": "b21-261", "variant": "-", "ingredient": "Breadcrumbs (dried)", "quantity": 2, "unit": "pound"}
+{"id": "b21-262", "variant": "-", "ingredient": "Cheese (Feta)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-263", "variant": "-", "ingredient": "Raisins (packed)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-264", "variant": "-", "ingredient": "Maple syrup", "quantity": 22, "unit": "ounce"}
+{"id": "b21-265", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-266", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-267", "variant": "-", "ingredient": "Raisins (packed)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-268", "variant": "-", "ingredient": "Vanilla Extract", "quantity": 0.5, "unit": "tablespoon"}
+{"id": "b21-269", "variant": "-", "ingredient": "Buttermilk", "quantity": 2, "unit": "cup"}
+{"id": "b21-270", "variant": "-", "ingredient": "Pecans (diced)", "quantity": 1, "unit": "tablespoon"}
+{"id": "b21-271", "variant": "-", "ingredient": "Yeast (instant)", "quantity": 3, "unit": "teaspoon"}
+{"id": "b21-272", "variant": "-", "ingredient": "Blueberries (fresh or frozen)", "quantity": 5.5, "unit": "ounce"}
+{"id": "b21-273", "variant": "-", "ingredient": "Better Cheddar Cheese Powder", "quantity": 125, "unit": "gram"}
+{"id": "b21-274", "variant": "-", "ingredient": "Baking soda", "quantity": 0.5, "unit": "tablespoon"}
+{"id": "b21-275", "variant": "-", "ingredient": "Whole Wheat Pastry Flour / Graham Flour", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-276", "variant": "-", "ingredient": "Cream cheese", "quantity": 1, "unit": "pound"}
+{"id": "b21-277", "variant": "-", "ingredient": "Bananas (mashed)", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-278", "variant": "-", "ingredient": "Jammy Bits", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-279", "variant": "-", "ingredient": "Pecan Meal", "quantity": 2, "unit": "cup"}
+{"id": "b21-280", "variant": "-", "ingredient": "Coconut milk (evaporated)", "quantity": 2.5, "unit": "tablespoon"}
+{"id": "b21-281", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-282", "variant": "-", "ingredient": "Fruitcake Fruit Blend", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-283", "variant": "-", "ingredient": "Shallots (peeled and sliced)", "quantity": 11, "unit": "ounce"}
+{"id": "b21-284", "variant": "-", "ingredient": "Salt (table)", "quantity": 35, "unit": "gram"}
+{"id": "b21-285", "variant": "-", "ingredient": "Italian-Style Flour", "quantity": 1, "unit": "cup"}
+{"id": "b21-286", "variant": "-", "ingredient": "Brown rice (cooked)", "quantity": 1.5, "unit": "tablespoon"}
+{"id": "b21-287", "variant": "-", "ingredient": "Buttermilk", "quantity": 2, "unit": "tablespoon"}
+{"id": "b21-288", "variant": "-", "ingredient": "Bell peppers (fresh)", "quantity": 0.125, "unit": "teaspoon"}
+{"id": "b21-289", "variant": "-", "ingredient": "Breadcrumbs (fresh)", "quantity": 1.5, "unit": "ounce"}
+{"id": "b21-290", "variant": "-", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 55, "unit": "gram"}
+{"id": "b21-291", "variant": "-", "ingredient": "Cranberries (dried)", "quantity": 1.25, "unit": "cup"}
+{"id": "b21-292", "variant": "-", "ingredient": "Baking powder", "quantity": 0.5, "unit": "tablespoon"}
+{"id": "b21-293", "variant": "-", "ingredient": "Artisan Bread Topping", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-294", "variant": "-", "ingredient": "'00' Pizza Flour", "quantity": 30, "unit": "gram"}
+{"id": "b21-295", "variant": "-", "ingredient": "Sunflower seeds", "quantity": 0.5, "unit": "teaspoon"}
+{"id": "b21-296", "variant": "-", "ingredient": "All-Purpose Flour", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-297", "variant": "-", "ingredient": "Corn (fresh or frozen)", "quantity": 1, "unit": "cup"}
+{"id": "b21-298", "variant": "-", "ingredient": "Cocoa (unsweetened)", "quantity": 1, "unit": "teaspoon"}
+{"id": "b21-299", "variant": "-", "ingredient": "Sour cream", "quantity": 1, "unit": "cup"}
+{"id": "b21-300", "variant": "-", "ingredient": "Raisins (loose)", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-301", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-302", "variant": "-", "ingredient": "All-Purpose Baking Mix", "quantity": 60, "unit": "gram"}
+{"id": "b21-303", "variant": "-", "ingredient": "Sour cream", "quantity": 700, "unit": "gram"}
+{"id": "b21-304", "variant": "-", "ingredient": "Vanilla Extract", "quantity": 1.5, "unit": "tablespoon"}
+{"id": "b21-305", "variant": "-", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-306", "variant": "-", "ingredient": "Cream cheese", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-307", "variant": "-", "ingredient": "Baking powder", "quantity": 0.5, "unit": "tablespoon"}
+{"id": "b21-308", "variant": "-", "ingredient": "Cornstarch", "quantity": 4, "unit": "tablespoon"}
+{"id": "b21-309", "variant": "-", "ingredient": "Buttermilk Biscuit Flour Blend", "quantity": 3, "unit": "tablespoon"}
+{"id": "b21-310", "variant": "-", "ingredient": "Molasses", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-311", "variant": "-", "ingredient": "White Rye Flour", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-312", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-313", "variant": "-", "ingredient": "Paleo Baking Flour", "quantity": 1.5, "unit": "ounce"}
+{"id": "b21-314", "variant": "-", "ingredient": "Honey", "quantity": 0.75, "unit": "teaspoon"}
+{"id": "b21-315", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-316", "variant": "-", "ingredient": "Cornstarch", "quantity": 4, "unit": "tablespoon"}
+{"id": "b21-317", "variant": "-", "ingredient": "Pecans (whole)", "quantity": 100, "unit": "gram"}
+{"id": "b21-318", "variant": "-", "ingredient": "Molasses", "quantity": 0.625, "unit": "cup"}
+{"id": "b21-319", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-320", "variant": "-", "ingredient": "Baking powder", "quantity": 12, "unit": "gram"}
+{"id": "b21-321", "variant": "-", "ingredient": "Lemon Crumbles", "quantity": 6.5, "unit": "ounce"}
+{"id": "b21-322", "variant": "-", "ingredient": "Cream cheese", "quantity": 2, "unit": "tablespoon"}
+{"id": "b21-323", "variant": "-", "ingredient": "Peaches (peeled and diced)", "quantity": 0.6667, "unit": "cup"}
+{"id": "b21-324", "variant": "-", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 0.25, "unit": "cup"}
+{"id": "b21-325", "variant": "-", "ingredient": "Oats (King Arthur Rolled)", "quantity": 55, "unit": "gram"}
+{"id": "b21-326", "variant": "-", "ingredient": "Coconut (toasted)", "quantity": 175, "unit": "gram"}
+{"id": "b21-327", "variant": "-", "ingredient": "Nutella", "quantity": 150, "unit": "gram"}
+{"id": "b21-328", "variant": "-", "ingredient": "Hazelnut Praline Paste", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-329", "variant": "-", "ingredient": "Sour cream", "quantity": 450, "unit": "gram"}
+{"id": "b21-330", "variant": "-", "ingredient": "Salt (Kosher, Diamond Crystal)", "quantity": 2, "unit": "tablespoon"}
+{"id": "b21-331", "variant": "-", "ingredient": "Vegetable oil", "quantity": 1, "unit": "tablespoon"}
+{"id": "b21-332", "variant": "-", "ingredient": "Oats (prepared)", "quantity": 1.25, "unit": "cup"}
+{"id": "b21-333", "variant": "-", "ingredient": "Pecans (whole)", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-334", "variant": "-", "ingredient": "Olive oil", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-335", "variant": "-", "ingredient": "Chocolate Chips", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-336", "variant": "-", "ingredient": "Mashed sweet potatoes", "quantity": 2, "unit": "tablespoon"}
+{"id": "b21-337", "variant": "-", "ingredient": "Vegetable oil", "quantity": 1, "unit": "tablespoon"}
+{"id": "b21-338", "variant": "-", "ingredient": "Espresso Powder", "quantity": 2, "unit": "gram"}
+{"id": "b21-339", "variant": "-", "ingredient": "Rye Flour Blend", "quantity": 2, "unit": "cup"}
+{"id": "b21-340", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-341", "variant": "-", "ingredient": "Cream cheese", "quantity": 3, "unit": "tablespoon"}
+{"id": "b21-342", "variant": "-", "ingredient": "Currants", "quantity": 70, "unit": "gram"}
+{"id": "b21-343", "variant": "-", "ingredient": "Currants", "quantity": 70, "unit": "gram"}
+{"id": "b21-344", "variant": "-", "ingredient": "Vegetable shortening", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-345", "variant": "-", "ingredient": "Oats (prepared)", "quantity": 75, "unit": "gram"}
+{"id": "b21-346", "variant": "-", "ingredient": "Baking soda", "quantity": 0.5, "unit": "tablespoon"}
+{"id": "b21-347", "variant": "-", "ingredient": "Flaxseed", "quantity": 2, "unit": "cup"}
+{"id": "b21-348", "variant": "-", "ingredient": "Jam or preserves", "quantity": 0.5, "unit": "cup"}
+{"id": "b21-349", "variant": "-", "ingredient": "Gluten-Free All-Purpose Baking Mix", "quantity": 60, "unit": "gram"}
+{"id": "b21-350", "variant": "-", "ingredient": "Sweetened condensed milk", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-351", "variant": "-", "ingredient": "Coconut (sweetened, shredded)", "quantity": 0.625, "unit": "cup"}
+{"id": "b21-352", "variant": "-", "ingredient": "Buttermilk", "quantity": 0.5, "unit": "tablespoon"}
+{"id": "b21-353", "variant": "-", "ingredient": "Buttermilk powder", "quantity": 2.5, "unit": "ounce"}
+{"id": "b21-354", "variant": "-", "ingredient": "Artisan Bread Topping", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-355", "variant": "-", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 1, "unit": "cup"}
+{"id": "b21-356", "variant": "-", "ingredient": "Cherries (frozen)", "quantity": 0.75, "unit": "cup"}
+{"id": "b21-357", "variant": "-", "ingredient": "Coconut milk (evaporated)", "quantity": 2.5, "unit": "tablespoon"}
+{"id": "b21-358", "variant": "-", "ingredient": "Sour cream", "quantity": 1, "unit": "cup"}
+{"id": "b21-359", "variant": "-", "ingredient": "Quinoa flour", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-360", "variant": "-", "ingredient": "Peanut butter", "quantity": 9.5, "unit": "ounce"}
+{"id": "b21-361", "variant": "-", "ingredient": "Corn (fresh or frozen)", "quantity": 1, "unit": "cup"}
+{"id": "b21-362", "variant": "-", "ingredient": "Paleo Baking Flour", "quantity": 1.5, "unit": "ounce"}
+{"id": "b21-363", "variant": "-", "ingredient": "Sparkling Sugar", "quantity": 125, "unit": "gram"}
+{"id": "b21-364", "variant": "-", "ingredient": "Cream cheese", "quantity": 1, "unit": "pound"}
+{"id": "b21-365", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-366", "variant": "-", "ingredient": "Almond meal", "quantity": 40, "unit": "gram"}
+{"id": "b21-367", "variant": "-", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-368", "variant": "-", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 425, "unit": "gram"}
+{"id": "b21-369", "variant": "-", "ingredient": "Medium Rye Flour", "quantity": 25, "unit": "gram"}
+{"id": "b21-370", "variant": "-", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "quantity": 6, "unit": "tablespoon"}
+{"id": "b21-371", "variant": "-", "ingredient": "Peanut butter", "quantity": 1, "unit": "pound"}
+{"id": "b21-372", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-373", "variant": "-", "ingredient": "Macadamia nuts (whole)", "quantity": 1.5, "unit": "ounce"}
+{"id": "b21-374", "variant": "-", "ingredient": "Pasta Flour Blend", "quantity": 0.5, "unit": "cup"}
+{"id": "b21-375", "variant": "-", "ingredient": "Cream cheese", "quantity": 2, "unit": "tablespoon"}
+{"id": "b21-376", "variant": "-", "ingredient": "Hazelnuts (whole)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-377", "variant": "-", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 1, "unit": "cup"}
+{"id": "b21-378", "variant": "-", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "quantity": 2.5, "unit": "cup"}
+{"id": "b21-379", "variant": "-", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)", "quantity": 2.5, "unit": "cup", "note": "flour not specified; house default alias is the Measure for Measure starter"}
+{"id": "b21-380", "variant": "-", "ingredient": "Yeast (instant)", "quantity": 3, "unit": "teaspoon"}
+{"id": "b21-381", "variant": "-", "ingredient": "Yogurt", "quantity": 6, "unit": "tablespoon"}
+{"id": "b21-382", "variant": "-", "ingredient": "Sprouted Wheat Flour", "quantity": 0.5, "unit": "cup"}
+{"id": "b21-383", "variant": "-", "ingredient": "Onions (fresh, diced)", "quantity": 2, "unit": "cup"}
+{"id": "b21-384", "variant": "-", "ingredient": "Chocolate Chunks", "quantity": 4, "unit": "tablespoon"}
+{"id": "b21-385", "variant": "-", "ingredient": "Shallots (peeled and sliced)", "quantity": 0.3333, "unit": "cup"}
+{"id": "b21-386", "variant": "-", "ingredient": "Cherries (dried)", "quantity": 1.5, "unit": "cup"}
+{"id": "b21-387", "variant": "-", "ingredient": "Tapioca (quick cooking)", "quantity": 3, "unit": "gram"}
+{"id": "b21-388", "variant": "-", "ingredient": "Rye Flour Blend", "quantity": 2, "unit": "cup"}
+{"id": "b21-389", "variant": "-", "ingredient": "Oats (prepared)", "quantity": 150, "unit": "gram"}
+{"id": "b21-390", "variant": "-", "ingredient": "Cranberries (dried)", "quantity": 1.25, "unit": "cup"}
+{"id": "b21-391", "variant": "-", "ingredient": "Mashed sweet potatoes", "quantity": 2, "unit": "tablespoon"}
+{"id": "b21-392", "variant": "-", "ingredient": "Vanilla Extract", "quantity": 6, "unit": "tablespoon"}
+{"id": "b21-393", "variant": "-", "ingredient": "Bell peppers (fresh)", "quantity": 0.125, "unit": "teaspoon"}
+{"id": "b21-394", "variant": "-", "ingredient": "Buttermilk", "quantity": 125, "unit": "gram"}
+{"id": "b21-395", "variant": "-", "ingredient": null, "quantity": null, "unit": null}
+{"id": "b21-396", "variant": "-", "ingredient": "Oats (King Arthur Rolled)", "quantity": 55, "unit": "gram"}
+{"id": "b21-397", "variant": "-", "ingredient": "Cream cheese", "quantity": 450, "unit": "gram"}
