@@ -245,7 +245,9 @@ function formConflict(descriptors, setOff, ingredient, mentionText) {
   const odd = w => FORM_WORDS.has(w) && !name.has(w) && !covered(w);
   // ("powdered sugar, sifted" against "(unsifted)": sifting after measuring is exactly what the row describes)
   if (isPieces(ingredient.nameLower) && [...descriptors, ...setOff].some(w => COLLAPSING.has(w) && !name.has(w) && !covered(w))) return true;
-  return descriptors.some(w => odd(w) && (declared || !unprocessed(w))) || (declared && setOff.some(w => odd(w) && !name.has(`un${w}`)));
+  // "chopped pecans, toasted": once the form the row is measured in has been said, what follows is preparation
+  const formSaid = [...descriptors, ...nameWordsOf(mentionText ?? '')].some(w => FORM_WORDS.has(w) && !odd(w));
+  return descriptors.some(w => odd(w) && (declared || !unprocessed(w))) || (declared && !formSaid && setOff.some(w => odd(w) && !name.has(`un${w}`)));
 }
 
 // Rows for the same food in another basis: the name outside the brackets is the same, give or take a plural
@@ -522,6 +524,12 @@ export function parse(input) {
   }
   let grams = ingredient && !unknownUnit ? computeGrams(quantity, unitMl, unitMassG, ingredient) : null;
   if (!Number.isFinite(grams)) grams = null;
+  // A per-item row weighs its own item: "Garlic (cloves, …)" is listed per "1 large head", so a count of garlic
+  // or of cloves is not a count of heads. Rows listed as "1 large" (eggs) have no item noun and count as said.
+  if (ingredient?.perItem && unitMl == null && unitMassG == null && grams != null) {
+    const item = nameWordsOf(String(ingredient.volume ?? '').toLowerCase()).find(w => !/^\d/.test(w) && !UNIT_MODS.has(w) && !DESCRIPTORS.has(w));
+    if (item && !new RegExp(`\\b${item}s?\\b`).test(input.toLowerCase())) { conf = Math.min(conf, ABSTAIN_CONFIDENCE); reasons.push('no-unit'); }
+  }
 
   let confidence = conf;
   const flags = [];
@@ -547,6 +555,8 @@ export function parse(input) {
     const cap = HAZARD_CAP[h] ?? UNSURE;
     if (cap === 0) hardHazard = true; else confidence = Math.min(confidence, cap);
   }
+  // "2 / 3 eggs": a spaced slash in front of a count is as likely "2 or 3" as two thirds of an egg
+  if (hazards.includes('spaced-fraction') && unitMl == null && unitMassG == null) hardHazard = true;
   if (hardHazard) { confidence = Math.min(confidence, ABSTAIN_CONFIDENCE); reasons.unshift('ambiguous-amount'); }
   // Two different ingredients each attached to an amount ("2 cups flour and 1 cup sugar"), or joined by a
   // conjunction ("milk and honey"), is not one conversion.

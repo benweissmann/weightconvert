@@ -113,7 +113,7 @@ const DESCRIPTORS = set(`fresh dried frozen canned cooked raw cold warm hot melt
   chopped sliced diced minced packed sifted sieved heaping large small medium pure natural organic plain regular real
   normal ordinary standard usual basic classic uncooked unbleached bleached enriched good nice fine finely coarsely lightly firmly loosely toasted roasted room temperature lukewarm cool chilled boiling
   shredded grated crushed mashed peeled beaten ripe big little store bought homemade leftover unsifted level liquid
-  extra some more lg sm med xl jumbo temp ka`);
+  extra some more lg sm med xl jumbo temp ka divided separated optional leveled levelled`);
 
 // Function words (closed class) plus the everyday verbs of asking for something. Never part of an
 // ingredient name on their own. Deliberately not a list of kitchen talk: unknown content words are left
@@ -300,8 +300,10 @@ function rewriteInput(input) {
   s = s.replace(/(^|[\s(,;:])[-−](?=\d)/g, '$1 § ');
   // "350°F", "180 °C", "350°", "350F", "180C": a temperature
   s = s.replace(/\s*°\s*(?:[fFcC]\b)?/g, ' degrees ').replace(/\b(\d{3})(?:[FC]|\s?[fF])\b/g, '$1 degrees ');
-  // "1 /2 cup", "1/ 2 cup": a slash between two whole numbers is a fraction typed with a space, never "or"
-  step(s.replace(/(\d)(?:[ \t]+\/[ \t]*|\/[ \t]+)(?=\d)/g, '$1/'), 'spaced-fraction');
+  // "1 /2 cup", "1/ 2 cup": a slash between two whole numbers is a fraction typed with a space
+  // Only a proper kitchen fraction ("1 /2", "3/ 4", up to sixteenths); "11 /2" or "6 / 175 g" is something else and is not trusted.
+  step(s.replace(/(^|[^\d.\/])(\d{1,4})(?:[ \t]+\/[ \t]*|\/[ \t]+)(\d{1,4})(?![\d.\/])/g,
+    (m, pre, a, b) => (Number(a) < Number(b) && Number(b) <= 16 ? `${pre}${a}/${b}` : `${pre}${a} § ${b}`)), 'spaced-fraction');
   s = s.replace(/(\d\/\d+)\/(?=\d)/g, '$1 § ');
   // "1.5/2", "1/2.5": a slash next to a decimal is not a fraction we read
   s = s.replace(/(\.\d+)\/(?=\d)|(\d)\/(?=\d*\.\d)/g, '$1$2 § ');
@@ -1076,7 +1078,9 @@ export function extract(input) {
     }
     // "1 pkg (8 oz) cream cheese", "2 cans (15 oz) pumpkin": a count of containers, then their size in brackets
     if (prev && prev === groups[groups.length - 1] && prev.unknownUnit && !prev.article && !prev.negated && !m.negated && isFull(m) && !m.compound
-        && Number.isInteger(prev.qty) && prev.qty >= 1 && m.start === prev.end + 1 && T[prev.end].w === '(' && /^(\)|each)$/.test(T[m.end]?.w ?? '')) {
+        && Number.isInteger(prev.qty) && prev.qty >= 1 && m.start === prev.end + 1 && T[prev.end].w === '('
+        // "2 cans (15 oz each)" multiplies; "2 cans (3 cups)" may be the total, so only a single container is taken as read
+        && (T[m.end]?.w === 'each' || (T[m.end]?.w === ')' && prev.qty === 1))) {
       if (T[m.end].w === 'each') { inMeasure[m.end] = true; m.end++; }
       for (let i = prev.start; i < m.start; i++) inMeasure[i] = true;
       m.qty *= prev.qty; m.start = prev.start; m.counted = prev.qty > 1; groups.pop(); prev = lastMain();
@@ -1494,9 +1498,18 @@ export function extract(input) {
         || (st.length >= 4 && o.length - st.length <= 2 && o.startsWith(st)));      // "powder" for "powdered"
     };
     const known = w => DESCRIPTORS.has(w) || misspeltDescriptor(w) || own(w);
-    before = T.slice(a, chosen.start).map(t => t.w).filter((w, k) => !known(w)
+    // "freshly grated", "thinly sliced": an adverb directly in front of a known descriptor modifies that word
+    const adverbOf = i => /..ly$/.test(T[i].w) && T[i + 1]?.type === 'word' && (DESCRIPTORS.has(T[i + 1].w) || misspeltDescriptor(T[i + 1].w));
+    before = T.slice(a, chosen.start).map(t => t.w).filter((w, k) => !known(w) && !adverbOf(a + k)
       && !(UNKNOWN_UNITS.has(w) && inMeasure[a + k - 1]));          // "8 oz package cream cheese"
-    after = T.slice(chosen.end, b).map(t => t.w).filter(w => !known(w) && w !== 'of' && !PREP_DET.has(w));
+    after = T.slice(chosen.end, b).map(t => t.w).filter((w, k) => !known(w) && !adverbOf(chosen.end + k) && w !== 'of' && !PREP_DET.has(w));
+    // "rice and beans", "oil and vinegar", "rice with beans": a conjunction behind the name followed by a content
+    // word we cannot explain is a second food, the same as two known names
+    if (b < n && /^(and|or|with|&)$/.test(T[b].w) && !inMeasure[b]) {
+      const c = b + 1;
+      if (c < n && T[c].type === 'word' && !T[c].mark && !inMeasure[c] && !inMention[c] && !FUNCTION_WORDS.has(T[c].w)
+          && !known(T[c].w) && !adverbOf(c)) after.push(T[c].w);
+    }
     // "peanut butter cups", "butter sticks": a unit word with no role right behind the name is its head noun
     const strayUnit = groups.find(g => g.bareUnit && !g.role && g !== amount && g.start === chosen.end);
     unitHead = !!strayUnit;

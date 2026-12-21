@@ -447,7 +447,8 @@ const CASES = [
   { in: '3 (8 ounce) packages cream cheese, softened', ing: CREAM_CHEESE, grams: 680.4, maxConf: 0.85 },
   { in: "three, erm, tablespoons of, what's it called, cornstarch", ing: 'Cornstarch', qty: 3, unit: 'tablespoon', grams: 21 },
   { in: '1 pkg (8 oz) cream cheese', ing: CREAM_CHEESE, grams: 226.8 },
-  { in: '2 cans (15 oz) pumpkin puree', ing: 'Pumpkin purée', grams: 850.5, maxConf: 0.85 },
+  // without "each" the bracket may be the total (third review): declined
+  { in: '2 cans (15 oz) pumpkin puree', abstain: true },
   { in: 'two, um, cups of flour', ing: FLOUR, qty: 2, grams: 240 },
   // Pieces that are melted or pressed together are a different cup; fats, syrups and powders are not pieces.
   { in: '1 cup melted chocolate chips', abstain: true },
@@ -460,6 +461,34 @@ const CASES = [
   { in: '1 cup softened cream cheese', ing: 'Cream cheese', grams: 227 },
   { in: '1 cup packed brown sugar', grams: 213 },
   { in: '1 cup sugar, cinnamon', either: [{ abstain: true }, { ing: 'Cinnamon-Sugar', maxConf: 0.5 }] },
+  // A per-item row weighs its own item: garlic is listed per head, so cloves are not counted as heads.
+  { in: '2 garlic cloves', abstain: true },
+  { in: '4 garlic cloves, minced', abstain: true },
+  { in: '2 garlic', abstain: true },
+  { in: '3 eggs', ing: 'Egg (fresh)', grams: 150 },
+  // A bracketed size after a count of containers multiplies only with "each".
+  { in: '2 cans (about 3 cups) pumpkin', abstain: true },
+  { in: '2 packages (16 oz) cream cheese', abstain: true },
+  { in: '4 servings (2 cups) milk', abstain: true },
+  { in: '2 cans (15 oz each) pumpkin', grams: 850.5, maxConf: 0.85 },
+  { in: '1 pkg (8 oz) cream cheese', ing: 'Cream cheese', grams: 226.8 },
+  // An adverb in front of a known descriptor, and preparation after a row whose form was said.
+  { in: '1 cup freshly grated parmesan', ing: 'Cheese (grated Parmesan)', grams: 100 },
+  { in: '1 cup thinly sliced almonds', ing: 'Almonds (sliced)', grams: 86 },
+  { in: '1 cup chopped pecans, toasted', ing: 'Pecans (diced)', grams: 114 },
+  { in: '1 cup sliced almonds, toasted', ing: 'Almonds (sliced)', grams: 86 },
+  { in: '1 cup sugar, divided', grams: 198 },
+  { in: '3 eggs, separated', grams: 150 },
+  // A conjunction behind the name followed by an unknown food is a list.
+  { in: '1 cup rice and beans', abstain: true },
+  { in: '1 cup oil and vinegar', abstain: true },
+  { in: '1 cup salt and vinegar chips', abstain: true },
+  { in: '1 cup rice with beans', abstain: true },
+  { in: '1 cup half and half', grams: 238.7 },
+  // A spaced slash is a fraction only when it is a proper one in front of a measure.
+  { in: '2 / 3 eggs', abstain: true },
+  { in: '11 /2 cups flour', abstain: true },
+  { in: '6 / 175 g butter', abstain: true },
 ];
 
 // ─── Runner ──────────────────────────────────────────────────────────────────
