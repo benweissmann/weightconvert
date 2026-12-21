@@ -2,7 +2,7 @@ import { parse, loadData, resolveIngredient } from './pipeline-a.js'
 // Note: resolveIngredient is used in showState(error) to give helpful messages
 import EncoderWorker from './worker-enc.js?worker'
 import { fetchData, MODEL_ENABLED } from './config.js'
-import { route, gramsFor, unitTable, suggestions, notFood } from './router.js'
+import { route, gramsFor, unitTable, suggestions, notFood, parserView as toParserView, PARSER_MIN_CONFIDENCE } from './router.js'
 
 let ingredients = [], units = { lookup: {} }, aliases = {}
 try {
@@ -52,7 +52,6 @@ let worker      = null
 let pendingId   = null
 let pendingTurn = null   // { text, result, par, speak } for the request in flight
 
-const PARSER_MIN_CONFIDENCE = 0.15   // parser-only fallback, as before
 
 function setModelStatus(state, title) {
   modelState = state
@@ -89,14 +88,7 @@ function startModel() {
 // ─── Parse, route & render ────────────────────────────────────────────────────
 let lastGrams = null
 
-function parserView(result) {
-  return {
-    ingredient: result.ingredient ?? null, grams: result.grams ?? null,
-    quantity: result.quantity ?? null, unit: canonicalUnit(result.unit),
-    shown: result.grams != null && result.confidence >= PARSER_MIN_CONFIDENCE,
-    conf: result.confidence ?? 0, steps: (result.debug?.normalizeSteps ?? []).length,
-  }
-}
+const parserView = result => toParserView(result, canonicalUnit)
 
 function runParse(text, speakResult = false) {
   if (!text.trim()) {

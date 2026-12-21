@@ -15,6 +15,7 @@ Logistic regression keeps the browser side to a dot product (src/router.json).
 """
 import argparse
 import json
+import re
 import math
 from pathlib import Path
 
@@ -26,6 +27,25 @@ from common import DATA, Grams, grams_ok, read_jsonl
 
 FEATURES = ["enc_p_ing", "enc_p_unit", "enc_p_qty", "enc_logit_conf", "enc_shown",
             "par_shown", "par_conf", "par_steps", "same_ing", "same_grams", "words", "has_digit"]
+# Evidence the parser reports about its own answer (parsers with `signals`, PR 4 on).
+SIGNALS = ["par_abstain", "sig_exact", "sig_multi_measure", "sig_unknown_after", "sig_rivals",
+           "sig_corrected", "sig_typed_shape", "sig_unexplained", "comma_decimal"]
+
+
+def signal_features(text, p):
+    """Mirror of signalFeatures in src/router.js."""
+    s = p.get("signals") or {}
+    return {
+        "par_abstain": float(p.get("abstain") is not None),
+        "sig_exact": float(s.get("matchTier") == "exact"),
+        "sig_multi_measure": float((s.get("measures") or 0) > 1),
+        "sig_unknown_after": float((s.get("unknownAfterAmount") or 0) > 0),
+        "sig_rivals": float((s.get("rivals") or 0) > 0),
+        "sig_corrected": float(bool(s.get("corrected"))),
+        "sig_typed_shape": float(bool(s.get("typedShape"))),
+        "sig_unexplained": min((s.get("unexplainedBefore") or 0) + (s.get("unexplainedAfter") or 0), 5) / 5,
+        "comma_decimal": float(re.search(r"\d,\d", text) is not None),
+    }
 
 
 def logit(p):
@@ -45,6 +65,7 @@ def features(row, e, p, grams):
                                                                      and e["ingredient"] == p["ingredient"]),
         "same_grams": float(same_g), "words": min(len(row["input"].split()), 30) / 30,
         "has_digit": float(any(ch.isdigit() for ch in row["input"])),
+        **signal_features(row["input"], p),
     }
     return [f[k] for k in FEATURES], eg, pg
 
@@ -71,7 +92,7 @@ def build(labels, enc, par, grams, known):
 
 
 def fit(X, y):
-    return LogisticRegression(C=1.0, max_iter=2000).fit(X, y)
+    return LogisticRegression(max_iter=2000).fit(X, y)
 
 
 def decide(pe, pp, cand, thr, margin=0.0):
@@ -163,7 +184,13 @@ def main():
     ap.add_argument("--labels", required=True, help="the encoder's labels.json")
     ap.add_argument("--out", required=True)
     ap.add_argument("--report", help="also write the evaluation report here")
+    ap.add_argument("--signals", action="store_true", help="also use the parser's own evidence signals")
+    ap.add_argument("--extra", action="append", default=[],
+                    help="another test set to report: name=labels.jsonl,enc.jsonl,parser.jsonl")
     a = ap.parse_args()
+    global FEATURES
+    if a.signals:
+        FEATURES = FEATURES + SIGNALS
     grams = Grams()
     ap_labels = json.load(open(a.labels))
     known = set(ap_labels["ingredient"])
@@ -188,6 +215,16 @@ def main():
         report["typed_eval"] = score(typed, ch, cy)
         report["baselines_typed_eval"] = {
             "parser_always": score(typed, [("par" if p is not None else "ask", 1) for _, p in cy], cy)}
+    for spec in a.extra:
+        name, files = spec.split("=", 1)
+        lab_f, enc_f, par_f = files.split(",")
+        rows = read_jsonl(Path(lab_f))
+        Xx, _, _, cx = build(rows, read_jsonl(enc_f), read_jsonl(par_f), grams, known)
+        ch = decide(me.predict_proba(Xx)[:, 1], mp.predict_proba(Xx)[:, 1], cx, thr, margin)
+        report[name] = score(rows, ch, cx)
+        report["baselines_" + name] = {
+            "parser_always": score(rows, [("par" if p is not None else "ask", 1) for _, p in cx], cx),
+            "encoder_always": score(rows, [("enc" if e is not None else "ask", 1) for e, _ in cx], cx)}
     model = {"features": FEATURES, "threshold": thr, "margin": margin, "encoder_base": ap_labels.get("base"),
              "known_ingredients": sorted(known - {"__none__"}),
              "encoder": {"coef": me.coef_[0].round(5).tolist(), "intercept": round(float(me.intercept_[0]), 5)},

@@ -25,6 +25,35 @@ const logit = p => { const q = Math.min(Math.max(p, 1e-4), 1 - 1e-4); return Mat
 const sigmoid = z => 1 / (1 + Math.exp(-z))
 
 // enc: Encoder.predict() result plus .grams; par: { ingredient, grams, shown, conf, steps }
+// The parser result as the router sees it. `canonicalUnit` maps a unit word to
+// its canonical name. The parser shows its answer from this confidence up.
+export const PARSER_MIN_CONFIDENCE = 0.15
+export function parserView(result, canonicalUnit) {
+  return {
+    ingredient: result.ingredient ?? null, grams: result.grams ?? null,
+    quantity: result.quantity ?? null, unit: result.unit == null ? null : canonicalUnit(result.unit),
+    shown: result.grams != null && (result.confidence ?? 0) >= PARSER_MIN_CONFIDENCE,
+    conf: result.confidence ?? 0, steps: (result.debug?.normalizeSteps ?? []).length,
+    abstain: result.abstain ?? null, signals: result.signals ?? null,
+  }
+}
+
+// Evidence the parser reports about its own answer (empty for parsers without signals).
+export function signalFeatures(input, par) {
+  const s = par.signals ?? {}
+  return {
+    par_abstain: +(par.abstain != null),
+    sig_exact: +(s.matchTier === 'exact'),
+    sig_multi_measure: +((s.measures ?? 0) > 1),
+    sig_unknown_after: +((s.unknownAfterAmount ?? 0) > 0),
+    sig_rivals: +((s.rivals ?? 0) > 0),
+    sig_corrected: +!!s.corrected,
+    sig_typed_shape: +!!s.typedShape,
+    sig_unexplained: Math.min((s.unexplainedBefore ?? 0) + (s.unexplainedAfter ?? 0), 5) / 5,
+    comma_decimal: +/\d,\d/.test(input),
+  }
+}
+
 export function features(input, enc, par) {
   const eg = enc.shown ? enc.grams : null
   const pg = par.shown ? par.grams : null
@@ -37,6 +66,7 @@ export function features(input, enc, par) {
     same_grams: +sameGrams,
     words: Math.min(input.trim().split(/\s+/).length, 30) / 30,
     has_digit: +/\d/.test(input),
+    ...signalFeatures(input, par),
   }
   return model.features.map(k => f[k])
 }

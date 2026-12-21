@@ -1,6 +1,6 @@
 // Run the app's full decision path (parser + encoder + router) in Node, using the
 // same src/ modules the browser uses, and write eval-nl --preds output.
-//   node scripts/nl/app-preds.mjs <labels.jsonl> <model dir> > preds.jsonl
+//   node scripts/nl/app-preds.mjs <labels.jsonl> <model dir> [--pipeline <pipeline-a.js>] > preds.jsonl
 // The model dir holds model.onnx (or model.small.onnx), tokenizer.json,
 // tokenizer_config.json and labels.json.
 import { readFileSync, existsSync } from 'fs'
@@ -9,11 +9,13 @@ import * as ort from 'onnxruntime-node'
 import { Tokenizer } from '@huggingface/tokenizers'
 import { ROOT, ingredients, units, aliases } from './label.mjs'
 import { Encoder } from '../../src/encoder.js'
-import { route, gramsFor, unitTable, suggestions } from '../../src/router.js'
+import { route, gramsFor, unitTable, suggestions, parserView } from '../../src/router.js'
 
-const { loadData, parse } = await import(ROOT + '/src/pipeline-a.js')
+const args = process.argv.slice(2)
+const pipeline = args.includes('--pipeline') ? args[args.indexOf('--pipeline') + 1] : ROOT + '/src/pipeline-a.js'
+const { loadData, parse } = await import(pipeline)
 loadData(ingredients, units, aliases)
-const [labelsPath, dir] = process.argv.slice(2)
+const [labelsPath, dir] = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--pipeline')
 const read = f => JSON.parse(readFileSync(join(dir, f), 'utf8'))
 const modelFile = ['model.small.onnx', 'model.onnx'].map(f => join(dir, f)).find(existsSync)
 const encoder = new Encoder(ort, await ort.InferenceSession.create(modelFile),
@@ -25,9 +27,7 @@ const canon = new Map(Object.entries(units.lookup).map(([k, u]) => [k, u.canonic
 for (const line of readFileSync(labelsPath, 'utf8').split('\n').filter(Boolean)) {
   const row = JSON.parse(line)
   const r = parse(row.input)
-  const par = { ingredient: r.ingredient ?? null, grams: r.grams ?? null, shown: r.grams != null && r.confidence >= 0.15,
-                conf: r.confidence ?? 0, steps: (r.debug?.normalizeSteps ?? []).length,
-                quantity: r.quantity ?? null, unit: r.unit == null ? null : (canon.get(r.unit) ?? r.unit) }
+  const par = parserView(r, u => canon.get(u) ?? u)
   const enc = await encoder.predict(row.input)
   enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsBy)
   const d = route(row.input, enc, par)
