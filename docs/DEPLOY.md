@@ -88,7 +88,7 @@ convert.fuzzy.codes  CNAME  benweissmann.github.io
 | `VITE_DATA_BASE_URL` | `https://convert-assets.fuzzy.codes/dist-v1` |
 | `VITE_MODEL_BASE_URL` | `https://convert-assets.fuzzy.codes/dist-v1/model` |
 
-Note: `VITE_MODEL_BASE_URL` points at the `model/` subdirectory. The encoder loads from `<VITE_MODEL_BASE_URL>/encoder/<ENCODER_VERSION>/`, which the `publish-model` job in `.github/workflows/deploy.yml` fills from the GitHub release (see `infra/MODEL-DEPLOY.md`). The deploy workflow builds with the model on; set the repository variable `VITE_MODEL_ENABLED` to `false` to switch it off.
+Note: `VITE_MODEL_BASE_URL` points at the `model/` subdirectory. The encoder loads from `<VITE_MODEL_BASE_URL>/encoder/<ENCODER_VERSION>/`, which the `publish-model` job in `.github/workflows/deploy.yml` fills from the GitHub release (see `infra/MODEL-DEPLOY.md`). The deploy workflow builds with the model on; set the repository variable `VITE_MODEL_ENABLED` to exactly `false` to switch it off.
 
 These are repository **variables** (not secrets) — they're not sensitive.
 

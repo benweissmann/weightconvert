@@ -28,7 +28,7 @@ No step needs a person.
    rolled back to while its files are on S3 (the upload is skipped).
    The role cannot delete from S3, so old model folders stay in the bucket (~45 MB each).
 5. **On by default.** The deploy builds with the model on. Setting the repository variable
-   `VITE_MODEL_ENABLED` to `false` switches it off (and stops publishing from blocking deploys).
+   `VITE_MODEL_ENABLED` to exactly `false` switches it off (and stops publishing from blocking deploys).
 
 ## AWS side (set up by the owner)
 
