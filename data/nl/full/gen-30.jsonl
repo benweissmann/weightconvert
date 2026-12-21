@@ -1,0 +1,356 @@
+{"id": "s4-0", "variant": "a", "input": "1 cup black walnuts chopped, so a cup of chopped blak walnuts"}
+{"id": "s4-0", "variant": "b", "input": "one cup chpped black walnuts, meaning a cup of black walnut pieces"}
+{"id": "s4-1", "variant": "a", "input": "whole grain corn flour a tablespoon and a half"}
+{"id": "s4-1", "variant": "b", "input": "1 tbsp plus 1 1/2 tsp whole grain corn flour"}
+{"id": "s4-2", "variant": "a", "input": "tomato puree, 3/4 cup"}
+{"id": "s4-2", "variant": "b", "input": "passata three quarters of a cup"}
+{"id": "s4-3", "variant": "a", "input": "apple butter, i am needing one cup of it"}
+{"id": "s4-3", "variant": "b", "input": "the apple butter, how much is one cup"}
+{"id": "s4-4", "variant": "a", "input": "about 1 cup plus 2 tablespoons balsamic vinegar, so roughly a cup and two tablespoons of balsamic"}
+{"id": "s4-4", "variant": "b", "input": "a good 1 cup plus 2 tbsp balsamic vinegar, so a good cup and two tablespoons of the balsamic"}
+{"id": "s4-5", "variant": "a", "input": "blackstrap molasses, quarter cup please"}
+{"id": "s4-5", "variant": "b", "input": "the blackstrap molasses i have one fourth cup of it"}
+{"id": "s4-6", "variant": "a", "input": "4 c molasses, scratch that, blackstrap"}
+{"id": "s4-6", "variant": "b", "input": "four c regular molasses, no, blackstrap molasses"}
+{"id": "s4-7", "variant": "a", "input": "475 g liqud egg whites"}
+{"id": "s4-7", "variant": "b", "input": "475 grams carton eg whites"}
+{"id": "s4-8", "variant": "a", "input": "two tablespoons, sorry, teaspoons of cocoa butter, put that spoon down sweetie"}
+{"id": "s4-8", "variant": "b", "input": "cocoa butter, okay two tbsp, wait no, two tsp"}
+{"id": "s4-9", "variant": "a", "input": "4.5 oz tomatoe puree"}
+{"id": "s4-9", "variant": "b", "input": "four and a half ounces tomoto puree, hands off the counter buddy"}
+{"id": "s4-10", "variant": "a", "input": "sesame oil 500 ml, no, 125"}
+{"id": "s4-10", "variant": "b", "input": "500, make that 125 ml sesame oil"}
+{"id": "s4-11", "variant": "a", "input": "i'm making a big frittata and i need 750 grams of egg substitute, can you help me out with that"}
+{"id": "s4-11", "variant": "b", "input": "my sister swears by egg beaters so i'm using seven hundred fifty grams of them in this quiche"}
+{"id": "s4-12", "variant": "a", "input": "blackstrap molasses four cups"}
+{"id": "s4-12", "variant": "b", "input": "the blackstrap, four cups of it"}
+{"id": "s4-13", "variant": "a", "input": "one quarter teaspoon avocado oil, stop licking the bowl"}
+{"id": "s4-13", "variant": "b", "input": "a quarter of a teaspoon of avocado oil, hang on honey"}
+{"id": "s4-14", "variant": "a", "input": "about 4 tablespoon of mazola corn oil i put"}
+{"id": "s4-14", "variant": "b", "input": "approximately four tablespoon of mazola corn oil please"}
+{"id": "s4-15", "variant": "a", "input": "a tablespoon and a half undrained crushed pineapple"}
+{"id": "s4-15", "variant": "b", "input": "one tablespoon plus one and a half teaspoons crushed pineapple with juice"}
+{"id": "s4-16", "variant": "a", "input": "sesame oil tbsp and a half"}
+{"id": "s4-16", "variant": "b", "input": "1 tbsp plus 1 1/2 tsp sesame oil"}
+{"id": "s4-17", "variant": "a", "input": "the liquid egg substitute, i take 60 gram"}
+{"id": "s4-17", "variant": "b", "input": "egg beaters, sixty gram is how much i need"}
+{"id": "s4-18", "variant": "a", "input": "1 3/4 cups blackstrap molasses, so a cup and three quarters of blackstrap"}
+{"id": "s4-18", "variant": "b", "input": "one cup plus three quarters cup blackstrap molasses, that's one and three quarter cups total"}
+{"id": "s4-19", "variant": "a", "input": "um i have like two and half cup of canned cherries"}
+{"id": "s4-19", "variant": "b", "input": "uh canned cherries, let's see, two and a half cups"}
+{"id": "s4-20", "variant": "a", "input": "for the mazola corn oil i only need half a teaspoon, isn't that funny"}
+{"id": "s4-20", "variant": "b", "input": "corn oil, the mazola kind, just half a teaspoon for greasing this little pan"}
+{"id": "s4-21", "variant": "a", "input": "uh 1/8 tsp sunflower seed oil"}
+{"id": "s4-21", "variant": "b", "input": "um eighth tsp sunflower seed oil, like for the ganache"}
+{"id": "s4-22", "variant": "a", "input": "i need four cups of short grain rice for this, careful that pot is hot"}
+{"id": "s4-22", "variant": "b", "input": "how much do four cups of sushi rice weigh, put the lid down please"}
+{"id": "s4-23", "variant": "a", "input": "cup and a half canned diced tomatoes"}
+{"id": "s4-23", "variant": "b", "input": "one cup plus half a cup of diced tomatoes"}
+{"id": "s4-24", "variant": "a", "input": "peanut oil two and a half tsp, no, tbsp"}
+{"id": "s4-24", "variant": "b", "input": "two teaspoons and a half, sorry, tablespoons, peanut oil"}
+{"id": "s4-25", "variant": "a", "input": "one hundred twenty five milliliter of canola please"}
+{"id": "s4-25", "variant": "b", "input": "i use one hundred and twenty five milliliters rapeseed oil"}
+{"id": "s4-26", "variant": "a", "input": "peanut oil 20g"}
+{"id": "s4-26", "variant": "b", "input": "peanut oil, twenty grams"}
+{"id": "s4-27", "variant": "a", "input": "two teaspoon of cocoa butter, ah sorry, two tablespoon"}
+{"id": "s4-27", "variant": "b", "input": "cocoa butter i put 2 tsp, i mean 2 tbsp"}
+{"id": "s4-28", "variant": "a", "input": "scant 1/4 cup diced tomatoes"}
+{"id": "s4-28", "variant": "b", "input": "roughly quarter cup canned diced tomatoes"}
+{"id": "s4-29", "variant": "a", "input": "2 cups, no, 3/4 cup blackstrap molasses"}
+{"id": "s4-29", "variant": "b", "input": "blackstrap two, scratch that, three quarter cup"}
+{"id": "s4-30", "variant": "a", "input": "one tablespoon and a half of sunflower seed butter i need"}
+{"id": "s4-30", "variant": "b", "input": "i take 1 tablespoon plus 1 1/2 teaspoon sunflower seed butter"}
+{"id": "s4-31", "variant": "a", "input": "a heaping quarter cup blackstrap molasses"}
+{"id": "s4-31", "variant": "b", "input": "about one quarter cup blackstrap"}
+{"id": "s4-32", "variant": "a", "input": "date syrup, one half tablespoon. so date syrup, half a tablespoon"}
+{"id": "s4-32", "variant": "b", "input": "date syrup half tbsp, that's half a tablespoon of the date syrup"}
+{"id": "s4-33", "variant": "a", "input": "2 heaping tablespoons instant nonfat dry milk, so two heaping tablespoons of instant dry milk"}
+{"id": "s4-33", "variant": "b", "input": "about two tablespoons instant dry milk, roughly 2 tbsp of the instant milk powder"}
+{"id": "s4-34", "variant": "a", "input": "the card says 2 cups uncooked brown rice, no wait, it says 3 cups"}
+{"id": "s4-34", "variant": "b", "input": "two, i mean three cups of dry brown rice, my mother's writing is hard to read"}
+{"id": "s4-35", "variant": "a", "input": "around one and half cup blackstrap molasses for my bread"}
+{"id": "s4-35", "variant": "b", "input": "a good 1 1/2 cup of the blackstrap molasses i need"}
+{"id": "s4-36", "variant": "a", "input": "half tablespoon sesame seeds, ah sorry, sesame oil"}
+{"id": "s4-36", "variant": "b", "input": "i need sesame seed, no no, sesame oil, half of tablespoon"}
+{"id": "s4-37", "variant": "a", "input": "i'm making a dipping sauce and it wants 60 grams of fish sauce, which seems like a lot to me"}
+{"id": "s4-37", "variant": "b", "input": "my friend gave me her pad thai recipe and it says sixty grams fish sauce, can you help"}
+{"id": "s4-38", "variant": "a", "input": "1/4 teaspoon canola, no, 1/8 teaspoon. so an eighth teaspoon of canola"}
+{"id": "s4-38", "variant": "b", "input": "a quarter, sorry, an eighth of a teaspoon rapeseed oil, that's one eighth tsp"}
+{"id": "s4-39", "variant": "a", "input": "one cup orange marmalade"}
+{"id": "s4-39", "variant": "b", "input": "marmalade one cup"}
+{"id": "s4-40", "variant": "a", "input": "need 125 grams beaten egg"}
+{"id": "s4-40", "variant": "b", "input": "recipe says 125 g whisked eggs"}
+{"id": "s4-41", "variant": "a", "input": "4 oz choped hazlenuts"}
+{"id": "s4-41", "variant": "b", "input": "chopped hazelnts 4 ozs"}
+{"id": "s4-42", "variant": "a", "input": "scant 1/4 teaspoon sesame oil, so just a scant quarter teaspoon of sesame oil"}
+{"id": "s4-42", "variant": "b", "input": "a generous quarter teaspoon sesame oil, meaning a good 1/4 tsp of sesame oil"}
+{"id": "s4-43", "variant": "a", "input": "the recipe says 2 teaspoons cocoa butter, melted, so i need two teaspoons of cocoa butter"}
+{"id": "s4-43", "variant": "b", "input": "it says here two tsp cocoa butter, okay what is two teaspoons of cocoa butter then"}
+{"id": "s4-44", "variant": "a", "input": "creamed corn 4.5 oz, no, 9"}
+{"id": "s4-44", "variant": "b", "input": "four and a half, make that nine ounces creamed corn"}
+{"id": "s4-45", "variant": "a", "input": "one heaping tablespoon cocoa butter, for the chocolate i make"}
+{"id": "s4-45", "variant": "b", "input": "about 1 tablespoon cocoa butter is needed for me"}
+{"id": "s4-46", "variant": "a", "input": "cashew butter is going in my smoothie today, and i want exactly one tablespoon of it"}
+{"id": "s4-46", "variant": "b", "input": "okay so the cashew butter, the recipe wants one tablespoon and i'm curious how heavy that is"}
+{"id": "s4-47", "variant": "a", "input": "um two cups of blackstrap molasses, uh, hold the bowl steady sweetie"}
+{"id": "s4-47", "variant": "b", "input": "so like 2 cups blackstrap, let's see, yes two cups, don't touch that"}
+{"id": "s4-48", "variant": "a", "input": "need eight grams egg powder"}
+{"id": "s4-48", "variant": "b", "input": "recipe calls for eight grams dried whole egg powder"}
+{"id": "s4-49", "variant": "a", "input": "um one and three quarter cups, wait, half a cup of sunflower seed butter, uh, stop that"}
+{"id": "s4-49", "variant": "b", "input": "so like a cup and three quarters sunflower seed butter, sorry, um, half a cup"}
+{"id": "s4-50", "variant": "a", "input": "1 cup + 4 tbsp egg substitue"}
+{"id": "s4-50", "variant": "b", "input": "cup and a quater liquid egg substitute"}
+{"id": "s4-51", "variant": "a", "input": "2 cups bleachd cake flour"}
+{"id": "s4-51", "variant": "b", "input": "2 c swans down cake flor"}
+{"id": "s4-52", "variant": "a", "input": "three quarter teaspoon of chocolate syrup i want"}
+{"id": "s4-52", "variant": "b", "input": "three fourths of one teaspoon chocolate syrup"}
+{"id": "s4-53", "variant": "a", "input": "one half teaspoon sunflower seed butter, no, cocoa butter. so half a teaspoon of cocoa butter"}
+{"id": "s4-53", "variant": "b", "input": "half a teaspoon of sunflower seed butter, wait, it says cocoa butter, one half teaspoon"}
+{"id": "s4-54", "variant": "a", "input": "grits 4 tbsp, no, a tablespoon and a half"}
+{"id": "s4-54", "variant": "b", "input": "four, make that 1 tbsp plus 1 1/2 tsp grits"}
+{"id": "s4-55", "variant": "a", "input": "a heaping half cup pitted prunes"}
+{"id": "s4-55", "variant": "b", "input": "roughly half a cup of prunes"}
+{"id": "s4-56", "variant": "a", "input": "uh 650 grams blackstrap molasses, um, sweetie hands off"}
+{"id": "s4-56", "variant": "b", "input": "so like six hundred fifty grams of blackstrap molasses, hang on, let's see"}
+{"id": "s4-57", "variant": "a", "input": "i'm finally trying homemade white chocolate and the recipe needs 2 ounces of cocoa butter"}
+{"id": "s4-57", "variant": "b", "input": "i bought a big block of cocoa butter and the cookies need two ounces of it"}
+{"id": "s4-58", "variant": "a", "input": "blackstrap molasses, half tbsp"}
+{"id": "s4-58", "variant": "b", "input": "blackstrap half a tablespoon"}
+{"id": "s4-59", "variant": "a", "input": "1 1/2 tablespoons crushed pretzels, so a tablespoon and a half of pretzels"}
+{"id": "s4-59", "variant": "b", "input": "one and a half tablespoons pretzels, that's one and a half tbsp of pretzel"}
+{"id": "s4-60", "variant": "a", "input": "i only need about a quarter teaspoon of cocoa butter for this tiny batch of truffles, isn't that cute"}
+{"id": "s4-60", "variant": "b", "input": "the recipe says a scant quarter teaspoon of cocoa butter, which feels like barely anything honestly"}
+{"id": "s4-61", "variant": "a", "input": "my grandma's cake wants a generous half cup of chopped blak walnuts"}
+{"id": "s4-61", "variant": "b", "input": "i'm adding roughly 1/2 cup of black walnuts, choped, to the brownies tonight"}
+{"id": "s4-62", "variant": "a", "input": "about two and half cup of whole grain corn flour i use"}
+{"id": "s4-62", "variant": "b", "input": "roughly 2 1/2 cups fine corn flour for the tortilla"}
+{"id": "s4-63", "variant": "a", "input": "one and a half tablespoons of cocoa butter, okay who took the spatula"}
+{"id": "s4-63", "variant": "b", "input": "a tablespoon and a half cocoa butter, hang on, stop climbing"}
+{"id": "s4-64", "variant": "a", "input": "1 tablespoon of canola, no, it says 2 tablespoons, my eyes"}
+{"id": "s4-64", "variant": "b", "input": "one, actually two tablespoons canola, the ink is smudged"}
+{"id": "s4-65", "variant": "a", "input": "cocoa butter, one tablespoon of it please"}
+{"id": "s4-65", "variant": "b", "input": "for cocoa butter i have 1 tbsp"}
+{"id": "s4-66", "variant": "a", "input": "150 grams, no, 325 grams of grits"}
+{"id": "s4-66", "variant": "b", "input": "grits one fifty, scratch that, three hundred twenty five grams"}
+{"id": "s4-67", "variant": "a", "input": "the bagged shredded cheddar, i'm using two thirds of a cup on top of the casserole tonight"}
+{"id": "s4-67", "variant": "b", "input": "preshredded cheddar from the bag, i need 2/3 cup for these biscuits"}
+{"id": "s4-68", "variant": "a", "input": "1/2 c blackstrp molasses"}
+{"id": "s4-68", "variant": "b", "input": "half c blackstrap molases"}
+{"id": "s4-69", "variant": "a", "input": "450 g powdered whole milk, no, whole dried figs"}
+{"id": "s4-69", "variant": "b", "input": "dry whole milk, sorry, whole dried figs, 450g"}
+{"id": "s4-70", "variant": "a", "input": "so um i'm making gingerbread and uh it needs a cup of blackstrap molasses i think"}
+{"id": "s4-70", "variant": "b", "input": "okay like, the recipe wants one cup of blackstrap molasses, i guess for the dark color"}
+{"id": "s4-71", "variant": "a", "input": "bleached cake flour, two cups, careful with the bag honey"}
+{"id": "s4-71", "variant": "b", "input": "the swans down cake flour, 2 cups, hang on let me wipe your hands"}
+{"id": "s4-72", "variant": "a", "input": "i'm making an angel food cake and it needs one cup, sorry, a cup and a half of liquid egg whites"}
+{"id": "s4-72", "variant": "b", "input": "the meringue calls for 1 cup of carton egg whites, wait, it's actually 1 1/2 cups"}
+{"id": "s4-73", "variant": "a", "input": "um i need forty gram of grits, like for breakfast"}
+{"id": "s4-73", "variant": "b", "input": "uh, grits, let's see, 40 gram dry"}
+{"id": "s4-74", "variant": "a", "input": "one and three quarter cups blackstrap molasses"}
+{"id": "s4-74", "variant": "b", "input": "one and three fourths cups of blackstrap"}
+{"id": "s4-75", "variant": "a", "input": "a cup and a half of frozen strawberries, put those back in the freezer bag please"}
+{"id": "s4-75", "variant": "b", "input": "one cup plus a half cup of frozen whole strawberries, hang on buddy"}
+{"id": "s4-76", "variant": "a", "input": "2 tsp arrowroot starh"}
+{"id": "s4-76", "variant": "b", "input": "two teaspons arowroot"}
+{"id": "s4-77", "variant": "a", "input": "two teaspoon espresso powder, ah no, chili powder"}
+{"id": "s4-77", "variant": "b", "input": "i put 2 tsp of espresso powder, sorry, i mean chili powder"}
+{"id": "s4-78", "variant": "a", "input": "i'm making a smoothie bowl for everyone and i need 1 3/4 cups frozen strawberries"}
+{"id": "s4-78", "variant": "b", "input": "for this jam i'm using one and three quarter cups of frozen strawberries"}
+{"id": "s4-79", "variant": "a", "input": "scant quarter teaspoon cocoa butter"}
+{"id": "s4-79", "variant": "b", "input": "about 1/4 tsp cocoa butter"}
+{"id": "s4-80", "variant": "a", "input": "molasses, i mean blackstrap molasses, 1 tablespoon"}
+{"id": "s4-80", "variant": "b", "input": "plain molasses, no, the blackstrap, one tablespoon"}
+{"id": "s4-81", "variant": "a", "input": "one and a quarter cups short grain rice"}
+{"id": "s4-81", "variant": "b", "input": "one and one fourth cup sushi rice"}
+{"id": "s4-82", "variant": "a", "input": "one and a half teaspoons cocoa butter"}
+{"id": "s4-82", "variant": "b", "input": "teaspoon and a half of cocoa butter"}
+{"id": "s4-83", "variant": "a", "input": "2 1/2 c pittd prunes"}
+{"id": "s4-83", "variant": "b", "input": "2.5 c prunes, pited"}
+{"id": "s4-84", "variant": "a", "input": "half of tablespoon potato chips crushed i want"}
+{"id": "s4-84", "variant": "b", "input": "potato chips, one half tablespoon please"}
+{"id": "s4-85", "variant": "a", "input": "sixty milliliters mazola corn oil"}
+{"id": "s4-85", "variant": "b", "input": "sixty ml corn oil, the mazola"}
+{"id": "s4-86", "variant": "a", "input": "one cup creamed corn"}
+{"id": "s4-86", "variant": "b", "input": "one cup of creamed corn"}
+{"id": "s4-87", "variant": "a", "input": "4 ounces of cocoa butter please"}
+{"id": "s4-87", "variant": "b", "input": "i need 4 oz cocoa butter for my recipe"}
+{"id": "s4-88", "variant": "a", "input": "my mother's cornbread card says a quarter cup of whole grain corn flour, what would that be"}
+{"id": "s4-88", "variant": "b", "input": "the old recipe calls for 1/4 cup fine corn flour, i want to get it right this time"}
+{"id": "s4-89", "variant": "a", "input": "three hundred twenty five grams pitted prunes"}
+{"id": "s4-89", "variant": "b", "input": "prunes three hundred and twenty five grams"}
+{"id": "s4-90", "variant": "a", "input": "i'm drizzling half a tablespoon of chocolate syrup over my sundae, how much does that weigh"}
+{"id": "s4-90", "variant": "b", "input": "the mocha recipe says half a tablespoon of chocolate syrup per mug, so i need that much"}
+{"id": "s4-91", "variant": "a", "input": "prunes without pit, half of tablespoon"}
+{"id": "s4-91", "variant": "b", "input": "pitted prunes, i need one half tablespoon"}
+{"id": "s4-92", "variant": "a", "input": "a third cup molasses, wait, blackstrap molasses"}
+{"id": "s4-92", "variant": "b", "input": "1/3 cup regular molasses, scratch that, blackstrap"}
+{"id": "s4-93", "variant": "a", "input": "half tbsp frozen wild bluberries, no, half cup"}
+{"id": "s4-93", "variant": "b", "input": "1/2 tablespon, sorry, 1/2 cup frozen wild blueberies"}
+{"id": "s4-94", "variant": "a", "input": "325g molasses, no, blackstrap"}
+{"id": "s4-94", "variant": "b", "input": "molasses, sorry, blackstrap molasses 325 grams"}
+{"id": "s4-95", "variant": "a", "input": "about 4 fl oz crushed pinapple with juice"}
+{"id": "s4-95", "variant": "b", "input": "around four fluid ounze of undrained crushed pineapple"}
+{"id": "s4-96", "variant": "a", "input": "one cup of whole dried figs, don't eat them all"}
+{"id": "s4-96", "variant": "b", "input": "one cup dried figs whole, hang on sweetie"}
+{"id": "s4-97", "variant": "a", "input": "2 cups blackstrap molassas, so two cups of blackstrap"}
+{"id": "s4-97", "variant": "b", "input": "two cups blakstrap molasses, two cups of the blackstrap"}
+{"id": "s4-98", "variant": "a", "input": "um need half a cup bagged shredded cheddar"}
+{"id": "s4-98", "variant": "b", "input": "uh how much is half cup preshredded cheddar"}
+{"id": "s4-99", "variant": "a", "input": "arrowroot, one and half teaspoon i need"}
+{"id": "s4-99", "variant": "b", "input": "for the arrowroot powder, 1 1/2 tsp"}
+{"id": "s4-100", "variant": "a", "input": "1 cup candied orange peel, no, orange marmalade. so one cup of marmalade"}
+{"id": "s4-100", "variant": "b", "input": "one cup candied orange peel, sorry, it says one cup orange marmalade"}
+{"id": "s4-101", "variant": "a", "input": "canned diced tomatos, 1 lb of them"}
+{"id": "s4-101", "variant": "b", "input": "diced tomatoes from can, one pund"}
+{"id": "s4-102", "variant": "a", "input": "2 tbsp agar agar"}
+{"id": "s4-102", "variant": "b", "input": "two tablespoons of agar agar powder"}
+{"id": "s4-103", "variant": "a", "input": "i'm doing a big pot of chili and the recipe says a cup and a quarter of tomato puree"}
+{"id": "s4-103", "variant": "b", "input": "my nonna's sauce uses one cup plus four tablespoons of passata, so that's what i'm measuring"}
+{"id": "s4-104", "variant": "a", "input": "i'm making allergy friendly cookies with one cup, oops, sorry, half a cup of sunflower seed butter"}
+{"id": "s4-104", "variant": "b", "input": "the recipe asks for a cup of sunflower seed butter, i mean half a cup, i misread it"}
+{"id": "s4-105", "variant": "a", "input": "3 cups of cashew butter for my recipe"}
+{"id": "s4-105", "variant": "b", "input": "i need three cup cashew butter"}
+{"id": "s4-106", "variant": "a", "input": "150 gram chocolate chips, ah sorry, chocolate syrup"}
+{"id": "s4-106", "variant": "b", "input": "i need chocolate chip, no, chocolate syrup, 150 gram"}
+{"id": "s4-107", "variant": "a", "input": "um 2 cups margarine, so uh two cups of margarine"}
+{"id": "s4-107", "variant": "b", "input": "let's see, two cups stick margarine, like two cups of the margarine"}
+{"id": "s4-108", "variant": "a", "input": "blackstrap molasses 6 oz"}
+{"id": "s4-108", "variant": "b", "input": "blackstrap, six ounces"}
+{"id": "s4-109", "variant": "a", "input": "so um i'm making my own hot cocoa mix and it calls for two cups of instant nonfat dry milk"}
+{"id": "s4-109", "variant": "b", "input": "okay uh, i guess i need like 2 cups of instant dry milk for this bread machine recipe"}
+{"id": "s4-110", "variant": "a", "input": "um one ounce of chili powder, uh, hands off the stove"}
+{"id": "s4-110", "variant": "b", "input": "so like one ounce chili powder, let's see, yep one ounce"}
+{"id": "s4-111", "variant": "a", "input": "two thirds of a cup, wait, two and a half cups of margarine, put that down"}
+{"id": "s4-111", "variant": "b", "input": "margarine 2/3 cup, sorry, 2 1/2 cups, honey hang on"}
+{"id": "s4-112", "variant": "a", "input": "i'm thickening a huge batch of pie filling and need 2 cups of arowroot"}
+{"id": "s4-112", "variant": "b", "input": "would you believe this recipe needs two cups arrowroot strach"}
+{"id": "s4-113", "variant": "a", "input": "half a teaspoon of crushed pineapple with juice, stop dipping your fingers"}
+{"id": "s4-113", "variant": "b", "input": "one half teaspoon undrained crushed pineapple, hang on"}
+{"id": "s4-114", "variant": "a", "input": "the card says two ounces and a half of canned peaches"}
+{"id": "s4-114", "variant": "b", "input": "two ounces plus half an ounce of canned peaches, as grandma wrote it"}
+{"id": "s4-115", "variant": "a", "input": "1 1/4 cups uncooked brown rice, so a cup and a quarter of uncooked brown rice"}
+{"id": "s4-115", "variant": "b", "input": "one cup plus four tablespoons dry brown rice, that's one and a quarter cups"}
+{"id": "s4-116", "variant": "a", "input": "i'm making quiche and it needs about a cup and a half of half n half"}
+{"id": "s4-116", "variant": "b", "input": "the scones want a generous 1 1/2 cups half and half cream, isn't that rich"}
+{"id": "s4-117", "variant": "a", "input": "for the arepas i'm using two cups, wait, three cups of whole grain corn flour"}
+{"id": "s4-117", "variant": "b", "input": "the recipe says 2 cups of fine corn flour, i mean 3 cups, i always mix those up"}
+{"id": "s4-118", "variant": "a", "input": "uh 2 1/2 c orange marmalade"}
+{"id": "s4-118", "variant": "b", "input": "um, marmalade, like 2.5 c for the glaze"}
+{"id": "s4-119", "variant": "a", "input": "um about one cup of liquid egg substitute i need"}
+{"id": "s4-119", "variant": "b", "input": "uh like, a scant cup egg beaters, for omelet"}
+{"id": "s4-120", "variant": "a", "input": "4, no, 2 1/2 cups uncooked brown rice"}
+{"id": "s4-120", "variant": "b", "input": "dry brown rice four cups, scratch that, two and a half"}
+{"id": "s4-121", "variant": "a", "input": "short grain rice, four tablespoons, sorry, one and a half, quit poking your sister"}
+{"id": "s4-121", "variant": "b", "input": "sushi rice, 4 tbsp, wait, 1 1/2 tbsp, hang on"}
+{"id": "s4-122", "variant": "a", "input": "i'm doing a big french toast bake and need two cups and a quarter of beaten eggs"}
+{"id": "s4-122", "variant": "b", "input": "this custard calls for 2 cups plus 4 tablespoons of whisked eggs, so that's my plan"}
+{"id": "s4-123", "variant": "a", "input": "the blackstrap molasses for my ginger cookies, i only need a quarter cup of it"}
+{"id": "s4-123", "variant": "b", "input": "blackstrap molasses goes in this bread too, a quarter cup of it"}
+{"id": "s4-124", "variant": "a", "input": "tablespoon and a half chocolate wafer crumbs"}
+{"id": "s4-124", "variant": "b", "input": "1 tbsp plus 1 1/2 tsp chocolate cookie crumbs"}
+{"id": "s4-125", "variant": "a", "input": "i'm stuffing these with goat cheese and need roughly 150 grams of whole dried figs"}
+{"id": "s4-125", "variant": "b", "input": "the fig bars call for a good 150 grams of whole dried figs, i'll snip them later"}
+{"id": "s4-126", "variant": "a", "input": "um so i think i need 80 grams of blackstrap molasses for the barbecue sauce"}
+{"id": "s4-126", "variant": "b", "input": "uh, like, the recipe wants eighty grams of blackstrap molasses, which i guess is a lot"}
+{"id": "s4-127", "variant": "a", "input": "1 cup, no, 1 1/4 cups egg substitute"}
+{"id": "s4-127", "variant": "b", "input": "egg beaters one cup, make that a cup and a quarter"}
+{"id": "s4-128", "variant": "a", "input": "um 375 g, no, 250 g bleached cake flour"}
+{"id": "s4-128", "variant": "b", "input": "uh bleached cake flour three seventy five, sorry, two fifty grams"}
+{"id": "s4-129", "variant": "a", "input": "about 2 ounces canned diced tomatoes, so roughly two ounces of diced tomatoes"}
+{"id": "s4-129", "variant": "b", "input": "a scant two ounces diced tomatoes, meaning a scant 2 oz of canned diced tomatoes"}
+{"id": "s4-130", "variant": "a", "input": "a cup and a half sunflower seed butter, wait, just one cup, stop licking that"}
+{"id": "s4-130", "variant": "b", "input": "sunflower seed butter, 1 1/2 cups, sorry, 1 cup, hang on kiddo"}
+{"id": "s4-131", "variant": "a", "input": "short grain rice, three and a half ounces, put the measuring cup down"}
+{"id": "s4-131", "variant": "b", "input": "sushi rice, 3.5 oz, hang on sweetie"}
+{"id": "s4-132", "variant": "a", "input": "orange marmalade, 2 1/2 c"}
+{"id": "s4-132", "variant": "b", "input": "marmalade, two and a half cups"}
+{"id": "s4-133", "variant": "a", "input": "60 grams of heavy cream, wait, half n half, hold still"}
+{"id": "s4-133", "variant": "b", "input": "cream, sorry, half and half cream, sixty grams"}
+{"id": "s4-134", "variant": "a", "input": "1 lb orange marmlade, no, 2 lbs"}
+{"id": "s4-134", "variant": "b", "input": "one pund, sorry, two pounds of marmelade"}
+{"id": "s4-135", "variant": "a", "input": "arrowroot, one tablespoon, ah no, one teaspoon"}
+{"id": "s4-135", "variant": "b", "input": "the arrowroot starch, 1 tbsp, sorry, 1 tsp only"}
+{"id": "s4-136", "variant": "a", "input": "two teaspoons cocoa butter"}
+{"id": "s4-136", "variant": "b", "input": "two tsp of cocoa butter"}
+{"id": "s4-137", "variant": "a", "input": "12 grams beef stock, so twelve grams of the beef stock"}
+{"id": "s4-137", "variant": "b", "input": "beef stock, twelve grams. okay twelve grams of beef stock"}
+{"id": "s4-138", "variant": "a", "input": "four hundred fifty grams peanut oil"}
+{"id": "s4-138", "variant": "b", "input": "peanut oil four hundred and fifty grams"}
+{"id": "s4-139", "variant": "a", "input": "i'm making an icebox cake crust and it wants a cup and a quarter of chocolate wafer crumbs"}
+{"id": "s4-139", "variant": "b", "input": "my cheesecake base calls for one cup plus four tablespoons of chocolate cookie crumbs"}
+{"id": "s4-140", "variant": "a", "input": "i need 1 1/4 cups chocolate wafer crumbs for the crust, quit crunching the cookies"}
+{"id": "s4-140", "variant": "b", "input": "how much do one and a quarter cups of chocolate cookie crumbs weigh, hang on honey"}
+{"id": "s4-141", "variant": "a", "input": "one tablespoon chocolate syrup, ah sorry, two tablespoon"}
+{"id": "s4-141", "variant": "b", "input": "chocolate syrup i put 1 tbsp, no, 2 tbsp"}
+{"id": "s4-142", "variant": "a", "input": "quarter cup unobtanium"}
+{"id": "s4-142", "variant": "b", "input": "1/4 cup of unobtanium"}
+{"id": "s4-143", "variant": "a", "input": "um 1000 grams blackstrap molasses, so uh a thousand grams of blackstrap"}
+{"id": "s4-143", "variant": "b", "input": "let's see, one thousand grams of blackstrap molasses, like a thousand g"}
+{"id": "s4-144", "variant": "a", "input": "so um the layer cake needs three cups of bleached cake flour, i guess i'll sift it"}
+{"id": "s4-144", "variant": "b", "input": "okay uh, i'm using like 3 cups of swans down cake flour for the birthday cake"}
+{"id": "s4-145", "variant": "a", "input": "a quarter cup of jackfruit, stop chasing the dog"}
+{"id": "s4-145", "variant": "b", "input": "1/4 cup jackfruit, hang on buddy"}
+{"id": "s4-146", "variant": "a", "input": "2 tbsp dat syrup"}
+{"id": "s4-146", "variant": "b", "input": "two tablspoons date syrop"}
+{"id": "s4-147", "variant": "a", "input": "my grandma always said every cake needs two tablespoons of love, so here we go"}
+{"id": "s4-147", "variant": "b", "input": "the card literally says 2 tablespoons of love, which is adorable"}
+{"id": "s4-148", "variant": "a", "input": "1 1/2 cups miso"}
+{"id": "s4-148", "variant": "b", "input": "one and a half cups white miso"}
+{"id": "s4-149", "variant": "a", "input": "the recipe wants 20 grams of apple butter, wait, cocoa butter, put the jar down"}
+{"id": "s4-149", "variant": "b", "input": "i need twenty grams of apple butter, sorry, cocoa butter for these, hang on sweetie"}
+{"id": "s4-150", "variant": "a", "input": "1 1/2 tsp sunshine"}
+{"id": "s4-150", "variant": "b", "input": "sunshine one and a half teaspoons"}
+{"id": "s4-151", "variant": "a", "input": "grits, one cup i need"}
+{"id": "s4-151", "variant": "b", "input": "for grits, 1 cup dry"}
+{"id": "s4-152", "variant": "a", "input": "um 30 grams arrowroot, so uh thirty grams of arrowroot starch"}
+{"id": "s4-152", "variant": "b", "input": "let's see, 30 g arrowroot powder, like thirty grams of arrowroot"}
+{"id": "s4-153", "variant": "a", "input": "3/4 cup, no, 1/2 cup blackstrap"}
+{"id": "s4-153", "variant": "b", "input": "blackstrap molasses three quarters, make that half a cup"}
+{"id": "s4-154", "variant": "a", "input": "um so for the topping i guess i need 30 grams of chocolate wafer crumbs"}
+{"id": "s4-154", "variant": "b", "input": "uh, like, thirty grams chocolate cookie crumbs to sprinkle on the pudding cups"}
+{"id": "s4-155", "variant": "a", "input": "two teaspoons of bourbon, that one's not for you kiddo"}
+{"id": "s4-155", "variant": "b", "input": "2 tsp bourbon, hang on, stop climbing the counter"}
+{"id": "s4-156", "variant": "a", "input": "i make mac and cheese, i need 3 cups of bagged shredded cheddar"}
+{"id": "s4-156", "variant": "b", "input": "how much is three cup of preshredded cheddar from bag"}
+{"id": "s4-157", "variant": "a", "input": "the blackstrap molasses for my baked beans, i need three tablespoons of it, can you help"}
+{"id": "s4-157", "variant": "b", "input": "so blackstrap molasses, my gingersnap recipe wants 3 tablespoons, which smells amazing"}
+{"id": "s4-158", "variant": "a", "input": "6 ounces blackstrap molasses, no, 3 ounces. so three ounces of blackstrap"}
+{"id": "s4-158", "variant": "b", "input": "six, sorry, three ounces blackstrap molasses, three oz"}
+{"id": "s4-159", "variant": "a", "input": "3 tbsp salsa"}
+{"id": "s4-159", "variant": "b", "input": "three tablespoons of salsa"}
+{"id": "s4-160", "variant": "a", "input": "half a tablespoon of ricotta salata, hang on"}
+{"id": "s4-160", "variant": "b", "input": "1/2 tbsp ricotta salata, stop sneaking cheese"}
+{"id": "s4-161", "variant": "a", "input": "one cup blackstrap molasses"}
+{"id": "s4-161", "variant": "b", "input": "1 cup of blackstrap molasses, careful it's sticky"}
+{"id": "s4-162", "variant": "a", "input": "one third tablespoon blackstrap molasses, ah sorry, one third cup"}
+{"id": "s4-162", "variant": "b", "input": "blackstrap molasses 1/3 tbsp, i mean 1/3 cup"}
+{"id": "s4-163", "variant": "a", "input": "2 tbsp marinra"}
+{"id": "s4-163", "variant": "b", "input": "2 tbs pasta suace"}
+{"id": "s4-164", "variant": "a", "input": "about 4 cups liquid egg whites"}
+{"id": "s4-164", "variant": "b", "input": "a good four cups carton egg whites"}
+{"id": "s4-165", "variant": "a", "input": "the recipe says 2 tablespoons peanut oil, so i need two tablespoons of peanut oil"}
+{"id": "s4-165", "variant": "b", "input": "it reads two tbsp peanut oil for frying the aromatics, that's two tablespoons"}
+{"id": "s4-166", "variant": "a", "input": "the recipe wants 2 cups, wait, 1 1/4 cups of whole grain corn flour, hold the bowl"}
+{"id": "s4-166", "variant": "b", "input": "i need two, sorry, one and a quarter cups fine corn flour for these muffins, hang on"}
+{"id": "s4-167", "variant": "a", "input": "2 cups, no, 1 1/2 cups chopped hazelnuts"}
+{"id": "s4-167", "variant": "b", "input": "chopped hazelnuts two cups, scratch that, cup and a half"}
+{"id": "s4-168", "variant": "a", "input": "1/2 c blackstrap, correction, 1 1/2 c"}
+{"id": "s4-168", "variant": "b", "input": "blackstrap 0.5 c, sorry, 1.5 c"}
+{"id": "s4-169", "variant": "a", "input": "1/4 c egg powder, no, 1 c"}
+{"id": "s4-169", "variant": "b", "input": "whole egg powder quarter cup, make that 1 c"}
+{"id": "s4-170", "variant": "a", "input": "i need quarter cup sunflower seeds, ah sorry, sunflower seed butter, for my cookie"}
+{"id": "s4-170", "variant": "b", "input": "for the bars i put 1/4 cup sunflower seed, i mean sunflower seed butter"}
+{"id": "s4-171", "variant": "a", "input": "3/4 tsp, no, 1/2 tsp cocoa butter"}
+{"id": "s4-171", "variant": "b", "input": "cocoa butter three quarter, make that half teaspoon"}
+{"id": "s4-172", "variant": "a", "input": "3/4 cup bleached cake flour, no, 1 cup. so one cup of bleached cake flour"}
+{"id": "s4-172", "variant": "b", "input": "three quarters, sorry, one cup bleached cake flour, that's it, one cup"}
+{"id": "s4-173", "variant": "a", "input": "1/4 tsp ricotta salata"}
+{"id": "s4-173", "variant": "b", "input": "ricotta salata quarter teaspoon"}
+{"id": "s4-174", "variant": "a", "input": "two cups dulce de leche, so two cups of the dulce de leche"}
+{"id": "s4-174", "variant": "b", "input": "two cups of dulce de leche, okay two cups"}
+{"id": "s4-175", "variant": "a", "input": "um quarter cup frozen strawberries"}
+{"id": "s4-175", "variant": "b", "input": "uh like 1/4 cup of frozen whole strawberries"}
+{"id": "s4-176", "variant": "a", "input": "55 g sunflower seed oyl, hands off"}
+{"id": "s4-176", "variant": "b", "input": "55 grams sunflowr seed oil"}
+{"id": "s4-177", "variant": "a", "input": "i make pineapple cake, it need 16 fl oz of crushed pineapple with juice"}
+{"id": "s4-177", "variant": "b", "input": "how much is sixteen fluid ounce undrained crushed pineapple for my cake"}

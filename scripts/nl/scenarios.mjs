@@ -13,6 +13,7 @@
 //   train — everything else (later divided into model-train and router-calibration).
 import { writeFileSync } from 'fs';
 import { createHash } from 'crypto';
+import { readFileSync } from 'fs';
 import { ingredients, byName, aliases } from './label.mjs';
 
 const args = process.argv.slice(2);
@@ -90,7 +91,11 @@ function confusable(target) {
 
 // Ingredient weights: everything appears, staples appear more.
 const STAPLE = /^(All-Purpose Flour|Sugar \(granulated white\)|Brown sugar|Butter|Salt \(table\)|Milk \(fresh\)|Baking soda|Baking powder|Vanilla Extract|Honey|Water|Vegetable oil|Cocoa|Chocolate Chips|Oats|Confectioners|Egg \(fresh\)|Artisan Bread Flour|Whole Wheat Flour|Cream \(heavy|Sour cream|Cream cheese|Yeast \(instant\)|Cornstarch|Molasses|Peanut butter|Raisins|Walnuts|Pecans|Olive oil)/;
-const ING_WEIGHTS = ingredients.map(i => [i.name, STAPLE.test(i.name) ? 6 : 1]);
+// --only <file>: one ingredient name per line, e.g. rows added to the database
+// after the encoder was trained (confusable corrections still use the whole list).
+const ONLY = arg('--only', null);
+const onlySet = ONLY ? new Set(readFileSync(ONLY, 'utf8').split('\n').map(s => s.trim()).filter(Boolean)) : null;
+const ING_WEIGHTS = ingredients.filter(i => !onlySet || onlySet.has(i.name)).map(i => [i.name, STAPLE.test(i.name) ? 6 : 1]);
 
 // Realistic amounts: units follow how King Arthur lists the ingredient, and
 // weights stay within a plausible range of one reference portion.

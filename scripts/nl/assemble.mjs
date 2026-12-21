@@ -10,7 +10,7 @@ import { ROOT, byName } from './label.mjs';
 const args = process.argv.slice(2);
 const cap = Number(args.includes('--cap') ? args[args.indexOf('--cap') + 1] : 0.03);
 const CALIB_FRACTION = 0.15;
-const SOURCES = ['data/nl/pilot/kept.jsonl', 'data/nl/full/kept-b1.jsonl', 'data/nl/full/kept-b2.jsonl', 'data/nl/full/kept-b3.jsonl'];
+const SOURCES = ['data/nl/pilot/kept.jsonl', 'data/nl/full/kept-b1.jsonl', 'data/nl/full/kept-b2.jsonl', 'data/nl/full/kept-b3.jsonl', 'data/nl/full/kept-b4.jsonl'];
 
 const readJsonl = f => readFileSync(join(ROOT, f), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l));
 const key = s => s.toLowerCase().replace(/[^a-z0-9/ ]+/g, ' ').replace(/\s+/g, ' ').trim();
