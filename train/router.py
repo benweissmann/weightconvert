@@ -44,7 +44,7 @@ def signal_features(text, p):
         "sig_corrected": float(bool(s.get("corrected"))),
         "sig_typed_shape": float(bool(s.get("typedShape"))),
         "sig_unexplained": min((s.get("unexplainedBefore") or 0) + (s.get("unexplainedAfter") or 0), 5) / 5,
-        "comma_decimal": float(re.search(r"\d,\d", text) is not None),
+        "comma_decimal": float(re.search(r"[0-9],[0-9]", text) is not None),
     }
 
 
@@ -64,7 +64,7 @@ def features(row, e, p, grams):
         "par_steps": min(p.get("steps", 0), 5) / 5, "same_ing": float(e["ingredient"] is not None
                                                                      and e["ingredient"] == p["ingredient"]),
         "same_grams": float(same_g), "words": min(len(row["input"].split()), 30) / 30,
-        "has_digit": float(any(ch.isdigit() for ch in row["input"])),
+        "has_digit": float(re.search(r"[0-9]", row["input"]) is not None),
         **signal_features(row["input"], p),
     }
     return [f[k] for k in FEATURES], eg, pg
@@ -135,7 +135,7 @@ def score(labels, choice, cand):
             "by_source": {s: sum(c[0] == s for c in choice) for s in ("enc", "par", "ask")}}
 
 
-def pick_threshold(X, ye, yp, cand, labels, target, max_regress, seed=13):
+def pick_threshold(X, ye, yp, cand, labels, target, max_regress, safety=1.0, max_ask=1.0, seed=13):
     """Cross-validated probabilities on calibration data, then the lowest threshold
     whose precision on shown answers reaches the target."""
     pe, pp = np.zeros(len(X)), np.zeros(len(X))
@@ -163,10 +163,17 @@ def pick_threshold(X, ye, yp, cand, labels, target, max_regress, seed=13):
     par_wrong = {g: wrong_rate(idx, par_choice) for g, idx in groups.items() if idx}
     for c in curve:
         ch = decide(pe, pp, cand, c["threshold"], c["margin"])
-        c["no_worse"] = all(wrong_rate(groups[g], ch) <= w for g, w in par_wrong.items())
+        # safety < 1 leaves room for calibration noise: the router must beat the parser
+        # alone by that factor on calibration data, in each group.
+        c["no_worse"] = all(wrong_rate(groups[g], ch) <= safety * w for g, w in par_wrong.items())
+        s = score(labels, ch, cand)
+        c["parser_right_now_ask_rate"] = s["parser_right_now_ask_rate"]
     ok = [c for c in curve if c["precision"] is not None and c["precision"] >= target
-          and c["parser_right_now_wrong_rate"] <= max_regress and c["no_worse"]]
-    best = max(ok, key=lambda c: (c["in_db_answered_right"], -c["margin"])) if ok else curve[-1]
+          and c["parser_right_now_wrong_rate"] <= max_regress and c["no_worse"]
+          and c["parser_right_now_ask_rate"] <= max_ask]
+    if not ok:
+        raise SystemExit("no threshold meets the constraints on calibration data; loosen them or keep the model off")
+    best = max(ok, key=lambda c: (c["in_db_answered_right"], -c["margin"]))
     return best["threshold"], best["margin"], curve
 
 
@@ -184,6 +191,10 @@ def main():
     ap.add_argument("--labels", required=True, help="the encoder's labels.json")
     ap.add_argument("--out", required=True)
     ap.add_argument("--report", help="also write the evaluation report here")
+    ap.add_argument("--safety", type=float, default=1.0,
+                    help="router wrong-shown rate must be at most this times the parser's, per group, on calibration data")
+    ap.add_argument("--max-ask", type=float, default=1.0,
+                    help="max share of parser-right inputs that may now ask instead (on calibration data)")
     ap.add_argument("--signals", action="store_true", help="also use the parser's own evidence signals")
     ap.add_argument("--extra", action="append", default=[],
                     help="another test set to report: name=labels.jsonl,enc.jsonl,parser.jsonl")
@@ -199,14 +210,14 @@ def main():
     Xc, yec, ypc, cc = build(calib, read_jsonl(a.enc_calib), read_jsonl(a.parser_calib), grams, known)
     Xt, yet, ypt, ct = build(test, read_jsonl(a.enc_test), read_jsonl(a.parser_test), grams, known)
 
-    thr, margin, curve = pick_threshold(Xc, yec, ypc, cc, calib, a.target, a.max_regress)
+    thr, margin, curve = pick_threshold(Xc, yec, ypc, cc, calib, a.target, a.max_regress, a.safety, a.max_ask)
     me, mp = fit(Xc, yec), fit(Xc, ypc)
     choice = decide(me.predict_proba(Xt)[:, 1], mp.predict_proba(Xt)[:, 1], ct, thr, margin)
     baselines = {
         "encoder_always": score(test, [("enc" if e is not None else "ask", 1) for e, _ in ct], ct),
         "parser_always": score(test, [("par" if p is not None else "ask", 1) for _, p in ct], ct),
     }
-    report = {"target_precision": a.target, "max_regress": a.max_regress, "threshold": thr, "margin": margin,
+    report = {"target_precision": a.target, "max_regress": a.max_regress, "safety": a.safety, "max_ask": a.max_ask, "threshold": thr, "margin": margin,
               "test": score(test, choice, ct), "baselines_test": baselines}
     if a.typed_enc:
         typed = read_jsonl(DATA / "eval.jsonl")
@@ -225,7 +236,10 @@ def main():
         report["baselines_" + name] = {
             "parser_always": score(rows, [("par" if p is not None else "ask", 1) for _, p in cx], cx),
             "encoder_always": score(rows, [("enc" if e is not None else "ask", 1) for e, _ in cx], cx)}
-    model = {"features": FEATURES, "threshold": thr, "margin": margin, "encoder_base": ap_labels.get("base"),
+    # Calibrated against a parser with evidence signals: the app ignores this router
+    # (parser alone) if it runs a parser without them.
+    requires_signals = any(p.get("signals") for p in read_jsonl(a.parser_calib))
+    model = {"features": FEATURES, "requires_parser_signals": requires_signals, "threshold": thr, "margin": margin, "encoder_base": ap_labels.get("base"),
              "known_ingredients": sorted(known - {"__none__"}),
              "encoder": {"coef": me.coef_[0].round(5).tolist(), "intercept": round(float(me.intercept_[0]), 5)},
              "parser": {"coef": mp.coef_[0].round(5).tolist(), "intercept": round(float(mp.intercept_[0]), 5)}}

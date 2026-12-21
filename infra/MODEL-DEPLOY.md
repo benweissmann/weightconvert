@@ -17,16 +17,21 @@ GitHub releases are the record of what shipped.
 ## One-time setup in the production AWS account (owner)
 
 - IAM identity provider for `token.actions.githubusercontent.com` (audience `sts.amazonaws.com`), if not there yet.
-- A role, e.g. `weightconvert-model-publisher`, trusted only by this repository's `main` branch:
+- A GitHub environment `model-publish` in this repository, with you as required reviewer.
+- A role, e.g. `weightconvert-model-publisher`, trusted only by that environment of this repository:
 
 ```json
 {"Effect": "Allow", "Principal": {"Federated": "arn:aws:iam::<account>:oidc-provider/token.actions.githubusercontent.com"},
  "Action": "sts:AssumeRoleWithWebIdentity",
  "Condition": {"StringEquals": {"token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-   "token.actions.githubusercontent.com:sub": "repo:benweissmann/weightconvert:ref:refs/heads/main"}}}
+   "token.actions.githubusercontent.com:sub": "repo:benweissmann/weightconvert:environment:model-publish"}}}
 ```
 
 - Its only permissions: `s3:PutObject` and `s3:GetObject` on `arn:aws:s3:::<bucket>/<prefix>/encoder/*`,
   and `s3:ListBucket` on the bucket with an `s3:prefix` condition of `<prefix>/encoder/*`.
+  Uploads use S3 conditional writes (`If-None-Match: *`), so an existing version is never
+  overwritten. Bucket versioning adds a second safety net.
+- The checksum file comes from the same release, so it catches a corrupted download, not a
+  tampered release: only people who can publish releases should have write access to the repo.
 - The bucket (or its CDN) must allow `GET` from the site's origin (CORS), as it already does for the data files.
 - Repository variables: `AWS_MODEL_ROLE_ARN`, `MODEL_S3_URI` (`s3://<bucket>/<prefix>`), `AWS_REGION`.

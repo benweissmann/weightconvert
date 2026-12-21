@@ -1,0 +1,3685 @@
+{
+"features": [
+"enc_p_ing",
+"enc_p_unit",
+"enc_p_qty",
+"enc_logit_conf",
+"enc_shown",
+"par_shown",
+"par_conf",
+"par_steps",
+"same_ing",
+"same_grams",
+"words",
+"has_digit",
+"par_abstain",
+"sig_exact",
+"sig_multi_measure",
+"sig_unknown_after",
+"sig_rivals",
+"sig_corrected",
+"sig_typed_shape",
+"sig_unexplained",
+"comma_decimal"
+],
+"cases": [
+{
+"input": "12 fl oz lager",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 0.67736,
+"p": [
+0.31086,
+0.99991,
+0.99987
+],
+"grams": null
+},
+"par": {
+"ingredient": "Lard",
+"grams": 339,
+"shown": false,
+"conf": 0.1,
+"steps": 0,
+"abstain": "weak-match",
+"signals": {
+"evidence": "l:fuzzy:0.3",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 1,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 3
+}
+},
+"x": [
+0.31086,
+0.99991,
+0.99987,
+0.7416657387689088,
+0.0,
+0.0,
+0.1,
+0.0,
+0.0,
+0.0,
+0.13333333333333333,
+1.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "hole walnuts 1 and a half cups",
+"enc": {
+"ingredient": "Walnuts (whole)",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 191.99
+},
+"par": {
+"ingredient": "Walnuts (whole)",
+"grams": 192,
+"shown": true,
+"conf": 0.8,
+"steps": 3,
+"abstain": null,
+"signals": {
+"evidence": "m:typo",
+"flags": [],
+"matchTier": "typo",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 7
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.8,
+0.6,
+1.0,
+1.0,
+0.23333333333333334,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "how much do 2 cups of red wheat berries weigh",
+"enc": {
+"ingredient": "Wheat berries (red)",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 367.99
+},
+"par": {
+"ingredient": "Wheat berries (red)",
+"grams": 368,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 10
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.3333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "one cup of good vibes",
+"enc": {
+"ingredient": "Raisins (loose)",
+"shown": true,
+"conf": 0.97982,
+"p": [
+0.94067,
+1.0,
+1.0
+],
+"grams": 149.0
+},
+"par": {
+"ingredient": null,
+"grams": null,
+"shown": false,
+"conf": 0,
+"steps": 1,
+"abstain": "no-ingredient",
+"signals": {
+"evidence": "l:none",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 1,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 5
+}
+},
+"x": [
+0.94067,
+1.0,
+1.0,
+3.8826768663997306,
+1.0,
+0.0,
+0,
+0.2,
+0.0,
+0.0,
+0.16666666666666666,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "dulce de leche, half a cup, maybe a little more but say half a cup",
+"enc": {
+"ingredient": "Dulce de leche",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 152.37
+},
+"par": {
+"ingredient": "Dulce de leche",
+"grams": 152.4,
+"shown": true,
+"conf": 0.95,
+"steps": 2,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 2,
+"corrected": false,
+"typedShape": false,
+"tokens": 16
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.4,
+1.0,
+1.0,
+0.5,
+0.0,
+0.0,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "walnut halves 100 g",
+"enc": {
+"ingredient": "Walnuts (whole)",
+"shown": true,
+"conf": 0.99999,
+"p": [
+0.99997,
+1.0,
+1.0
+],
+"grams": 100.0
+},
+"par": {
+"ingredient": "Walnuts (whole)",
+"grams": 100,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 4
+}
+},
+"x": [
+0.99997,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.13333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "wheat germ, two tablespoons, I mean, a quarter cup",
+"enc": {
+"ingredient": "Wheat germ",
+"shown": true,
+"conf": 0.99999,
+"p": [
+0.99998,
+1.0,
+1.0
+],
+"grams": 28.0
+},
+"par": {
+"ingredient": "Wheat germ",
+"grams": 28,
+"shown": true,
+"conf": 0.95,
+"steps": 3,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 2,
+"corrected": true,
+"typedShape": false,
+"tokens": 12
+}
+},
+"x": [
+0.99998,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.6,
+1.0,
+1.0,
+0.3,
+0.0,
+0.0,
+1.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "boiled sider a quarter cup",
+"enc": {
+"ingredient": "Boiled cider",
+"shown": true,
+"conf": 0.99993,
+"p": [
+0.99978,
+1.0,
+1.0
+],
+"grams": 85.0
+},
+"par": {
+"ingredient": "Boiled cider",
+"grams": 85,
+"shown": true,
+"conf": 0.8,
+"steps": 3,
+"abstain": null,
+"signals": {
+"evidence": "m:typo",
+"flags": [],
+"matchTier": "typo",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 5
+}
+},
+"x": [
+0.99978,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.8,
+0.6,
+1.0,
+1.0,
+0.16666666666666666,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "2 cups tortilla chips, crushed",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 0.99997,
+"p": [
+1.0,
+0.99991,
+1.0
+],
+"grams": null
+},
+"par": {
+"ingredient": null,
+"grams": null,
+"shown": false,
+"conf": 0,
+"steps": 0,
+"abstain": "no-ingredient",
+"signals": {
+"evidence": "l:none",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 2,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 6
+}
+},
+"x": [
+1.0,
+0.99991,
+1.0,
+9.21024036697596,
+0.0,
+0.0,
+0,
+0.0,
+0.0,
+0.0,
+0.16666666666666666,
+1.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "100 g ground almonds",
+"enc": {
+"ingredient": "Toasted Almond Flour",
+"shown": true,
+"conf": 0.78194,
+"p": [
+0.47811,
+1.0,
+1.0
+],
+"grams": 100.0
+},
+"par": {
+"ingredient": "Almond meal",
+"grams": 100,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 4
+}
+},
+"x": [
+0.47811,
+1.0,
+1.0,
+1.2770077569807476,
+1.0,
+1.0,
+0.95,
+0.0,
+0.0,
+1.0,
+0.13333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "wild rice 1 cup",
+"enc": {
+"ingredient": "Blueberries (wild, frozen)",
+"shown": true,
+"conf": 0.9701,
+"p": [
+0.91295,
+1.0,
+1.0
+],
+"grams": 141.41
+},
+"par": {
+"ingredient": "Rice (long grain, dry)",
+"grams": 198,
+"shown": false,
+"conf": 0.1,
+"steps": 1,
+"abstain": "unexplained-modifier",
+"signals": {
+"evidence": "m:exact:mod",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 1,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 4
+}
+},
+"x": [
+0.91295,
+1.0,
+1.0,
+3.479540678570596,
+1.0,
+0.0,
+0.1,
+0.2,
+0.0,
+0.0,
+0.13333333333333333,
+1.0,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.2,
+0.0
+]
+},
+{
+"input": "sweet potato fries 1 lb",
+"enc": {
+"ingredient": "Mashed sweet potatoes",
+"shown": true,
+"conf": 0.99719,
+"p": [
+0.9916,
+1.0,
+1.0
+],
+"grams": 453.59
+},
+"par": {
+"ingredient": "Mashed sweet potatoes",
+"grams": 453.6,
+"shown": true,
+"conf": 0.45,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact:trail",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 1,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 5
+}
+},
+"x": [
+0.9916,
+1.0,
+1.0,
+5.8717568401748546,
+1.0,
+1.0,
+0.45,
+0.0,
+1.0,
+1.0,
+0.16666666666666666,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.2,
+0.0
+]
+},
+{
+"input": "what does 1/2 cup pearl barley weigh dry",
+"enc": {
+"ingredient": "Barley (pearled)",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 106.5
+},
+"par": {
+"ingredient": "Barley (pearled)",
+"grams": 106.5,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 8
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.26666666666666666,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "for the quiche, sliced mushrooms, two cups of sliced mushrooms, the baby bellas",
+"enc": {
+"ingredient": "Mushrooms (sliced)",
+"shown": true,
+"conf": 0.99999,
+"p": [
+0.99998,
+1.0,
+1.0
+],
+"grams": 156.01
+},
+"par": {
+"ingredient": "Mushrooms (sliced)",
+"grams": 156,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 16
+}
+},
+"x": [
+0.99998,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.43333333333333335,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "dried blue berry powder 2 table spoons",
+"enc": {
+"ingredient": "Dried Blueberry Powder",
+"shown": true,
+"conf": 0.99106,
+"p": [
+0.97341,
+1.0,
+1.0
+],
+"grams": 14.0
+},
+"par": {
+"ingredient": "Dried Blueberry Powder",
+"grams": 14,
+"shown": true,
+"conf": 0.9,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:squash",
+"flags": [],
+"matchTier": "squash",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 6
+}
+},
+"x": [
+0.97341,
+1.0,
+1.0,
+4.7082394882159395,
+1.0,
+1.0,
+0.9,
+0.2,
+1.0,
+1.0,
+0.23333333333333334,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "how much is 200 g of butter in cups",
+"enc": {
+"ingredient": "Butter",
+"shown": true,
+"conf": 0.99998,
+"p": [
+0.99998,
+1.0,
+0.99996
+],
+"grams": 200.0
+},
+"par": {
+"ingredient": "Butter",
+"grams": 200,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 2,
+"corrected": false,
+"typedShape": false,
+"tokens": 9
+}
+},
+"x": [
+0.99998,
+1.0,
+0.99996,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.3,
+1.0,
+0.0,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "cake enhancer, two tablespoons, it's a double layer cake so two",
+"enc": {
+"ingredient": "Cake Enhancer",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 14.0
+},
+"par": {
+"ingredient": "Cake Enhancer",
+"grams": 14,
+"shown": true,
+"conf": 0.95,
+"steps": 2,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 2,
+"corrected": false,
+"typedShape": false,
+"tokens": 12
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.4,
+1.0,
+1.0,
+0.36666666666666664,
+0.0,
+0.0,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "100g glacé cherries, halved",
+"enc": {
+"ingredient": "Cherries (candied)",
+"shown": true,
+"conf": 0.99999,
+"p": [
+0.99997,
+1.0,
+1.0
+],
+"grams": 100.0
+},
+"par": {
+"ingredient": "Cherries (candied)",
+"grams": 100,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 6
+}
+},
+"x": [
+0.99997,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.13333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "half a pound of ground beef",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": null
+},
+"par": {
+"ingredient": "Polenta (coarse ground cornmeal)",
+"grams": 226.8,
+"shown": false,
+"conf": 0.1,
+"steps": 1,
+"abstain": "weak-match",
+"signals": {
+"evidence": "l:fuzzy:0.2",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 1,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 6
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+0.0,
+0.0,
+0.1,
+0.2,
+0.0,
+0.0,
+0.2,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "60g cinnamon chips",
+"enc": {
+"ingredient": "Cinnamon Sweet Bits",
+"shown": true,
+"conf": 0.99884,
+"p": [
+0.9998,
+0.99683,
+0.99988
+],
+"grams": 60.0
+},
+"par": {
+"ingredient": "Cinnamon Sweet Bits",
+"grams": 60,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 4
+}
+},
+"x": [
+0.9998,
+0.99683,
+0.99988,
+6.758174600543069,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.1,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "fresh apple cider 2 cups",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 0.99884,
+"p": [
+1.0,
+0.99688,
+0.99965
+],
+"grams": null
+},
+"par": {
+"ingredient": "Apples (peeled, sliced)",
+"grams": 226,
+"shown": true,
+"conf": 0.45,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:stem:trail",
+"flags": [],
+"matchTier": "stem",
+"unexplainedBefore": 0,
+"unexplainedAfter": 1,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 5
+}
+},
+"x": [
+1.0,
+0.99688,
+0.99965,
+6.758174600543069,
+0.0,
+1.0,
+0.45,
+0.0,
+0.0,
+0.0,
+0.16666666666666666,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.2,
+0.0
+]
+},
+{
+"input": "How many grams is one cup of pitted prunes",
+"enc": {
+"ingredient": "Prunes (pitted)",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 159.06
+},
+"par": {
+"ingredient": "Prunes (pitted)",
+"grams": 159.1,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 2,
+"corrected": false,
+"typedShape": false,
+"tokens": 9
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.3,
+0.0,
+0.0,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "crushed pineapple drained for ounces",
+"enc": {
+"ingredient": "Pineapple (crushed, drained)",
+"shown": true,
+"conf": 0.99927,
+"p": [
+0.99999,
+0.99998,
+0.99783
+],
+"grams": 113.4
+},
+"par": {
+"ingredient": "Pineapple (crushed, drained)",
+"grams": 113.4,
+"shown": true,
+"conf": 0.83,
+"steps": 2,
+"abstain": null,
+"signals": {
+"evidence": "m:bag",
+"flags": [
+"homophone"
+],
+"matchTier": "bag",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 5
+}
+},
+"x": [
+0.99999,
+0.99998,
+0.99783,
+7.221735757242082,
+1.0,
+1.0,
+0.83,
+0.4,
+1.0,
+1.0,
+0.16666666666666666,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "glutinous rice flour, 1 1/2 c",
+"enc": {
+"ingredient": "Glutinous rice flour",
+"shown": true,
+"conf": 0.99999,
+"p": [
+0.99996,
+1.0,
+1.0
+],
+"grams": 180.0
+},
+"par": {
+"ingredient": "Glutinous rice flour",
+"grams": 180,
+"shown": true,
+"conf": 0.95,
+"steps": 2,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 7
+}
+},
+"x": [
+0.99996,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.4,
+1.0,
+1.0,
+0.2,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "what's 2 cups confectioners sugar, unsifted, in grams?",
+"enc": {
+"ingredient": "Confectioners' sugar (unsifted)",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 225.99
+},
+"par": {
+"ingredient": "Confectioners' sugar (unsifted)",
+"grams": 226,
+"shown": true,
+"conf": 0.92,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:bag",
+"flags": [],
+"matchTier": "bag",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 2,
+"corrected": false,
+"typedShape": false,
+"tokens": 11
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.92,
+0.0,
+1.0,
+1.0,
+0.26666666666666666,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "lime zest 1 teaspoon",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 0.99382,
+"p": [
+1.0,
+0.99315,
+0.98834
+],
+"grams": null
+},
+"par": {
+"ingredient": "Lime Juice Powder",
+"grams": 3,
+"shown": false,
+"conf": 0.1,
+"steps": 0,
+"abstain": "weak-match",
+"signals": {
+"evidence": "l:fuzzy:0.3",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 4
+}
+},
+"x": [
+1.0,
+0.99315,
+0.98834,
+5.080237832269723,
+0.0,
+0.0,
+0.1,
+0.0,
+0.0,
+0.0,
+0.13333333333333333,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "dried pineapple pieces ¾ cup",
+"enc": {
+"ingredient": "Pineapple (dried)",
+"shown": true,
+"conf": 0.99999,
+"p": [
+0.99997,
+1.0,
+1.0
+],
+"grams": 106.5
+},
+"par": {
+"ingredient": "Pineapple (dried)",
+"grams": 106.5,
+"shown": true,
+"conf": 0.92,
+"steps": 2,
+"abstain": null,
+"signals": {
+"evidence": "m:bag",
+"flags": [],
+"matchTier": "bag",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 5
+}
+},
+"x": [
+0.99997,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.92,
+0.4,
+1.0,
+1.0,
+0.16666666666666666,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "12 ounces of cookie crumbs",
+"enc": {
+"ingredient": "Cookie crumbs",
+"shown": true,
+"conf": 0.99983,
+"p": [
+0.99982,
+1.0,
+0.99966
+],
+"grams": 340.19
+},
+"par": {
+"ingredient": "Cookie crumbs",
+"grams": 340.2,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 5
+}
+},
+"x": [
+0.99982,
+1.0,
+0.99966,
+8.679542106462353,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.16666666666666666,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "a teaspoon of dish soap",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": null
+},
+"par": {
+"ingredient": null,
+"grams": null,
+"shown": false,
+"conf": 0,
+"steps": 1,
+"abstain": "no-ingredient",
+"signals": {
+"evidence": "l:none",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 5
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+0.0,
+0.0,
+0,
+0.2,
+0.0,
+0.0,
+0.16666666666666666,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "how much does 1 cup of raw sugar weigh",
+"enc": {
+"ingredient": "Turbinado sugar (raw)",
+"shown": true,
+"conf": 0.99996,
+"p": [
+0.99987,
+1.0,
+1.0
+],
+"grams": 180.0
+},
+"par": {
+"ingredient": "Turbinado sugar (raw)",
+"grams": 180,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 9
+}
+},
+"x": [
+0.99987,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.3,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "1 tbsp balsamic vinegar",
+"enc": {
+"ingredient": "Balsamic vinegar",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 15.36
+},
+"par": {
+"ingredient": "Balsamic vinegar",
+"grams": 15.4,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 4
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.13333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "orange marmalade 1/2 cup, the thick-cut kind",
+"enc": {
+"ingredient": "Orange marmalade",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 158.88
+},
+"par": {
+"ingredient": "Orange marmalade",
+"grams": 158.9,
+"shown": true,
+"conf": 0.95,
+"steps": 2,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 9
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.4,
+1.0,
+1.0,
+0.23333333333333334,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "250g whole dried figs",
+"enc": {
+"ingredient": "Figs (dried, whole)",
+"shown": true,
+"conf": 0.99999,
+"p": [
+0.99996,
+1.0,
+0.99999
+],
+"grams": 250.0
+},
+"par": {
+"ingredient": "Figs (dried, whole)",
+"grams": 250,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 5
+}
+},
+"x": [
+0.99996,
+1.0,
+0.99999,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.13333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "2 tbsp potato flour",
+"enc": {
+"ingredient": "Potato Flour",
+"shown": true,
+"conf": 1.0,
+"p": [
+0.99999,
+1.0,
+1.0
+],
+"grams": 23.0
+},
+"par": {
+"ingredient": "Potato Flour",
+"grams": 23,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 4
+}
+},
+"x": [
+0.99999,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.13333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "sliced mushrooms two cups",
+"enc": {
+"ingredient": "Mushrooms (sliced)",
+"shown": true,
+"conf": 1.0,
+"p": [
+0.99999,
+1.0,
+1.0
+],
+"grams": 156.01
+},
+"par": {
+"ingredient": "Mushrooms (sliced)",
+"grams": 156,
+"shown": true,
+"conf": 0.95,
+"steps": 2,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 4
+}
+},
+"x": [
+0.99999,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.4,
+1.0,
+1.0,
+0.13333333333333333,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "2 tsp sesame seeds",
+"enc": {
+"ingredient": "Sesame seeds",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 5.92
+},
+"par": {
+"ingredient": "Sesame seeds",
+"grams": 5.92,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 4
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.13333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "mayonnaise 1 tbsp",
+"enc": {
+"ingredient": "Mayonnaise",
+"shown": true,
+"conf": 1.0,
+"p": [
+0.99999,
+1.0,
+1.0
+],
+"grams": 14.12
+},
+"par": {
+"ingredient": "Mayonnaise",
+"grams": 14.1,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 3
+}
+},
+"x": [
+0.99999,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.1,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "coconut aminos 1 tbsp",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 0.99877,
+"p": [
+0.99998,
+0.99982,
+0.99651
+],
+"grams": null
+},
+"par": {
+"ingredient": "Coconut oil",
+"grams": 14.1,
+"shown": false,
+"conf": 0.1,
+"steps": 0,
+"abstain": "weak-match",
+"signals": {
+"evidence": "l:fuzzy:0.5",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 4
+}
+},
+"x": [
+0.99998,
+0.99982,
+0.99651,
+6.699510352526987,
+0.0,
+0.0,
+0.1,
+0.0,
+0.0,
+0.0,
+0.13333333333333333,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "rye bread improver one quarter cup",
+"enc": {
+"ingredient": "Rye Bread Improver",
+"shown": true,
+"conf": 1.0,
+"p": [
+0.99999,
+1.0,
+1.0
+],
+"grams": 28.0
+},
+"par": {
+"ingredient": "Rye Bread Improver",
+"grams": 28,
+"shown": true,
+"conf": 0.95,
+"steps": 2,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 6
+}
+},
+"x": [
+0.99999,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.4,
+1.0,
+1.0,
+0.2,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "whole milk won leader",
+"enc": {
+"ingredient": "Milk (fresh)",
+"shown": true,
+"conf": 0.82826,
+"p": [
+0.9998,
+0.57939,
+0.98089
+],
+"grams": 908.03
+},
+"par": {
+"ingredient": "Milk (fresh)",
+"grams": null,
+"shown": false,
+"conf": 0.04,
+"steps": 0,
+"abstain": "no-quantity",
+"signals": {
+"evidence": "m:exact:trail",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 2,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 0,
+"corrected": false,
+"typedShape": false,
+"tokens": 4
+}
+},
+"x": [
+0.9998,
+0.57939,
+0.98089,
+1.5733454095120412,
+1.0,
+0.0,
+0.04,
+0.0,
+1.0,
+0.0,
+0.13333333333333333,
+0.0,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.4,
+0.0
+]
+},
+{
+"input": "chopped pecans 1 cup",
+"enc": {
+"ingredient": "Pecans (diced)",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 114.01
+},
+"par": {
+"ingredient": "Pecans (diced)",
+"grams": 114,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 4
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.13333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "potato starch, a quarter cup, it's for the gluten free version",
+"enc": {
+"ingredient": "Potato starch",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 38.0
+},
+"par": {
+"ingredient": "Potato starch",
+"grams": 38,
+"shown": true,
+"conf": 0.95,
+"steps": 2,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 13
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.4,
+1.0,
+1.0,
+0.36666666666666664,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "1 lb asparagus trimmed",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 0.81401,
+"p": [
+0.99677,
+0.95339,
+0.56757
+],
+"grams": null
+},
+"par": {
+"ingredient": null,
+"grams": null,
+"shown": false,
+"conf": 0,
+"steps": 0,
+"abstain": "no-ingredient",
+"signals": {
+"evidence": "l:none",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 2,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 4
+}
+},
+"x": [
+0.99677,
+0.95339,
+0.56757,
+1.47627974211233,
+0.0,
+0.0,
+0,
+0.0,
+0.0,
+0.0,
+0.13333333333333333,
+1.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "1 1/2 cups cookie crumbs for the base",
+"enc": {
+"ingredient": "Cookie crumbs",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 127.51
+},
+"par": {
+"ingredient": "Cookie crumbs",
+"grams": 127.5,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 8
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.26666666666666666,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "8 oz sliced mushrooms",
+"enc": {
+"ingredient": "Mushrooms (sliced)",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 226.8
+},
+"par": {
+"ingredient": "Mushrooms (sliced)",
+"grams": 226.8,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 4
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.13333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "rhubarb: how many grams in 4 cups sliced?",
+"enc": {
+"ingredient": "Rhubarb (sliced, 1/2\" slices)",
+"shown": true,
+"conf": 0.99996,
+"p": [
+1.0,
+0.9999,
+0.99999
+],
+"grams": 520.02
+},
+"par": {
+"ingredient": "Rhubarb (sliced, 1/2\" slices)",
+"grams": 520,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 2,
+"corrected": false,
+"typedShape": false,
+"tokens": 10
+}
+},
+"x": [
+1.0,
+0.9999,
+0.99999,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.26666666666666666,
+1.0,
+0.0,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "sugar won and a half cups",
+"enc": {
+"ingredient": "Sugar (granulated white)",
+"shown": true,
+"conf": 0.99999,
+"p": [
+0.99997,
+1.0,
+1.0
+],
+"grams": 297.0
+},
+"par": {
+"ingredient": "Sugar (granulated white)",
+"grams": 99,
+"shown": false,
+"conf": 0.1,
+"steps": 1,
+"abstain": "unexplained-head",
+"signals": {
+"evidence": "m:exact:trail1",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 1,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 6
+}
+},
+"x": [
+0.99997,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+0.0,
+0.1,
+0.2,
+1.0,
+0.0,
+0.2,
+0.0,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.2,
+0.0
+]
+},
+{
+"input": "2 tbsp artisan bread topping",
+"enc": {
+"ingredient": "Artisan Bread Topping",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 21.5
+},
+"par": {
+"ingredient": "Artisan Bread Topping",
+"grams": 21.5,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 5
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.16666666666666666,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "I need 4 cups of Climate Blend flour, how much is that by weight?",
+"enc": {
+"ingredient": "Climate Blend Flour",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 460.02
+},
+"par": {
+"ingredient": "Climate Blend Flour",
+"grams": 460,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 16
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.4666666666666667,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "what's 1/4 cup sesame seeds in grams",
+"enc": {
+"ingredient": "Sesame seeds",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+0.99999,
+1.0
+],
+"grams": 35.5
+},
+"par": {
+"ingredient": "Sesame seeds",
+"grams": 35.5,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 2,
+"corrected": false,
+"typedShape": false,
+"tokens": 7
+}
+},
+"x": [
+1.0,
+0.99999,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.23333333333333334,
+1.0,
+0.0,
+1.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "1 eggplant, diced",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 0.96092,
+"p": [
+0.99982,
+0.90672,
+0.97872
+],
+"grams": null
+},
+"par": {
+"ingredient": "Mini Diced Ginger",
+"grams": null,
+"shown": false,
+"conf": 0.02,
+"steps": 0,
+"abstain": "weak-match",
+"signals": {
+"evidence": "l:fuzzy:0.2",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 1,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 4
+}
+},
+"x": [
+0.99982,
+0.90672,
+0.97872,
+3.202280331712412,
+0.0,
+0.0,
+0.02,
+0.0,
+0.0,
+0.0,
+0.1,
+1.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "Amaranth Flour 120 Grams",
+"enc": {
+"ingredient": "Amaranth flour",
+"shown": true,
+"conf": 0.99999,
+"p": [
+0.99999,
+1.0,
+0.99999
+],
+"grams": 120.0
+},
+"par": {
+"ingredient": "Amaranth flour",
+"grams": 120,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 4
+}
+},
+"x": [
+0.99999,
+1.0,
+0.99999,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.13333333333333333,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "pizza sauce 3 tbsp per base",
+"enc": {
+"ingredient": "Pizza sauce",
+"shown": true,
+"conf": 0.99999,
+"p": [
+0.99998,
+1.0,
+0.99999
+],
+"grams": 42.75
+},
+"par": {
+"ingredient": "Pizza sauce",
+"grams": 42.8,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 6
+}
+},
+"x": [
+0.99998,
+1.0,
+0.99999,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.2,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "MASCARPONE cheese too hundred fifty grams",
+"enc": {
+"ingredient": "Mascarpone cheese",
+"shown": true,
+"conf": 0.99997,
+"p": [
+0.99998,
+1.0,
+0.99994
+],
+"grams": 150.0
+},
+"par": {
+"ingredient": "Mascarpone cheese",
+"grams": 150,
+"shown": true,
+"conf": 0.95,
+"steps": 1,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 6
+}
+},
+"x": [
+0.99998,
+1.0,
+0.99994,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.2,
+1.0,
+1.0,
+0.2,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "baking powder too tea spoons",
+"enc": {
+"ingredient": "Cake Enhancer",
+"shown": true,
+"conf": 0.71204,
+"p": [
+0.45233,
+0.99585,
+0.80143
+],
+"grams": 7.0
+},
+"par": {
+"ingredient": "Baking powder",
+"grams": 8,
+"shown": true,
+"conf": 0.86,
+"steps": 2,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [
+"homophone"
+],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 4
+}
+},
+"x": [
+0.45233,
+0.99585,
+0.80143,
+0.90531250800813,
+1.0,
+1.0,
+0.86,
+0.4,
+0.0,
+0.0,
+0.16666666666666666,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "one large eggplant, cubed",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 0.8366,
+"p": [
+0.9879,
+0.97177,
+0.60992
+],
+"grams": null
+},
+"par": {
+"ingredient": "Lard",
+"grams": null,
+"shown": false,
+"conf": 0.02,
+"steps": 1,
+"abstain": "weak-match",
+"signals": {
+"evidence": "l:fuzzy:0.2",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 1,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 5
+}
+},
+"x": [
+0.9879,
+0.97177,
+0.60992,
+1.6331448765821956,
+0.0,
+0.0,
+0.02,
+0.2,
+0.0,
+0.0,
+0.13333333333333333,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "1 Tbsp everything bagel topping",
+"enc": {
+"ingredient": "Everything Bagel Topping",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 8.75
+},
+"par": {
+"ingredient": "Everything Bagel Topping",
+"grams": 8.75,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 5
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.16666666666666666,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "100 g tropical fruit blend",
+"enc": {
+"ingredient": "Tropical Fruit Blend",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 100.0
+},
+"par": {
+"ingredient": "Tropical Fruit Blend",
+"grams": 100,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 5
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.16666666666666666,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "1 cup of sunshine",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": null
+},
+"par": {
+"ingredient": "Sunflower seeds",
+"grams": 140,
+"shown": false,
+"conf": 0.1,
+"steps": 0,
+"abstain": "weak-match",
+"signals": {
+"evidence": "l:fuzzy:0.2",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 1,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 4
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+0.0,
+0.0,
+0.1,
+0.0,
+0.0,
+0.0,
+0.13333333333333333,
+1.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+]
+},
+{
+"input": "How much does 3 cups of sliced rhubarb weigh?",
+"enc": {
+"ingredient": "Rhubarb (sliced, 1/2\" slices)",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 390.02
+},
+"par": {
+"ingredient": "Rhubarb (sliced, 1/2\" slices)",
+"grams": 390,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 10
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.3,
+1.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "½ cup flour, 0,5 l milk",
+"enc": {
+"ingredient": null,
+"shown": false,
+"conf": 0.67736,
+"p": [
+0.31086,
+0.99991,
+0.99987
+],
+"grams": null
+},
+"par": {
+"ingredient": "Lard",
+"grams": 339,
+"shown": false,
+"conf": 0.1,
+"steps": 0,
+"abstain": "weak-match",
+"signals": {
+"evidence": "l:fuzzy:0.3",
+"flags": [],
+"matchTier": null,
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 1,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": true,
+"tokens": 3
+}
+},
+"x": [
+0.31086,
+0.99991,
+0.99987,
+0.7416657387689088,
+0.0,
+0.0,
+0.1,
+0.0,
+0.0,
+0.0,
+0.2,
+1.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+1.0,
+0.0,
+1.0
+]
+},
+{
+"input": "２ cups sugar",
+"enc": {
+"ingredient": "Walnuts (whole)",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 191.99
+},
+"par": {
+"ingredient": "Walnuts (whole)",
+"grams": 192,
+"shown": true,
+"conf": 0.8,
+"steps": 3,
+"abstain": null,
+"signals": {
+"evidence": "m:typo",
+"flags": [],
+"matchTier": "typo",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 7
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.8,
+0.6,
+1.0,
+1.0,
+0.1,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"input": "um like a cup of the sugar wait brown sugar",
+"enc": {
+"ingredient": "Wheat berries (red)",
+"shown": true,
+"conf": 1.0,
+"p": [
+1.0,
+1.0,
+1.0
+],
+"grams": 367.99
+},
+"par": {
+"ingredient": "Wheat berries (red)",
+"grams": 368,
+"shown": true,
+"conf": 0.95,
+"steps": 0,
+"abstain": null,
+"signals": {
+"evidence": "m:exact",
+"flags": [],
+"matchTier": "exact",
+"unexplainedBefore": 0,
+"unexplainedAfter": 0,
+"unknownAfterAmount": 0,
+"rivals": 0,
+"measures": 1,
+"corrected": false,
+"typedShape": false,
+"tokens": 10
+}
+},
+"x": [
+1.0,
+1.0,
+1.0,
+9.21024036697596,
+1.0,
+1.0,
+0.95,
+0.0,
+1.0,
+1.0,
+0.3333333333333333,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+}
+]
+}

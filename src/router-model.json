@@ -13,6 +13,7 @@
   "words",
   "has_digit"
  ],
+ "requires_parser_signals": true,
  "threshold": 0.725,
  "margin": 0.0,
  "encoder_base": "jhu-clsp/ettin-encoder-32m",

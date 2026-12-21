@@ -1,6 +1,8 @@
 {
  "target_precision": 0.99,
  "max_regress": 0.002,
+ "safety": 0.9,
+ "max_ask": 1.0,
  "threshold": 0.725,
  "margin": 0.0,
  "test": {
