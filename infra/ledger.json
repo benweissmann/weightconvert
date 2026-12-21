@@ -34,7 +34,8 @@
       "az": "us-east-1b",
       "launched": "2026-12-20T23:33:53+00:00",
       "max_hours": 3.0,
-      "ended": null
+      "ended": null,
+      "state": "shutting-down"
     }
   ],
   "events": [
@@ -79,5 +80,5 @@
     }
   ],
   "account": "257259765677",
-  "spend_estimate_usd": 0.25
+  "spend_estimate_usd": 0.63
 }
