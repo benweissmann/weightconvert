@@ -1,0 +1,32 @@
+{
+ "id": "mango",
+ "name": "Mango (whole, edible flesh)",
+ "gramsEach": 273.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 273.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Mango, raw",
+   "measure": "1 mango",
+   "grams": 210.0,
+   "snippet": "\"306173\",\"2709242\",\"2\",\"\",\"9999\",\"1 mango\",\"61184\",\"210.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Mangos, raw",
+   "measure": "1 fruit without refuse",
+   "grams": 336.0,
+   "snippet": "\"85652\",\"169910\",\"2\",\"1\",\"9999\",\"\",\"fruit without refuse\",\"336\",\"12\",\"\",\"\""
+  }
+ ],
+ "note": ""
+}

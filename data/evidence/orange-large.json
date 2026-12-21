@@ -1,0 +1,23 @@
+{
+ "id": "orange-large",
+ "name": "Orange (large, peeled)",
+ "gramsEach": 184.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 184.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Oranges, raw, all commercial varieties",
+   "measure": "1 large (3-1/16\" dia)",
+   "grams": 184.0,
+   "snippet": "\"84228\",\"169097\",\"2\",\"1\",\"9999\",\"\",\"large (3-1/16\"\" dia)\",\"184\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "Peeled edible portion."
+}

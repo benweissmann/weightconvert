@@ -1,0 +1,68 @@
+{
+ "id": "apple-small",
+ "name": "Apple (small, with skin, cored)",
+ "gramsEach": 161.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 161.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Apple, raw",
+   "measure": "1 small",
+   "grams": 165.0,
+   "snippet": "\"306063\",\"2709215\",\"1\",\"\",\"9999\",\"1 small\",\"62015\",\"165.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small",
+   "grams": 158.0,
+   "snippet": "\"81989\",\"167793\",\"4\",\"1\",\"9999\",\"\",\"small\",\"158\",\"23\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, red delicious, with skin (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small",
+   "grams": 158.0,
+   "snippet": "\"82655\",\"168201\",\"4\",\"1\",\"9999\",\"\",\"small\",\"158\",\"22\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small",
+   "grams": 144.0,
+   "snippet": "\"82663\",\"168203\",\"4\",\"1\",\"9999\",\"\",\"small\",\"144\",\"22\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, gala, with skin (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small",
+   "grams": 157.0,
+   "snippet": "\"82667\",\"168204\",\"4\",\"1\",\"9999\",\"\",\"small\",\"157\",\"23\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small (2-3/4\" dia)",
+   "grams": 149.0,
+   "snippet": "\"89194\",\"171688\",\"5\",\"1\",\"9999\",\"\",\"small (2-3/4\"\" dia)\",\"149\",\"113\",\"\",\"\""
+  }
+ ],
+ "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry."
+}

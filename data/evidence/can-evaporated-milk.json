@@ -1,0 +1,32 @@
+{
+ "id": "can-evaporated-milk",
+ "name": "Evaporated milk (1 12-oz can)",
+ "gramsEach": 369.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 369.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Milk, canned, evaporated, with added vitamin D and without added vitamin A",
+   "measure": "1 can (13 oz)",
+   "grams": 369.0,
+   "snippet": "\"88345\",\"171276\",\"3\",\"1\",\"9999\",\"\",\"can (13 oz)\",\"369\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Milk, evaporated, 2% fat, with added vitamin A and vitamin D",
+   "measure": "1 can (13 oz)",
+   "grams": 369.0,
+   "snippet": "\"88412\",\"171302\",\"3\",\"1\",\"9999\",\"\",\"can (13 oz)\",\"369\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "USDA SR \"1 can (13 oz)\" is labelled 13 oz by weight = 12 fl oz can."
+}

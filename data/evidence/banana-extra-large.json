@@ -1,0 +1,23 @@
+{
+ "id": "banana-extra-large",
+ "name": "Banana (extra large, peeled)",
+ "gramsEach": 152.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 152.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Bananas, raw",
+   "measure": "1 extra large (9\" or longer)",
+   "grams": 152.0,
+   "snippet": "\"93517\",\"173944\",\"7\",\"1\",\"9999\",\"\",\"extra large (9\"\" or longer)\",\"152\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "Edible portion (peel removed), USDA SR/CNF/AUSNUT. USDA \"extra small\" excluded from small."
+}

@@ -1,0 +1,32 @@
+{
+ "id": "raisin-box-1-5oz",
+ "name": "Raisins (1 small box, 1.5 oz)",
+ "gramsEach": 43.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 43.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Raisins",
+   "measure": "1 small box (1.5 oz)",
+   "grams": 43.0,
+   "snippet": "\"306055\",\"2709212\",\"3\",\"\",\"9999\",\"1 small box (1.5 oz)\",\"62072\",\"43.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 small box (1.5 oz)",
+   "grams": 43.0,
+   "snippet": "\"82590\",\"168165\",\"4\",\"1\",\"9999\",\"\",\"small box (1.5 oz)\",\"43\",\"\",\"\",\"\""
+  }
+ ],
+ "note": ""
+}

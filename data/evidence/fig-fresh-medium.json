@@ -1,0 +1,32 @@
+{
+ "id": "fig-fresh-medium",
+ "name": "Fig (fresh, medium)",
+ "gramsEach": 50.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 50.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Fig, raw",
+   "measure": "1 fig",
+   "grams": 50.0,
+   "snippet": "\"306143\",\"2709235\",\"1\",\"\",\"9999\",\"1 fig\",\"60763\",\"50.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Figs, raw",
+   "measure": "1 medium (2-1/4\" dia)",
+   "grams": 50.0,
+   "snippet": "\"91821\",\"173021\",\"2\",\"1\",\"9999\",\"\",\"medium (2-1/4\"\" dia)\",\"50\",\"\",\"\",\"\""
+  }
+ ],
+ "note": ""
+}

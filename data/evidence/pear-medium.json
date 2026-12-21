@@ -1,0 +1,86 @@
+{
+ "id": "pear-medium",
+ "name": "Pear (medium)",
+ "gramsEach": 178.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 178.0
+ },
+ "label_servings": null,
+ "labels_regulatory": true,
+ "observations": [
+  {
+   "source": "usda-foundation",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Pears, bartlett, Pass 2, Region 4, ShopriteSupermarket (store #33) , NY/NJ1 - NFY0107EU",
+   "measure": "1.0 each medium",
+   "grams": 177.0,
+   "snippet": "\"121447\",\"332565\",\"\",\"1.0\",\"1071\",\"\",\"medium\",\"177.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1.0 each medium",
+   "grams": 178.0,
+   "snippet": "\"121451\",\"332597\",\"3\",\"1.0\",\"1071\",\"\",\"medium\",\"178.0\",\"1\",\"\",\"2000\""
+  },
+  {
+   "source": "usda-foundation",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Pears, raw, bartlett",
+   "measure": "1.0 each medium",
+   "grams": 178.0,
+   "snippet": "\"187517\",\"746773\",\"3\",\"1.0\",\"1071\",\"\",\"medium\",\"178.0\",\"1\",\"\",\"2000\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 medium",
+   "grams": 177.0,
+   "snippet": "\"81957\",\"167776\",\"3\",\"1\",\"9999\",\"\",\"medium\",\"177\",\"15\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pears, raw, red anjou",
+   "measure": "1 medium",
+   "grams": 157.0,
+   "snippet": "\"81960\",\"167777\",\"2\",\"1\",\"9999\",\"\",\"medium\",\"157\",\"17\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pears, raw, bosc (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 medium",
+   "grams": 179.0,
+   "snippet": "\"81965\",\"167778\",\"3\",\"1\",\"9999\",\"\",\"medium\",\"179\",\"16\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pears, raw, green anjou (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 medium",
+   "grams": 202.0,
+   "snippet": "\"81969\",\"167779\",\"3\",\"1\",\"9999\",\"\",\"medium\",\"202\",\"14\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pears, raw",
+   "measure": "1 medium",
+   "grams": 178.0,
+   "snippet": "\"84275\",\"169118\",\"4\",\"1\",\"9999\",\"\",\"medium\",\"178\",\"65\",\"\",\"\""
+  }
+ ],
+ "note": "Whole raw pear, edible portion (core removed), with skin."
+}

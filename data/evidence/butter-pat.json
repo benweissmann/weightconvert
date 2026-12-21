@@ -1,0 +1,50 @@
+{
+ "id": "butter-pat",
+ "name": "Butter (1 pat)",
+ "gramsEach": 6.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 6.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Butter, NFS",
+   "measure": "1 pat",
+   "grams": 7.0,
+   "snippet": "\"309445\",\"2710154\",\"3\",\"\",\"9999\",\"1 pat\",\"61631\",\"7.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Butter, stick",
+   "measure": "1 pat",
+   "grams": 7.0,
+   "snippet": "\"309454\",\"2710155\",\"4\",\"\",\"9999\",\"1 pat\",\"61631\",\"7.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Butter, salted",
+   "measure": "1 pat (1\" sq, 1/3\" high)",
+   "grams": 5.0,
+   "snippet": "\"92456\",\"173410\",\"1\",\"1\",\"9999\",\"\",\"pat (1\"\" sq, 1/3\"\" high)\",\"5\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Butter, without salt",
+   "measure": "1 pat (1\" sq, 1/3\" high)",
+   "grams": 5.0,
+   "snippet": "\"92511\",\"173430\",\"1\",\"1\",\"9999\",\"\",\"pat (1\"\" sq, 1/3\"\" high)\",\"5\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "One restaurant pat (~1 tsp)."
+}

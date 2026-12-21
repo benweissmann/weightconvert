@@ -1,0 +1,32 @@
+{
+ "id": "scallion-medium",
+ "name": "Scallion (medium)",
+ "gramsEach": 15.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 15.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Onions, green, raw",
+   "measure": "1 whole",
+   "grams": 15.0,
+   "snippet": "\"308292\",\"2709794\",\"1\",\"\",\"9999\",\"1 whole\",\"62368\",\"15.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Onions, spring or scallions (includes tops and bulb), raw",
+   "measure": "1 medium (4-1/8\" long)",
+   "grams": 15.0,
+   "snippet": "\"85881\",\"170005\",\"4\",\"1\",\"9999\",\"\",\"medium (4-1/8\"\" long)\",\"15\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "One green onion incl. tops and bulb (~15 g)."
+}

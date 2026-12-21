@@ -1,0 +1,63 @@
+{
+ "id": "lemon",
+ "name": "Lemon (whole, medium)",
+ "gramsEach": 61.5,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 61.5,
+  "us-labels": 90.0
+ },
+ "label_servings": {
+  "products": 4,
+  "median": 90.0,
+  "mode_share": 0.5,
+  "examples": [
+   {
+    "product": "LEMONS",
+    "serving": "1 LEMON",
+    "grams": 113.0,
+    "snippet": "fdc_id=1113384 serving_size=113.0g household=1 LEMON"
+   },
+   {
+    "product": "LEMONS",
+    "serving": "1 LEMON",
+    "grams": 90.0,
+    "snippet": "fdc_id=474199 serving_size=90.0g household=1 LEMON"
+   },
+   {
+    "product": "LEMONS",
+    "serving": "1 medium",
+    "grams": 58.0,
+    "snippet": "fdc_id=1999088 serving_size=58.0g household=1 medium"
+   },
+   {
+    "product": "ORGANIC LEMONS",
+    "serving": "1 lemon",
+    "grams": 90.0,
+    "snippet": "fdc_id=2178953 serving_size=90.0g household=1 lemon"
+   }
+  ]
+ },
+ "labels_regulatory": true,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Lemon, raw",
+   "measure": "1 fruit",
+   "grams": 65.0,
+   "snippet": "\"305862\",\"2709168\",\"1\",\"\",\"9999\",\"1 fruit\",\"60813\",\"65.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Lemons, raw, without peel",
+   "measure": "1 fruit (2-1/8\" dia)",
+   "grams": 58.0,
+   "snippet": "\"81883\",\"167746\",\"2\",\"1\",\"9999\",\"\",\"fruit (2-1/8\"\" dia)\",\"58\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "One medium lemon (~2-1/8\" dia). USDA/CNF \"without peel\" = flesh only; FNDDS \"1 fruit\" whole."
+}

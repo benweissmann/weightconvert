@@ -1,0 +1,2004 @@
+[
+ {
+  "id": "egg-whole-jumbo",
+  "name": "Egg, whole (jumbo, without shell)",
+  "size": "jumbo",
+  "usda": 63.0,
+  "values": {
+   "usda": 63.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "egg-inshell-jumbo",
+  "name": "Egg, whole (jumbo, in shell, USDA minimum)",
+  "size": "jumbo",
+  "usda": 70.87,
+  "values": {
+   "usda": 70.87
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA AMS consumer grade minimum net weight per dozen / 12, IN SHELL. A floor, not an average.",
+  "strict": false,
+  "usda_only": true
+ },
+ {
+  "id": "egg-whole-extra-large",
+  "name": "Egg, whole (extra large, without shell)",
+  "size": "extra large",
+  "usda": 56.0,
+  "values": {
+   "usda": 56.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "egg-inshell-extra-large",
+  "name": "Egg, whole (extra large, in shell, USDA minimum)",
+  "size": "extra large",
+  "usda": 63.79,
+  "values": {
+   "usda": 63.79
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA AMS consumer grade minimum net weight per dozen / 12, IN SHELL. A floor, not an average.",
+  "strict": false,
+  "usda_only": true
+ },
+ {
+  "id": "egg-inshell-large",
+  "name": "Egg, whole (large, in shell, USDA minimum)",
+  "size": "large",
+  "usda": 56.7,
+  "values": {
+   "usda": 56.7
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA AMS consumer grade minimum net weight per dozen / 12, IN SHELL. A floor, not an average.",
+  "strict": false,
+  "usda_only": true
+ },
+ {
+  "id": "egg-whole-medium",
+  "name": "Egg, whole (medium, without shell)",
+  "size": "medium",
+  "usda": 44.0,
+  "values": {
+   "usda": 44.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "egg-inshell-medium",
+  "name": "Egg, whole (medium, in shell, USDA minimum)",
+  "size": "medium",
+  "usda": 49.61,
+  "values": {
+   "usda": 49.61
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA AMS consumer grade minimum net weight per dozen / 12, IN SHELL. A floor, not an average.",
+  "strict": false,
+  "usda_only": true
+ },
+ {
+  "id": "egg-whole-small",
+  "name": "Egg, whole (small, without shell)",
+  "size": "small",
+  "usda": 38.0,
+  "values": {
+   "usda": 38.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "egg-inshell-small",
+  "name": "Egg, whole (small, in shell, USDA minimum)",
+  "size": "small",
+  "usda": 42.52,
+  "values": {
+   "usda": 42.52
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA AMS consumer grade minimum net weight per dozen / 12, IN SHELL. A floor, not an average.",
+  "strict": false,
+  "usda_only": true
+ },
+ {
+  "id": "butter-stick",
+  "name": "Butter (1 stick, US)",
+  "size": "",
+  "usda": 113.0,
+  "values": {
+   "cabot": 113.0,
+   "usda": 113.0
+  },
+  "agree": {
+   "cabot": 113.0
+  },
+  "disagree": {},
+  "labels": null,
+  "note": "One US stick = 1/2 cup = 8 tablespoons = 4 oz nominal (113.4 g); 1 tablespoon (stick marking) = 1/8 stick.",
+  "strict": true,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "butter-pat",
+  "name": "Butter (1 pat)",
+  "size": "",
+  "usda": 6.0,
+  "values": {
+   "usda": 6.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "One restaurant pat (~1 tsp).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "banana-extra-large",
+  "name": "Banana (extra large, peeled)",
+  "size": "extra large",
+  "usda": 152.0,
+  "values": {
+   "usda": 152.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible portion (peel removed), USDA SR/CNF/AUSNUT. USDA \"extra small\" excluded from small.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "banana-large",
+  "name": "Banana (large, peeled)",
+  "size": "large",
+  "usda": 136.0,
+  "values": {
+   "usda": 136.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible portion (peel removed), USDA SR/CNF/AUSNUT. USDA \"extra small\" excluded from small.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "banana-medium",
+  "name": "Banana (medium, peeled)",
+  "size": "medium",
+  "usda": 118.0,
+  "values": {
+   "usda": 118.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible portion (peel removed), USDA SR/CNF/AUSNUT. USDA \"extra small\" excluded from small.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "banana-small",
+  "name": "Banana (small, peeled)",
+  "size": "small",
+  "usda": 101.0,
+  "values": {
+   "usda": 101.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible portion (peel removed), USDA SR/CNF/AUSNUT. USDA \"extra small\" excluded from small.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "banana-nfs",
+  "name": "Banana (size not stated, peeled)",
+  "size": "",
+  "usda": 126.0,
+  "values": {
+   "usda": 126.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "FNDDS \"1 banana\" (126 g edible).",
+  "strict": false,
+  "usda_only": true
+ },
+ {
+  "id": "apple-extra-large",
+  "name": "Apple (extra large, with skin, cored)",
+  "size": "extra large",
+  "usda": 295.0,
+  "values": {
+   "usda": 295.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "apple-large",
+  "name": "Apple (large, with skin, cored)",
+  "size": "large",
+  "usda": 228.5,
+  "values": {
+   "usda": 228.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "apple-peeled-large",
+  "name": "Apple (large, peeled and cored)",
+  "size": "large",
+  "usda": 216.0,
+  "values": {
+   "usda": 216.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible flesh only of one apple (USDA/CNF \"without skin\", AUSNUT peeled).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "apple-medium",
+  "name": "Apple (medium, with skin, cored)",
+  "size": "medium",
+  "usda": 186.0,
+  "values": {
+   "usda": 186.0,
+   "us-labels": 154.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 154.0
+  },
+  "labels": {
+   "products": 106,
+   "median": 154.0,
+   "mode_share": 0.86,
+   "examples": [
+    {
+     "product": "JONAGOLD CRISP, SPICY & SWEET APPLES, JONAGOLD",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1126568 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "APPLES EMPIRE CRISP, SWEET & TART, APPLES",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127850 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "RED DELICIOUS CRUNCHY & SWEET APPLES, RED DELICIOUS",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127852 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "MCINTOSH MILDLY TART & JUICY APPLES, MCINTOSH",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127853 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "MACOUN SWEET & VERY CRISP APPLES, MACOUN",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127864 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "GINGER GOLD SPICY & CRISP APPLES, GINGER GOLD SPICY & CRISP",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127893 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "GALA MILDLY SWEET & CRISP APPLES",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127895 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "ULTRA-HONEYCRISP & JUICY APPLES, HONEYCRISP",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127897 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "APPLES CORTLAND MILDLY SWEET & JUICY, APPLES",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127905 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "JONAMAC MILD & SWEET APPLES, JONAMAC MILD & SWEET",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127912 serving_size=154.0g household=1 MEDIUM APPLE"
+    }
+   ]
+  },
+  "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry.",
+  "strict": false,
+  "usda_only": false,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "apple-peeled-medium",
+  "name": "Apple (medium, peeled and cored)",
+  "size": "medium",
+  "usda": 161.0,
+  "values": {
+   "usda": 161.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible flesh only of one apple (USDA/CNF \"without skin\", AUSNUT peeled).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "apple-small",
+  "name": "Apple (small, with skin, cored)",
+  "size": "small",
+  "usda": 161.0,
+  "values": {
+   "usda": 161.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "apple-peeled-small",
+  "name": "Apple (small, peeled and cored)",
+  "size": "small",
+  "usda": 132.0,
+  "values": {
+   "usda": 132.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Edible flesh only of one apple (USDA/CNF \"without skin\", AUSNUT peeled).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "pear-large",
+  "name": "Pear (large)",
+  "size": "large",
+  "usda": 228.5,
+  "values": {
+   "usda": 228.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Whole raw pear, edible portion (core removed), with skin.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "pear-medium",
+  "name": "Pear (medium)",
+  "size": "medium",
+  "usda": 178.0,
+  "values": {
+   "usda": 178.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Whole raw pear, edible portion (core removed), with skin.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "pear-small",
+  "name": "Pear (small)",
+  "size": "small",
+  "usda": 151.75,
+  "values": {
+   "usda": 151.75
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Whole raw pear, edible portion (core removed), with skin.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "peach-extra-large",
+  "name": "Peach (extra large)",
+  "size": "extra large",
+  "usda": 224.5,
+  "values": {
+   "usda": 224.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw peach, edible portion (pit removed). AUSNUT \"small/medium\" counted as small, \"large/extra large\" as large.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "peach-large",
+  "name": "Peach (large)",
+  "size": "large",
+  "usda": 174.0,
+  "values": {
+   "usda": 174.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw peach, edible portion (pit removed). AUSNUT \"small/medium\" counted as small, \"large/extra large\" as large.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "peach-medium",
+  "name": "Peach (medium)",
+  "size": "medium",
+  "usda": 155.5,
+  "values": {
+   "usda": 155.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw peach, edible portion (pit removed). AUSNUT \"small/medium\" counted as small, \"large/extra large\" as large.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "peach-small",
+  "name": "Peach (small)",
+  "size": "small",
+  "usda": 138.5,
+  "values": {
+   "usda": 138.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw peach, edible portion (pit removed). AUSNUT \"small/medium\" counted as small, \"large/extra large\" as large.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "lemon",
+  "name": "Lemon (whole, medium)",
+  "size": "",
+  "usda": 61.5,
+  "values": {
+   "usda": 61.5,
+   "us-labels": 90.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 90.0
+  },
+  "labels": {
+   "products": 4,
+   "median": 90.0,
+   "mode_share": 0.5,
+   "examples": [
+    {
+     "product": "LEMONS",
+     "serving": "1 LEMON",
+     "grams": 113.0,
+     "snippet": "fdc_id=1113384 serving_size=113.0g household=1 LEMON"
+    },
+    {
+     "product": "LEMONS",
+     "serving": "1 LEMON",
+     "grams": 90.0,
+     "snippet": "fdc_id=474199 serving_size=90.0g household=1 LEMON"
+    },
+    {
+     "product": "LEMONS",
+     "serving": "1 medium",
+     "grams": 58.0,
+     "snippet": "fdc_id=1999088 serving_size=58.0g household=1 medium"
+    },
+    {
+     "product": "ORGANIC LEMONS",
+     "serving": "1 lemon",
+     "grams": 90.0,
+     "snippet": "fdc_id=2178953 serving_size=90.0g household=1 lemon"
+    }
+   ]
+  },
+  "note": "One medium lemon (~2-1/8\" dia). USDA/CNF \"without peel\" = flesh only; FNDDS \"1 fruit\" whole.",
+  "strict": false,
+  "usda_only": false,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "lemon-large",
+  "name": "Lemon (whole, large)",
+  "size": "",
+  "usda": 84.0,
+  "values": {
+   "usda": 84.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Large lemon (2-3/8\" dia), flesh without peel.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "lime",
+  "name": "Lime (whole, edible portion)",
+  "size": "",
+  "usda": 66.0,
+  "values": {
+   "usda": 66.0,
+   "us-labels": 67.0
+  },
+  "agree": {
+   "us-labels": 67.0
+  },
+  "disagree": {},
+  "labels": {
+   "products": 3,
+   "median": 67.0,
+   "mode_share": 1.0,
+   "examples": [
+    {
+     "product": "ORGANIC LIMES",
+     "serving": "1 MEDIUM LIME, EDIBLE PORTION ONLY",
+     "grams": 67.0,
+     "snippet": "fdc_id=524995 serving_size=67.0g household=1 MEDIUM LIME, EDIBLE PORTION ONLY"
+    },
+    {
+     "product": "LIMES",
+     "serving": "1 LIME",
+     "grams": 67.0,
+     "snippet": "fdc_id=584516 serving_size=67.0g household=1 LIME"
+    },
+    {
+     "product": "LIMES",
+     "serving": "1 lime, diameter",
+     "grams": 67.0,
+     "snippet": "fdc_id=1163170 serving_size=67.0g household=1 lime, diameter"
+    }
+   ]
+  },
+  "note": "One lime (~2\" dia).",
+  "strict": true,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "orange-large",
+  "name": "Orange (large, peeled)",
+  "size": "large",
+  "usda": 184.0,
+  "values": {
+   "usda": 184.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Peeled edible portion.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "orange-medium",
+  "name": "Orange (medium, peeled)",
+  "size": "medium",
+  "usda": null,
+  "values": {
+   "us-labels": 154.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": {
+   "products": 7,
+   "median": 154.0,
+   "mode_share": 0.86,
+   "examples": [
+    {
+     "product": "CALIFORNIA HEIRLOOM NAVELS VINTAGE ORANGES",
+     "serving": "1 MED. ORANGE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1128837 serving_size=154.0g household=1 MED. ORANGE"
+    },
+    {
+     "product": "NAVEL ORANGES",
+     "serving": "1 MED ORANGE",
+     "grams": 154.0,
+     "snippet": "fdc_id=448593 serving_size=154.0g household=1 MED ORANGE"
+    },
+    {
+     "product": "NAVEL ORANGES",
+     "serving": "1 MED ORANGE",
+     "grams": 154.0,
+     "snippet": "fdc_id=555071 serving_size=154.0g household=1 MED ORANGE"
+    },
+    {
+     "product": "NAVEL ORANGES",
+     "serving": "1 MED. ORANGE",
+     "grams": 154.0,
+     "snippet": "fdc_id=561528 serving_size=154.0g household=1 MED. ORANGE"
+    },
+    {
+     "product": "NAVEL ORANGES",
+     "serving": "1 medium",
+     "grams": 154.0,
+     "snippet": "fdc_id=2193573 serving_size=154.0g household=1 medium"
+    },
+    {
+     "product": "ORGANIC ORANGES",
+     "serving": "1 Medium Orange",
+     "grams": 154.0,
+     "snippet": "fdc_id=2297946 serving_size=154.0g household=1 Medium Orange"
+    },
+    {
+     "product": "Fresh Oranges - Various Varieties",
+     "serving": "1 medium (180g)",
+     "grams": 180.0,
+     "snippet": "code=2000000125186 serving_size=1 medium (180g)"
+    }
+   ]
+  },
+  "note": "Peeled edible portion.",
+  "strict": false,
+  "usda_only": false
+ },
+ {
+  "id": "orange-small",
+  "name": "Orange (small, peeled)",
+  "size": "small",
+  "usda": 96.0,
+  "values": {
+   "usda": 96.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Peeled edible portion.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "orange-nfs",
+  "name": "Orange (one fruit, ~2-5/8\" dia, peeled)",
+  "size": "",
+  "usda": 147.25,
+  "values": {
+   "usda": 147.25
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA/CNF \"1 fruit (2-5/8\" dia)\" style rows (medium-ish, by variety).",
+  "strict": false,
+  "usda_only": true
+ },
+ {
+  "id": "date-medjool",
+  "name": "Date (Medjool, pitted)",
+  "size": "",
+  "usda": 24.0,
+  "values": {
+   "usda": 24.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "date-deglet",
+  "name": "Date (Deglet Noor, pitted)",
+  "size": "",
+  "usda": 7.55,
+  "values": {
+   "usda": 7.55
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Small dried date (Deglet Noor), ~7-10 g.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "apricot-fresh",
+  "name": "Apricot (fresh)",
+  "size": "",
+  "usda": 35.0,
+  "values": {
+   "usda": 35.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw, pit removed.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "fig-fresh-medium",
+  "name": "Fig (fresh, medium)",
+  "size": "medium",
+  "usda": 50.0,
+  "values": {
+   "usda": 50.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "mango",
+  "name": "Mango (whole, edible flesh)",
+  "size": "",
+  "usda": 273.0,
+  "values": {
+   "usda": 273.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "plum",
+  "name": "Plum (fresh)",
+  "size": "",
+  "usda": 70.5,
+  "values": {
+   "usda": 70.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "carrot-large",
+  "name": "Carrot (large)",
+  "size": "large",
+  "usda": 72.0,
+  "values": {
+   "usda": 72.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw carrot, trimmed (USDA/CNF ~61 g medium; AUSNUT larger, 129 g medium).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "carrot-medium",
+  "name": "Carrot (medium)",
+  "size": "medium",
+  "usda": 61.0,
+  "values": {
+   "usda": 61.0,
+   "us-labels": 78.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 78.0
+  },
+  "labels": {
+   "products": 36,
+   "median": 78.0,
+   "mode_share": 0.97,
+   "examples": [
+    {
+     "product": "CARROTS",
+     "serving": "1 CARROT 7\"\" LONG 1 1/4\"\" DIAMETER",
+     "grams": 78.0,
+     "snippet": "fdc_id=1116339 serving_size=78.0g household=1 CARROT 7\"\" LONG 1 1/4\"\" DIAMETER"
+    },
+    {
+     "product": "CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=1129068 serving_size=78.0g household=1 MEDIUM CARROT"
+    },
+    {
+     "product": "ORGANIC CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=1129069 serving_size=78.0g household=1 MEDIUM CARROT"
+    },
+    {
+     "product": "CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=1129107 serving_size=78.0g household=1 MEDIUM CARROT"
+    },
+    {
+     "product": "WHOLE CARROTS",
+     "serving": "1 MEDIUM CARROT 7\"\" LONG 1.25 DIA",
+     "grams": 78.0,
+     "snippet": "fdc_id=1133913 serving_size=78.0g household=1 MEDIUM CARROT 7\"\" LONG 1.25 DIA"
+    },
+    {
+     "product": "CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=475485 serving_size=78.0g household=1 MEDIUM CARROT"
+    },
+    {
+     "product": "SWEET CARROTS",
+     "serving": "1 MEDIUM CARROT | PER",
+     "grams": 78.0,
+     "snippet": "fdc_id=475486 serving_size=78.0g household=1 MEDIUM CARROT | PER"
+    },
+    {
+     "product": "CARROTS",
+     "serving": "1 CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=487520 serving_size=78.0g household=1 CARROT"
+    },
+    {
+     "product": "FRESH WHOLE CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=490232 serving_size=78.0g household=1 MEDIUM CARROT"
+    },
+    {
+     "product": "FRESH WHOLE CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=490248 serving_size=78.0g household=1 MEDIUM CARROT"
+    }
+   ]
+  },
+  "note": "Raw carrot, trimmed (USDA/CNF ~61 g medium; AUSNUT larger, 129 g medium).",
+  "strict": false,
+  "usda_only": false,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "carrot-small",
+  "name": "Carrot (small)",
+  "size": "small",
+  "usda": 50.0,
+  "values": {
+   "usda": 50.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw carrot, trimmed (USDA/CNF ~61 g medium; AUSNUT larger, 129 g medium).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "carrot-nfs",
+  "name": "Carrot (regular, size not stated)",
+  "size": "",
+  "usda": 60.0,
+  "values": {
+   "usda": 60.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "FNDDS \"1 regular carrot\".",
+  "strict": false,
+  "usda_only": true
+ },
+ {
+  "id": "zucchini-large",
+  "name": "Zucchini (large)",
+  "size": "large",
+  "usda": 323.0,
+  "values": {
+   "usda": 323.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw zucchini, whole (trimmed ends negligible). NMSU 1 medium = 5-6 oz as purchased.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "zucchini-medium",
+  "name": "Zucchini (medium)",
+  "size": "medium",
+  "usda": 196.0,
+  "values": {
+   "usda": 196.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw zucchini, whole (trimmed ends negligible). NMSU 1 medium = 5-6 oz as purchased.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "zucchini-small",
+  "name": "Zucchini (small)",
+  "size": "small",
+  "usda": 118.0,
+  "values": {
+   "usda": 118.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw zucchini, whole (trimmed ends negligible). NMSU 1 medium = 5-6 oz as purchased.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "sweet-potato-medium",
+  "name": "Sweet potato (medium)",
+  "size": "medium",
+  "usda": null,
+  "values": {
+   "us-labels": 130.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": {
+   "products": 8,
+   "median": 130.0,
+   "mode_share": 1.0,
+   "examples": [
+    {
+     "product": "SWEET POTATOES",
+     "serving": "1 MEDIUM 5\" X 2\" POTATO",
+     "grams": 130.0,
+     "snippet": "fdc_id=450186 serving_size=130.0g household=1 MEDIUM 5\" X 2\" POTATO"
+    },
+    {
+     "product": "SWEET POTATOES",
+     "serving": "1 MEDIUM/5 \"LONG & 2\" DIAMETER SWEET POTATO",
+     "grams": 130.0,
+     "snippet": "fdc_id=451194 serving_size=130.0g household=1 MEDIUM/5 \"LONG & 2\" DIAMETER SWEET POTATO"
+    },
+    {
+     "product": "SWEET POTATO",
+     "serving": "1 Medium Sweet Potato",
+     "grams": 130.0,
+     "snippet": "fdc_id=1749244 serving_size=130.0g household=1 Medium Sweet Potato"
+    },
+    {
+     "product": "SWEET POTATO ORGANIC PETITE, WITH ORANGE SKIN, ORANGE FLESH STEAM IN BAG",
+     "serving": "1 Medium Sweet Potato",
+     "grams": 130.0,
+     "snippet": "fdc_id=1832659 serving_size=130.0g household=1 Medium Sweet Potato"
+    },
+    {
+     "product": "WHITE ORGANIC PETITE SWEET POTATOES, WHITE",
+     "serving": "1 Medium Sweet Potato",
+     "grams": 130.0,
+     "snippet": "fdc_id=2274592 serving_size=130.0g household=1 Medium Sweet Potato"
+    },
+    {
+     "product": "PURPLE ORGANIC PETITE SWEET POTATOES, PURPLE",
+     "serving": "1 Medium Sweet Potato",
+     "grams": 130.0,
+     "snippet": "fdc_id=2274593 serving_size=130.0g household=1 Medium Sweet Potato"
+    },
+    {
+     "product": "Premium Sweet Potatoes",
+     "serving": "1 medium (130 g)",
+     "grams": 130.0,
+     "snippet": "code=0033383570051 serving_size=1 medium (130 g)"
+    },
+    {
+     "product": "Organic Sweet Potatoes",
+     "serving": "1 potato (130 g)",
+     "grams": 130.0,
+     "snippet": "code=0194346373819 serving_size=1 potato (130 g)"
+    }
+   ]
+  },
+  "note": "Raw; AUSNUT peeled/unpeeled orange flesh, CNF 1 medium (5\" x 2\").",
+  "strict": false,
+  "usda_only": false
+ },
+ {
+  "id": "sweet-potato-5in",
+  "name": "Sweet potato (5\" long, raw)",
+  "size": "",
+  "usda": 130.0,
+  "values": {
+   "usda": 130.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA SR \"1 sweetpotato, 5\" long\".",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "potato-large",
+  "name": "Potato (large, raw, with skin)",
+  "size": "large",
+  "usda": 369.0,
+  "values": {
+   "usda": 369.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw potato, flesh and skin (USDA SR russet/white/red; AUSNUT unpeeled).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "potato-medium",
+  "name": "Potato (medium, raw, with skin)",
+  "size": "medium",
+  "usda": 213.0,
+  "values": {
+   "usda": 213.0,
+   "us-labels": 148.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 148.0
+  },
+  "labels": {
+   "products": 53,
+   "median": 148.0,
+   "mode_share": 0.91,
+   "examples": [
+    {
+     "product": "RED POTATOES",
+     "serving": "1 MEDIUM POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=1115891 serving_size=148.0g household=1 MEDIUM POTATO"
+    },
+    {
+     "product": "RUSSET POTATOES",
+     "serving": "1 POTATO, 5.3",
+     "grams": 148.0,
+     "snippet": "fdc_id=450092 serving_size=148.0g household=1 POTATO, 5.3"
+    },
+    {
+     "product": "RUSSET POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=561912 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "RED POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=563622 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "RED POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=571696 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "YELLOW POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=571697 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "RED POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=571700 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "RED POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=571701 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "RUSSET POTATOES",
+     "serving": "1 MEDIUM",
+     "grams": 148.0,
+     "snippet": "fdc_id=571702 serving_size=148.0g household=1 MEDIUM"
+    },
+    {
+     "product": "RED POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=571703 serving_size=148.0g household=1 POTATO"
+    }
+   ]
+  },
+  "note": "Raw potato, flesh and skin (USDA SR russet/white/red; AUSNUT unpeeled).",
+  "strict": false,
+  "usda_only": false,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "potato-small",
+  "name": "Potato (small, raw, with skin)",
+  "size": "small",
+  "usda": 170.0,
+  "values": {
+   "usda": 170.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw potato, flesh and skin (USDA SR russet/white/red; AUSNUT unpeeled).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "onion-large",
+  "name": "Onion (large)",
+  "size": "large",
+  "usda": 150.0,
+  "values": {
+   "atk": 453.59,
+   "usda": 150.0
+  },
+  "agree": {},
+  "disagree": {
+   "atk": 453.59
+  },
+  "labels": null,
+  "note": "Yellow/brown cooking onion. USDA/CNF/AUSNUT are peeled edible portion (USDA medium 110 g); ATK/Nigella/Reluctant Gourmet are as-bought (\"before peeling\" per Reluctant Gourmet); ATK large 1 lb is an outlier.",
+  "strict": false,
+  "usda_only": false,
+  "accepted": false,
+  "decisive_disagreement": {
+   "atk": 453.59
+  }
+ },
+ {
+  "id": "onion-medium",
+  "name": "Onion (medium)",
+  "size": "medium",
+  "usda": 110.0,
+  "values": {
+   "atk": 226.8,
+   "usda": 110.0,
+   "us-labels": 148.0
+  },
+  "agree": {},
+  "disagree": {
+   "atk": 226.8,
+   "us-labels": 148.0
+  },
+  "labels": {
+   "products": 15,
+   "median": 148.0,
+   "mode_share": 0.67,
+   "examples": [
+    {
+     "product": "ORGANIC RED ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=1133286 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "YELLOW ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=448532 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "HANNAFORD, YELLOW ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=448533 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "FRESH RED ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=454089 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "FRESH YELLOW ONION",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=454090 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "ORGANIC YELLOW ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=454097 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "PREMIUM RED ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=522078 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "PREMIUM YELLOW ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=522556 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "ORGANIC YELLOW ONIONS",
+     "serving": "1 ONION (2-1/2\" DIA)",
+     "grams": 110.0,
+     "snippet": "fdc_id=556546 serving_size=110.0g household=1 ONION (2-1/2\" DIA)"
+    },
+    {
+     "product": "YELLOW ONIONS",
+     "serving": "1 ONION",
+     "grams": 150.0,
+     "snippet": "fdc_id=638782 serving_size=150.0g household=1 ONION"
+    }
+   ]
+  },
+  "note": "Yellow/brown cooking onion. USDA/CNF/AUSNUT are peeled edible portion (USDA medium 110 g); ATK/Nigella/Reluctant Gourmet are as-bought (\"before peeling\" per Reluctant Gourmet); ATK large 1 lb is an outlier.",
+  "strict": false,
+  "usda_only": false,
+  "accepted": false,
+  "decisive_disagreement": {
+   "atk": 226.8
+  }
+ },
+ {
+  "id": "onion-small",
+  "name": "Onion (small)",
+  "size": "small",
+  "usda": 70.0,
+  "values": {
+   "atk": 170.1,
+   "usda": 70.0
+  },
+  "agree": {},
+  "disagree": {
+   "atk": 170.1
+  },
+  "labels": null,
+  "note": "Yellow/brown cooking onion. USDA/CNF/AUSNUT are peeled edible portion (USDA medium 110 g); ATK/Nigella/Reluctant Gourmet are as-bought (\"before peeling\" per Reluctant Gourmet); ATK large 1 lb is an outlier.",
+  "strict": false,
+  "usda_only": false,
+  "accepted": false,
+  "decisive_disagreement": {
+   "atk": 170.1
+  }
+ },
+ {
+  "id": "onion-nfs",
+  "name": "Onion (whole, size not stated)",
+  "size": "",
+  "usda": 148.0,
+  "values": {
+   "usda": 148.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "FNDDS \"1 whole\" (148 g).",
+  "strict": false,
+  "usda_only": true
+ },
+ {
+  "id": "onion-sweet",
+  "name": "Onion (sweet, e.g. Vidalia)",
+  "size": "",
+  "usda": 331.0,
+  "values": {
+   "usda": 331.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "scallion-medium",
+  "name": "Scallion (medium)",
+  "size": "medium",
+  "usda": 15.0,
+  "values": {
+   "usda": 15.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "One green onion incl. tops and bulb (~15 g).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "garlic-clove",
+  "name": "Garlic (1 clove)",
+  "size": "",
+  "usda": 3.0,
+  "values": {
+   "usda": 3.0,
+   "us-labels": 4.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 4.0
+  },
+  "labels": {
+   "products": 30,
+   "median": 4.0,
+   "mode_share": 0.77,
+   "examples": [
+    {
+     "product": "FRESH PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 5.0,
+     "snippet": "fdc_id=1124665 serving_size=5.0g household=1 CLOVE"
+    },
+    {
+     "product": "O ORGANICS, ORGANIC WHOLE PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 4.0,
+     "snippet": "fdc_id=397606 serving_size=4.0g household=1 CLOVE"
+    },
+    {
+     "product": "PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 15.0,
+     "snippet": "fdc_id=451442 serving_size=15.0g household=1 CLOVE"
+    },
+    {
+     "product": "ORGANIC GARLIC",
+     "serving": "1 CLOVE OF GARLIC",
+     "grams": 4.0,
+     "snippet": "fdc_id=531335 serving_size=4.0g household=1 CLOVE OF GARLIC"
+    },
+    {
+     "product": "CHRISTOPHER RANCH, ORGANIC PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 4.0,
+     "snippet": "fdc_id=576978 serving_size=4.0g household=1 CLOVE"
+    },
+    {
+     "product": "GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 3.0,
+     "snippet": "fdc_id=577280 serving_size=3.0g household=1 CLOVE"
+    },
+    {
+     "product": "FRESH PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 3.0,
+     "snippet": "fdc_id=578321 serving_size=3.0g household=1 CLOVE"
+    },
+    {
+     "product": "PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 4.0,
+     "snippet": "fdc_id=578577 serving_size=4.0g household=1 CLOVE"
+    },
+    {
+     "product": "PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 4.0,
+     "snippet": "fdc_id=690708 serving_size=4.0g household=1 CLOVE"
+    },
+    {
+     "product": "PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 4.0,
+     "snippet": "fdc_id=690712 serving_size=4.0g household=1 CLOVE"
+    }
+   ]
+  },
+  "note": "One peeled clove (~3 g).",
+  "strict": false,
+  "usda_only": false,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "bell-pepper-large",
+  "name": "Bell pepper (large)",
+  "size": "large",
+  "usda": 186.0,
+  "values": {
+   "usda": 186.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA edible portion (stem/seeds removed); UCANR as purchased (1 large = 6-8 oz).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "bell-pepper-medium",
+  "name": "Bell pepper (medium)",
+  "size": "medium",
+  "usda": 119.0,
+  "values": {
+   "usda": 119.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA edible portion (stem/seeds removed); UCANR as purchased (1 large = 6-8 oz).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "bell-pepper-small",
+  "name": "Bell pepper (small)",
+  "size": "small",
+  "usda": 74.0,
+  "values": {
+   "usda": 74.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA edible portion (stem/seeds removed); UCANR as purchased (1 large = 6-8 oz).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "bell-pepper-nfs",
+  "name": "Bell pepper (regular, size not stated)",
+  "size": "",
+  "usda": 120.0,
+  "values": {
+   "usda": 120.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "FNDDS \"1 regular\" (120 g).",
+  "strict": false,
+  "usda_only": true
+ },
+ {
+  "id": "celery-stalk-medium",
+  "name": "Celery (1 medium stalk)",
+  "size": "medium",
+  "usda": 40.0,
+  "values": {
+   "usda": 40.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "7-1/2\" to 8\" stalk.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "leek",
+  "name": "Leek (whole, trimmed)",
+  "size": "",
+  "usda": 87.0,
+  "values": {
+   "usda": 87.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Bulb and lower leaf portion.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "jalapeno",
+  "name": "Jalape\u00f1o (1 pepper)",
+  "size": "",
+  "usda": 14.5,
+  "values": {
+   "usda": 14.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "tomato-medium",
+  "name": "Tomato (medium)",
+  "size": "medium",
+  "usda": 123.0,
+  "values": {
+   "usda": 123.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Raw red tomato, 2-3/5\" dia.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "yeast-envelope",
+  "name": "Yeast (1 envelope/packet, active dry or instant)",
+  "size": "",
+  "usda": 7.2,
+  "values": {
+   "fleischmanns": 7.087,
+   "redstar": 7.0,
+   "usda": 7.2
+  },
+  "agree": {
+   "fleischmanns": 7.087,
+   "redstar": 7.0
+  },
+  "disagree": {},
+  "labels": null,
+  "note": "1/4-oz (7 g) envelope.",
+  "strict": true,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "yeast-cake-small",
+  "name": "Fresh yeast (0.6 oz cake)",
+  "size": "",
+  "usda": 17.0,
+  "values": {
+   "fleischmanns": 17.01,
+   "usda": 17.0
+  },
+  "agree": {
+   "fleischmanns": 17.01
+  },
+  "disagree": {},
+  "labels": null,
+  "note": "Compressed yeast cake, 0.6 oz.",
+  "strict": true,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "yeast-cake-large",
+  "name": "Fresh yeast (2 oz cake)",
+  "size": "",
+  "usda": null,
+  "values": {
+   "redstar": 56.699
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Compressed yeast cake, 2 oz.",
+  "strict": false,
+  "usda_only": false
+ },
+ {
+  "id": "gelatin-envelope",
+  "name": "Gelatin (1 envelope, unflavored)",
+  "size": "",
+  "usda": 7.0,
+  "values": {
+   "knox": 7.0,
+   "usda": 7.0
+  },
+  "agree": {
+   "knox": 7.0
+  },
+  "disagree": {},
+  "labels": null,
+  "note": "Unflavored gelatin envelope (~7 g, ~2-1/4 tsp). USDA \"1 package (1 oz)\" is a multi-envelope box, excluded.",
+  "strict": true,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "can-condensed-milk",
+  "name": "Sweetened condensed milk (1 14-oz can)",
+  "size": "",
+  "usda": null,
+  "values": {
+   "eaglebrand": 396.893
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Net weight of a 14-oz can.",
+  "strict": false,
+  "usda_only": false
+ },
+ {
+  "id": "can-evaporated-milk",
+  "name": "Evaporated milk (1 12-oz can)",
+  "size": "",
+  "usda": 369.0,
+  "values": {
+   "usda": 369.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "USDA SR \"1 can (13 oz)\" is labelled 13 oz by weight = 12 fl oz can.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "cream-cheese-package-3oz",
+  "name": "Cream cheese (1 small 3-oz package)",
+  "size": "",
+  "usda": 85.0,
+  "values": {
+   "usda": 85.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Small 3-oz package. No source gives the standard 8-oz block (nominal 226.8 g).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "chocolate-chips-bag",
+  "name": "Chocolate chips (1 12-oz bag)",
+  "size": "",
+  "usda": null,
+  "values": {
+   "hersheys": 340.194
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Standard 12-oz (340 g) bag; Hershey milk chocolate bag is 11.5 oz.",
+  "strict": false,
+  "usda_only": false
+ },
+ {
+  "id": "baking-chocolate-square",
+  "name": "Baking chocolate (1 square, 1 oz)",
+  "size": "",
+  "usda": 29.0,
+  "values": {
+   "usda": 29.0,
+   "us-labels": 14.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 14.0
+  },
+  "labels": {
+   "products": 16,
+   "median": 14.0,
+   "mode_share": 1.0,
+   "examples": [
+    {
+     "product": "SEMI-SWEET CHOCOLATE 56% CACAO BAKING SQUARES, SEMI-SWEET CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=1131987 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "46% CACAO SWEET CHOCOLATE BAKING SQUARES, SWEET CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=1131989 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "UNSWEETENED CHOCOLATE 100% CACAO BAKING SQUARES, UNSWEETENED CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=1131994 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "SEMI-SWEET BAKING CHOCOLATE SQUARES",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=444330 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "UNSWEETENED CHOCOLATE BAKING SQUARES",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=587084 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "SEMI-SWEET CHOCOLATE BAKING SQUARES, CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=604125 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "ORGANIC SEMI-SWEET CHOCOLATE BAKING BAR, SEMI-SWEET CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=743958 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "100% CACAO UNSWEETENED CHOCOLATE BAKING BAR, UNSWEETENED CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=744210 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "SEMI-SWEET CHOCOLATE BAKING SQUARES, SEMI-SWEET CHOCOLATE",
+     "serving": "1 square",
+     "grams": 14.0,
+     "snippet": "fdc_id=1045465 serving_size=14.0g household=1 square"
+    },
+    {
+     "product": "UNSWEETENED CHOCOLATE BAKING SQUARES, UNSWEETENED CHOCOLATE",
+     "serving": "1 square",
+     "grams": 14.0,
+     "snippet": "fdc_id=1144276 serving_size=14.0g household=1 square"
+    }
+   ]
+  },
+  "note": "Traditional 1-oz baking square (modern bars are 4 oz divided into 1/2-oz pieces).",
+  "strict": false,
+  "usda_only": false,
+  "accepted": false,
+  "decisive_disagreement": {
+   "us-labels": 14.0
+  }
+ },
+ {
+  "id": "graham-cracker-sheet",
+  "name": "Graham cracker (1 full sheet)",
+  "size": "",
+  "usda": 14.75,
+  "values": {
+   "usda": 14.75
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "One full rectangular sheet (2 squares / 4 sections).",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "marshmallow-large",
+  "name": "Marshmallow (1 large/regular)",
+  "size": "",
+  "usda": 7.2,
+  "values": {
+   "usda": 7.2
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "Standard US \"large\" marshmallow = USDA/AUSNUT \"regular\" (~7-8 g). AUSNUT \"large\" (15 g) is jumbo/campfire size, excluded.",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "raisin-box-1oz",
+  "name": "Raisins (1 snack box, 1 oz)",
+  "size": "",
+  "usda": null,
+  "values": {
+   "sunmaid": 28.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "1-oz snack box (Sun-Maid).",
+  "strict": false,
+  "usda_only": false
+ },
+ {
+  "id": "raisin-box-mini",
+  "name": "Raisins (1 mini box, 0.5 oz)",
+  "size": "",
+  "usda": 14.0,
+  "values": {
+   "usda": 14.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "raisin-box-1-5oz",
+  "name": "Raisins (1 small box, 1.5 oz)",
+  "size": "",
+  "usda": 43.0,
+  "values": {
+   "usda": 43.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "note": "",
+  "strict": false,
+  "usda_only": true,
+  "accepted": true,
+  "decisive_disagreement": {}
+ }
+]

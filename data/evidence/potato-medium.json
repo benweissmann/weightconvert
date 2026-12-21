@@ -1,0 +1,117 @@
+{
+ "id": "potato-medium",
+ "name": "Potato (medium, raw, with skin)",
+ "gramsEach": 213.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 213.0,
+  "us-labels": 148.0
+ },
+ "label_servings": {
+  "products": 53,
+  "median": 148.0,
+  "mode_share": 0.91,
+  "examples": [
+   {
+    "product": "RED POTATOES",
+    "serving": "1 MEDIUM POTATO",
+    "grams": 148.0,
+    "snippet": "fdc_id=1115891 serving_size=148.0g household=1 MEDIUM POTATO"
+   },
+   {
+    "product": "RUSSET POTATOES",
+    "serving": "1 POTATO, 5.3",
+    "grams": 148.0,
+    "snippet": "fdc_id=450092 serving_size=148.0g household=1 POTATO, 5.3"
+   },
+   {
+    "product": "RUSSET POTATOES",
+    "serving": "1 POTATO",
+    "grams": 148.0,
+    "snippet": "fdc_id=561912 serving_size=148.0g household=1 POTATO"
+   },
+   {
+    "product": "RED POTATOES",
+    "serving": "1 POTATO",
+    "grams": 148.0,
+    "snippet": "fdc_id=563622 serving_size=148.0g household=1 POTATO"
+   },
+   {
+    "product": "RED POTATOES",
+    "serving": "1 POTATO",
+    "grams": 148.0,
+    "snippet": "fdc_id=571696 serving_size=148.0g household=1 POTATO"
+   },
+   {
+    "product": "YELLOW POTATOES",
+    "serving": "1 POTATO",
+    "grams": 148.0,
+    "snippet": "fdc_id=571697 serving_size=148.0g household=1 POTATO"
+   },
+   {
+    "product": "RED POTATOES",
+    "serving": "1 POTATO",
+    "grams": 148.0,
+    "snippet": "fdc_id=571700 serving_size=148.0g household=1 POTATO"
+   },
+   {
+    "product": "RED POTATOES",
+    "serving": "1 POTATO",
+    "grams": 148.0,
+    "snippet": "fdc_id=571701 serving_size=148.0g household=1 POTATO"
+   },
+   {
+    "product": "RUSSET POTATOES",
+    "serving": "1 MEDIUM",
+    "grams": 148.0,
+    "snippet": "fdc_id=571702 serving_size=148.0g household=1 MEDIUM"
+   },
+   {
+    "product": "RED POTATOES",
+    "serving": "1 POTATO",
+    "grams": 148.0,
+    "snippet": "fdc_id=571703 serving_size=148.0g household=1 POTATO"
+   }
+  ]
+ },
+ "labels_regulatory": true,
+ "observations": [
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Potatoes, flesh and skin, raw",
+   "measure": "1 Potato medium (2-1/4\" to 3-1/4\" dia)",
+   "grams": 213.0,
+   "snippet": "\"85919\",\"170026\",\"3\",\"1\",\"9999\",\"\",\"Potato medium (2-1/4\"\" to 3-1/4\"\" dia)\",\"213\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 Potato medium (2-1/4\" to 3-1/4\" dia)",
+   "grams": 213.0,
+   "snippet": "\"85923\",\"170027\",\"3\",\"1\",\"9999\",\"\",\"Potato medium (2-1/4\"\" to 3-1/4\"\" dia)\",\"213\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Potatoes, white, flesh and skin, raw",
+   "measure": "1 medium (2+-1/4\" to 3-1/4\" dia.)",
+   "grams": 213.0,
+   "snippet": "\"85927\",\"170028\",\"3\",\"1\",\"9999\",\"\",\"medium (2+-1/4\"\" to 3-1/4\"\" dia.)\",\"213\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Potatoes, red, flesh and skin, raw",
+   "measure": "1 potato medium (2-1/4\" to 3-1/4\" dia)",
+   "grams": 213.0,
+   "snippet": "\"85931\",\"170029\",\"3\",\"1\",\"9999\",\"\",\"potato medium (2-1/4\"\" to 3-1/4\"\" dia)\",\"213\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "Raw potato, flesh and skin (USDA SR russet/white/red; AUSNUT unpeeled)."
+}

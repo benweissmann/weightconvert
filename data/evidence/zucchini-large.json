@@ -1,59 +1,23 @@
 {
  "id": "zucchini-large",
  "name": "Zucchini (large)",
- "gramsEach": 316.5,
- "cluster_values": {
-  "ausnut": 310.0,
+ "gramsEach": 323.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
   "usda": 323.0
  },
- "agreement_pct": 2.1,
- "rule": ">=2 independent origins, every pair within 10%",
- "note": "Raw zucchini, whole (trimmed ends negligible). NMSU 1 medium = 5-6 oz as purchased.",
+ "label_servings": null,
+ "labels_regulatory": false,
  "observations": [
   {
-   "source": "ausnut",
-   "cluster": "ausnut",
-   "tier": 1,
-   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
-   "ingredient": "Zucchini, green skin, raw",
-   "measure": "zucchini, large",
-   "grams": 310.0,
-   "gPerMl": null,
-   "snippet": "24702003 | F009775 | Zucchini, green skin, raw | 48037 | 1 | zucchini | large |  |  | 310 | 0"
-  },
-  {
-   "source": "ausnut",
-   "cluster": "ausnut",
-   "tier": 1,
-   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
-   "ingredient": "Zucchini, golden, raw",
-   "measure": "zucchini, large",
-   "grams": 310.0,
-   "gPerMl": null,
-   "snippet": "24702007 | F009766 | Zucchini, golden, raw | 48056 | 1 | zucchini | large |  |  | 310 | 0"
-  },
-  {
-   "source": "cnf",
-   "cluster": "usda",
-   "tier": 1,
-   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
-   "ingredient": "Squash, summer, zucchini, raw",
-   "measure": "1 large",
-   "grams": 323.0,
-   "gPerMl": null,
-   "snippet": "2225,6,139,323,2003-06-06"
-  },
-  {
    "source": "usda-sr",
-   "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
    "ingredient": "Squash, summer, zucchini, includes skin, raw",
    "measure": "1 large",
    "grams": 323.0,
-   "gPerMl": null,
    "snippet": "\"84609\",\"169291\",\"3\",\"1\",\"9999\",\"\",\"large\",\"323\",\"\",\"\",\"\""
   }
  ],
- "labels": null
+ "note": "Raw zucchini, whole (trimmed ends negligible). NMSU 1 medium = 5-6 oz as purchased."
 }

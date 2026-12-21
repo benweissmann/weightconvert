@@ -1,0 +1,41 @@
+{
+ "id": "peach-medium",
+ "name": "Peach (medium)",
+ "gramsEach": 155.5,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 155.5
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-foundation",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG",
+   "measure": "1.0 fruit medium (2-2/3\" dia)",
+   "grams": 161.0,
+   "snippet": "\"119278\",\"325415\",\"\",\"1.0\",\"1028\",\"\",\"medium (2-2/3\"\" dia)\",\"161.0\",\"9\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Peaches, yellow, raw",
+   "measure": "1.0 fruit medium (2-2/3\" dia)",
+   "grams": 161.0,
+   "snippet": "\"119284\",\"325430\",\"3\",\"1.0\",\"1028\",\"\",\"medium (2-2/3\"\" dia)\",\"161.0\",\"9\",\"\",\"2001\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Peaches, yellow, raw",
+   "measure": "1 medium (2-2/3\" dia)",
+   "grams": 150.0,
+   "snippet": "\"85699\",\"169928\",\"3\",\"1\",\"9999\",\"\",\"medium (2-2/3\"\" dia)\",\"150\",\"20\",\"\",\"\""
+  }
+ ],
+ "note": "Raw peach, edible portion (pit removed). AUSNUT \"small/medium\" counted as small, \"large/extra large\" as large."
+}

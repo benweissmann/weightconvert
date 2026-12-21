@@ -1,0 +1,32 @@
+{
+ "id": "jalapeno",
+ "name": "Jalapeño (1 pepper)",
+ "gramsEach": 14.5,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 14.5
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Peppers, jalapenos",
+   "measure": "1 whole",
+   "grams": 15.0,
+   "snippet": "\"309210\",\"2710096\",\"2\",\"\",\"9999\",\"1 whole\",\"62368\",\"15.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Peppers, jalapeno, raw",
+   "measure": "1 pepper",
+   "grams": 14.0,
+   "snippet": "\"83357\",\"168576\",\"2\",\"1\",\"9999\",\"\",\"pepper\",\"14\",\"\",\"\",\"\""
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,23 @@
+{
+ "id": "orange-small",
+ "name": "Orange (small, peeled)",
+ "gramsEach": 96.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 96.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Oranges, raw, all commercial varieties",
+   "measure": "1 small (2-3/8\" dia)",
+   "grams": 96.0,
+   "snippet": "\"84229\",\"169097\",\"3\",\"1\",\"9999\",\"\",\"small (2-3/8\"\" dia)\",\"96\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "Peeled edible portion."
+}

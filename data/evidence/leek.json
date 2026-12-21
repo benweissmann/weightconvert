@@ -1,0 +1,32 @@
+{
+ "id": "leek",
+ "name": "Leek (whole, trimmed)",
+ "gramsEach": 87.0,
+ "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "values": {
+  "usda": 87.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Leeks",
+   "measure": "1 whole",
+   "grams": 85.0,
+   "snippet": "\"308762\",\"2709935\",\"1\",\"\",\"9999\",\"1 whole\",\"62368\",\"85.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Leeks, (bulb and lower leaf-portion), raw",
+   "measure": "1 leek",
+   "grams": 89.0,
+   "snippet": "\"84504\",\"169246\",\"2\",\"1\",\"9999\",\"\",\"leek\",\"89\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "Bulb and lower leaf portion."
+}
