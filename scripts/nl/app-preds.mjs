@@ -9,7 +9,7 @@ import * as ort from 'onnxruntime-node'
 import { Tokenizer } from '@huggingface/tokenizers'
 import { ROOT, ingredients, units, aliases } from './label.mjs'
 import { Encoder } from '../../src/encoder.js'
-import { route, gramsFor, unitTable } from '../../src/router.js'
+import { route, gramsFor, unitTable, suggestions } from '../../src/router.js'
 
 const { loadData, parse } = await import(ROOT + '/src/pipeline-a.js')
 loadData(ingredients, units, aliases)
@@ -32,6 +32,7 @@ for (const line of readFileSync(labelsPath, 'utf8').split('\n').filter(Boolean))
   enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsBy)
   const d = route(row.input, enc, par)
   const pick = d.choice === 'enc' ? enc : d.choice === 'par' ? par : null
+  const options = d.choice === 'ask' ? suggestions(enc, par, d, byName, unitsBy).map(o => o.grams) : undefined
   console.log(JSON.stringify({ id: row.id, input: row.input, ingredient: pick?.ingredient ?? null, quantity: pick?.quantity ?? null,
-    unit: pick?.unit ?? null, shown: pick != null, source: d.choice, conf: Number(d.prob.toFixed(5)) }))
+    unit: pick?.unit ?? null, shown: pick != null, source: d.choice, options, conf: Number(d.prob.toFixed(5)) }))
 }

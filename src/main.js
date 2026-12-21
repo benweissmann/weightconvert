@@ -1,8 +1,8 @@
 import { parse, loadData, resolveIngredient } from './pipeline-a.js'
 // Note: resolveIngredient is used in showState(error) to give helpful messages
 import EncoderWorker from './worker-enc.js?worker'
-import { fetchData } from './config.js'
-import { route, gramsFor, unitTable } from './router.js'
+import { fetchData, MODEL_ENABLED } from './config.js'
+import { route, gramsFor, unitTable, suggestions, notFood } from './router.js'
 
 let ingredients = [], units = { lookup: {} }, aliases = {}
 try {
@@ -115,7 +115,7 @@ function runParse(text, speakResult = false) {
     pendingTurn = turn
     worker.postMessage({ type: 'parse', id: pendingId, input: text })
   } else {
-    renderModelSection(modelState === 'loading' ? 'pending' : 'failed')
+    if (modelState !== 'off') renderModelSection(modelState === 'loading' ? 'pending' : 'failed')
     parserOnly(turn)
   }
 }
@@ -142,7 +142,7 @@ function decide(turn, enc) {
     renderResult(modelResult(enc), 'enc')
     if (speak) speakGrams(enc.grams, enc.ingredient)
   } else {
-    const options = suggestions(enc, par, d)
+    const options = suggestions(enc, par, d, byName, unitsByCanonical)
     if (options.length) showAsk(options)
     else showState('error', notFood(enc) ? null : result)
   }
@@ -150,27 +150,6 @@ function decide(turn, enc) {
 
 function modelResult(enc, ingredient = enc.ingredient, grams = enc.grams) {
   return { quantity: enc.quantity, unit: enc.unit, ingredient, grams, debug: {} }
-}
-
-// "Did you mean": the parser's answer if it had one, then the model's likely
-// ingredients at its amount. Unlikely options are left out, so nonsense input
-// ("a pinch of love") gets "couldn't parse" instead of random suggestions.
-const MIN_SUGGESTION_P = 0.15
-// The model is sure there is no known ingredient here (its top label is "none").
-const notFood = enc => !enc.shown && enc.topIngredients.every(x => x.p < 0.05) && enc.p[0] >= 0.9
-function suggestions(enc, par, d) {
-  const out = []
-  const add = (o) => { if (o.grams != null && !out.some(x => x.ingredient === o.ingredient)) out.push(o) }
-  if (par.shown && par.ingredient && d.pPar >= MIN_SUGGESTION_P && !notFood(enc)) add({ ...par })
-  if (enc.quantity != null) {
-    const unit = enc.unit
-    for (const { label, p } of enc.topIngredients) {
-      if (p < MIN_SUGGESTION_P) continue
-      add({ ingredient: label, quantity: enc.quantity, unit,
-            grams: gramsFor(byName.get(label), enc.quantity, unit, unitsByCanonical) })
-    }
-  }
-  return out.slice(0, 3)
 }
 
 function showAsk(options) {
@@ -409,4 +388,10 @@ updateViewport()
 showState('empty')
 debugPanel.hidden = true
 input.focus()
-startModel()   // always start in background
+if (MODEL_ENABLED) {
+  startModel()   // downloads in the background
+} else {
+  modelState = 'off'
+  slmStatus.hidden = true
+  debugSlm.closest('.debug-section').hidden = true
+}
