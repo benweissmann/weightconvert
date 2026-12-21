@@ -1,0 +1,161 @@
+{
+ "calib_cv": {
+  "threshold": 0.845,
+  "margin": 0.0,
+  "coverage": 0.9288,
+  "precision": 0.9947,
+  "parser_right_now_wrong_rate": 0.0,
+  "wrong_shown_rate": 0.0049,
+  "in_db_answered_right": 0.9648,
+  "no_worse": true,
+  "parser_right_now_ask_rate": 0.0065
+ },
+ "target_precision": 0.99,
+ "max_regress": 0.002,
+ "safety": 0.9,
+ "max_ask": 1.0,
+ "threshold": 0.845,
+ "margin": 0.0,
+ "test": {
+  "rows": 2286,
+  "shown": 2106,
+  "coverage": 0.9213,
+  "parser_right": 2072,
+  "parser_right_now_wrong": 0,
+  "parser_right_now_wrong_rate": 0.0,
+  "parser_right_now_ask_rate": 0.0014,
+  "precision": 0.9986,
+  "wrong_shown_rate": 0.0013,
+  "in_db_answered_right": 0.991,
+  "by_source": {
+   "enc": 1332,
+   "par": 774,
+   "ask": 180
+  }
+ },
+ "baselines_test": {
+  "encoder_always": {
+   "rows": 2286,
+   "shown": 2146,
+   "coverage": 0.9388,
+   "parser_right": 2072,
+   "parser_right_now_wrong": 33,
+   "parser_right_now_wrong_rate": 0.0159,
+   "parser_right_now_ask_rate": 0.0005,
+   "precision": 0.9725,
+   "wrong_shown_rate": 0.0258,
+   "in_db_answered_right": 0.9835,
+   "by_source": {
+    "enc": 2146,
+    "par": 0,
+    "ask": 140
+   }
+  },
+  "parser_always": {
+   "rows": 2286,
+   "shown": 2077,
+   "coverage": 0.9086,
+   "parser_right": 2072,
+   "parser_right_now_wrong": 0,
+   "parser_right_now_wrong_rate": 0.0,
+   "parser_right_now_ask_rate": 0.0,
+   "precision": 0.9976,
+   "wrong_shown_rate": 0.0022,
+   "in_db_answered_right": 0.9764,
+   "by_source": {
+    "enc": 0,
+    "par": 2077,
+    "ask": 209
+   }
+  }
+ },
+ "typed_eval": {
+  "rows": 2000,
+  "shown": 1928,
+  "coverage": 0.964,
+  "parser_right": 1886,
+  "parser_right_now_wrong": 0,
+  "parser_right_now_wrong_rate": 0.0,
+  "parser_right_now_ask_rate": 0.0042,
+  "precision": 0.9938,
+  "wrong_shown_rate": 0.006,
+  "in_db_answered_right": 0.958,
+  "by_source": {
+   "enc": 1439,
+   "par": 489,
+   "ask": 72
+  }
+ },
+ "baselines_typed_eval": {
+  "parser_always": {
+   "rows": 2000,
+   "shown": 1898,
+   "coverage": 0.949,
+   "parser_right": 1886,
+   "parser_right_now_wrong": 0,
+   "parser_right_now_wrong_rate": 0.0,
+   "parser_right_now_ask_rate": 0.0,
+   "precision": 0.9937,
+   "wrong_shown_rate": 0.006,
+   "in_db_answered_right": 0.943,
+   "by_source": {
+    "enc": 0,
+    "par": 1898,
+    "ask": 102
+   }
+  }
+ },
+ "free": {
+  "rows": 689,
+  "shown": 505,
+  "coverage": 0.7329,
+  "parser_right": 470,
+  "parser_right_now_wrong": 0,
+  "parser_right_now_wrong_rate": 0.0,
+  "parser_right_now_ask_rate": 0.0,
+  "precision": 0.9782,
+  "wrong_shown_rate": 0.016,
+  "in_db_answered_right": 0.9098,
+  "by_source": {
+   "enc": 294,
+   "par": 211,
+   "ask": 184
+  }
+ },
+ "baselines_free": {
+  "parser_always": {
+   "rows": 689,
+   "shown": 482,
+   "coverage": 0.6996,
+   "parser_right": 470,
+   "parser_right_now_wrong": 0,
+   "parser_right_now_wrong_rate": 0.0,
+   "parser_right_now_ask_rate": 0.0,
+   "precision": 0.9751,
+   "wrong_shown_rate": 0.0174,
+   "in_db_answered_right": 0.8656,
+   "by_source": {
+    "enc": 0,
+    "par": 482,
+    "ask": 207
+   }
+  },
+  "encoder_always": {
+   "rows": 689,
+   "shown": 565,
+   "coverage": 0.82,
+   "parser_right": 470,
+   "parser_right_now_wrong": 4,
+   "parser_right_now_wrong_rate": 0.0085,
+   "parser_right_now_ask_rate": 0.0,
+   "precision": 0.9168,
+   "wrong_shown_rate": 0.0682,
+   "in_db_answered_right": 0.954,
+   "by_source": {
+    "enc": 565,
+    "par": 0,
+    "ask": 124
+   }
+  }
+ }
+}

@@ -24,8 +24,40 @@ export function gramsFor(ingredientRow, quantity, unit, unitsByCanonical) {
 const logit = p => { const q = Math.min(Math.max(p, 1e-4), 1 - 1e-4); return Math.log(q / (1 - q)) }
 const sigmoid = z => 1 / (1 + Math.exp(-z))
 
-// enc: Encoder.predict() result plus .grams; par: { ingredient, grams, shown, conf, steps }
-export function features(input, enc, par) {
+// The parser result as the router sees it. `canonicalUnit` maps a unit word to
+// its canonical name. The parser shows its answer from this confidence up.
+export const PARSER_MIN_CONFIDENCE = 0.15
+export function parserView(result, canonicalUnit) {
+  return {
+    ingredient: result.ingredient ?? null, grams: result.grams ?? null,
+    quantity: result.quantity ?? null, unit: result.unit == null ? null : canonicalUnit(result.unit),
+    shown: Number.isFinite(result.grams) && (result.confidence ?? 0) >= PARSER_MIN_CONFIDENCE,
+    conf: result.confidence ?? 0, steps: (result.debug?.normalizeSteps ?? []).length,
+    abstain: result.abstain ?? null, signals: result.signals ?? null,
+  }
+}
+
+// Evidence the parser reports about its own answer (empty for parsers without signals).
+export function signalFeatures(input, par) {
+  const s = par.signals ?? {}
+  return {
+    par_abstain: +(par.abstain != null),
+    sig_exact: +(s.matchTier === 'exact'),
+    sig_multi_measure: +((s.measures ?? 0) > 1),
+    sig_unknown_after: +((s.unknownAfterAmount ?? 0) > 0),
+    sig_rivals: +((s.rivals ?? 0) > 0),
+    sig_corrected: +!!s.corrected,
+    sig_typed_shape: +!!s.typedShape,
+    sig_unexplained: Math.min((s.unexplainedBefore ?? 0) + (s.unexplainedAfter ?? 0), 5) / 5,
+    comma_decimal: +/[0-9],[0-9]/.test(input),
+    sig_shortfix: +String(s.evidence ?? '').endsWith(':shortfix'),
+    par_band_mid: +((par.conf ?? 0) >= 0.5 && (par.conf ?? 0) < 0.85),
+    par_band_low: +((par.conf ?? 0) >= 0.15 && (par.conf ?? 0) < 0.5),
+  }
+}
+
+// enc: Encoder.predict() result plus .grams; par: parserView() result
+export function featureMap(input, enc, par) {
   const eg = enc.shown ? enc.grams : null
   const pg = par.shown ? par.grams : null
   const sameGrams = eg != null && pg != null && Math.abs(eg - pg) <= 0.05 * Math.max(eg, pg)
@@ -36,8 +68,14 @@ export function features(input, enc, par) {
     same_ing: +(enc.ingredient != null && enc.ingredient === par.ingredient),
     same_grams: +sameGrams,
     words: Math.min(input.trim().split(/\s+/).length, 30) / 30,
-    has_digit: +/\d/.test(input),
+    has_digit: +/[0-9]/.test(input),
+    ...signalFeatures(input, par),
   }
+  return f
+}
+
+export function features(input, enc, par) {
+  const f = featureMap(input, enc, par)
   return model.features.map(k => f[k])
 }
 
@@ -49,6 +87,11 @@ const score = (head, x) => sigmoid(head.intercept + head.coef.reduce((s, c, i) =
 
 // Returns { choice: 'enc' | 'par' | 'ask', prob, pEnc, pPar }
 export function route(input, enc, par) {
+  // The router was calibrated against a parser that reports `signals`. With an
+  // older parser its probabilities mean nothing, so the parser decides alone.
+  if (model.requires_parser_signals && !par.signals) {
+    return { choice: par.shown ? 'par' : 'ask', prob: par.conf, pEnc: 0, pPar: par.conf, mismatch: true }
+  }
   const x = features(input, enc, par)
   const parserOnlyIngredient = par.shown && par.ingredient && !encoderKnows(par.ingredient)
   const pEnc = enc.shown && enc.grams != null && !parserOnlyIngredient ? score(model.encoder, x) : 0

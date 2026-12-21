@@ -1,0 +1,120 @@
+{"input": "pesto 1/2c", "ingredient": "Basil pesto", "quantity": 0.5, "unit": "cup"}
+{"input": "basil pesto 3T", "ingredient": "Basil pesto", "quantity": 3, "unit": "tablespoon"}
+{"input": "unbl cake flour 2¼c", "ingredient": "Unbleached Cake Flour", "quantity": 2.25, "unit": "cup"}
+{"input": "cake flr, unbleached, 300g", "ingredient": "Unbleached Cake Flour", "quantity": 300, "unit": "gram"}
+{"input": "pistachios shelled 1/2 c", "ingredient": "Pistachio nuts (shelled)", "quantity": 0.5, "unit": "cup"}
+{"input": "pist. shelled 75g", "ingredient": "Pistachio nuts (shelled)", "quantity": 75, "unit": "gram"}
+{"input": "coconut, sweetened shredded 1c", "ingredient": "Coconut (sweetened, shredded)", "quantity": 1, "unit": "cup"}
+{"input": "sweet. shred. coconut 85 g", "ingredient": "Coconut (sweetened, shredded)", "quantity": 85, "unit": "gram"}
+{"input": "zucchini shredded 2c", "ingredient": "Zucchini (shredded)", "quantity": 2, "unit": "cup"}
+{"input": "zucch grated 300g", "ingredient": "Zucchini (shredded)", "quantity": 300, "unit": "gram"}
+{"input": "tropical fruit blend 3/4c", "ingredient": "Tropical Fruit Blend", "quantity": 0.75, "unit": "cup"}
+{"input": "trop. fruit blend 120 g", "ingredient": "Tropical Fruit Blend", "quantity": 120, "unit": "gram"}
+{"input": "chives 2T", "ingredient": "Chives (fresh)", "quantity": 2, "unit": "tablespoon"}
+{"input": "fresh chives 10 g", "ingredient": "Chives (fresh)", "quantity": 10, "unit": "gram"}
+{"input": "malt syrup 1T", "ingredient": "Malt syrup", "quantity": 1, "unit": "tablespoon"}
+{"input": "malt syr 20g", "ingredient": "Malt syrup", "quantity": 20, "unit": "gram"}
+{"input": "palm shortening 1/3c", "ingredient": "Palm shortening", "quantity": 0.3333, "unit": "cup"}
+{"input": "palm short. 150g", "ingredient": "Palm shortening", "quantity": 150, "unit": "gram"}
+{"input": "figs dried chopped 1c", "ingredient": "Figs (dried, chopped)", "quantity": 1, "unit": "cup"}
+{"input": "dried figs, chopped, 6 oz", "ingredient": "Figs (dried, chopped)", "quantity": 6, "unit": "ounce"}
+{"input": "cocoa ½c", "ingredient": "Cocoa (unsweetened)", "quantity": 0.5, "unit": "cup"}
+{"input": "cocoa unsw 30g", "ingredient": "Cocoa (unsweetened)", "quantity": 30, "unit": "gram"}
+{"input": "mashed pot. 1c", "ingredient": "Mashed potatoes", "quantity": 1, "unit": "cup"}
+{"input": "mashed potatoes 225g, cold", "ingredient": "Mashed potatoes", "quantity": 225, "unit": "gram"}
+{"input": "dulce de leche ½ c", "ingredient": "Dulce de leche", "quantity": 0.5, "unit": "cup"}
+{"input": "dulce de leche 13.4oz can", "ingredient": "Dulce de leche", "quantity": 13.4, "unit": "ounce"}
+{"input": "keto wheat pizza crust mix 2c", "ingredient": "Keto Wheat Pizza Crust Mix", "quantity": 2, "unit": "cup"}
+{"input": "keto pizza crust mix 280g", "ingredient": "Keto Wheat Pizza Crust Mix", "quantity": 280, "unit": "gram"}
+{"input": "oats, prepared 1c", "ingredient": "Oats (prepared)", "quantity": 1, "unit": "cup"}
+{"input": "cooked oats 250g", "ingredient": "Oats (prepared)", "quantity": 250, "unit": "gram"}
+{"input": "eggs 3", "ingredient": "Egg (fresh)", "quantity": 3, "unit": null}
+{"input": "egg x2, room temp", "ingredient": "Egg (fresh)", "quantity": 2, "unit": null}
+{"input": "egg 1 lg", "ingredient": "Egg (fresh)", "quantity": 1, "unit": null}
+{"input": "sunflwr seed bttr ¼c", "ingredient": "Sunflower seed butter", "quantity": 0.25, "unit": "cup"}
+{"input": "sunflower seed butter 2T", "ingredient": "Sunflower seed butter", "quantity": 2, "unit": "tablespoon"}
+{"input": "potato starch 2T", "ingredient": "Potato starch", "quantity": 2, "unit": "tablespoon"}
+{"input": "potato strch 40g", "ingredient": "Potato starch", "quantity": 40, "unit": "gram"}
+{"input": "00 pizza flour 500g", "ingredient": "'00' Pizza Flour", "quantity": 500, "unit": "gram"}
+{"input": "pizza flr 00, 3c", "ingredient": "'00' Pizza Flour", "quantity": 3, "unit": "cup"}
+{"input": "semolina 1c", "ingredient": "Semolina Flour", "quantity": 1, "unit": "cup"}
+{"input": "semolina flour 250g, fine", "ingredient": "Semolina Flour", "quantity": 250, "unit": "gram"}
+{"input": "high-gluten flr 4c", "ingredient": "High-Gluten Flour", "quantity": 4, "unit": "cup"}
+{"input": "hi-gluten flour 1 kg", "ingredient": "High-Gluten Flour", "quantity": 1, "unit": "kilogram"}
+{"input": "poppy seeds 2T", "ingredient": "Poppy seeds", "quantity": 2, "unit": "tablespoon"}
+{"input": "poppy sds 15g", "ingredient": "Poppy seeds", "quantity": 15, "unit": "gram"}
+{"input": "breadcrumbs dry ½c", "ingredient": "Breadcrumbs (dried)", "quantity": 0.5, "unit": "cup"}
+{"input": "dry breadcrumbs 60g", "ingredient": "Breadcrumbs (dried)", "quantity": 60, "unit": "gram"}
+{"input": "tahini ¼c", "ingredient": "Tahini paste", "quantity": 0.25, "unit": "cup"}
+{"input": "tahini 3T", "ingredient": "Tahini paste", "quantity": 3, "unit": "tablespoon"}
+{"input": "meringue pwdr 3T", "ingredient": "Meringue powder", "quantity": 3, "unit": "tablespoon"}
+{"input": "meringue powder 2 tbsp", "ingredient": "Meringue powder", "quantity": 2, "unit": "tablespoon"}
+{"input": "popcorn, popped, 4c", "ingredient": "Corn (popped)", "quantity": 4, "unit": "cup"}
+{"input": "popped corn 8 c", "ingredient": "Corn (popped)", "quantity": 8, "unit": "cup"}
+{"input": "quinoa cooked 1.5c", "ingredient": "Quinoa (cooked)", "quantity": 1.5, "unit": "cup"}
+{"input": "cooked quinoa 200g", "ingredient": "Quinoa (cooked)", "quantity": 200, "unit": "gram"}
+{"input": "blueberries 1c", "ingredient": "Blueberries (fresh or frozen)", "quantity": 1, "unit": "cup"}
+{"input": "blueberries frz 2c", "ingredient": "Blueberries (fresh or frozen)", "quantity": 2, "unit": "cup"}
+{"input": "cream cheese 8oz, soft", "ingredient": "Cream cheese", "quantity": 8, "unit": "ounce"}
+{"input": "cr. cheese 225g", "ingredient": "Cream cheese", "quantity": 225, "unit": "gram"}
+{"input": "millet ½c", "ingredient": "Millet (whole)", "quantity": 0.5, "unit": "cup"}
+{"input": "millet, whole 100g", "ingredient": "Millet (whole)", "quantity": 100, "unit": "gram"}
+{"input": "water 350g", "ingredient": "Water", "quantity": 350, "unit": "gram"}
+{"input": "water 1 1/2c warm", "ingredient": "Water", "quantity": 1.5, "unit": "cup"}
+{"input": "water 1 qt", "ingredient": "Water", "quantity": 1, "unit": "quart"}
+{"input": "water 325-350g", "ingredient": "Water", "quantity": 337.5, "unit": "gram"}
+{"input": "grits 1c dry", "ingredient": "Grits (dry)", "quantity": 1, "unit": "cup"}
+{"input": "grits dry 150 g", "ingredient": "Grits (dry)", "quantity": 150, "unit": "gram"}
+{"input": "yolks 4", "ingredient": "Egg yolk (fresh)", "quantity": 4, "unit": null}
+{"input": "egg yolk x1", "ingredient": "Egg yolk (fresh)", "quantity": 1, "unit": null}
+{"input": "KA rolled oats 1c", "ingredient": "Oats (King Arthur Rolled)", "quantity": 1, "unit": "cup"}
+{"input": "oats KA rolled 200g", "ingredient": "Oats (King Arthur Rolled)", "quantity": 200, "unit": "gram"}
+{"input": "lemon juice pwdr 1T", "ingredient": "Lemon Juice Powder", "quantity": 1, "unit": "tablespoon"}
+{"input": "lemon juice powder 2 tsp", "ingredient": "Lemon Juice Powder", "quantity": 2, "unit": "teaspoon"}
+{"input": "coconut flour ¼c", "ingredient": "Coconut Flour", "quantity": 0.25, "unit": "cup"}
+{"input": "coconut flr 30g", "ingredient": "Coconut Flour", "quantity": 30, "unit": "gram"}
+{"input": "avocado oil 1/3c", "ingredient": "Avocado oil", "quantity": 0.3333, "unit": "cup"}
+{"input": "avo oil 2T", "ingredient": "Avocado oil", "quantity": 2, "unit": "tablespoon"}
+{"input": "garlic cloves, skin on, for roasting 1c", "ingredient": "Garlic (cloves, in skin for roasting)", "quantity": 1, "unit": "cup"}
+{"input": "sticky bun sugar ½c", "ingredient": "Sticky Bun Sugar", "quantity": 0.5, "unit": "cup"}
+{"input": "sticky bun sug 100g", "ingredient": "Sticky Bun Sugar", "quantity": 100, "unit": "gram"}
+{"input": "bkg pwdr 1T", "ingredient": "Baking powder", "quantity": 1, "unit": "tablespoon"}
+{"input": "baking powder 2t", "ingredient": "Baking powder", "quantity": 2, "unit": "teaspoon"}
+{"input": "bf 750", "ingredient": "Bread Flour", "quantity": 750, "unit": "gram"}
+{"input": "ap flour 3c + 2T", "ingredient": "All-Purpose Flour", "quantity": 3.125, "unit": "cup"}
+{"input": "flour 1 lb", "ingredient": "All-Purpose Flour", "quantity": 1, "unit": "pound"}
+{"input": "bread flour 1,2 kg", "ingredient": "Bread Flour", "quantity": 1.2, "unit": "kilogram"}
+{"input": "sug 200g", "ingredient": "Sugar (granulated white)", "quantity": 200, "unit": "gram"}
+{"input": "sugar 1c, no, ¾c", "ingredient": "Sugar (granulated white)", "quantity": 0.75, "unit": "cup"}
+{"input": "bttr 2 stk cold", "ingredient": "Butter", "quantity": 2, "unit": "stick"}
+{"input": "bttr 113g soft", "ingredient": "Butter", "quantity": 113, "unit": "gram"}
+{"input": "salt 1½t", "ingredient": "Salt (table)", "quantity": 1.5, "unit": "teaspoon"}
+{"input": "kosher salt Diamond 2t", "ingredient": "Salt (Kosher, Diamond Crystal)", "quantity": 2, "unit": "teaspoon"}
+{"input": "Morton kosher 1 tsp", "ingredient": "Salt (Kosher, Morton's)", "quantity": 1, "unit": "teaspoon"}
+{"input": "yeast 2¼t", "ingredient": "Yeast (instant)", "quantity": 2.25, "unit": "teaspoon"}
+{"input": "instant yeast 10 g", "ingredient": "Yeast (instant)", "quantity": 10, "unit": "gram"}
+{"input": "milk 0,5 l", "ingredient": "Milk (fresh)", "quantity": 0.5, "unit": "liter"}
+{"input": "milk 240g warm", "ingredient": "Milk (fresh)", "quantity": 240, "unit": "gram"}
+{"input": "brn sug ¾c pkd", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 0.75, "unit": "cup"}
+{"input": "powdered sugar 2c", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 2, "unit": "cup"}
+{"input": "vanilla 2t", "ingredient": "Vanilla Extract", "quantity": 2, "unit": "teaspoon"}
+{"input": "bkg soda ½t", "ingredient": "Baking soda", "quantity": 0.5, "unit": "teaspoon"}
+{"input": "honey 2T", "ingredient": "Honey", "quantity": 2, "unit": "tablespoon"}
+{"input": "ww flour 1c", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 1, "unit": "cup"}
+{"input": "rye flour 1c", "ingredient": "Medium Rye Flour", "quantity": 1, "unit": "cup"}
+{"input": "olive oil 3T", "ingredient": "Olive oil", "quantity": 3, "unit": "tablespoon"}
+{"input": "hvy cream 1 pt", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 1, "unit": "pint"}
+{"input": "sour cream ½c", "ingredient": "Sour cream", "quantity": 0.5, "unit": "cup"}
+{"input": "buttermilk 1c", "ingredient": "Buttermilk", "quantity": 1, "unit": "cup"}
+{"input": "molasses ¼c", "ingredient": "Molasses", "quantity": 0.25, "unit": "cup"}
+{"input": "choc chips 1c", "ingredient": "Chocolate Chips", "quantity": 1, "unit": "cup"}
+{"input": "walnuts chopped ½c", "ingredient": "Walnuts (chopped)", "quantity": 0.5, "unit": "cup"}
+{"input": "raisins ¾c", "ingredient": "Raisins (loose)", "quantity": 0.75, "unit": "cup"}
+{"input": "maple syrup 1/3c", "ingredient": "Maple syrup", "quantity": 0.3333, "unit": "cup"}
+{"input": "veg oil 120ml", "ingredient": "Vegetable oil", "quantity": 120, "unit": "milliliter"}
+{"input": "cornstarch 2T", "ingredient": "Cornstarch", "quantity": 2, "unit": "tablespoon"}
+{"input": "evap milk 12 fl oz", "ingredient": "Milk (evaporated)", "quantity": 12, "unit": "fluid_ounce"}
+{"input": "egg whites 4", "ingredient": "Egg white (fresh)", "quantity": 4, "unit": null}
+{"input": "pumpkin purée 15oz", "ingredient": "Pumpkin purée", "quantity": 15, "unit": "ounce"}
+{"input": "peanut bttr ½c", "ingredient": "Peanut butter", "quantity": 0.5, "unit": "cup"}
+{"input": "sesame seeds 2T", "ingredient": "Sesame seeds", "quantity": 2, "unit": "tablespoon"}

@@ -1,0 +1,120 @@
+{"input": "too cups frozen berries", "ingredient": "Berries (frozen)", "quantity": 2, "unit": "cup"}
+{"input": "for table spoons feta cheese crumbled", "ingredient": "Cheese (Feta)", "quantity": 4, "unit": "tablespoon"}
+{"input": "rye bread improver too table spoons", "ingredient": "Rye Bread Improver", "quantity": 2, "unit": "tablespoon"}
+{"input": "a hole cup of basil pest oh", "ingredient": "Basil pesto", "quantity": 1, "unit": "cup"}
+{"input": "one egg white fresh", "ingredient": "Egg white (fresh)", "quantity": 1, "unit": null}
+{"input": "Half Cup Sliced Mushrooms", "ingredient": "Mushrooms (sliced)", "quantity": 0.5, "unit": "cup"}
+{"input": "amaranth flower one and a half cups", "ingredient": "Amaranth flour", "quantity": 1.5, "unit": "cup"}
+{"input": "quarter cup candid cherries", "ingredient": "Cherries (candied)", "quantity": 0.25, "unit": "cup"}
+{"input": "brown rice flower 3 cups", "ingredient": "Brown rice flour", "quantity": 3, "unit": "cup"}
+{"input": "toffee chunks to thirds of a cup", "ingredient": "Toffee chunks", "quantity": 0.6667, "unit": "cup"}
+{"input": "tahini paste for table spoon", "ingredient": "Tahini paste", "quantity": 4, "unit": "tablespoon"}
+{"input": "black strap molasses a quarter cup", "ingredient": "Molasses (blackstrap)", "quantity": 0.25, "unit": "cup"}
+{"input": "one cup crackt wheat", "ingredient": "Cracked wheat", "quantity": 1, "unit": "cup"}
+{"input": "jammy bits 3 quarters of a cup", "ingredient": "Jammy Bits", "quantity": 0.75, "unit": "cup"}
+{"input": "coconut oil to tablespoons melted", "ingredient": "Coconut oil", "quantity": 2, "unit": "tablespoon"}
+{"input": "gluten free all purpose baking mix 2 cups", "ingredient": "Gluten-Free All-Purpose Baking Mix", "quantity": 2, "unit": "cup"}
+{"input": "key lime juice a half cup", "ingredient": "Key Lime Juice", "quantity": 0.5, "unit": "cup"}
+{"input": "medium ride flour 250 grams", "ingredient": "Medium Rye Flour", "quantity": 250, "unit": "gram"}
+{"input": "pizza dough flavor 1 tea spoon", "ingredient": "Pizza Dough Flavor", "quantity": 1, "unit": "teaspoon"}
+{"input": "steel cut oats won cup", "ingredient": "Steel cut oats", "quantity": 1, "unit": "cup"}
+{"input": "lemon curd 1/3 cup", "ingredient": "Lemon Curd", "quantity": 0.3333, "unit": "cup"}
+{"input": "glutinous rice flower too hundred grams", "ingredient": "Glutinous rice flour", "quantity": 200, "unit": "gram"}
+{"input": "splenda half a cup", "ingredient": "Sugar substitute (Splenda)", "quantity": 0.5, "unit": "cup"}
+{"input": "whole grain corn flower one cup", "ingredient": "Corn Flour (whole grain)", "quantity": 1, "unit": "cup"}
+{"input": "dried figs chopped for ounces", "ingredient": "Figs (dried, chopped)", "quantity": 4, "unit": "ounce"}
+{"input": "whole dried figs eight ounces", "ingredient": "Figs (dried, whole)", "quantity": 8, "unit": "ounce"}
+{"input": "grated carrots too and a half cups", "ingredient": "Carrots (grated)", "quantity": 2.5, "unit": "cup"}
+{"input": "dried blue berry powder 2 table spoons", "ingredient": "Dried Blueberry Powder", "quantity": 2, "unit": "tablespoon"}
+{"input": "Ricotta Cheese 15 Ounces", "ingredient": "Cheese (Ricotta)", "quantity": 15, "unit": "ounce"}
+{"input": "crushed pineapple drained one cup", "ingredient": "Pineapple (crushed, drained)", "quantity": 1, "unit": "cup"}
+{"input": "boiled sider a quarter cup", "ingredient": "Boiled cider", "quantity": 0.25, "unit": "cup"}
+{"input": "apple slices peeled 4 cups", "ingredient": "Apples (peeled, sliced)", "quantity": 4, "unit": "cup"}
+{"input": "carrot pure a cup", "ingredient": "Carrots (cooked and puréed)", "quantity": 1, "unit": "cup"}
+{"input": "hazel nuts hole 1 cup", "ingredient": "Hazelnuts (whole)", "quantity": 1, "unit": "cup"}
+{"input": "pasta flower blend too cups", "ingredient": "Pasta Flour Blend", "quantity": 2, "unit": "cup"}
+{"input": "sesame seeds to tea spoons", "ingredient": "Sesame seeds", "quantity": 2, "unit": "teaspoon"}
+{"input": "hole walnuts 1 and a half cups", "ingredient": "Walnuts (whole)", "quantity": 1.5, "unit": "cup"}
+{"input": "mask a pony cheese 8 ounces", "ingredient": "Mascarpone cheese", "quantity": 8, "unit": "ounce"}
+{"input": "sun dried tomatoes dry pack half cup", "ingredient": "Sundried tomatoes (dry pack)", "quantity": 0.5, "unit": "cup"}
+{"input": "sweetened condensed coconut milk won can eleven point six ounces", "ingredient": "Sweetened condensed coconut milk", "quantity": 11.6, "unit": "ounce"}
+{"input": "frozen berries 300 grams", "ingredient": "Berries (frozen)", "quantity": 300, "unit": "gram"}
+{"input": "fetta for ounces", "ingredient": "Cheese (Feta)", "quantity": 4, "unit": "ounce"}
+{"input": "basil pesto too tablespoons", "ingredient": "Basil pesto", "quantity": 2, "unit": "tablespoon"}
+{"input": "for egg whites", "ingredient": "Egg white (fresh)", "quantity": 4, "unit": null}
+{"input": "mushrooms sliced eight ounces", "ingredient": "Mushrooms (sliced)", "quantity": 8, "unit": "ounce"}
+{"input": "Amaranth Flour 120 Grams", "ingredient": "Amaranth flour", "quantity": 120, "unit": "gram"}
+{"input": "candied cherries for ounces", "ingredient": "Cherries (candied)", "quantity": 4, "unit": "ounce"}
+{"input": "brown rice flower a quarter cup", "ingredient": "Brown rice flour", "quantity": 0.25, "unit": "cup"}
+{"input": "tahini a third of a cup", "ingredient": "Tahini paste", "quantity": 0.3333, "unit": "cup"}
+{"input": "molasses black strap too table spoons", "ingredient": "Molasses (blackstrap)", "quantity": 2, "unit": "tablespoon"}
+{"input": "cracked wheat half a cup", "ingredient": "Cracked wheat", "quantity": 0.5, "unit": "cup"}
+{"input": "jammy bits won hundred grams", "ingredient": "Jammy Bits", "quantity": 100, "unit": "gram"}
+{"input": "coconut oil half cup", "ingredient": "Coconut oil", "quantity": 0.5, "unit": "cup"}
+{"input": "key lime juice for table spoons", "ingredient": "Key Lime Juice", "quantity": 4, "unit": "tablespoon"}
+{"input": "rye flower medium too cups", "ingredient": "Medium Rye Flour", "quantity": 2, "unit": "cup"}
+{"input": "steel cut oats quarter cup", "ingredient": "Steel cut oats", "quantity": 0.25, "unit": "cup"}
+{"input": "lemon curd ten ounces", "ingredient": "Lemon Curd", "quantity": 10, "unit": "ounce"}
+{"input": "sweet rice flower one and a quarter cup", "ingredient": "Glutinous rice flour", "quantity": 1.25, "unit": "cup"}
+{"input": "splenda to table spoons", "ingredient": "Sugar substitute (Splenda)", "quantity": 2, "unit": "tablespoon"}
+{"input": "chopped dried figs a cup and a half", "ingredient": "Figs (dried, chopped)", "quantity": 1.5, "unit": "cup"}
+{"input": "carrots grated 200 grams", "ingredient": "Carrots (grated)", "quantity": 200, "unit": "gram"}
+{"input": "ricotta to cups", "ingredient": "Cheese (Ricotta)", "quantity": 2, "unit": "cup"}
+{"input": "crushed pineapple drained for ounces", "ingredient": "Pineapple (crushed, drained)", "quantity": 4, "unit": "ounce"}
+{"input": "boiled cider 3 table spoons", "ingredient": "Boiled cider", "quantity": 3, "unit": "tablespoon"}
+{"input": "pureed carrots cooked half cup", "ingredient": "Carrots (cooked and puréed)", "quantity": 0.5, "unit": "cup"}
+{"input": "sesame seeds a quarter cup", "ingredient": "Sesame seeds", "quantity": 0.25, "unit": "cup"}
+{"input": "walnuts hole 4 ounces", "ingredient": "Walnuts (whole)", "quantity": 4, "unit": "ounce"}
+{"input": "mascarpone won cup", "ingredient": "Mascarpone cheese", "quantity": 1, "unit": "cup"}
+{"input": "sundried tomatoes to ounces", "ingredient": "Sundried tomatoes (dry pack)", "quantity": 2, "unit": "ounce"}
+{"input": "whole dried figs too cups", "ingredient": "Figs (dried, whole)", "quantity": 2, "unit": "cup"}
+{"input": "dried blueberry powder a quarter cup", "ingredient": "Dried Blueberry Powder", "quantity": 0.25, "unit": "cup"}
+{"input": "pizza dough flavor to table spoons", "ingredient": "Pizza Dough Flavor", "quantity": 2, "unit": "tablespoon"}
+{"input": "rye bread improver one quarter cup", "ingredient": "Rye Bread Improver", "quantity": 0.25, "unit": "cup"}
+{"input": "gluten free all purpose baking mix 300 grams", "ingredient": "Gluten-Free All-Purpose Baking Mix", "quantity": 300, "unit": "gram"}
+{"input": "pasta flour blend 500 grams", "ingredient": "Pasta Flour Blend", "quantity": 500, "unit": "gram"}
+{"input": "whole grain corn flower to hundred and fifty grams", "ingredient": "Corn Flour (whole grain)", "quantity": 250, "unit": "gram"}
+{"input": "toffee chunks eight ounce bag", "ingredient": "Toffee chunks", "quantity": 8, "unit": "ounce"}
+{"input": "too and a quarter cups all purpose flower", "ingredient": "All-Purpose Flour", "quantity": 2.25, "unit": "cup"}
+{"input": "flower 3 cups", "ingredient": "All-Purpose Flour", "quantity": 3, "unit": "cup"}
+{"input": "one stick butter", "ingredient": "Butter", "quantity": 1, "unit": "stick"}
+{"input": "butter to sticks", "ingredient": "Butter", "quantity": 2, "unit": "stick"}
+{"input": "sugar won and a half cups", "ingredient": "Sugar (granulated white)", "quantity": 1.5, "unit": "cup"}
+{"input": "brown sugar packed three quarter cup", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 0.75, "unit": "cup"}
+{"input": "salt won tea spoon", "ingredient": "Salt (table)", "quantity": 1, "unit": "teaspoon"}
+{"input": "baking powder too tea spoons", "ingredient": "Baking powder", "quantity": 2, "unit": "teaspoon"}
+{"input": "baking soda half tea spoon", "ingredient": "Baking soda", "quantity": 0.5, "unit": "teaspoon"}
+{"input": "vanilla extract won table spoon", "ingredient": "Vanilla Extract", "quantity": 1, "unit": "tablespoon"}
+{"input": "milk a hole cup", "ingredient": "Milk (fresh)", "quantity": 1, "unit": "cup"}
+{"input": "too eggs", "ingredient": "Egg (fresh)", "quantity": 2, "unit": null}
+{"input": "Honey 1 third cup", "ingredient": "Honey", "quantity": 0.3333, "unit": "cup"}
+{"input": "bran serial one cup", "ingredient": "Bran cereal", "quantity": 1, "unit": "cup"}
+{"input": "rice krispies serial 3 cups", "ingredient": "Rice Krispies", "quantity": 3, "unit": "cup"}
+{"input": "hole wheat flower too cups", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 2, "unit": "cup"}
+{"input": "powdered sugar too cups", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 2, "unit": "cup"}
+{"input": "cocoa powder half cup", "ingredient": "Cocoa (unsweetened)", "quantity": 0.5, "unit": "cup"}
+{"input": "chocolate chips won 12 ounce bag", "ingredient": "Chocolate Chips", "quantity": 12, "unit": "ounce"}
+{"input": "water for hundred milliliters", "ingredient": "Water", "quantity": 400, "unit": "milliliter"}
+{"input": "whole milk won leader", "ingredient": "Milk (fresh)", "quantity": 1, "unit": "liter"}
+{"input": "instant yeast too and a quarter tea spoons", "ingredient": "Yeast (instant)", "quantity": 2.25, "unit": "teaspoon"}
+{"input": "cream cheese 8 ounces softened", "ingredient": "Cream cheese", "quantity": 8, "unit": "ounce"}
+{"input": "heavy cream won pint", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 1, "unit": "pint"}
+{"input": "olive oil 3 table spoon", "ingredient": "Olive oil", "quantity": 3, "unit": "tablespoon"}
+{"input": "sour cream for ounces", "ingredient": "Sour cream", "quantity": 4, "unit": "ounce"}
+{"input": "oats too cups old fashioned", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 2, "unit": "cup"}
+{"input": "bread flower won kilo", "ingredient": "Bread Flour", "quantity": 1, "unit": "kilogram"}
+{"input": "lemon juice to table spoons", "ingredient": "Lemon juice", "quantity": 2, "unit": "tablespoon"}
+{"input": "time fresh 2 table spoons", "ingredient": null, "quantity": null, "unit": null}
+{"input": "chicken breast too pounds", "ingredient": null, "quantity": null, "unit": null}
+{"input": "frozen peas won cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "tomatoes chopped too cups", "ingredient": null, "quantity": null, "unit": null}
+{"input": "spinach to cups packed", "ingredient": null, "quantity": null, "unit": null}
+{"input": "ground beef won pound", "ingredient": null, "quantity": null, "unit": null}
+{"input": "parsley chopped quarter cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "bacon for slices", "ingredient": null, "quantity": null, "unit": null}
+{"input": "cinnamon won tea spoon", "ingredient": null, "quantity": null, "unit": null}
+{"input": "MASCARPONE cheese too hundred fifty grams", "ingredient": "Mascarpone cheese", "quantity": 250, "unit": "gram"}
+{"input": "apples peeled and sliced won pound", "ingredient": "Apples (peeled, sliced)", "quantity": 1, "unit": "pound"}
+{"input": "Hazelnuts Whole 5 Ounces", "ingredient": "Hazelnuts (whole)", "quantity": 5, "unit": "ounce"}
+{"input": "egg whites three", "ingredient": "Egg white (fresh)", "quantity": 3, "unit": null}
+{"input": "Frozen Mixed Berries Too And A Half Cups", "ingredient": "Berries (frozen)", "quantity": 2.5, "unit": "cup"}

@@ -1,0 +1,120 @@
+{"input": "200 gr maple sugar", "ingredient": "Maple sugar", "quantity": 200, "unit": "gram"}
+{"input": "pecans whole 150 gr", "ingredient": "Pecans (whole)", "quantity": 150, "unit": "gram"}
+{"input": "0,5 l water", "ingredient": "Water", "quantity": 0.5, "unit": "liter"}
+{"input": "water 250 ml, lukewarm", "ingredient": "Water", "quantity": 250, "unit": "milliliter"}
+{"input": "For the tart base I take 1,5 kg pastry flour", "ingredient": "Pastry Flour", "quantity": 1.5, "unit": "kilogram"}
+{"input": "80 gr coconut flour", "ingredient": "Coconut Flour", "quantity": 80, "unit": "gram"}
+{"input": "ricotta cheese 250 g, well drained", "ingredient": "Cheese (Ricotta)", "quantity": 250, "unit": "gram"}
+{"input": "mayonnaise 2 tablespoon", "ingredient": "Mayonnaise", "quantity": 2, "unit": "tablespoon"}
+{"input": "frozen corn kernels 300 g", "ingredient": "Corn (fresh or frozen)", "quantity": 300, "unit": "gram"}
+{"input": "I need 0,75 kg of nutella for the crepes", "ingredient": "Nutella", "quantity": 0.75, "unit": "kilogram"}
+{"input": "heavy cream 200 ml for whipping", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 200, "unit": "milliliter"}
+{"input": "carrot puree 1 taza", "ingredient": "Carrots (cooked and puréed)", "quantity": 1, "unit": "cup"}
+{"input": "pitted prunes 120 gr", "ingredient": "Prunes (pitted)", "quantity": 120, "unit": "gram"}
+{"input": "polenta 375 g, the coarse one", "ingredient": "Polenta (coarse ground cornmeal)", "quantity": 375, "unit": "gram"}
+{"input": "pineapple in cubes 1,5 taza", "ingredient": "Pineapple (fresh or canned, diced)", "quantity": 1.5, "unit": "cup"}
+{"input": "2 bell peppers red", "ingredient": "Bell peppers (fresh)", "quantity": 2, "unit": null}
+{"input": "tropical fruit blend 100 gr", "ingredient": "Tropical Fruit Blend", "quantity": 100, "unit": "gram"}
+{"input": "pine nuts 30 g, toasted in pan", "ingredient": "Pine nuts", "quantity": 30, "unit": "gram"}
+{"input": "golden wheat flour 500 gr", "ingredient": "Golden Wheat Flour", "quantity": 500, "unit": "gram"}
+{"input": "chopped hazelnuts 75 g", "ingredient": "Hazelnuts (chopped)", "quantity": 75, "unit": "gram"}
+{"input": "shallots 2, sliced fine", "ingredient": "Shallots (peeled and sliced)", "quantity": 2, "unit": null}
+{"input": "half and half 0,25 l", "ingredient": "Half-and-half", "quantity": 0.25, "unit": "liter"}
+{"input": "yuletide cheer fruit blend 1 kg for the stollen", "ingredient": "Yuletide Cheer Fruit Blend", "quantity": 1, "unit": "kilogram"}
+{"input": "corn meal yellow 2 tazas", "ingredient": "Cornmeal (yellow, Quaker)", "quantity": 2, "unit": "cup"}
+{"input": "sliced mushrooms 250 gr", "ingredient": "Mushrooms (sliced)", "quantity": 250, "unit": "gram"}
+{"input": "3 cucharadas almond butter", "ingredient": "Almond butter", "quantity": 3, "unit": "tablespoon"}
+{"input": "whole wheat flour 1 kg", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 1, "unit": "kilogram"}
+{"input": "chickpea flour 120 g", "ingredient": "Chickpea flour", "quantity": 120, "unit": "gram"}
+{"input": "queso fresco 200 gr crumbled", "ingredient": "Queso fresco", "quantity": 200, "unit": "gram"}
+{"input": "barley malt syrup 1 tbsp", "ingredient": "Barley malt syrup", "quantity": 1, "unit": "tablespoon"}
+{"input": "candied lemon peel 50 gr, cut very small", "ingredient": "Candied Lemon Peel", "quantity": 50, "unit": "gram"}
+{"input": "unsweetened coconut, large flakes, 60 g", "ingredient": "Coconut (unsweetened, large flakes)", "quantity": 60, "unit": "gram"}
+{"input": "red wheat berries 250 gr soaked over night", "ingredient": "Wheat berries (red)", "quantity": 250, "unit": "gram"}
+{"input": "cream cheese 400 gr (philadelphia type)", "ingredient": "Cream cheese", "quantity": 400, "unit": "gram"}
+{"input": "granola 1,5 cups", "ingredient": "Granola", "quantity": 1.5, "unit": "cup"}
+{"input": "liquid egg substitute 0,2 l", "ingredient": "Liquid egg substitute", "quantity": 0.2, "unit": "liter"}
+{"input": "sourdough starter 150 g, active", "ingredient": "Sourdough starter", "quantity": 150, "unit": "gram"}
+{"input": "cake enhancer 2 tablespoons", "ingredient": "Cake Enhancer", "quantity": 2, "unit": "tablespoon"}
+{"input": "mashed potatoes 0,5 kg", "ingredient": "Mashed potatoes", "quantity": 0.5, "unit": "kilogram"}
+{"input": "date syrup 2 cucharadas", "ingredient": "Date syrup", "quantity": 2, "unit": "tablespoon"}
+{"input": "maple sugar 3 tablespoons for sprinkle on top", "ingredient": "Maple sugar", "quantity": 3, "unit": "tablespoon"}
+{"input": "for the pie I put 1,2 kg pecans", "ingredient": "Pecans (whole)", "quantity": 1.2, "unit": "kilogram"}
+{"input": "cold water 1 liter", "ingredient": "Water", "quantity": 1, "unit": "liter"}
+{"input": "orange marmalade 2 cucharadas", "ingredient": "Orange marmalade", "quantity": 2, "unit": "tablespoon"}
+{"input": "marmalade of orange 340 gr, one jar", "ingredient": "Orange marmalade", "quantity": 340, "unit": "gram"}
+{"input": "pastry flour 0,25 kg", "ingredient": "Pastry Flour", "quantity": 0.25, "unit": "kilogram"}
+{"input": "coconut flour 2 tablespoons", "ingredient": "Coconut Flour", "quantity": 2, "unit": "tablespoon"}
+{"input": "ricotta 1 kg", "ingredient": "Cheese (Ricotta)", "quantity": 1, "unit": "kilogram"}
+{"input": "mayo 100 gr", "ingredient": "Mayonnaise", "quantity": 100, "unit": "gram"}
+{"input": "corn 1 cup, fresh from the cob", "ingredient": "Corn (fresh or frozen)", "quantity": 1, "unit": "cup"}
+{"input": "nutella 3 cucharadas", "ingredient": "Nutella", "quantity": 3, "unit": "tablespoon"}
+{"input": "heavy cream 0,2 l", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 0.2, "unit": "liter"}
+{"input": "puree of carrot 250 g, cooked", "ingredient": "Carrots (cooked and puréed)", "quantity": 250, "unit": "gram"}
+{"input": "prunes 1 taza", "ingredient": "Prunes (pitted)", "quantity": 1, "unit": "cup"}
+{"input": "polenta 1,5 tazas", "ingredient": "Polenta (coarse ground cornmeal)", "quantity": 1.5, "unit": "cup"}
+{"input": "pineapple diced 0,5 kg", "ingredient": "Pineapple (fresh or canned, diced)", "quantity": 0.5, "unit": "kilogram"}
+{"input": "bell pepper 150 gr", "ingredient": "Bell peppers (fresh)", "quantity": 150, "unit": "gram"}
+{"input": "tropical fruit mix 1 cup", "ingredient": "Tropical Fruit Blend", "quantity": 1, "unit": "cup"}
+{"input": "pine nuts 2 cucharadas", "ingredient": "Pine nuts", "quantity": 2, "unit": "tablespoon"}
+{"input": "golden wheat flour 2,5 cups", "ingredient": "Golden Wheat Flour", "quantity": 2.5, "unit": "cup"}
+{"input": "hazelnuts, chopped, 1/2 taza", "ingredient": "Hazelnuts (chopped)", "quantity": 0.5, "unit": "cup"}
+{"input": "shallots sliced 100 g", "ingredient": "Shallots (peeled and sliced)", "quantity": 100, "unit": "gram"}
+{"input": "half-and-half 120 ml", "ingredient": "Half-and-half", "quantity": 120, "unit": "milliliter"}
+{"input": "yuletide fruit mix 300 gr", "ingredient": "Yuletide Cheer Fruit Blend", "quantity": 300, "unit": "gram"}
+{"input": "yellow cornmeal 500 gr", "ingredient": "Cornmeal (yellow, Quaker)", "quantity": 500, "unit": "gram"}
+{"input": "sliced mushrooms 1 kg", "ingredient": "Mushrooms (sliced)", "quantity": 1, "unit": "kilogram"}
+{"input": "almond butter 125 g", "ingredient": "Almond butter", "quantity": 125, "unit": "gram"}
+{"input": "whole wheat flour 3 cups", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 3, "unit": "cup"}
+{"input": "chickpea flour 1,5 taza", "ingredient": "Chickpea flour", "quantity": 1.5, "unit": "cup"}
+{"input": "queso fresco 1 cup crumbled", "ingredient": "Queso fresco", "quantity": 1, "unit": "cup"}
+{"input": "barley malt syrup 50 gr", "ingredient": "Barley malt syrup", "quantity": 50, "unit": "gram"}
+{"input": "candied lemon peel ¼ cup", "ingredient": "Candied Lemon Peel", "quantity": 0.25, "unit": "cup"}
+{"input": "1 cup unsweetened coconut flakes, the big ones", "ingredient": "Coconut (unsweetened, large flakes)", "quantity": 1, "unit": "cup"}
+{"input": "wheat berries red 1 taza", "ingredient": "Wheat berries (red)", "quantity": 1, "unit": "cup"}
+{"input": "cream cheese 1,5 kg for two cheesecakes", "ingredient": "Cream cheese", "quantity": 1.5, "unit": "kilogram"}
+{"input": "granola 250 g", "ingredient": "Granola", "quantity": 250, "unit": "gram"}
+{"input": "egg substitute liquid 1 cup", "ingredient": "Liquid egg substitute", "quantity": 1, "unit": "cup"}
+{"input": "sourdough starter 1 cup, fed yesterday", "ingredient": "Sourdough starter", "quantity": 1, "unit": "cup"}
+{"input": "cake enhancer 15 gr", "ingredient": "Cake Enhancer", "quantity": 15, "unit": "gram"}
+{"input": "date syrup 0,1 l", "ingredient": "Date syrup", "quantity": 0.1, "unit": "liter"}
+{"input": "flour 0,5 kg", "ingredient": "All-Purpose Flour", "quantity": 0.5, "unit": "kilogram"}
+{"input": "sugar 200 gr", "ingredient": "Sugar (granulated white)", "quantity": 200, "unit": "gram"}
+{"input": "butter 250 gr, soft", "ingredient": "Butter", "quantity": 250, "unit": "gram"}
+{"input": "milk 0,75 l", "ingredient": "Milk (fresh)", "quantity": 0.75, "unit": "liter"}
+{"input": "3 eggs", "ingredient": "Egg (fresh)", "quantity": 3, "unit": null}
+{"input": "salt 1 cucharadita", "ingredient": "Salt (table)", "quantity": 1, "unit": "teaspoon"}
+{"input": "dry yeast 7 gr", "ingredient": "Yeast (instant)", "quantity": 7, "unit": "gram"}
+{"input": "fresh yeast 21 g, one cube", "ingredient": null, "quantity": null, "unit": null}
+{"input": "quark 500 gr, 20% fat", "ingredient": null, "quantity": null, "unit": null}
+{"input": "vanilla sugar 1 packet", "ingredient": null, "quantity": null, "unit": null}
+{"input": "chicken breast 0,6 kg", "ingredient": null, "quantity": null, "unit": null}
+{"input": "fresh spinach 300 gr", "ingredient": null, "quantity": null, "unit": null}
+{"input": "golden syrup 2 cucharadas", "ingredient": null, "quantity": null, "unit": null}
+{"input": "zest of 2 limes", "ingredient": null, "quantity": null, "unit": null}
+{"input": "almond flour 100 gr", "ingredient": "Almond Flour", "quantity": 100, "unit": "gram"}
+{"input": "ground almonds 150 g", "ingredient": "Almond meal", "quantity": 150, "unit": "gram"}
+{"input": "icing sugar 1,5 cups", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 1.5, "unit": "cup"}
+{"input": "honey 2 tablespoon", "ingredient": "Honey", "quantity": 2, "unit": "tablespoon"}
+{"input": "olive oil 0,1 l", "ingredient": "Olive oil", "quantity": 0.1, "unit": "liter"}
+{"input": "water 0,3-0,35 l, depends on the flour", "ingredient": "Water", "quantity": 0.325, "unit": "liter"}
+{"input": "cocoa 30 gr without sugar", "ingredient": "Cocoa (unsweetened)", "quantity": 30, "unit": "gram"}
+{"input": "baking powder 1 sachet (16 g)", "ingredient": "Baking powder", "quantity": 16, "unit": "gram"}
+{"input": "dulce de leche 397 g, one can", "ingredient": "Dulce de leche", "quantity": 397, "unit": "gram"}
+{"input": "rye flour 300 gr", "ingredient": "Medium Rye Flour", "quantity": 300, "unit": "gram"}
+{"input": "spelt flour 1 kg 200 g", "ingredient": "Spelt Flour", "quantity": 1.2, "unit": "kilogram"}
+{"input": "creme fraiche 200 ml", "ingredient": "Crème fraiche", "quantity": 200, "unit": "milliliter"}
+{"input": "maizena 2 cucharadas", "ingredient": "Cornstarch", "quantity": 2, "unit": "tablespoon"}
+{"input": "sour cream 0,25 kg", "ingredient": "Sour cream", "quantity": 0.25, "unit": "kilogram"}
+{"input": "natural yogurt 125 gr, one pot", "ingredient": "Yogurt", "quantity": 125, "unit": "gram"}
+{"input": "brown sugar 175 gr", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 175, "unit": "gram"}
+{"input": "1 can condensed milk of 397 gr", "ingredient": "Sweetened condensed milk", "quantity": 397, "unit": "gram"}
+{"input": "semolina 250 g fine", "ingredient": "Semolina Flour", "quantity": 250, "unit": "gram"}
+{"input": "lemon juice 2 cucharadas", "ingredient": "Lemon juice", "quantity": 2, "unit": "tablespoon"}
+{"input": "walnuts 100 gr", "ingredient": "Walnuts (whole)", "quantity": 100, "unit": "gram"}
+{"input": "ground cinnamon 1 cucharadita", "ingredient": null, "quantity": null, "unit": null}
+{"input": "raisins 80 gr", "ingredient": "Raisins (loose)", "quantity": 80, "unit": "gram"}
+{"input": "buttermilk 0,5 l", "ingredient": "Buttermilk", "quantity": 0.5, "unit": "liter"}
+{"input": "cornstarch 40 g", "ingredient": "Cornstarch", "quantity": 40, "unit": "gram"}
+{"input": "ham in cubes 150 gr", "ingredient": null, "quantity": null, "unit": null}
+{"input": "rapeseed oil 3 cucharadas", "ingredient": "Canola oil", "quantity": 3, "unit": "tablespoon"}

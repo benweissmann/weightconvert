@@ -23,16 +23,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
     ap.add_argument("--onnx", required=True)
-    ap.add_argument("--split", default="test")
+    ap.add_argument("--split", default="test", help="calib, test, eval, or a path to a .jsonl labels file")
     ap.add_argument("--out", required=True)
     ap.add_argument("--bs", type=int, default=64)
     a = ap.parse_args()
     run = Path(a.run)
     lab = json.load(open(run / "labels.json"))
-    tok = AutoTokenizer.from_pretrained(run / "tokenizer")
+    tok = AutoTokenizer.from_pretrained(run / "tokenizer" if (run / "tokenizer").is_dir() else run)
     so = ort.SessionOptions()
     sess = ort.InferenceSession(a.onnx, so, providers=["CPUExecutionProvider"])
-    rows = read_jsonl(DATA / "eval.jsonl") if a.split == "eval" else load_splits()[a.split]
+    if a.split.endswith(".jsonl"):
+        rows = read_jsonl(Path(a.split))
+    else:
+        rows = read_jsonl(DATA / "eval.jsonl") if a.split == "eval" else load_splits()[a.split]
     out = []
     t0 = time.time()
     for s in range(0, len(rows), a.bs):

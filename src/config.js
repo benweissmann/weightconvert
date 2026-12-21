@@ -6,7 +6,7 @@ export const DATA_BASE_URL = (import.meta.env.VITE_DATA_BASE_URL ?? '').replace(
 // Encoder model files live under <model base>/encoder/<version>/. The version is
 // part of the URL, so a new model never collides with a cached old one.
 // VITE_MODEL_BASE_URL is empty in dev and for same-origin builds (served from /model).
-export const ENCODER_VERSION = 'ettin32m-v3'
+export const ENCODER_VERSION = 'ettin32m-v4'
 
 // The model stays off until it beats the parser alone on a fresh blind test set.
 // Turn it on per build with VITE_MODEL_ENABLED=true, or per visit with ?model=1.

@@ -15,6 +15,7 @@ Logistic regression keeps the browser side to a dot product (src/router.json).
 """
 import argparse
 import json
+import re
 import math
 from pathlib import Path
 
@@ -26,6 +27,29 @@ from common import DATA, Grams, grams_ok, read_jsonl
 
 FEATURES = ["enc_p_ing", "enc_p_unit", "enc_p_qty", "enc_logit_conf", "enc_shown",
             "par_shown", "par_conf", "par_steps", "same_ing", "same_grams", "words", "has_digit"]
+# Evidence the parser reports about its own answer (parsers with `signals`, PR 4 on).
+SIGNALS = ["par_abstain", "sig_exact", "sig_multi_measure", "sig_unknown_after", "sig_rivals",
+           "sig_corrected", "sig_typed_shape", "sig_unexplained", "comma_decimal",
+           "sig_shortfix", "par_band_mid", "par_band_low"]
+
+
+def signal_features(text, p):
+    """Mirror of signalFeatures in src/router.js."""
+    s = p.get("signals") or {}
+    return {
+        "par_abstain": float(p.get("abstain") is not None),
+        "sig_exact": float(s.get("matchTier") == "exact"),
+        "sig_multi_measure": float((s.get("measures") or 0) > 1),
+        "sig_unknown_after": float((s.get("unknownAfterAmount") or 0) > 0),
+        "sig_rivals": float((s.get("rivals") or 0) > 0),
+        "sig_corrected": float(bool(s.get("corrected"))),
+        "sig_typed_shape": float(bool(s.get("typedShape"))),
+        "sig_unexplained": min((s.get("unexplainedBefore") or 0) + (s.get("unexplainedAfter") or 0), 5) / 5,
+        "comma_decimal": float(re.search(r"[0-9],[0-9]", text) is not None),
+        "sig_shortfix": float(str(s.get("evidence") or "").endswith(":shortfix")),
+        "par_band_mid": float(0.5 <= (p.get("conf") or 0) < 0.85),
+        "par_band_low": float(0.15 <= (p.get("conf") or 0) < 0.5),
+    }
 
 
 def logit(p):
@@ -44,7 +68,8 @@ def features(row, e, p, grams):
         "par_steps": min(p.get("steps", 0), 5) / 5, "same_ing": float(e["ingredient"] is not None
                                                                      and e["ingredient"] == p["ingredient"]),
         "same_grams": float(same_g), "words": min(len(row["input"].split()), 30) / 30,
-        "has_digit": float(any(ch.isdigit() for ch in row["input"])),
+        "has_digit": float(re.search(r"[0-9]", row["input"]) is not None),
+        **signal_features(row["input"], p),
     }
     return [f[k] for k in FEATURES], eg, pg
 
@@ -71,7 +96,7 @@ def build(labels, enc, par, grams, known):
 
 
 def fit(X, y):
-    return LogisticRegression(C=1.0, max_iter=2000).fit(X, y)
+    return LogisticRegression(max_iter=2000).fit(X, y)
 
 
 def decide(pe, pp, cand, thr, margin=0.0):
@@ -114,7 +139,7 @@ def score(labels, choice, cand):
             "by_source": {s: sum(c[0] == s for c in choice) for s in ("enc", "par", "ask")}}
 
 
-def pick_threshold(X, ye, yp, cand, labels, target, max_regress, seed=13):
+def pick_threshold(X, ye, yp, cand, labels, target, max_regress, safety=1.0, max_ask=1.0, seed=13):
     """Cross-validated probabilities on calibration data, then the lowest threshold
     whose precision on shown answers reaches the target."""
     pe, pp = np.zeros(len(X)), np.zeros(len(X))
@@ -142,10 +167,17 @@ def pick_threshold(X, ye, yp, cand, labels, target, max_regress, seed=13):
     par_wrong = {g: wrong_rate(idx, par_choice) for g, idx in groups.items() if idx}
     for c in curve:
         ch = decide(pe, pp, cand, c["threshold"], c["margin"])
-        c["no_worse"] = all(wrong_rate(groups[g], ch) <= w for g, w in par_wrong.items())
+        # safety < 1 leaves room for calibration noise: the router must beat the parser
+        # alone by that factor on calibration data, in each group.
+        c["no_worse"] = all(wrong_rate(groups[g], ch) <= safety * w for g, w in par_wrong.items())
+        s = score(labels, ch, cand)
+        c["parser_right_now_ask_rate"] = s["parser_right_now_ask_rate"]
     ok = [c for c in curve if c["precision"] is not None and c["precision"] >= target
-          and c["parser_right_now_wrong_rate"] <= max_regress and c["no_worse"]]
-    best = max(ok, key=lambda c: (c["in_db_answered_right"], -c["margin"])) if ok else curve[-1]
+          and c["parser_right_now_wrong_rate"] <= max_regress and c["no_worse"]
+          and c["parser_right_now_ask_rate"] <= max_ask]
+    if not ok:
+        raise SystemExit("no threshold meets the constraints on calibration data; loosen them or keep the model off")
+    best = max(ok, key=lambda c: (c["in_db_answered_right"], -c["margin"]))
     return best["threshold"], best["margin"], curve
 
 
@@ -163,7 +195,17 @@ def main():
     ap.add_argument("--labels", required=True, help="the encoder's labels.json")
     ap.add_argument("--out", required=True)
     ap.add_argument("--report", help="also write the evaluation report here")
+    ap.add_argument("--safety", type=float, default=1.0,
+                    help="router wrong-shown rate must be at most this times the parser's, per group, on calibration data")
+    ap.add_argument("--max-ask", type=float, default=1.0,
+                    help="max share of parser-right inputs that may now ask instead (on calibration data)")
+    ap.add_argument("--signals", action="store_true", help="also use the parser's own evidence signals")
+    ap.add_argument("--extra", action="append", default=[],
+                    help="another test set to report: name=labels.jsonl,enc.jsonl,parser.jsonl")
     a = ap.parse_args()
+    global FEATURES
+    if a.signals:
+        FEATURES = FEATURES + SIGNALS
     grams = Grams()
     ap_labels = json.load(open(a.labels))
     known = set(ap_labels["ingredient"])
@@ -172,14 +214,15 @@ def main():
     Xc, yec, ypc, cc = build(calib, read_jsonl(a.enc_calib), read_jsonl(a.parser_calib), grams, known)
     Xt, yet, ypt, ct = build(test, read_jsonl(a.enc_test), read_jsonl(a.parser_test), grams, known)
 
-    thr, margin, curve = pick_threshold(Xc, yec, ypc, cc, calib, a.target, a.max_regress)
+    thr, margin, curve = pick_threshold(Xc, yec, ypc, cc, calib, a.target, a.max_regress, a.safety, a.max_ask)
     me, mp = fit(Xc, yec), fit(Xc, ypc)
     choice = decide(me.predict_proba(Xt)[:, 1], mp.predict_proba(Xt)[:, 1], ct, thr, margin)
     baselines = {
         "encoder_always": score(test, [("enc" if e is not None else "ask", 1) for e, _ in ct], ct),
         "parser_always": score(test, [("par" if p is not None else "ask", 1) for _, p in ct], ct),
     }
-    report = {"target_precision": a.target, "max_regress": a.max_regress, "threshold": thr, "margin": margin,
+    calib_best = next(c for c in curve if c["threshold"] == thr and c["margin"] == margin)
+    report = {"calib_cv": calib_best, "target_precision": a.target, "max_regress": a.max_regress, "safety": a.safety, "max_ask": a.max_ask, "threshold": thr, "margin": margin,
               "test": score(test, choice, ct), "baselines_test": baselines}
     if a.typed_enc:
         typed = read_jsonl(DATA / "eval.jsonl")
@@ -188,7 +231,20 @@ def main():
         report["typed_eval"] = score(typed, ch, cy)
         report["baselines_typed_eval"] = {
             "parser_always": score(typed, [("par" if p is not None else "ask", 1) for _, p in cy], cy)}
-    model = {"features": FEATURES, "threshold": thr, "margin": margin, "encoder_base": ap_labels.get("base"),
+    for spec in a.extra:
+        name, files = spec.split("=", 1)
+        lab_f, enc_f, par_f = files.split(",")
+        rows = read_jsonl(Path(lab_f))
+        Xx, _, _, cx = build(rows, read_jsonl(enc_f), read_jsonl(par_f), grams, known)
+        ch = decide(me.predict_proba(Xx)[:, 1], mp.predict_proba(Xx)[:, 1], cx, thr, margin)
+        report[name] = score(rows, ch, cx)
+        report["baselines_" + name] = {
+            "parser_always": score(rows, [("par" if p is not None else "ask", 1) for _, p in cx], cx),
+            "encoder_always": score(rows, [("enc" if e is not None else "ask", 1) for e, _ in cx], cx)}
+    # Calibrated against a parser with evidence signals: the app ignores this router
+    # (parser alone) if it runs a parser without them.
+    requires_signals = any(p.get("signals") for p in read_jsonl(a.parser_calib))
+    model = {"features": FEATURES, "requires_parser_signals": requires_signals, "threshold": thr, "margin": margin, "encoder_base": ap_labels.get("base"),
              "known_ingredients": sorted(known - {"__none__"}),
              "encoder": {"coef": me.coef_[0].round(5).tolist(), "intercept": round(float(me.intercept_[0]), 5)},
              "parser": {"coef": mp.coef_[0].round(5).tolist(), "intercept": round(float(mp.intercept_[0]), 5)}}

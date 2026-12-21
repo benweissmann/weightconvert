@@ -18,6 +18,12 @@ const unit01 = s => parseInt(createHash('sha1').update(s).digest('hex').slice(0,
 const scenarioId = id => id.replace(/[ab]$/, '');
 
 const rows = SOURCES.flatMap(readJsonl);
+// Free-form round (scripts/nl/merge-free.mjs): its splits are fixed by brief, so
+// calib and test briefs never share a writer prompt with train. Its test rows
+// stay in data/nl/free/test-free.jsonl and are only used here to block duplicates.
+const FREE = ['train', 'calib', 'test'].flatMap(s => readJsonl(`data/nl/free/${s}-free.jsonl`));
+rows.push(...FREE);
+const isFree = r => r.source?.startsWith('free-');
 
 // Typed inputs (the original generated training set, data/training.jsonl) so the
 // models also learn abbreviations like "t", "T", "tbs", "c". data/eval.jsonl stays
@@ -45,7 +51,7 @@ for (const r of rows) {
   seen.add(k); unique.push(r);
 }
 
-const test = unique.filter(r => r.split === 'test');
+const test = unique.filter(r => r.split === 'test' && !isFree(r));
 const pool = unique.filter(r => r.split !== 'test' && !evalTemplates.has(template(r.input)));
 
 // Cap any one ingredient's share of the training pool (deterministic by hash).
@@ -55,14 +61,14 @@ for (const r of pool) { const k = r.ingredient ?? '(none)'; if (!byIng.has(k)) b
 const capped = [];
 let dropped = 0;
 for (const [k, list] of byIng) {
-  list.sort((a, b) => unit01(a.id) - unit01(b.id));
+  list.sort((a, b) => (isFree(b) - isFree(a)) || (unit01(a.id) - unit01(b.id)));
   const keep = k === '(none)' ? list : list.slice(0, limit);
   dropped += list.length - keep.length;
   capped.push(...keep);
 }
 
 const train = [], calib = [];
-for (const r of capped) (unit01('calib:' + scenarioId(r.id)) < CALIB_FRACTION ? calib : train).push(r);
+for (const r of capped) ((isFree(r) ? r.split === 'calib' : unit01('calib:' + scenarioId(r.id)) < CALIB_FRACTION) ? calib : train).push(r);
 
 const write = (f, list) => writeFileSync(join(ROOT, f), list.sort((a, b) => a.id.localeCompare(b.id)).map(r => JSON.stringify(r)).join('\n') + '\n');
 write('data/nl/train-synth.jsonl', train);

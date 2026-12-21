@@ -1,0 +1,120 @@
+{"input": "soy sauce 2 tbsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "white rice flour 1 cup", "ingredient": "Rice flour (white)", "quantity": 1, "unit": "cup"}
+{"input": "sweet potato fries 1 lb", "ingredient": null, "quantity": null, "unit": null}
+{"input": "0.5 kg honey", "ingredient": "Honey", "quantity": 0.5, "unit": "kilogram"}
+{"input": "applesauce 1/2 cup", "ingredient": "Applesauce", "quantity": 0.5, "unit": "cup"}
+{"input": "fresh diced onions 1/2 c", "ingredient": "Onions (fresh, diced)", "quantity": 0.5, "unit": "cup"}
+{"input": "mochiko glutinous rice flour, 250 grams", "ingredient": "Glutinous rice flour", "quantity": 250, "unit": "gram"}
+{"input": "chickpeas, one 15 oz can", "ingredient": null, "quantity": null, "unit": null}
+{"input": "7 oz marzipan", "ingredient": "Marzipan", "quantity": 7, "unit": "ounce"}
+{"input": "1 can cream of mushroom soup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "eggnog 1 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 cup oat milk", "ingredient": null, "quantity": null, "unit": null}
+{"input": "cornstarch 2 tbsp", "ingredient": "Cornstarch", "quantity": 2, "unit": "tablespoon"}
+{"input": "how much is 3/4 cup of whole grain corn flour", "ingredient": "Corn Flour (whole grain)", "quantity": 0.75, "unit": "cup"}
+{"input": "honey 2 Tbsp", "ingredient": "Honey", "quantity": 2, "unit": "tablespoon"}
+{"input": "half a cup of Miracle Whip", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 tbsp balsamic vinegar", "ingredient": "Balsamic vinegar", "quantity": 1, "unit": "tablespoon"}
+{"input": "two tablespoons real maple syrup", "ingredient": "Maple syrup", "quantity": 2, "unit": "tablespoon"}
+{"input": "2 cups whole grain flour blend", "ingredient": "Whole Grain Flour Blend", "quantity": 2, "unit": "cup"}
+{"input": "3 tbsp pine nuts, toasted", "ingredient": "Pine nuts", "quantity": 3, "unit": "tablespoon"}
+{"input": "pumpkin pie spice 2 tsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "just 1 egg white", "ingredient": "Egg white (fresh)", "quantity": 1, "unit": null}
+{"input": "orange marmalade 1/2 cup, the thick-cut kind", "ingredient": "Orange marmalade", "quantity": 0.5, "unit": "cup"}
+{"input": "pasta sauce 1 1/2 cups", "ingredient": "Marinara/pasta sauce", "quantity": 1.5, "unit": "cup"}
+{"input": "cranberry juice 1 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "packed brown sugar - 3/4 cup", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 0.75, "unit": "cup"}
+{"input": "2 plantains", "ingredient": null, "quantity": null, "unit": null}
+{"input": "pea protein powder 1/4 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "half a cup of mayo", "ingredient": "Mayonnaise", "quantity": 0.5, "unit": "cup"}
+{"input": "12 ounces of cookie crumbs", "ingredient": "Cookie crumbs", "quantity": 12, "unit": "ounce"}
+{"input": "pineapple juice 1/2 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "rice milk 250 ml", "ingredient": null, "quantity": null, "unit": null}
+{"input": "one cup mashed banana", "ingredient": "Bananas (mashed)", "quantity": 1, "unit": "cup"}
+{"input": "pancake syrup 1/4 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "a 24 oz jar of marinara", "ingredient": "Marinara/pasta sauce", "quantity": 24, "unit": "ounce"}
+{"input": "crème fraîche, 200ml", "ingredient": "Crème fraiche", "quantity": 200, "unit": "milliliter"}
+{"input": "1 cup chopped dates", "ingredient": "Dates (chopped)", "quantity": 1, "unit": "cup"}
+{"input": "maple extract 1/2 tsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "caramel sauce 1/2 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 eggplant, diced", "ingredient": null, "quantity": null, "unit": null}
+{"input": "2 cups chopped fresh tomatoes", "ingredient": null, "quantity": null, "unit": null}
+{"input": "2 cups frozen peas", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 pint vanilla ice cream", "ingredient": null, "quantity": null, "unit": null}
+{"input": "balsamic glaze 2 tbsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "hemp seeds 3 tbsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "rice vinegar 2 tsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 lb light brown sugar", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 1, "unit": "pound"}
+{"input": "honeycomb candy, 100 g", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 cup diced onion", "ingredient": "Onions (fresh, diced)", "quantity": 1, "unit": "cup"}
+{"input": "fruitcake fruit blend, 2 cups", "ingredient": "Fruitcake Fruit Blend", "quantity": 2, "unit": "cup"}
+{"input": "wild rice 1 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "brewed coffee 1 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "orange marmalade, three tablespoons", "ingredient": "Orange marmalade", "quantity": 3, "unit": "tablespoon"}
+{"input": "lime zest 1 teaspoon", "ingredient": null, "quantity": null, "unit": null}
+{"input": "toasted sesame oil, a tablespoon", "ingredient": "Sesame oil", "quantity": 1, "unit": "tablespoon"}
+{"input": "1/3 cup molasses", "ingredient": "Molasses", "quantity": 0.3333, "unit": "cup"}
+{"input": "blackstrap molasses 1 tbsp", "ingredient": "Molasses (blackstrap)", "quantity": 1, "unit": "tablespoon"}
+{"input": "apple juice, 3/4 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "2 tsp lemon zest", "ingredient": null, "quantity": null, "unit": null}
+{"input": "mayonnaise 1 tbsp", "ingredient": "Mayonnaise", "quantity": 1, "unit": "tablespoon"}
+{"input": "coconut aminos 1 tbsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "date paste 1/3 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "dulce de leche, one 13.4 oz can", "ingredient": "Dulce de leche", "quantity": 13.4, "unit": "ounce"}
+{"input": "cocoa butter 2 oz", "ingredient": "Cocoa butter", "quantity": 2, "unit": "ounce"}
+{"input": "1 pint crème fraiche", "ingredient": "Crème fraiche", "quantity": 1, "unit": "pint"}
+{"input": "⅓ cup maple syrup", "ingredient": "Maple syrup", "quantity": 0.3333, "unit": "cup"}
+{"input": "1 tsp onion powder", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 large egg", "ingredient": "Egg (fresh)", "quantity": 1, "unit": null}
+{"input": "1 tbsp orange zest", "ingredient": null, "quantity": null, "unit": null}
+{"input": "Key lime juice 1/2 cup", "ingredient": "Key Lime Juice", "quantity": 0.5, "unit": "cup"}
+{"input": "golden syrup 3 tbsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "2 1/4 cups gluten-free all-purpose baking mix", "ingredient": "Gluten-Free All-Purpose Baking Mix", "quantity": 2.25, "unit": "cup"}
+{"input": "2 eggs", "ingredient": "Egg (fresh)", "quantity": 2, "unit": null}
+{"input": "coconut water 1 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "a cup of cookie dough", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1/4 cup beaten eggs", "ingredient": "Eggs (whole, beaten)", "quantity": 0.25, "unit": "cup"}
+{"input": "keto wheat pizza crust mix 2 cups", "ingredient": "Keto Wheat Pizza Crust Mix", "quantity": 2, "unit": "cup"}
+{"input": "pine nuts, ¼ cup", "ingredient": "Pine nuts", "quantity": 0.25, "unit": "cup"}
+{"input": "glutinous rice flour, 1 1/2 c", "ingredient": "Glutinous rice flour", "quantity": 1.5, "unit": "cup"}
+{"input": "hot cocoa mix 1/4 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "2 cinnamon sticks", "ingredient": null, "quantity": null, "unit": null}
+{"input": "dark brown sugar, 2 tablespoons packed", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 2, "unit": "tablespoon"}
+{"input": "2 tablespoons The Works bread topping", "ingredient": "The Works Bread Topping", "quantity": 2, "unit": "tablespoon"}
+{"input": "orange juice 1/2 c", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 tsp sesame oil", "ingredient": "Sesame oil", "quantity": 1, "unit": "teaspoon"}
+{"input": "apple cider vinegar 1 tbsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "peeled diced pears 1 cup", "ingredient": "Pears (peeled and diced)", "quantity": 1, "unit": "cup"}
+{"input": "1 cup canned coconut milk, shaken", "ingredient": "Coconut milk; canned, well shaken", "quantity": 1, "unit": "cup"}
+{"input": "corn flakes 2 cups", "ingredient": null, "quantity": null, "unit": null}
+{"input": "egg noodles 12 oz", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 tsp ground cinnamon", "ingredient": null, "quantity": null, "unit": null}
+{"input": "sweet rice flour (glutinous) 1 cup", "ingredient": "Glutinous rice flour", "quantity": 1, "unit": "cup"}
+{"input": "mustard seeds 1 tsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1.5 cups frozen wild blueberries", "ingredient": "Blueberries (wild, frozen)", "quantity": 1.5, "unit": "cup"}
+{"input": "8 oz sliced mushrooms", "ingredient": "Mushrooms (sliced)", "quantity": 8, "unit": "ounce"}
+{"input": "boiled cider 1/4 cup", "ingredient": "Boiled cider", "quantity": 0.25, "unit": "cup"}
+{"input": "chopped pecans 1 cup", "ingredient": "Pecans (diced)", "quantity": 1, "unit": "cup"}
+{"input": "demerara sugar 2 tbsp for the top", "ingredient": "Demerara sugar", "quantity": 2, "unit": "tablespoon"}
+{"input": "cinnamon sweet bits, 1 cup", "ingredient": "Cinnamon Sweet Bits", "quantity": 1, "unit": "cup"}
+{"input": "3/4 c diced pecans", "ingredient": "Pecans (diced)", "quantity": 0.75, "unit": "cup"}
+{"input": "1 cup salsa", "ingredient": null, "quantity": null, "unit": null}
+{"input": "almond milk 1 1/2 cups", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 1/2 cups cookie crumbs for the base", "ingredient": "Cookie crumbs", "quantity": 1.5, "unit": "cup"}
+{"input": "100g demerara sugar", "ingredient": "Demerara sugar", "quantity": 100, "unit": "gram"}
+{"input": "quarter cup candied orange peel", "ingredient": "Candied Orange Peel", "quantity": 0.25, "unit": "cup"}
+{"input": "need 1 cup mashed sweet potatoes", "ingredient": "Mashed sweet potatoes", "quantity": 1, "unit": "cup"}
+{"input": "harvest grains blend 1/2 cup", "ingredient": "Harvest Grains Blend", "quantity": 0.5, "unit": "cup"}
+{"input": "sliced mushrooms two cups", "ingredient": "Mushrooms (sliced)", "quantity": 2, "unit": "cup"}
+{"input": "one 15 oz can hominy", "ingredient": null, "quantity": null, "unit": null}
+{"input": "mashed bananas 1 1/3 cups", "ingredient": "Bananas (mashed)", "quantity": 1.3333, "unit": "cup"}
+{"input": "banana chips 1 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "cream of tartar 1/2 tsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "500 g first clear flour", "ingredient": "First Clear Flour", "quantity": 500, "unit": "gram"}
+{"input": "2 tsp sesame seeds", "ingredient": "Sesame seeds", "quantity": 2, "unit": "teaspoon"}
+{"input": "fresh apple cider 2 cups", "ingredient": null, "quantity": null, "unit": null}
+{"input": "2 tbsp ketchup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 tsp almond extract", "ingredient": null, "quantity": null, "unit": null}
+{"input": "3 egg whites", "ingredient": "Egg white (fresh)", "quantity": 3, "unit": null}
+{"input": "fondant 8 oz", "ingredient": null, "quantity": null, "unit": null}
+{"input": "candied lemon peel 1/3 c", "ingredient": "Candied Lemon Peel", "quantity": 0.3333, "unit": "cup"}

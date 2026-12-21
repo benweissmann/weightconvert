@@ -1,0 +1,120 @@
+{"input": "is it a big spoon or small spoon... the big one. 2 big spoons of peanut butter", "ingredient": "Peanut butter", "quantity": 2, "unit": "tablespoon"}
+{"input": "the white powder baking soda, 1 teaspoon", "ingredient": "Baking soda", "quantity": 1, "unit": "teaspoon"}
+{"input": "my mom says 1 cup gluten free sourdough starter", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)", "quantity": 1, "unit": "cup"}
+{"input": "gluten free sourdough starter 100 grams i think", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)", "quantity": 100, "unit": "gram"}
+{"input": "cashews the whole ones 1 cup", "ingredient": "Cashews (whole)", "quantity": 1, "unit": "cup"}
+{"input": "half a cup of cashews", "ingredient": "Cashews (whole)", "quantity": 0.5, "unit": "cup"}
+{"input": "creme fresh 2 tablespoons", "ingredient": "Crème fraiche", "quantity": 2, "unit": "tablespoon"}
+{"input": "how much is 1/2 cup creme fraiche", "ingredient": "Crème fraiche", "quantity": 0.5, "unit": "cup"}
+{"input": "we need 3 tbsp of meringue powder for the cookies", "ingredient": "Meringue powder", "quantity": 3, "unit": "tablespoon"}
+{"input": "merange powder 2 teaspoons", "ingredient": "Meringue powder", "quantity": 2, "unit": "teaspoon"}
+{"input": "½ cup harvest grains blend", "ingredient": "Harvest Grains Blend", "quantity": 0.5, "unit": "cup"}
+{"input": "harvest grains 1 cup please", "ingredient": "Harvest Grains Blend", "quantity": 1, "unit": "cup"}
+{"input": "how many grams is one cup of water", "ingredient": "Water", "quantity": 1, "unit": "cup"}
+{"input": "2 cups of water from the tap", "ingredient": "Water", "quantity": 2, "unit": "cup"}
+{"input": "250 mililiters of water", "ingredient": "Water", "quantity": 250, "unit": "milliliter"}
+{"input": "slivered almonds the skinny stick ones, 1/3 cup", "ingredient": "Almonds (slivered)", "quantity": 0.3333, "unit": "cup"}
+{"input": "slivered almonds 50 grams", "ingredient": "Almonds (slivered)", "quantity": 50, "unit": "gram"}
+{"input": "dried blueberry powder 2 tablespoons", "ingredient": "Dried Blueberry Powder", "quantity": 2, "unit": "tablespoon"}
+{"input": "blue berry powder the dried one 1 tsp", "ingredient": "Dried Blueberry Powder", "quantity": 1, "unit": "teaspoon"}
+{"input": "1 can of diced tomatoes it says 14.5 oz", "ingredient": "Tomatoes (canned, diced)", "quantity": 14.5, "unit": "ounce"}
+{"input": "canned diced tomatoes 2 cups", "ingredient": "Tomatoes (canned, diced)", "quantity": 2, "unit": "cup"}
+{"input": "i need a half cup of dried cranberries", "ingredient": "Cranberries (dried)", "quantity": 0.5, "unit": "cup"}
+{"input": "craisins one cup", "ingredient": "Cranberries (dried)", "quantity": 1, "unit": "cup"}
+{"input": "hazelnut spread 2 tablespoons (the big spoon)", "ingredient": "Hazelnut spread", "quantity": 2, "unit": "tablespoon"}
+{"input": "hazelnut spred 1/4 cup", "ingredient": "Hazelnut spread", "quantity": 0.25, "unit": "cup"}
+{"input": "homemade marshmallow spread 1 cup", "ingredient": "Marshmallow spread, homemade", "quantity": 1, "unit": "cup"}
+{"input": "the marshmallow spread we made at home, half a cup", "ingredient": "Marshmallow spread, homemade", "quantity": 0.5, "unit": "cup"}
+{"input": "1/2 cup diced pecans", "ingredient": "Pecans (diced)", "quantity": 0.5, "unit": "cup"}
+{"input": "pecans chopped up small, 1 cup", "ingredient": "Pecans (diced)", "quantity": 1, "unit": "cup"}
+{"input": "Baking Sugar Alternative - 1 cup", "ingredient": "Baking Sugar Alternative", "quantity": 1, "unit": "cup"}
+{"input": "baking sugar alternative 100 g", "ingredient": "Baking Sugar Alternative", "quantity": 100, "unit": "gram"}
+{"input": "two cups masa harina for tortillas", "ingredient": "Masa Harina", "quantity": 2, "unit": "cup"}
+{"input": "masa harina, one and a half cups", "ingredient": "Masa Harina", "quantity": 1.5, "unit": "cup"}
+{"input": "leeks cut up small 1 cup", "ingredient": "Leeks (diced)", "quantity": 1, "unit": "cup"}
+{"input": "one tablespoon balsamic vinegar", "ingredient": "Balsamic vinegar", "quantity": 1, "unit": "tablespoon"}
+{"input": "balsamic vineger 2 tsp", "ingredient": "Balsamic vinegar", "quantity": 2, "unit": "teaspoon"}
+{"input": "vital wheat gluten 1 tbsp", "ingredient": "Vital Wheat Gluten", "quantity": 1, "unit": "tablespoon"}
+{"input": "vital wheat glutten 2 teaspoons", "ingredient": "Vital Wheat Gluten", "quantity": 2, "unit": "teaspoon"}
+{"input": "pizza dough flavor 1 tablespoon", "ingredient": "Pizza Dough Flavor", "quantity": 1, "unit": "tablespoon"}
+{"input": "pizza dough flavour, 2 little spoons, teaspoons", "ingredient": "Pizza Dough Flavor", "quantity": 2, "unit": "teaspoon"}
+{"input": "buckwheat groats 1 cup", "ingredient": "Buckwheat (whole)", "quantity": 1, "unit": "cup"}
+{"input": "whole buckwheat, a quarter cup", "ingredient": "Buckwheat (whole)", "quantity": 0.25, "unit": "cup"}
+{"input": "¼ cup pine nuts", "ingredient": "Pine nuts", "quantity": 0.25, "unit": "cup"}
+{"input": "pinenuts 3 tbsp", "ingredient": "Pine nuts", "quantity": 3, "unit": "tablespoon"}
+{"input": "⅓ cup of malted milk powder", "ingredient": "Malted Milk Powder", "quantity": 0.3333, "unit": "cup"}
+{"input": "malted milk powdr 2 tablespoons", "ingredient": "Malted Milk Powder", "quantity": 2, "unit": "tablespoon"}
+{"input": "2 cups sprouted wheat flour, is that a lot?", "ingredient": "Sprouted Wheat Flour", "quantity": 2, "unit": "cup"}
+{"input": "spruted wheat flour 300 grams", "ingredient": "Sprouted Wheat Flour", "quantity": 300, "unit": "gram"}
+{"input": "teacher said 1/4 cup mini diced ginger", "ingredient": "Mini Diced Ginger", "quantity": 0.25, "unit": "cup"}
+{"input": "popcorn that is already popped, 4 cups", "ingredient": "Corn (popped)", "quantity": 4, "unit": "cup"}
+{"input": "pop corn 3 cups", "ingredient": "Corn (popped)", "quantity": 3, "unit": "cup"}
+{"input": "gluten free bread flour 3 cups", "ingredient": "Gluten-Free Bread Flour", "quantity": 3, "unit": "cup"}
+{"input": "glutin free bread flour 2 cups", "ingredient": "Gluten-Free Bread Flour", "quantity": 2, "unit": "cup"}
+{"input": "carraway seeds 1 teaspoon", "ingredient": "Caraway seeds", "quantity": 1, "unit": "teaspoon"}
+{"input": "caraway seeds the little brown ones, 1 tbsp", "ingredient": "Caraway seeds", "quantity": 1, "unit": "tablespoon"}
+{"input": "whole dried figs 6 ounces", "ingredient": "Figs (dried, whole)", "quantity": 6, "unit": "ounce"}
+{"input": "peanuts with no shells 1 cup", "ingredient": "Peanuts (whole, shelled)", "quantity": 1, "unit": "cup"}
+{"input": "peanuts 1/2 cup", "ingredient": "Peanuts (whole, shelled)", "quantity": 0.5, "unit": "cup"}
+{"input": "half a cup peanut butter", "ingredient": "Peanut butter", "quantity": 0.5, "unit": "cup"}
+{"input": "peanutbutter 3 tablespoons", "ingredient": "Peanut butter", "quantity": 3, "unit": "tablespoon"}
+{"input": "2 cups of frozen berries for smoothie muffins", "ingredient": "Berries (frozen)", "quantity": 2, "unit": "cup"}
+{"input": "the frozen mixed berries from the freezer, 1 cup", "ingredient": "Berries (frozen)", "quantity": 1, "unit": "cup"}
+{"input": "fresh ginger slices 2 tablespoons", "ingredient": "Ginger (fresh, sliced)", "quantity": 2, "unit": "tablespoon"}
+{"input": "one 8 oz block cream cheese", "ingredient": "Cream cheese", "quantity": 8, "unit": "ounce"}
+{"input": "creamcheese 4 oz", "ingredient": "Cream cheese", "quantity": 4, "unit": "ounce"}
+{"input": "1 cup cooked brown rice", "ingredient": "Brown rice (cooked)", "quantity": 1, "unit": "cup"}
+{"input": "brown rice that's already cooked, 2 cups", "ingredient": "Brown rice (cooked)", "quantity": 2, "unit": "cup"}
+{"input": "the works bread topping 2 tablespoons", "ingredient": "The Works Bread Topping", "quantity": 2, "unit": "tablespoon"}
+{"input": "Sour cream, one half cup", "ingredient": "Sour cream", "quantity": 0.5, "unit": "cup"}
+{"input": "sower cream 1 cup", "ingredient": "Sour cream", "quantity": 1, "unit": "cup"}
+{"input": "2 cups mashed potatoes from dinner", "ingredient": "Mashed potatoes", "quantity": 2, "unit": "cup"}
+{"input": "mashed potatos 1 cup leftover", "ingredient": "Mashed potatoes", "quantity": 1, "unit": "cup"}
+{"input": "quick cooking tapioca 2 tablespoons", "ingredient": "Tapioca (quick cooking)", "quantity": 2, "unit": "tablespoon"}
+{"input": "minute tapioca 3 tbsp", "ingredient": "Tapioca (quick cooking)", "quantity": 3, "unit": "tablespoon"}
+{"input": "1/4 cup ghee (its like butter but clear)", "ingredient": "Ghee", "quantity": 0.25, "unit": "cup"}
+{"input": "2 Tbsp ghee", "ingredient": "Ghee", "quantity": 2, "unit": "tablespoon"}
+{"input": "can i use 1/2 cup dried cherries", "ingredient": "Cherries (dried)", "quantity": 0.5, "unit": "cup"}
+{"input": "dried cherrys 100 grams", "ingredient": "Cherries (dried)", "quantity": 100, "unit": "gram"}
+{"input": "2 eggs", "ingredient": "Egg (fresh)", "quantity": 2, "unit": null}
+{"input": "three eggs", "ingredient": "Egg (fresh)", "quantity": 3, "unit": null}
+{"input": "buter 1 stick", "ingredient": "Butter", "quantity": 1, "unit": "stick"}
+{"input": "the yellow butter, half a stick", "ingredient": "Butter", "quantity": 0.5, "unit": "stick"}
+{"input": "butter 2 tablespoons", "ingredient": "Butter", "quantity": 2, "unit": "tablespoon"}
+{"input": "the white sugar, 1 cup", "ingredient": "Sugar (granulated white)", "quantity": 1, "unit": "cup"}
+{"input": "3/4 cup sugar", "ingredient": "Sugar (granulated white)", "quantity": 0.75, "unit": "cup"}
+{"input": "brown sugar 1/2 cup pressed down", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 0.5, "unit": "cup"}
+{"input": "2 cups all purpose flour", "ingredient": "All-Purpose Flour", "quantity": 2, "unit": "cup"}
+{"input": "flour 1 and 1/2 cups", "ingredient": "All-Purpose Flour", "quantity": 1.5, "unit": "cup"}
+{"input": "plain flour 200 grams", "ingredient": "All-Purpose Flour", "quantity": 200, "unit": "gram"}
+{"input": "2 tsp baking powder... teaspoons not tablespoons", "ingredient": "Baking powder", "quantity": 2, "unit": "teaspoon"}
+{"input": "baking soda half a teaspoon", "ingredient": "Baking soda", "quantity": 0.5, "unit": "teaspoon"}
+{"input": "salt 1/4 teaspoon", "ingredient": "Salt (table)", "quantity": 0.25, "unit": "teaspoon"}
+{"input": "a little salt, 1/8 tsp", "ingredient": "Salt (table)", "quantity": 0.125, "unit": "teaspoon"}
+{"input": "vanila 1 teaspoon", "ingredient": "Vanilla Extract", "quantity": 1, "unit": "teaspoon"}
+{"input": "2 tsp vanilla extract", "ingredient": "Vanilla Extract", "quantity": 2, "unit": "teaspoon"}
+{"input": "1 cup milk", "ingredient": "Milk (fresh)", "quantity": 1, "unit": "cup"}
+{"input": "milk 200 ml", "ingredient": "Milk (fresh)", "quantity": 200, "unit": "milliliter"}
+{"input": "one cup of chocolate chips!!!", "ingredient": "Chocolate Chips", "quantity": 1, "unit": "cup"}
+{"input": "choc chips 1/2 cup", "ingredient": "Chocolate Chips", "quantity": 0.5, "unit": "cup"}
+{"input": "cocoa powder, the brown chocolate one, 1/3 cup", "ingredient": "Cocoa (unsweetened)", "quantity": 0.3333, "unit": "cup"}
+{"input": "powder sugar 1 cup", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 1, "unit": "cup"}
+{"input": "powdered sugar 2 cups", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 2, "unit": "cup"}
+{"input": "1/4 cup honey", "ingredient": "Honey", "quantity": 0.25, "unit": "cup"}
+{"input": "honey 1 tablespoon", "ingredient": "Honey", "quantity": 1, "unit": "tablespoon"}
+{"input": "1 cup oats, the oatmeal kind", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 1, "unit": "cup"}
+{"input": "mashed banana 1 cup", "ingredient": "Bananas (mashed)", "quantity": 1, "unit": "cup"}
+{"input": "vegetable oil 1/3 cup", "ingredient": "Vegetable oil", "quantity": 0.3333, "unit": "cup"}
+{"input": "oil 2 tablespoons", "ingredient": "Vegetable oil", "quantity": 2, "unit": "tablespoon"}
+{"input": "instant yeast 2 1/4 teaspoons", "ingredient": "Yeast (instant)", "quantity": 2.25, "unit": "teaspoon"}
+{"input": "yeast 1 tsp", "ingredient": "Yeast (instant)", "quantity": 1, "unit": "teaspoon"}
+{"input": "½ cup raisins", "ingredient": "Raisins (loose)", "quantity": 0.5, "unit": "cup"}
+{"input": "lemon juice 2 tablespoons", "ingredient": "Lemon juice", "quantity": 2, "unit": "tablespoon"}
+{"input": "1/4 cup strawberry jam", "ingredient": "Jam or preserves", "quantity": 0.25, "unit": "cup"}
+{"input": "3 cups of bread flour", "ingredient": "Bread Flour", "quantity": 3, "unit": "cup"}
+{"input": "whole wheat flour 1 cup", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 1, "unit": "cup"}
+{"input": "cornstarch 1 tablespoon", "ingredient": "Cornstarch", "quantity": 1, "unit": "tablespoon"}
+{"input": "one cup buttermilk", "ingredient": "Buttermilk", "quantity": 1, "unit": "cup"}
+{"input": "yogurt half a cup", "ingredient": "Yogurt", "quantity": 0.5, "unit": "cup"}
+{"input": "sprinkles? no, sparkling sugar 2 tablespoons", "ingredient": "Sparkling Sugar", "quantity": 2, "unit": "tablespoon"}
+{"input": "a quarter cup maple syrup", "ingredient": "Maple syrup", "quantity": 0.25, "unit": "cup"}

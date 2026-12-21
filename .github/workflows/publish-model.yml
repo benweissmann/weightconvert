@@ -1,0 +1,84 @@
+name: Publish model to S3
+
+# Copies one encoder version from its GitHub release to the S3 model bucket that
+# serves users. Releases are the record of what shipped; S3 is what browsers load.
+#
+# One-time setup (repository settings, see infra/MODEL-DEPLOY.md):
+#   vars.AWS_MODEL_ROLE_ARN  IAM role this workflow assumes through GitHub OIDC
+#   vars.MODEL_S3_URI        s3://<bucket>/<prefix> that VITE_MODEL_BASE_URL points at
+#   vars.AWS_REGION          region of that bucket
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Encoder version, e.g. ettin32m-v4 (release tag model-<version>)
+        required: true
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: publish-model
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    # Required reviewers on this environment approve each publish; the AWS role
+    # trusts only this environment (see infra/MODEL-DEPLOY.md).
+    environment: model-publish
+    env:
+      VERSION: ${{ inputs.version }}
+      ROLE_ARN: ${{ vars.AWS_MODEL_ROLE_ARN }}
+      S3_URI: ${{ vars.MODEL_S3_URI }}
+      AWS_REGION: ${{ vars.AWS_REGION }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check inputs
+        run: |
+          [[ "$VERSION" =~ ^[a-z0-9][a-z0-9.-]{1,40}$ ]] || { echo "bad version: $VERSION"; exit 1; }
+          [ -n "$ROLE_ARN" ] && [ -n "$S3_URI" ] && [ -n "$AWS_REGION" ] || { echo "set AWS_MODEL_ROLE_ARN, MODEL_S3_URI and AWS_REGION repository variables"; exit 1; }
+
+      - name: Download release asset
+        run: |
+          gh release download "model-$VERSION" --repo "$GITHUB_REPOSITORY" --pattern "encoder-$VERSION.tar.gz" --pattern "encoder-$VERSION.sha256" --dir dl
+          cd dl && sha256sum -c "encoder-$VERSION.sha256"
+          # Only the four expected regular files, nothing else (no links, no paths).
+          expected=$'labels.json\nmodel.onnx\ntokenizer.json\ntokenizer_config.json'
+          [ "$(tar -tzf "encoder-$VERSION.tar.gz" | sort)" = "$expected" ] || { echo "unexpected archive contents"; exit 1; }
+          [ -z "$(tar -tvzf "encoder-$VERSION.tar.gz" | grep -v '^-')" ] || { echo "archive holds non-regular files"; exit 1; }
+          mkdir ../model && tar -xzf "encoder-$VERSION.tar.gz" -C ../model --no-same-owner --no-same-permissions
+          ls -la ../model
+
+      - name: Assume the publishing role (short-lived OIDC credentials)
+        run: |
+          token=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=sts.amazonaws.com" | jq -r .value)
+          creds=$(aws sts assume-role-with-web-identity --role-arn "$ROLE_ARN" --role-session-name "publish-model-$GITHUB_RUN_ID" \
+            --web-identity-token "$token" --duration-seconds 900 --query Credentials --output json)
+          echo "::add-mask::$(jq -r .AccessKeyId <<<"$creds")"
+          echo "::add-mask::$(jq -r .SecretAccessKey <<<"$creds")"
+          echo "::add-mask::$(jq -r .SessionToken <<<"$creds")"
+          {
+            echo "AWS_ACCESS_KEY_ID=$(jq -r .AccessKeyId <<<"$creds")"
+            echo "AWS_SECRET_ACCESS_KEY=$(jq -r .SecretAccessKey <<<"$creds")"
+            echo "AWS_SESSION_TOKEN=$(jq -r .SessionToken <<<"$creds")"
+          } >> "$GITHUB_ENV"
+
+      - name: Upload to S3
+        run: |
+          dest="${S3_URI%/}/encoder/$VERSION"
+          bucket=$(cut -d/ -f3 <<<"$S3_URI"); prefix=$(cut -d/ -f4- <<<"${S3_URI%/}")
+          key="${prefix:+$prefix/}encoder/$VERSION"
+          # Versions are immutable: each object is written only if it doesn't exist yet
+          # (conditional write, enforced by S3, so errors fail closed). model.onnx goes
+          # last; it is what the app needs first, so a half-finished upload can be retried.
+          cache="public, max-age=31536000, immutable"
+          for f in tokenizer.json tokenizer_config.json labels.json model.onnx; do
+            type=application/json; [ "$f" = model.onnx ] && type=application/octet-stream
+            aws s3api put-object --bucket "$bucket" --key "$key/$f" --body "model/$f" \
+              --content-type "$type" --cache-control "$cache" --if-none-match '*' >/dev/null \
+              || { echo "upload of $f failed (it may already exist: versions are immutable)"; exit 1; }
+          done
+          aws s3 ls "$dest/"
