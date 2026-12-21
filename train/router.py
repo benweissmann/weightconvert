@@ -127,10 +127,25 @@ def pick_threshold(X, ye, yp, cand, labels, target, max_regress, seed=13):
         for thr in np.round(np.arange(0.30, 0.996, 0.005), 3):
             s = score(labels, decide(pe, pp, cand, thr, margin), cand)
             curve.append({"threshold": float(thr), "margin": margin,
-                          **{k: s[k] for k in ("coverage", "precision", "parser_right_now_wrong_rate")}})
+                          **{k: s[k] for k in ("coverage", "precision", "parser_right_now_wrong_rate",
+                                               "wrong_shown_rate", "in_db_answered_right")}})
+    # "No worse than now": never show more wrong answers than the parser alone does.
+    # Checked separately for typed and spoken-style rows, so one can't hide the other.
+    groups = {g: [i for i, r in enumerate(labels) if ("typed" in r.get("tags", [])) == (g == "typed")]
+              for g in ("typed", "voice")}
+
+    def wrong_rate(idx, choice):
+        sub = [labels[i] for i in idx]
+        return score(sub, [choice[i] for i in idx], [cand[i] for i in idx])["wrong_shown_rate"]
+
+    par_choice = [("par" if p is not None else "ask", 1) for _, p in cand]
+    par_wrong = {g: wrong_rate(idx, par_choice) for g, idx in groups.items() if idx}
+    for c in curve:
+        ch = decide(pe, pp, cand, c["threshold"], c["margin"])
+        c["no_worse"] = all(wrong_rate(groups[g], ch) <= w for g, w in par_wrong.items())
     ok = [c for c in curve if c["precision"] is not None and c["precision"] >= target
-          and c["parser_right_now_wrong_rate"] <= max_regress]
-    best = max(ok, key=lambda c: (c["coverage"], -c["margin"])) if ok else curve[-1]
+          and c["parser_right_now_wrong_rate"] <= max_regress and c["no_worse"]]
+    best = max(ok, key=lambda c: (c["in_db_answered_right"], -c["margin"])) if ok else curve[-1]
     return best["threshold"], best["margin"], curve
 
 
