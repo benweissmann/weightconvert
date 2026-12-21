@@ -2,6 +2,7 @@ import { parse, loadData, resolveIngredient } from './pipeline-a.js'
 // Note: resolveIngredient is used in showState(error) to give helpful messages
 import EncoderWorker from './worker-enc.js?worker'
 import { fetchData, MODEL_ENABLED } from './config.js'
+import { createVoiceInput } from './voice.js'
 import { gramsEachFor } from './sizes.js'
 import { route, gramsFor, unitTable, suggestions, notFood, parserView as toParserView, PARSER_MIN_CONFIDENCE } from './router.js'
 
@@ -314,25 +315,38 @@ input.addEventListener('input', () => {
 // ─── Speech recognition ───────────────────────────────────────────────────────
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition
 if (SR) {
-  const recognition = new SR()
-  recognition.lang = 'en-US'
-  recognition.interimResults = false
-  recognition.maxAlternatives = 1
-  recognition.onresult = (e) => {
-    const transcript = e.results[0][0].transcript
-    input.value = transcript
-    runParse(transcript, true)
+  const basePlaceholder = input.placeholder
+  let hintTimer
+  function flashHint(text) {
+    clearTimeout(hintTimer)
+    input.placeholder = text
+    hintTimer = setTimeout(() => { input.placeholder = basePlaceholder }, 3000)
   }
-  recognition.onend   = () => micBtn.classList.remove('listening')
-  recognition.onerror = () => micBtn.classList.remove('listening')
+  const voice = createVoiceInput({
+    SR,
+    onTranscript: (transcript) => {
+      input.value = transcript
+      runParse(transcript, true)
+    },
+    onStateChange: (listening) => micBtn.classList.toggle('listening', listening),
+    onError: (code) => {
+      // The hint lives in the placeholder, so clear any old text to make it visible.
+      input.value = ''
+      runParse('')
+      if (code === 'not-allowed') {
+        flashHint('Microphone is blocked in Settings')
+      } else if (code === 'service-not-allowed') {
+        flashHint('Turn on Siri & Dictation in Settings to use voice')
+      } else if (code === 'no-speech') {
+        flashHint("Didn't catch that, tap the mic and try again")
+      } else {
+        flashHint("Voice input didn't work, try again")
+      }
+    },
+  })
   micBtn.addEventListener('click', () => {
-    if (micBtn.classList.contains('listening')) {
-      recognition.stop()
-    } else {
-      window.speechSynthesis?.cancel()
-      recognition.start()
-      micBtn.classList.add('listening')
-    }
+    if (voice.listening) voice.stop()
+    else voice.start()
   })
 } else {
   micBtn.hidden = true
