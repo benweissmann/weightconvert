@@ -2,6 +2,7 @@
 // the parser's answer, or ask "did you mean ...?". The weights live in
 // router-model.json and must be refit whenever the parser or the encoder changes.
 import model from './router-model.json' with { type: 'json' }
+import { gramsEachFor } from './sizes.js'
 
 export function unitTable(units) {
   const byCanonical = {}
@@ -9,11 +10,11 @@ export function unitTable(units) {
   return byCanonical
 }
 
-// Same rule as scripts/nl/label.mjs gramsFor; null when it can't be computed.
-export function gramsFor(ingredientRow, quantity, unit, unitsByCanonical) {
+// Same rule as scripts/nl/label.mjs gramsFor, plus egg sizes named in `text`; null when it can't be computed.
+export function gramsFor(ingredientRow, quantity, unit, unitsByCanonical, text = '') {
   if (!ingredientRow || quantity == null || Number.isNaN(quantity)) return null
   const round = x => Math.round(x * 100) / 100
-  if (unit == null) return ingredientRow.perItem ? round(quantity * ingredientRow.gramsEach) : null
+  if (unit == null) return ingredientRow.perItem ? round(quantity * gramsEachFor(ingredientRow, text)) : null
   const u = unitsByCanonical[unit]
   if (!u) return null
   if (u.massG) return round(quantity * u.massG)
@@ -114,7 +115,7 @@ export const notFood = enc => !enc.shown && enc.topIngredients.every(x => x.p < 
 // it at least even odds, or the model also considers that ingredient), then the
 // model's likely ingredients at its amount. Unlikely options are left out, so
 // nonsense input ("a pinch of love") gets "couldn't parse" instead.
-export function suggestions(enc, par, d, byName, unitsByCanonical) {
+export function suggestions(enc, par, d, byName, unitsByCanonical, text = '') {
   const out = []
   const add = (o) => { if (o.grams != null && !out.some(x => x.ingredient === o.ingredient)) out.push(o) }
   const modelAgrees = enc.topIngredients.some(x => x.label === par.ingredient && x.p >= 0.05)
@@ -123,7 +124,7 @@ export function suggestions(enc, par, d, byName, unitsByCanonical) {
     for (const { label, p } of enc.topIngredients) {
       if (p < MIN_SUGGESTION_P) continue
       add({ ingredient: label, quantity: enc.quantity, unit: enc.unit,
-            grams: gramsFor(byName.get(label), enc.quantity, enc.unit, unitsByCanonical) })
+            grams: gramsFor(byName.get(label), enc.quantity, enc.unit, unitsByCanonical, text) })
     }
   }
   return out.slice(0, 3)

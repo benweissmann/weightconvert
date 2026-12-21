@@ -2,6 +2,7 @@ import { parse, loadData, resolveIngredient } from './pipeline-a.js'
 // Note: resolveIngredient is used in showState(error) to give helpful messages
 import EncoderWorker from './worker-enc.js?worker'
 import { fetchData, MODEL_ENABLED } from './config.js'
+import { gramsEachFor } from './sizes.js'
 import { route, gramsFor, unitTable, suggestions, notFood, parserView as toParserView, PARSER_MIN_CONFIDENCE } from './router.js'
 
 let ingredients = [], units = { lookup: {} }, aliases = {}
@@ -123,7 +124,7 @@ function parserOnly({ result, par, speak }) {
 
 function decide(turn, enc) {
   const { text, result, par, speak } = turn
-  enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsByCanonical)
+  enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsByCanonical, text)
   const d = route(text, enc, par)
   renderModelSection(null, enc, d)
 
@@ -134,7 +135,7 @@ function decide(turn, enc) {
     renderResult(modelResult(enc), 'enc')
     if (speak) speakGrams(enc.grams, enc.ingredient)
   } else {
-    const options = suggestions(enc, par, d, byName, unitsByCanonical)
+    const options = suggestions(enc, par, d, byName, unitsByCanonical, text)
     if (options.length) showAsk(options)
     else showState('error', notFood(enc) ? null : result)
   }
@@ -268,7 +269,7 @@ function renderDebugDeterministic(result) {
         let g = null
         if (d.unitMl && ing.gPerMl)        g = Math.round(result.quantity * d.unitMl * ing.gPerMl * 10) / 10
         else if (d.unitMassG)               g = Math.round(result.quantity * d.unitMassG * 10) / 10
-        else if (ing.perItem && ing.gramsEach) g = Math.round(result.quantity * ing.gramsEach * 10) / 10
+        else if (ing.perItem && ing.gramsEach) g = Math.round(result.quantity * gramsEachFor(ing, result.input) * 10) / 10
         if (g !== null) gramsLabel = `<span class="candidate-grams">${g}g</span>`
       }
       return `<div class="candidate-row">
