@@ -1,0 +1,48 @@
+{
+ "id": "banana-medium",
+ "name": "Banana (medium, peeled)",
+ "gramsEach": 122.7,
+ "cluster_values": {
+  "ausnut": 127.4,
+  "usda": 118.0
+ },
+ "agreement_pct": 4.0,
+ "rule": ">=2 independent origins, every pair within 10%",
+ "note": "Edible portion (peel removed), USDA SR/CNF/AUSNUT. USDA \"extra small\" excluded from small.",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Banana, cavendish, peeled, raw",
+   "measure": "banana, medium",
+   "grams": 127.4,
+   "gPerMl": null,
+   "snippet": "16502001 | F000262 | Banana, cavendish, peeled, raw | 44188 | 1 | banana | medium |  |  | 127.4 | 0"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Banana, raw",
+   "measure": "1 medium (18cm to 20cm long)",
+   "grams": 118.0,
+   "gPerMl": null,
+   "snippet": "1704,6,1086,118,2003-05-09"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Bananas, raw",
+   "measure": "1 medium (7\" to 7-7/8\" long)",
+   "grams": 118.0,
+   "gPerMl": null,
+   "snippet": "\"93515\",\"173944\",\"5\",\"1\",\"9999\",\"\",\"medium (7\"\" to 7-7/8\"\" long)\",\"118\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}

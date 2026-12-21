@@ -1,0 +1,215 @@
+{
+ "id": "chili-powder",
+ "name": "Chili powder",
+ "gPerMl": 0.5171,
+ "scale": "king-arthur",
+ "cluster_values_raw": {
+  "cnf": 0.5185,
+  "usda": 0.5444
+ },
+ "cluster_values_corrected": {
+  "cnf": 0.4978,
+  "usda": 0.541
+ },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 8.7,
+ "agreement_pct": 4.6,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "US chili powder blend. AUSNUT ground chilli (pure chile) excluded.",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "cnf",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Spices, chili powder",
+   "measure": "5 ml",
+   "grams": 2.653,
+   "gPerMl": 0.5306,
+   "snippet": "177,6,439,2.653,1997-05-01"
+  },
+  {
+   "source": "cnf",
+   "cluster": "cnf",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Spices, chili powder",
+   "measure": "15 ml",
+   "grams": 7.601,
+   "gPerMl": 0.5067,
+   "snippet": "177,6,385,7.601,1997-05-01"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Spices, chili powder",
+   "measure": "1 tsp",
+   "grams": 2.7,
+   "gPerMl": 0.5478,
+   "snippet": "\"88427\",\"171319\",\"1\",\"1\",\"9999\",\"\",\"tsp\",\"2.7\",\"33\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Spices, chili powder",
+   "measure": "1 tbsp",
+   "grams": 8.0,
+   "gPerMl": 0.541,
+   "snippet": "\"88428\",\"171319\",\"2\",\"1\",\"9999\",\"\",\"tbsp\",\"8\",\"30\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 127,
+  "median_gPerMl": 0.56,
+  "iqr": [
+   0.4,
+   0.58
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Chili powder",
+    "serving": "0.5 tsp (2 g)",
+    "grams": 2.0,
+    "snippet": "code=0041278582782 serving_size=0.5 tsp (2 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Dark chili powder",
+    "serving": "1/4 tsp (0.5 g)",
+    "grams": 0.5,
+    "snippet": "code=0052100010489 serving_size=1/4 tsp (0.5 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chili Powder",
+    "serving": "0.25 tsp (0.5 g)",
+    "grams": 0.5,
+    "snippet": "code=0052100020204 serving_size=0.25 tsp (0.5 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chili Powder",
+    "serving": "0.25 tsp (0.5 g)",
+    "grams": 0.5,
+    "snippet": "code=0052100027272 serving_size=0.25 tsp (0.5 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chili Powder",
+    "serving": "0.25 tsp (0.5 g)",
+    "grams": 0.5,
+    "snippet": "code=0052100027371 serving_size=0.25 tsp (0.5 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Dark Chili Powder",
+    "serving": "1/4 tsp (0.5 g)",
+    "grams": 0.5,
+    "snippet": "code=0052100029269 serving_size=1/4 tsp (0.5 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "McCormick Chili Powder",
+    "serving": "0.25 tsp (0.7 g)",
+    "grams": 0.7,
+    "snippet": "code=0052100071084 serving_size=0.25 tsp (0.7 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chili Powder",
+    "serving": "1/4 tsp (0.5 g)",
+    "grams": 0.5,
+    "snippet": "code=0052100090122 serving_size=1/4 tsp (0.5 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Dark Chili Powder",
+    "serving": "1/4 tsp (0.5 g)",
+    "grams": 0.5,
+    "snippet": "code=0052100106212 serving_size=1/4 tsp (0.5 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Mccormick, culinary, light chili powder",
+    "serving": "0.25 tsp (0.6 g)",
+    "grams": 0.6,
+    "snippet": "code=0052100302065 serving_size=0.25 tsp (0.6 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Choice chili powder",
+    "serving": "1/4 tsp (0.6 g)",
+    "grams": 0.6,
+    "snippet": "code=0052100319544 serving_size=1/4 tsp (0.6 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Light Chili Powder",
+    "serving": "1/4 tsp (0.6 g)",
+    "grams": 0.6,
+    "snippet": "code=0052100324586 serving_size=1/4 tsp (0.6 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Extra Fancy Light Chili Powder (Light In Color)",
+    "serving": "0.25 tsp (1 g)",
+    "grams": 1.0,
+    "snippet": "code=0071758200141 serving_size=0.25 tsp (1 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chili Powder",
+    "serving": "0.25 tsp (0.7 g)",
+    "grams": 0.7,
+    "snippet": "code=0074317003368 serving_size=0.25 tsp (0.7 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chili Powder",
+    "serving": "0.25 tsp (0.8 g)",
+    "grams": 0.8,
+    "snippet": "code=0075450047783 serving_size=0.25 tsp (0.8 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chili powder",
+    "serving": "0.25 tsp (0.8 g)",
+    "grams": 0.8,
+    "snippet": "code=0075450173413 serving_size=0.25 tsp (0.8 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chili Powder",
+    "serving": "0.25 tsp (0.5 g)",
+    "grams": 0.5,
+    "snippet": "code=0076114330036 serving_size=0.25 tsp (0.5 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Dark Chili Powder",
+    "serving": "0.25 tsp (0.7 g)",
+    "grams": 0.7,
+    "snippet": "code=0078742108797 serving_size=0.25 tsp (0.7 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chili powder blend",
+    "serving": "0.25 tsp (0.6 g)",
+    "grams": 0.6,
+    "snippet": "code=0081057012185 serving_size=0.25 tsp (0.6 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Chili Powder",
+    "serving": "1/4 tsp (0.5 g)",
+    "grams": 0.5,
+    "snippet": "code=0085239211090 serving_size=1/4 tsp (0.5 g)"
+   }
+  ]
+ }
+}

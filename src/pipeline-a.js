@@ -191,6 +191,8 @@ function dice(a, b) {
 const FILLER_RE = /\b(fresh|dried|frozen|canned|cooked|raw|cold|warm|hot|melted|softened|unsalted|salted|whole|ground|chopped|sliced|diced|minced|packed|sifted|sieved|heaping|large|small|medium)\b/gi;
 
 let _ingredientIndex = null;
+const FUZZY_CONSENSUS_WEIGHT = 0.85;
+
 function getIngredientIndex() {
   if (_ingredientIndex) return _ingredientIndex;
   _ingredientIndex = _ingredients.map(i => ({
@@ -230,7 +232,9 @@ function resolvePhrase(phrase) {
   // 5. Trigram fuzzy
   const pTg = trigrams(p);
   const scored = index
-    .map(i => ({ ingredient: i, score: dice(pTg, i.tg) }))
+    // Typo matching prefers the King Arthur-sourced rows: newer consensus rows are mostly narrower variants
+    // ("Date syrup", "Apple butter") that should not capture misspellings of the common ingredient.
+    .map(i => ({ ingredient: i, score: dice(pTg, i.tg) * (i.origin === 'consensus' ? FUZZY_CONSENSUS_WEIGHT : 1) }))
     .filter(x => x.score > 0.2)
     .sort((a, b) => b.score - a.score);
 

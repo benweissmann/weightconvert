@@ -1,0 +1,169 @@
+{
+ "id": "pear-large",
+ "name": "Pear (large)",
+ "gramsEach": 219.5,
+ "cluster_values": {
+  "ausnut": 212.0,
+  "usda": 227.0
+ },
+ "agreement_pct": 3.5,
+ "rule": ">=2 independent origins, every pair within 10%",
+ "note": "Whole raw pear, edible portion (core removed), with skin.",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Pear, raw, not further defined",
+   "measure": "pear, large",
+   "grams": 212.0,
+   "gPerMl": null,
+   "snippet": "16102006 | F006609 | Pear, raw, not further defined | 44465 | 1 | pear | large |  |  | 212 | 0"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Pear, raw, with skin",
+   "measure": "1 large",
+   "grams": 230.0,
+   "gPerMl": null,
+   "snippet": "1731,6,139,230,2014-01-29"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Pear, Bartlett, raw",
+   "measure": "1 large",
+   "grams": 227.0,
+   "gPerMl": null,
+   "snippet": "7125,6,139,227,2013-03-25"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Pear, red anjou, raw",
+   "measure": "1 large",
+   "grams": 223.0,
+   "gPerMl": null,
+   "snippet": "7211,6,139,223,2014-02-21"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Pear, bosc, raw",
+   "measure": "1 large",
+   "grams": 219.0,
+   "gPerMl": null,
+   "snippet": "7212,6,139,219,2014-02-21"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Pear, green anjou, raw",
+   "measure": "1 large",
+   "grams": 242.0,
+   "gPerMl": null,
+   "snippet": "7213,6,139,242,2014-02-24"
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Pears, bartlett, Pass 2, Region 4, ShopriteSupermarket (store #33) , NY/NJ1 - NFY0107EU",
+   "measure": "1.0 each large",
+   "grams": 227.0,
+   "gPerMl": null,
+   "snippet": "\"121448\",\"332565\",\"\",\"1.0\",\"1071\",\"\",\"large\",\"227.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1.0 each large",
+   "grams": 230.0,
+   "gPerMl": null,
+   "snippet": "\"121452\",\"332597\",\"4\",\"1.0\",\"1071\",\"\",\"large\",\"230.0\",\"1\",\"\",\"2000\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Pears, raw, bartlett",
+   "measure": "1.0 each large",
+   "grams": 230.0,
+   "gPerMl": null,
+   "snippet": "\"187518\",\"746773\",\"4\",\"1.0\",\"1071\",\"\",\"large\",\"230.0\",\"1\",\"\",\"2000\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 large",
+   "grams": 227.0,
+   "gPerMl": null,
+   "snippet": "\"81958\",\"167776\",\"4\",\"1\",\"9999\",\"\",\"large\",\"227\",\"32\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pears, raw, red anjou",
+   "measure": "1 large",
+   "grams": 223.0,
+   "gPerMl": null,
+   "snippet": "\"81961\",\"167777\",\"3\",\"1\",\"9999\",\"\",\"large\",\"223\",\"33\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pears, raw, bosc (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 large",
+   "grams": 219.0,
+   "gPerMl": null,
+   "snippet": "\"81966\",\"167778\",\"4\",\"1\",\"9999\",\"\",\"large\",\"219\",\"33\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pears, raw, green anjou (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 large",
+   "grams": 242.0,
+   "gPerMl": null,
+   "snippet": "\"81970\",\"167779\",\"4\",\"1\",\"9999\",\"\",\"large\",\"242\",\"29\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pears, raw",
+   "measure": "1 large",
+   "grams": 230.0,
+   "gPerMl": null,
+   "snippet": "\"84276\",\"169118\",\"5\",\"1\",\"9999\",\"\",\"large\",\"230\",\"125\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}

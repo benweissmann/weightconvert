@@ -1,0 +1,248 @@
+{
+ "id": "milk-dry-nonfat-instant",
+ "name": "Dried nonfat milk (instant)",
+ "gPerMl": 0.2879,
+ "scale": "physical",
+ "cluster_values_raw": {
+  "label": 0.2878,
+  "usda": 0.2879
+ },
+ "cluster_values_corrected": {
+  "label": 0.2878,
+  "usda": 0.2879
+ },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 0.0,
+ "agreement_pct": 0.0,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "Instant (agglomerated) nonfat dry milk, e.g. Carnation; much lighter than regular.",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Milk, dry, skim, powder, instant",
+   "measure": "100 ml",
+   "grams": 28.94,
+   "gPerMl": 0.2894,
+   "snippet": "115,6,341,28.94,1997-05-01"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Milk, dry, skim, powder, instant",
+   "measure": "125 ml",
+   "grams": 35.926,
+   "gPerMl": 0.2874,
+   "snippet": "115,6,383,35.926,2003-03-13"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Milk, dry, skim, powder, instant",
+   "measure": "250 ml",
+   "grams": 71.851,
+   "gPerMl": 0.2874,
+   "snippet": "115,6,415,71.851,2003-03-13"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Milk, dry, skim, powder, instant",
+   "measure": "5 ml",
+   "grams": 1.447,
+   "gPerMl": 0.2894,
+   "snippet": "115,6,439,1.447,2007-06-15"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Milk, dry, nonfat, instant, with added vitamin A and vitamin D",
+   "measure": "1 cup",
+   "grams": 68.0,
+   "gPerMl": 0.2874,
+   "snippet": "\"88333\",\"171272\",\"1\",\"1\",\"9999\",\"\",\"cup\",\"68\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Milk, dry, nonfat, instant, with added vitamin A and vitamin D",
+   "measure": "0.33 cup (makes 1 cup reconstituted milk)",
+   "grams": 23.0,
+   "gPerMl": 0.2946,
+   "snippet": "\"88335\",\"171272\",\"3\",\"0.33\",\"9999\",\"\",\"cup (makes 1 cup reconstituted milk)\",\"23\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Milk, dry, nonfat, instant, without added vitamin A and vitamin D",
+   "measure": "1 cup",
+   "grams": 68.0,
+   "gPerMl": 0.2874,
+   "snippet": "\"90065\",\"172196\",\"1\",\"1\",\"9999\",\"\",\"cup\",\"68\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 45,
+  "median_gPerMl": 0.2878,
+  "iqr": [
+   0.2875,
+   0.2904
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Kroger, instant non-fat dry milk",
+    "serving": "0.33 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0011110884756 serving_size=0.33 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Alba, instant non-fat dry milk",
+    "serving": "1 cup (22 g)",
+    "grams": 22.0,
+    "snippet": "code=0013000028318 serving_size=1 cup (22 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant nonfat dry milk",
+    "serving": "0.333 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0021130385119 serving_size=0.333 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant Nonfat Dry Milk",
+    "serving": "0.33 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0070893021420 serving_size=0.33 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant Nonfat Dry Milk",
+    "serving": "0.33 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0070893028221 serving_size=0.33 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Great value, nonfat instant dry milk",
+    "serving": "0.33 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0078742135403 serving_size=0.33 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Great value, nonfat instant dry milk",
+    "serving": "0.33 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0078742135410 serving_size=0.33 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Nonfat Instant Dry Milk",
+    "serving": "0.33 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0078742352190 serving_size=0.33 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant Nonfat Dry Milk",
+    "serving": "1/3 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0085239051375 serving_size=1/3 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic valley, organic non-instant grade a nonfat dry milk",
+    "serving": "3 Tbsp (26 g)",
+    "grams": 26.0,
+    "snippet": "code=0093966614107 serving_size=3 Tbsp (26 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant nonfat dry milk",
+    "serving": "1/3 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0050000033225 serving_size=1/3 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant nonfat dry milk",
+    "serving": "0.333 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0050000033201 serving_size=0.333 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant nonfat dry milk",
+    "serving": "1/3 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0050000008322 serving_size=1/3 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant nonfat dry milk",
+    "serving": "1/3 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0075450012262 serving_size=1/3 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant dry milk",
+    "serving": "0.33 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0708820950412 serving_size=0.33 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant nonfat dry milk",
+    "serving": "1/3 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0041512079962 serving_size=1/3 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant nonfat dry milk",
+    "serving": "0.333 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0041512092435 serving_size=0.333 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant nonfat dry milk",
+    "serving": "0.33 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0078742252032 serving_size=0.33 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant nonfat dry milk",
+    "serving": "1/3 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0011225212963 serving_size=1/3 cup (23 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Instant nonfat dry milk",
+    "serving": "1/3 cup (23 g)",
+    "grams": 23.0,
+    "snippet": "code=0075450012101 serving_size=1/3 cup (23 g)"
+   }
+  ]
+ }
+}

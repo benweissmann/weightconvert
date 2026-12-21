@@ -4,882 +4,1275 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 116,
-    "gPerMl": 0.4903
+    "gPerMl": 0.4903,
+    "origin": "king-arthur"
   },
   {
     "name": "Agave syrup",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 84,
-    "gPerMl": 1.4202
+    "gPerMl": 1.4202,
+    "origin": "king-arthur"
   },
   {
     "name": "All-Purpose Baking Mix",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "All-Purpose Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Almond butter",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 68,
-    "gPerMl": 1.1497
+    "gPerMl": 1.1497,
+    "origin": "king-arthur"
   },
   {
     "name": "Almond Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 96,
-    "gPerMl": 0.4058
+    "gPerMl": 0.4058,
+    "origin": "king-arthur"
   },
   {
     "name": "Almond meal",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 84,
-    "gPerMl": 0.355
+    "gPerMl": 0.355,
+    "origin": "king-arthur"
   },
   {
     "name": "Almond paste (packed)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 259,
-    "gPerMl": 1.0947
+    "gPerMl": 1.0947,
+    "origin": "king-arthur"
   },
   {
     "name": "Almonds (sliced)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 43,
-    "gPerMl": 0.3635
+    "gPerMl": 0.3635,
+    "origin": "king-arthur"
   },
   {
     "name": "Almonds (slivered)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 57,
-    "gPerMl": 0.4819
+    "gPerMl": 0.4819,
+    "origin": "king-arthur"
   },
   {
     "name": "Almonds, whole (unblanched)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Amaranth flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 103,
-    "gPerMl": 0.4354
+    "gPerMl": 0.4354,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Apple butter",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 277,
+    "gPerMl": 1.1708,
+    "origin": "consensus",
+    "evidence": "evidence/apple-butter.json",
+    "sources": 2,
+    "agreementPct": 1.9,
+    "scale": "physical"
   },
   {
     "name": "Apple juice concentrate",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 70,
-    "gPerMl": 1.1835
+    "gPerMl": 1.1835,
+    "origin": "king-arthur"
   },
   {
     "name": "Apples (dried, diced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 85,
-    "gPerMl": 0.3593
+    "gPerMl": 0.3593,
+    "origin": "king-arthur"
   },
   {
     "name": "Apples (peeled, sliced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Applesauce",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 255,
-    "gPerMl": 1.0778
+    "gPerMl": 1.0778,
+    "origin": "king-arthur"
   },
   {
     "name": "Apricots (dried, diced)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 64,
-    "gPerMl": 0.541
+    "gPerMl": 0.541,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Arrowroot (starch)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 121,
+    "gPerMl": 0.513,
+    "origin": "consensus",
+    "evidence": "evidence/starch-arrowroot.json",
+    "sources": 4,
+    "agreementPct": 7.6,
+    "scale": "king-arthur"
   },
   {
     "name": "Artisan Bread Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Artisan Bread Topping",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 43,
-    "gPerMl": 0.727
+    "gPerMl": 0.727,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Avocado oil",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 219,
+    "gPerMl": 0.9272,
+    "origin": "consensus",
+    "evidence": "evidence/avocado-oil.json",
+    "sources": 2,
+    "agreementPct": 1.3,
+    "scale": "physical"
   },
   {
     "name": "Baker's Cinnamon Filling",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 152,
-    "gPerMl": 0.6425
+    "gPerMl": 0.6425,
+    "origin": "king-arthur"
   },
   {
     "name": "Baker's Fruit Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 128,
-    "gPerMl": 0.541
+    "gPerMl": 0.541,
+    "origin": "king-arthur"
   },
   {
     "name": "Baker's Special Sugar (superfine sugar, castor sugar)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 190,
-    "gPerMl": 0.8031
+    "gPerMl": 0.8031,
+    "origin": "king-arthur"
   },
   {
     "name": "Baking powder",
     "volume": "1 teaspoon",
     "volumeMl": 4.929,
     "grams": 4,
-    "gPerMl": 0.8115
+    "gPerMl": 0.8115,
+    "origin": "king-arthur"
   },
   {
     "name": "Baking soda",
     "volume": "1/2 teaspoon",
     "volumeMl": 2.465,
     "grams": 3,
-    "gPerMl": 1.2173
+    "gPerMl": 1.2173,
+    "origin": "king-arthur"
   },
   {
     "name": "Baking Sugar Alternative",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 170,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Balsamic vinegar",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 246,
+    "gPerMl": 1.0389,
+    "origin": "consensus",
+    "evidence": "evidence/vinegar-balsamic.json",
+    "sources": 2,
+    "agreementPct": 7.8,
+    "scale": "physical"
   },
   {
     "name": "Bananas (mashed)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Barley (cooked)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 215,
-    "gPerMl": 0.9088
+    "gPerMl": 0.9088,
+    "origin": "king-arthur"
   },
   {
     "name": "Barley (pearled)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 213,
-    "gPerMl": 0.9003
+    "gPerMl": 0.9003,
+    "origin": "king-arthur"
   },
   {
     "name": "Barley flakes",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 46,
-    "gPerMl": 0.3889
+    "gPerMl": 0.3889,
+    "origin": "king-arthur"
   },
   {
     "name": "Barley flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 85,
-    "gPerMl": 0.3593
+    "gPerMl": 0.3593,
+    "origin": "king-arthur"
   },
   {
     "name": "Barley malt syrup",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 42,
-    "gPerMl": 1.4202
+    "gPerMl": 1.4202,
+    "origin": "king-arthur"
   },
   {
     "name": "Basil pesto",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 28,
-    "gPerMl": 0.9468
+    "gPerMl": 0.9468,
+    "origin": "king-arthur"
   },
   {
     "name": "Bell peppers (fresh)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Berries (frozen)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Better Cheddar Cheese Powder",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 57,
-    "gPerMl": 0.4819
+    "gPerMl": 0.4819,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Black walnuts (chopped)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 119,
+    "gPerMl": 0.5039,
+    "origin": "consensus",
+    "evidence": "evidence/black-walnuts.json",
+    "sources": 2,
+    "agreementPct": 7.7,
+    "scale": "king-arthur"
   },
   {
     "name": "Blueberries (dried)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 156,
-    "gPerMl": 0.6594
+    "gPerMl": 0.6594,
+    "origin": "king-arthur"
   },
   {
     "name": "Blueberries (fresh or frozen)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 155,
-    "gPerMl": 0.6551
+    "gPerMl": 0.6551,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Blueberries (wild, frozen)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 141,
+    "gPerMl": 0.5977,
+    "origin": "consensus",
+    "evidence": "evidence/blueberries-wild.json",
+    "sources": 2,
+    "agreementPct": 0.3,
+    "scale": "king-arthur"
   },
   {
     "name": "Blueberry juice",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 241,
-    "gPerMl": 1.0186
+    "gPerMl": 1.0186,
+    "origin": "king-arthur"
   },
   {
     "name": "Boiled cider",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 85,
-    "gPerMl": 1.4371
+    "gPerMl": 1.4371,
+    "origin": "king-arthur"
   },
   {
     "name": "Bran cereal",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 60,
-    "gPerMl": 0.2536
+    "gPerMl": 0.2536,
+    "origin": "king-arthur"
   },
   {
     "name": "Bread Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Breadcrumbs (dried)",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 28,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
   },
   {
     "name": "Breadcrumbs (fresh)",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 21,
-    "gPerMl": 0.355
+    "gPerMl": 0.355,
+    "origin": "king-arthur"
   },
   {
     "name": "Breadcrumbs (Japanese Panko)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 50,
-    "gPerMl": 0.2113
+    "gPerMl": 0.2113,
+    "origin": "king-arthur"
   },
   {
     "name": "Brown rice (cooked)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 170,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
   },
   {
     "name": "Brown rice flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 128,
-    "gPerMl": 0.541
+    "gPerMl": 0.541,
+    "origin": "king-arthur"
   },
   {
     "name": "Brown sugar (dark or light, packed)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 213,
-    "gPerMl": 0.9003
+    "gPerMl": 0.9003,
+    "origin": "king-arthur"
   },
   {
     "name": "Buckwheat (whole)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 170,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
   },
   {
     "name": "Buckwheat Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Bulgur",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 152,
-    "gPerMl": 0.6425
+    "gPerMl": 0.6425,
+    "origin": "king-arthur"
   },
   {
     "name": "Butter",
     "volume": "8 tablespoons (1/2 cup)",
     "volumeMl": 118.296,
     "grams": 113,
-    "gPerMl": 0.9552
+    "gPerMl": 0.9552,
+    "origin": "king-arthur"
   },
   {
     "name": "Buttermilk",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Buttermilk Biscuit Flour Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 110,
-    "gPerMl": 0.4649
+    "gPerMl": 0.4649,
+    "origin": "king-arthur"
   },
   {
     "name": "Buttermilk powder",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 18,
-    "gPerMl": 0.6086
+    "gPerMl": 0.6086,
+    "origin": "king-arthur"
   },
   {
     "name": "Cacao nibs",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Cake Enhancer",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 14,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Cake Flour (bleached)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 124,
+    "gPerMl": 0.5248,
+    "origin": "consensus",
+    "evidence": "evidence/flour-cake.json",
+    "sources": 2,
+    "agreementPct": 8.1,
+    "scale": "king-arthur"
   },
   {
     "name": "Candied Lemon Peel",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 37,
-    "gPerMl": 0.6256
+    "gPerMl": 0.6256,
+    "origin": "king-arthur"
   },
   {
     "name": "Candied Orange Peel",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 25,
-    "gPerMl": 0.4227
+    "gPerMl": 0.4227,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Canola oil",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 219,
+    "gPerMl": 0.9272,
+    "origin": "consensus",
+    "evidence": "evidence/canola-oil.json",
+    "sources": 2,
+    "agreementPct": 1.3,
+    "scale": "physical"
   },
   {
     "name": "Caramel (14-16 individual pieces, 1\" squares)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 142,
-    "gPerMl": 1.2004
+    "gPerMl": 1.2004,
+    "origin": "king-arthur"
   },
   {
     "name": "Caramel bits (chopped Heath or toffee)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 156,
-    "gPerMl": 0.6594
+    "gPerMl": 0.6594,
+    "origin": "king-arthur"
   },
   {
     "name": "Caraway seeds",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 18,
-    "gPerMl": 0.6086
+    "gPerMl": 0.6086,
+    "origin": "king-arthur"
   },
   {
     "name": "Carrots (cooked and puréed)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 128,
-    "gPerMl": 1.082
+    "gPerMl": 1.082,
+    "origin": "king-arthur"
   },
   {
     "name": "Carrots (diced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Carrots (grated)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 99,
-    "gPerMl": 0.4184
+    "gPerMl": 0.4184,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Cashew butter",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 254,
+    "gPerMl": 1.0745,
+    "origin": "consensus",
+    "evidence": "evidence/cashew-butter.json",
+    "sources": 2,
+    "agreementPct": 1.4,
+    "scale": "physical"
   },
   {
     "name": "Cashews (chopped)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Cashews (whole)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Celery (diced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Cheese (Feta)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 57,
-    "gPerMl": 0.4819
+    "gPerMl": 0.4819,
+    "origin": "king-arthur"
   },
   {
     "name": "Cheese (grated cheddar, jack, mozzarella, or Swiss)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Cheese (grated Parmesan)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 50,
-    "gPerMl": 0.4227
+    "gPerMl": 0.4227,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Cheese (pre-shredded cheddar, bagged)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 103,
+    "gPerMl": 0.4373,
+    "origin": "consensus",
+    "evidence": "evidence/cheese-shredded-bagged.json",
+    "sources": 2,
+    "agreementPct": 6.2,
+    "scale": "king-arthur"
   },
   {
     "name": "Cheese (Ricotta)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Cherries (candied)",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 50,
-    "gPerMl": 0.8454
+    "gPerMl": 0.8454,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Cherries (canned, pitted, drained)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 166,
+    "gPerMl": 0.7036,
+    "origin": "consensus",
+    "evidence": "evidence/cherries-canned-drained.json",
+    "sources": 2,
+    "agreementPct": 7.7,
+    "scale": "physical"
   },
   {
     "name": "Cherries (dried)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 71,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Cherries (fresh, pitted, chopped)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 80,
-    "gPerMl": 0.6763
+    "gPerMl": 0.6763,
+    "origin": "king-arthur"
   },
   {
     "name": "Cherries (frozen)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Cherry Concentrate",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 42,
-    "gPerMl": 1.4202
+    "gPerMl": 1.4202,
+    "origin": "king-arthur"
   },
   {
     "name": "Chia seeds",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 37,
-    "gPerMl": 0.6256
+    "gPerMl": 0.6256,
+    "origin": "king-arthur"
   },
   {
     "name": "Chickpea flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 85,
-    "gPerMl": 0.3593
+    "gPerMl": 0.3593,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Chili powder",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 122,
+    "gPerMl": 0.5171,
+    "origin": "consensus",
+    "evidence": "evidence/chili-powder.json",
+    "sources": 2,
+    "agreementPct": 8.7,
+    "scale": "king-arthur"
   },
   {
     "name": "Chives (fresh)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 21,
-    "gPerMl": 0.1775
+    "gPerMl": 0.1775,
+    "origin": "king-arthur"
   },
   {
     "name": "Chocolate (chopped)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 170,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
   },
   {
     "name": "Chocolate Chips",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 170,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
   },
   {
     "name": "Chocolate Chunks",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 170,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
   },
   {
     "name": "Chocolate Mousse Mix",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 28,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Chocolate syrup",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 305,
+    "gPerMl": 1.2883,
+    "origin": "consensus",
+    "evidence": "evidence/chocolate-syrup.json",
+    "sources": 2,
+    "agreementPct": 3.4,
+    "scale": "physical"
+  },
+  {
+    "name": "Chocolate wafer crumbs",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 115,
+    "gPerMl": 0.488,
+    "origin": "consensus",
+    "evidence": "evidence/crumbs-choc-wafer.json",
+    "sources": 2,
+    "agreementPct": 0.5,
+    "scale": "king-arthur"
   },
   {
     "name": "Cinnamon Sweet Bits",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 35,
-    "gPerMl": 0.5917
+    "gPerMl": 0.5917,
+    "origin": "king-arthur"
   },
   {
     "name": "Cinnamon-Sugar",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 50,
-    "gPerMl": 0.8454
+    "gPerMl": 0.8454,
+    "origin": "king-arthur"
   },
   {
     "name": "Climate Blend Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 115,
-    "gPerMl": 0.4861
+    "gPerMl": 0.4861,
+    "origin": "king-arthur"
   },
   {
     "name": "Cocoa (unsweetened)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 42,
-    "gPerMl": 0.355
+    "gPerMl": 0.355,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Cocoa butter",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 216,
+    "gPerMl": 0.9136,
+    "origin": "consensus",
+    "evidence": "evidence/cocoa-butter.json",
+    "sources": 2,
+    "agreementPct": 2.3,
+    "scale": "physical"
   },
   {
     "name": "Coconut (sweetened, shredded)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 85,
-    "gPerMl": 0.3593
+    "gPerMl": 0.3593,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut (toasted)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 85,
-    "gPerMl": 0.3593
+    "gPerMl": 0.3593,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut (unsweetened, desiccated)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 85,
-    "gPerMl": 0.3593
+    "gPerMl": 0.3593,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut (unsweetened, large flakes)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 60,
-    "gPerMl": 0.2536
+    "gPerMl": 0.2536,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut (unsweetened, shredded)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 53,
-    "gPerMl": 0.224
+    "gPerMl": 0.224,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut cream (unsweetened)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 284,
-    "gPerMl": 1.2004
+    "gPerMl": 1.2004,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 128,
-    "gPerMl": 0.541
+    "gPerMl": 0.541,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut milk (evaporated)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 242,
-    "gPerMl": 1.0229
+    "gPerMl": 1.0229,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut Milk Powder",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 57,
-    "gPerMl": 0.4819
+    "gPerMl": 0.4819,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut milk; canned, well shaken",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 241,
-    "gPerMl": 1.0186
+    "gPerMl": 1.0186,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut oil",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 113,
-    "gPerMl": 0.9552
+    "gPerMl": 0.9552,
+    "origin": "king-arthur"
   },
   {
     "name": "Coconut sugar",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 77,
-    "gPerMl": 0.6509
+    "gPerMl": 0.6509,
+    "origin": "king-arthur"
   },
   {
     "name": "Confectioners' sugar (unsifted)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Cookie butter",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 72,
-    "gPerMl": 1.2173
+    "gPerMl": 1.2173,
+    "origin": "king-arthur"
   },
   {
     "name": "Cookie crumbs",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 85,
-    "gPerMl": 0.3593
+    "gPerMl": 0.3593,
+    "origin": "king-arthur"
   },
   {
     "name": "Corn (fresh or frozen)",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 38,
-    "gPerMl": 0.6425
+    "gPerMl": 0.6425,
+    "origin": "king-arthur"
   },
   {
     "name": "Corn (popped)",
     "volume": "4 cups",
     "volumeMl": 946.352,
     "grams": 21,
-    "gPerMl": 0.0222
+    "gPerMl": 0.0222,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Corn Flour (whole grain)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 111,
+    "gPerMl": 0.4699,
+    "origin": "consensus",
+    "evidence": "evidence/flour-corn.json",
+    "sources": 3,
+    "agreementPct": 4.8,
+    "scale": "king-arthur"
+  },
+  {
+    "name": "Corn oil",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 219,
+    "gPerMl": 0.9272,
+    "origin": "consensus",
+    "evidence": "evidence/corn-oil.json",
+    "sources": 2,
+    "agreementPct": 1.3,
+    "scale": "physical"
   },
   {
     "name": "Corn syrup",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 312,
-    "gPerMl": 1.3187
+    "gPerMl": 1.3187,
+    "origin": "king-arthur"
   },
   {
     "name": "Cornmeal (whole)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 138,
-    "gPerMl": 0.5833
+    "gPerMl": 0.5833,
+    "origin": "king-arthur"
   },
   {
     "name": "Cornmeal (yellow, Quaker)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 156,
-    "gPerMl": 0.6594
+    "gPerMl": 0.6594,
+    "origin": "king-arthur"
   },
   {
     "name": "Cornstarch",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 28,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
   },
   {
     "name": "Cottage cheese",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 113,
-    "gPerMl": 0.9552
+    "gPerMl": 0.9552,
+    "origin": "king-arthur"
   },
   {
     "name": "Cracked wheat",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 149,
-    "gPerMl": 0.6298
+    "gPerMl": 0.6298,
+    "origin": "king-arthur"
   },
   {
     "name": "Cranberries (dried)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 57,
-    "gPerMl": 0.4819
+    "gPerMl": 0.4819,
+    "origin": "king-arthur"
   },
   {
     "name": "Cranberries (fresh or frozen)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 99,
-    "gPerMl": 0.4184
+    "gPerMl": 0.4184,
+    "origin": "king-arthur"
   },
   {
     "name": "Cream (heavy cream, light cream, or half & half)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Cream cheese",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Cream of coconut",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 142,
-    "gPerMl": 1.2004
+    "gPerMl": 1.2004,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Creamed corn",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 256,
+    "gPerMl": 1.0821,
+    "origin": "consensus",
+    "evidence": "evidence/corn-creamed.json",
+    "sources": 2,
+    "agreementPct": 2.7,
+    "scale": "king-arthur"
   },
   {
     "name": "Crème fraiche",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 113,
-    "gPerMl": 0.9552
+    "gPerMl": 0.9552,
+    "origin": "king-arthur"
   },
   {
     "name": "Currants",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Date syrup",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 315,
+    "gPerMl": 1.3322,
+    "origin": "consensus",
+    "evidence": "evidence/date-syrup.json",
+    "sources": 2,
+    "agreementPct": 0.3,
+    "scale": "physical"
   },
   {
     "name": "Dates (chopped)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 149,
-    "gPerMl": 0.6298
+    "gPerMl": 0.6298,
+    "origin": "king-arthur"
   },
   {
     "name": "Demerara sugar",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 220,
-    "gPerMl": 0.9299
+    "gPerMl": 0.9299,
+    "origin": "king-arthur"
   },
   {
     "name": "Dried Blueberry Powder",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 28,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
   },
   {
     "name": "Dried milk (Baker's Special Dry Milk)",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 28,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Dried nonfat milk (instant)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 68,
+    "gPerMl": 0.2879,
+    "origin": "consensus",
+    "evidence": "evidence/milk-dry-nonfat-instant.json",
+    "sources": 2,
+    "agreementPct": 0.0,
+    "scale": "physical"
   },
   {
     "name": "Dried nonfat milk (powdered)",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 28,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
   },
   {
     "name": "Dried potato flakes (instant mashed potatoes)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 43,
-    "gPerMl": 0.3635
+    "gPerMl": 0.3635,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Dried whole egg powder",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 81,
+    "gPerMl": 0.3441,
+    "origin": "consensus",
+    "evidence": "evidence/egg-whole-dried.json",
+    "sources": 2,
+    "agreementPct": 3.5,
+    "scale": "physical"
   },
   {
     "name": "Dried whole milk (powdered)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
-    "grams": 50,
-    "gPerMl": 0.4227
+    "grams": 64,
+    "gPerMl": 0.5396,
+    "origin": "override",
+    "kaGrams": 50,
+    "kaGPerMl": 0.4227,
+    "evidence": "evidence/milk-dry-whole.json"
+  },
+  {
+    "name": "Dulce de leche",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 305,
+    "gPerMl": 1.2881,
+    "origin": "consensus",
+    "evidence": "evidence/dulce-de-leche.json",
+    "sources": 3,
+    "agreementPct": 2.6,
+    "scale": "physical"
   },
   {
     "name": "Durum Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 124,
-    "gPerMl": 0.5241
+    "gPerMl": 0.5241,
+    "origin": "king-arthur"
   },
   {
     "name": "Easy Roll Dough Improver",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 18,
-    "gPerMl": 0.6086
+    "gPerMl": 0.6086,
+    "origin": "king-arthur"
   },
   {
     "name": "Egg (fresh)",
@@ -888,7 +1281,8 @@
     "grams": 50,
     "gPerMl": null,
     "perItem": true,
-    "gramsEach": 50
+    "gramsEach": 50,
+    "origin": "king-arthur"
   },
   {
     "name": "Egg white (fresh)",
@@ -897,14 +1291,28 @@
     "grams": 32.5,
     "gPerMl": null,
     "perItem": true,
-    "gramsEach": 32.5
+    "gramsEach": 32.5,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Egg whites (by volume)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 242,
+    "gPerMl": 1.0247,
+    "origin": "consensus",
+    "evidence": "evidence/egg-white-liquid.json",
+    "sources": 2,
+    "agreementPct": 0.5,
+    "scale": "physical"
   },
   {
     "name": "Egg whites (dried)",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 11,
-    "gPerMl": 0.3719
+    "gPerMl": 0.3719,
+    "origin": "king-arthur"
   },
   {
     "name": "Egg yolk (fresh)",
@@ -913,70 +1321,104 @@
     "grams": 14,
     "gPerMl": null,
     "perItem": true,
-    "gramsEach": 14
+    "gramsEach": 14,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Eggs (whole, beaten)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 240,
+    "gPerMl": 1.0149,
+    "origin": "consensus",
+    "evidence": "evidence/egg-whole-liquid.json",
+    "sources": 2,
+    "agreementPct": 2.4,
+    "scale": "physical"
   },
   {
     "name": "Espresso Powder",
     "volume": "1 tablespoon",
     "volumeMl": 14.787,
     "grams": 7,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
   },
   {
     "name": "Everything Bagel Topping",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 35,
-    "gPerMl": 0.5917
+    "gPerMl": 0.5917,
+    "origin": "king-arthur"
   },
   {
     "name": "Figs (dried, chopped)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 149,
-    "gPerMl": 0.6298
+    "gPerMl": 0.6298,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Figs (dried, whole)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 150,
+    "gPerMl": 0.6323,
+    "origin": "consensus",
+    "evidence": "evidence/figs-dried-whole.json",
+    "sources": 2,
+    "agreementPct": 3.8,
+    "scale": "king-arthur"
   },
   {
     "name": "First Clear Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 106,
-    "gPerMl": 0.448
+    "gPerMl": 0.448,
+    "origin": "king-arthur"
   },
   {
     "name": "Flax meal",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 50,
-    "gPerMl": 0.4227
+    "gPerMl": 0.4227,
+    "origin": "king-arthur"
   },
   {
     "name": "Flaxseed",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 35,
-    "gPerMl": 0.5917
+    "gPerMl": 0.5917,
+    "origin": "king-arthur"
   },
   {
     "name": "Formaggio Italiano Cheese and Herb Blend",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 30,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "French-Style Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Fruitcake Fruit Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Garlic (cloves, in skin for roasting)",
@@ -985,1287 +1427,1711 @@
     "grams": 113,
     "gPerMl": null,
     "perItem": true,
-    "gramsEach": 113
+    "gramsEach": 113,
+    "origin": "king-arthur"
   },
   {
     "name": "Garlic (minced)",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 28,
-    "gPerMl": 0.9468
+    "gPerMl": 0.9468,
+    "origin": "king-arthur"
   },
   {
     "name": "Garlic (peeled and sliced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 149,
-    "gPerMl": 0.6298
+    "gPerMl": 0.6298,
+    "origin": "king-arthur"
   },
   {
     "name": "Ghee",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 44,
-    "gPerMl": 0.7439
+    "gPerMl": 0.7439,
+    "origin": "king-arthur"
   },
   {
     "name": "Ginger (fresh, sliced)",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 57,
-    "gPerMl": 0.9637
+    "gPerMl": 0.9637,
+    "origin": "king-arthur"
   },
   {
     "name": "Gluten-Free All-Purpose Baking Mix",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Gluten-Free All-Purpose Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 156,
-    "gPerMl": 0.6594
+    "gPerMl": 0.6594,
+    "origin": "king-arthur"
   },
   {
     "name": "Gluten-Free Bread Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Gluten-Free Measure for Measure Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Gluten-Free Pizza Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 100,
-    "gPerMl": 0.4227
+    "gPerMl": 0.4227,
+    "origin": "king-arthur"
   },
   {
     "name": "Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 177.5,
-    "gPerMl": 0.7502
+    "gPerMl": 0.7502,
+    "origin": "king-arthur"
   },
   {
     "name": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 234,
-    "gPerMl": 0.9891
+    "gPerMl": 0.9891,
+    "origin": "king-arthur"
   },
   {
     "name": "Glutinous rice flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Golden Wheat Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Graham cracker crumbs (store-bought or crushed from whole)",
     "volume": "1 cup (6 to 7 crackers)",
     "volumeMl": 236.588,
     "grams": 100,
-    "gPerMl": 0.4227
+    "gPerMl": 0.4227,
+    "origin": "king-arthur"
   },
   {
     "name": "Granola",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Grape Nuts",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 57,
-    "gPerMl": 0.4819
+    "gPerMl": 0.4819,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Grits (dry)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 160,
+    "gPerMl": 0.6754,
+    "origin": "consensus",
+    "evidence": "evidence/grits.json",
+    "sources": 2,
+    "agreementPct": 2.2,
+    "scale": "king-arthur"
   },
   {
     "name": "Guava paste",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 100,
-    "gPerMl": 1.6907
+    "gPerMl": 1.6907,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Half-and-half",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 239,
+    "gPerMl": 1.009,
+    "origin": "consensus",
+    "evidence": "evidence/half-and-half.json",
+    "sources": 2,
+    "agreementPct": 1.8,
+    "scale": "physical"
   },
   {
     "name": "Harvest Grains Blend",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 74,
-    "gPerMl": 0.6256
+    "gPerMl": 0.6256,
+    "origin": "king-arthur"
   },
   {
     "name": "Hazelnut flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 89,
-    "gPerMl": 0.3762
+    "gPerMl": 0.3762,
+    "origin": "king-arthur"
   },
   {
     "name": "Hazelnut Praline Paste",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 156,
-    "gPerMl": 1.3187
+    "gPerMl": 1.3187,
+    "origin": "king-arthur"
   },
   {
     "name": "Hazelnut spread",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 160,
-    "gPerMl": 1.3526
+    "gPerMl": 1.3526,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Hazelnuts (chopped)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 114,
+    "gPerMl": 0.4817,
+    "origin": "consensus",
+    "evidence": "evidence/hazelnuts-chopped.json",
+    "sources": 2,
+    "agreementPct": 0.9,
+    "scale": "king-arthur"
   },
   {
     "name": "Hazelnuts (whole)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Hi-Maize Natural Fiber",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 32,
-    "gPerMl": 0.541
+    "gPerMl": 0.541,
+    "origin": "king-arthur"
   },
   {
     "name": "High-Gluten Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Honey",
     "volume": "1 tablespoon",
     "volumeMl": 14.787,
     "grams": 21,
-    "gPerMl": 1.4202
+    "gPerMl": 1.4202,
+    "origin": "king-arthur"
   },
   {
     "name": "Instant Clearjel",
     "volume": "1 tablespoon",
     "volumeMl": 14.787,
     "grams": 11,
-    "gPerMl": 0.7439
+    "gPerMl": 0.7439,
+    "origin": "king-arthur"
   },
   {
     "name": "Irish-Style Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 110,
-    "gPerMl": 0.4649
+    "gPerMl": 0.4649,
+    "origin": "king-arthur"
   },
   {
     "name": "Italian Herb Seasoning",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 14,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
   },
   {
     "name": "Italian-Style Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 106,
-    "gPerMl": 0.448
+    "gPerMl": 0.448,
+    "origin": "king-arthur"
   },
   {
     "name": "Jam or preserves",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 85,
-    "gPerMl": 1.4371
+    "gPerMl": 1.4371,
+    "origin": "king-arthur"
   },
   {
     "name": "Jammy Bits",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 184,
-    "gPerMl": 0.7777
+    "gPerMl": 0.7777,
+    "origin": "king-arthur"
   },
   {
     "name": "Keto Wheat Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Keto Wheat Pizza Crust Mix",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 110,
-    "gPerMl": 0.4649
+    "gPerMl": 0.4649,
+    "origin": "king-arthur"
   },
   {
     "name": "Key Lime Juice",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Lard",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 113,
-    "gPerMl": 0.9552
+    "gPerMl": 0.9552,
+    "origin": "king-arthur"
   },
   {
     "name": "Leeks (diced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 92,
-    "gPerMl": 0.3889
+    "gPerMl": 0.3889,
+    "origin": "king-arthur"
   },
   {
     "name": "Lemon Crumbles",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 180,
-    "gPerMl": 0.7608
+    "gPerMl": 0.7608,
+    "origin": "king-arthur"
   },
   {
     "name": "Lemon Curd",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 113,
-    "gPerMl": 0.9552
+    "gPerMl": 0.9552,
+    "origin": "king-arthur"
   },
   {
     "name": "Lemon juice",
     "volume": "1 tablespoon",
     "volumeMl": 14.787,
     "grams": 14,
-    "gPerMl": 0.9468
+    "gPerMl": 0.9468,
+    "origin": "king-arthur"
   },
   {
     "name": "Lemon Juice Powder",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 18,
-    "gPerMl": 0.6086
+    "gPerMl": 0.6086,
+    "origin": "king-arthur"
   },
   {
     "name": "Lime Juice Powder",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 18,
-    "gPerMl": 0.6086
+    "gPerMl": 0.6086,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Liquid egg substitute",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 242,
+    "gPerMl": 1.0216,
+    "origin": "consensus",
+    "evidence": "evidence/egg-substitute.json",
+    "sources": 3,
+    "agreementPct": 6.2,
+    "scale": "physical"
   },
   {
     "name": "Macadamia nuts (whole)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 149,
-    "gPerMl": 0.6298
+    "gPerMl": 0.6298,
+    "origin": "king-arthur"
   },
   {
     "name": "Malt syrup",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 43,
-    "gPerMl": 1.454
+    "gPerMl": 1.454,
+    "origin": "king-arthur"
   },
   {
     "name": "Malted Milk Powder",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 35,
-    "gPerMl": 0.5917
+    "gPerMl": 0.5917,
+    "origin": "king-arthur"
   },
   {
     "name": "Malted Wheat Flakes",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 64,
-    "gPerMl": 0.541
+    "gPerMl": 0.541,
+    "origin": "king-arthur"
   },
   {
     "name": "Maple Cinnamon French Toast Sugar",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 48,
-    "gPerMl": 0.8115
+    "gPerMl": 0.8115,
+    "origin": "king-arthur"
   },
   {
     "name": "Maple Cream",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 42,
-    "gPerMl": 1.4202
+    "gPerMl": 1.4202,
+    "origin": "king-arthur"
   },
   {
     "name": "Maple sugar",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 78,
-    "gPerMl": 0.6594
+    "gPerMl": 0.6594,
+    "origin": "king-arthur"
   },
   {
     "name": "Maple syrup",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 156,
-    "gPerMl": 1.3187
+    "gPerMl": 1.3187,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Margarine (stick)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 223,
+    "gPerMl": 0.9442,
+    "origin": "consensus",
+    "evidence": "evidence/margarine.json",
+    "sources": 2,
+    "agreementPct": 2.3,
+    "scale": "physical"
+  },
+  {
+    "name": "Marinara/pasta sauce",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 258,
+    "gPerMl": 1.0918,
+    "origin": "consensus",
+    "evidence": "evidence/pasta-sauce.json",
+    "sources": 2,
+    "agreementPct": 4.3,
+    "scale": "king-arthur"
   },
   {
     "name": "Marshmallow Fluff®",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 128,
-    "gPerMl": 0.541
+    "gPerMl": 0.541,
+    "origin": "king-arthur"
   },
   {
     "name": "Marshmallow spread, homemade",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 72,
-    "gPerMl": 0.3043
+    "gPerMl": 0.3043,
+    "origin": "king-arthur"
   },
   {
     "name": "Marshmallow spread, store-bought",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 123,
-    "gPerMl": 0.5199
+    "gPerMl": 0.5199,
+    "origin": "king-arthur"
   },
   {
     "name": "Marshmallows (mini)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 43,
-    "gPerMl": 0.1818
+    "gPerMl": 0.1818,
+    "origin": "king-arthur"
   },
   {
     "name": "Marzipan",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 290,
-    "gPerMl": 1.2258
+    "gPerMl": 1.2258,
+    "origin": "king-arthur"
   },
   {
     "name": "Masa Harina",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 93,
-    "gPerMl": 0.3931
+    "gPerMl": 0.3931,
+    "origin": "king-arthur"
   },
   {
     "name": "Mascarpone cheese",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Mashed potatoes",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 213,
-    "gPerMl": 0.9003
+    "gPerMl": 0.9003,
+    "origin": "king-arthur"
   },
   {
     "name": "Mashed sweet potatoes",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 240,
-    "gPerMl": 1.0144
+    "gPerMl": 1.0144,
+    "origin": "king-arthur"
   },
   {
     "name": "Matcha powder",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 12,
-    "gPerMl": 0.4058
+    "gPerMl": 0.4058,
+    "origin": "king-arthur"
   },
   {
     "name": "Mayonnaise",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 113,
-    "gPerMl": 0.9552
+    "gPerMl": 0.9552,
+    "origin": "king-arthur"
   },
   {
     "name": "Medium Rye Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 106,
-    "gPerMl": 0.448
+    "gPerMl": 0.448,
+    "origin": "king-arthur"
   },
   {
     "name": "Meringue powder",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 43,
-    "gPerMl": 0.727
+    "gPerMl": 0.727,
+    "origin": "king-arthur"
   },
   {
     "name": "Milk (evaporated)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 113,
-    "gPerMl": 0.9552
+    "gPerMl": 0.9552,
+    "origin": "king-arthur"
   },
   {
     "name": "Milk (fresh)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Millet (whole)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 103,
-    "gPerMl": 0.8707
+    "gPerMl": 0.8707,
+    "origin": "king-arthur"
   },
   {
     "name": "Mini chocolate chips",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 177,
-    "gPerMl": 0.7481
+    "gPerMl": 0.7481,
+    "origin": "king-arthur"
   },
   {
     "name": "Mini Diced Ginger",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 73,
-    "gPerMl": 0.6171
+    "gPerMl": 0.6171,
+    "origin": "king-arthur"
   },
   {
     "name": "Molasses",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 85,
-    "gPerMl": 1.4371
+    "gPerMl": 1.4371,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Molasses (blackstrap)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 328,
+    "gPerMl": 1.3845,
+    "origin": "consensus",
+    "evidence": "evidence/molasses-blackstrap.json",
+    "sources": 2,
+    "agreementPct": 0.2,
+    "scale": "physical"
   },
   {
     "name": "Mushrooms (sliced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 78,
-    "gPerMl": 0.3297
+    "gPerMl": 0.3297,
+    "origin": "king-arthur"
   },
   {
     "name": "Non-Diastatic Malt Powder",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 18,
-    "gPerMl": 0.6086
+    "gPerMl": 0.6086,
+    "origin": "king-arthur"
   },
   {
     "name": "Nutella",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 149,
-    "gPerMl": 1.2596
+    "gPerMl": 1.2596,
+    "origin": "king-arthur"
   },
   {
     "name": "Oat bran",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 53,
-    "gPerMl": 0.448
+    "gPerMl": 0.448,
+    "origin": "king-arthur"
   },
   {
     "name": "Oat Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 92,
-    "gPerMl": 0.3889
+    "gPerMl": 0.3889,
+    "origin": "king-arthur"
   },
   {
     "name": "Oats (King Arthur Rolled)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Oats (old-fashioned or quick-cooking)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 89,
-    "gPerMl": 0.3762
+    "gPerMl": 0.3762,
+    "origin": "king-arthur"
   },
   {
     "name": "Oats (prepared)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 147,
-    "gPerMl": 0.6213
+    "gPerMl": 0.6213,
+    "origin": "king-arthur"
   },
   {
     "name": "Olive oil",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 50,
-    "gPerMl": 0.8454
+    "gPerMl": 0.8454,
+    "origin": "king-arthur"
   },
   {
     "name": "Olives (sliced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Onions (fresh, diced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Orange marmalade",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 318,
+    "gPerMl": 1.3431,
+    "origin": "consensus",
+    "evidence": "evidence/marmalade.json",
+    "sources": 2,
+    "agreementPct": 1.4,
+    "scale": "physical"
   },
   {
     "name": "Paleo Baking Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 104,
-    "gPerMl": 0.4396
+    "gPerMl": 0.4396,
+    "origin": "king-arthur"
   },
   {
     "name": "Palm shortening",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 45,
-    "gPerMl": 0.7608
+    "gPerMl": 0.7608,
+    "origin": "king-arthur"
   },
   {
     "name": "Passion fruit purée",
     "volume": "1/3 cup",
     "volumeMl": 78.863,
     "grams": 60,
-    "gPerMl": 0.7608
+    "gPerMl": 0.7608,
+    "origin": "king-arthur"
   },
   {
     "name": "Pasta Flour Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 145,
-    "gPerMl": 0.6129
+    "gPerMl": 0.6129,
+    "origin": "king-arthur"
   },
   {
     "name": "Pastry Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 106,
-    "gPerMl": 0.448
+    "gPerMl": 0.448,
+    "origin": "king-arthur"
   },
   {
     "name": "Pastry Flour Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Peaches (canned, drained)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 216,
+    "gPerMl": 0.9111,
+    "origin": "consensus",
+    "evidence": "evidence/peaches-canned-drained.json",
+    "sources": 2,
+    "agreementPct": 9.1,
+    "scale": "physical"
   },
   {
     "name": "Peaches (peeled and diced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 170,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
   },
   {
     "name": "Peanut butter",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 135,
-    "gPerMl": 1.1412
+    "gPerMl": 1.1412,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Peanut oil",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 219,
+    "gPerMl": 0.9265,
+    "origin": "consensus",
+    "evidence": "evidence/peanut-oil.json",
+    "sources": 2,
+    "agreementPct": 1.5,
+    "scale": "physical"
   },
   {
     "name": "Peanuts (whole, shelled)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Pears (peeled and diced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 163,
-    "gPerMl": 0.689
+    "gPerMl": 0.689,
+    "origin": "king-arthur"
   },
   {
     "name": "Pecan Meal",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 80,
-    "gPerMl": 0.3381
+    "gPerMl": 0.3381,
+    "origin": "king-arthur"
   },
   {
     "name": "Pecans (diced)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 57,
-    "gPerMl": 0.4819
+    "gPerMl": 0.4819,
+    "origin": "king-arthur"
   },
   {
     "name": "Pecans (whole)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 105,
-    "gPerMl": 0.4438
+    "gPerMl": 0.4438,
+    "origin": "king-arthur"
   },
   {
     "name": "Pie Filling Enhancer",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 46,
-    "gPerMl": 0.7777
+    "gPerMl": 0.7777,
+    "origin": "king-arthur"
   },
   {
     "name": "Pine nuts",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 71,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Pineapple (crushed, canned in juice, undrained)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 244,
+    "gPerMl": 1.0317,
+    "origin": "consensus",
+    "evidence": "evidence/pineapple-crushed-undrained.json",
+    "sources": 3,
+    "agreementPct": 3.5,
+    "scale": "physical"
   },
   {
     "name": "Pineapple (crushed, drained)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 256,
-    "gPerMl": 1.082
+    "gPerMl": 1.082,
+    "origin": "king-arthur"
   },
   {
     "name": "Pineapple (dried)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 71,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Pineapple (fresh or canned, diced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 170,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
   },
   {
     "name": "Pistachio nuts (shelled)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 60,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Pistachio Paste",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 78,
-    "gPerMl": 1.3187
+    "gPerMl": 1.3187,
+    "origin": "king-arthur"
   },
   {
     "name": "Pizza Dough Flavor",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 12,
-    "gPerMl": 0.4058
+    "gPerMl": 0.4058,
+    "origin": "king-arthur"
   },
   {
     "name": "Pizza Flour Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 124,
-    "gPerMl": 0.5241
+    "gPerMl": 0.5241,
+    "origin": "king-arthur"
   },
   {
     "name": "Pizza sauce",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 57,
-    "gPerMl": 0.9637
+    "gPerMl": 0.9637,
+    "origin": "king-arthur"
   },
   {
     "name": "Pizza Seasoning",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 10,
-    "gPerMl": 0.3381
+    "gPerMl": 0.3381,
+    "origin": "king-arthur"
   },
   {
     "name": "Polenta (coarse ground cornmeal)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 163,
-    "gPerMl": 0.689
+    "gPerMl": 0.689,
+    "origin": "king-arthur"
   },
   {
     "name": "Poppy seeds",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 18,
-    "gPerMl": 0.6086
+    "gPerMl": 0.6086,
+    "origin": "king-arthur"
   },
   {
     "name": "Potato Flour",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 46,
-    "gPerMl": 0.7777
+    "gPerMl": 0.7777,
+    "origin": "king-arthur"
   },
   {
     "name": "Potato starch",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 152,
-    "gPerMl": 0.6425
+    "gPerMl": 0.6425,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Prunes (pitted)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 159,
+    "gPerMl": 0.6723,
+    "origin": "consensus",
+    "evidence": "evidence/prunes.json",
+    "sources": 2,
+    "agreementPct": 7.9,
+    "scale": "king-arthur"
   },
   {
     "name": "Pumpernickel Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 106,
-    "gPerMl": 0.448
+    "gPerMl": 0.448,
+    "origin": "king-arthur"
   },
   {
     "name": "Pumpkin purée",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Pumpkin seeds",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 40,
-    "gPerMl": 0.6763
+    "gPerMl": 0.6763,
+    "origin": "king-arthur"
   },
   {
     "name": "Queso fresco",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 57,
-    "gPerMl": 0.4819
+    "gPerMl": 0.4819,
+    "origin": "king-arthur"
   },
   {
     "name": "Quinoa (cooked)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 184,
-    "gPerMl": 0.7777
+    "gPerMl": 0.7777,
+    "origin": "king-arthur"
   },
   {
     "name": "Quinoa (whole)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 177,
-    "gPerMl": 0.7481
+    "gPerMl": 0.7481,
+    "origin": "king-arthur"
   },
   {
     "name": "Quinoa flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 110,
-    "gPerMl": 0.4649
+    "gPerMl": 0.4649,
+    "origin": "king-arthur"
   },
   {
     "name": "Raisins (loose)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 149,
-    "gPerMl": 0.6298
+    "gPerMl": 0.6298,
+    "origin": "king-arthur"
   },
   {
     "name": "Raisins (packed)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 85,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
   },
   {
     "name": "Raspberries (fresh)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Rhubarb (sliced, 1/2\" slices)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 130,
-    "gPerMl": 0.5495
+    "gPerMl": 0.5495,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Rice (brown, dry)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 190,
+    "gPerMl": 0.8034,
+    "origin": "consensus",
+    "evidence": "evidence/rice-brown-dry.json",
+    "sources": 2,
+    "agreementPct": 1.4,
+    "scale": "king-arthur"
   },
   {
     "name": "Rice (long grain, dry)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 99,
-    "gPerMl": 0.8369
+    "gPerMl": 0.8369,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Rice (short-grain white, dry)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 199,
+    "gPerMl": 0.8429,
+    "origin": "consensus",
+    "evidence": "evidence/rice-short-dry.json",
+    "sources": 2,
+    "agreementPct": 9.7,
+    "scale": "king-arthur"
   },
   {
     "name": "Rice flour (white)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 142,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Rice Krispies",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 28,
-    "gPerMl": 0.1183
+    "gPerMl": 0.1183,
+    "origin": "king-arthur"
   },
   {
     "name": "Rye Bread Improver",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 14,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
   },
   {
     "name": "Rye Chops",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Rye flakes",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 124,
-    "gPerMl": 0.5241
+    "gPerMl": 0.5241,
+    "origin": "king-arthur"
   },
   {
     "name": "Rye Flour Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 106,
-    "gPerMl": 0.448
+    "gPerMl": 0.448,
+    "origin": "king-arthur"
   },
   {
     "name": "Salt (Kosher, Diamond Crystal)",
     "volume": "1 tablespoon",
     "volumeMl": 14.787,
     "grams": 8,
-    "gPerMl": 0.541
+    "gPerMl": 0.541,
+    "origin": "king-arthur"
   },
   {
     "name": "Salt (Kosher, Morton's)",
     "volume": "1 tablespoon",
     "volumeMl": 14.787,
     "grams": 16,
-    "gPerMl": 1.082
+    "gPerMl": 1.082,
+    "origin": "king-arthur"
   },
   {
     "name": "Salt (table)",
     "volume": "1 tablespoon",
     "volumeMl": 14.787,
     "grams": 18,
-    "gPerMl": 1.2173
+    "gPerMl": 1.2173,
+    "origin": "king-arthur"
   },
   {
     "name": "Scallions (sliced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 64,
-    "gPerMl": 0.2705
+    "gPerMl": 0.2705,
+    "origin": "king-arthur"
   },
   {
     "name": "Self-Rising Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Semolina Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 163,
-    "gPerMl": 0.689
+    "gPerMl": 0.689,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Sesame oil",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 219,
+    "gPerMl": 0.9269,
+    "origin": "consensus",
+    "evidence": "evidence/sesame-oil.json",
+    "sources": 2,
+    "agreementPct": 1.4,
+    "scale": "physical"
   },
   {
     "name": "Sesame seeds",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 71,
-    "gPerMl": 0.6002
+    "gPerMl": 0.6002,
+    "origin": "king-arthur"
   },
   {
     "name": "Shallots (peeled and sliced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 156,
-    "gPerMl": 0.6594
+    "gPerMl": 0.6594,
+    "origin": "king-arthur"
   },
   {
     "name": "Six-Grain Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 128,
-    "gPerMl": 0.541
+    "gPerMl": 0.541,
+    "origin": "king-arthur"
   },
   {
     "name": "Snow White Non-Melting Topping Sugar",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 57,
-    "gPerMl": 0.4819
+    "gPerMl": 0.4819,
+    "origin": "king-arthur"
   },
   {
     "name": "Sorghum flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 138,
-    "gPerMl": 0.5833
+    "gPerMl": 0.5833,
+    "origin": "king-arthur"
   },
   {
     "name": "Sour cream",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Sourdough starter",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 234,
-    "gPerMl": 0.9891
+    "gPerMl": 0.9891,
+    "origin": "king-arthur"
   },
   {
     "name": "Soy flour",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 35,
-    "gPerMl": 0.5917
+    "gPerMl": 0.5917,
+    "origin": "king-arthur"
   },
   {
     "name": "Sparkling Sugar",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 57,
-    "gPerMl": 0.9637
+    "gPerMl": 0.9637,
+    "origin": "king-arthur"
   },
   {
     "name": "Spelt Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 99,
-    "gPerMl": 0.4184
+    "gPerMl": 0.4184,
+    "origin": "king-arthur"
   },
   {
     "name": "Sprouted Wheat Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Steel cut oats",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 70,
-    "gPerMl": 0.5917
+    "gPerMl": 0.5917,
+    "origin": "king-arthur"
   },
   {
     "name": "Sticky Bun Sugar",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 99,
-    "gPerMl": 0.4184
+    "gPerMl": 0.4184,
+    "origin": "king-arthur"
   },
   {
     "name": "Strawberries (fresh sliced)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 167,
-    "gPerMl": 0.7059
+    "gPerMl": 0.7059,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Strawberries (frozen, whole, unsweetened)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 147,
+    "gPerMl": 0.6196,
+    "origin": "consensus",
+    "evidence": "evidence/strawberries-frozen.json",
+    "sources": 2,
+    "agreementPct": 6.8,
+    "scale": "king-arthur"
   },
   {
     "name": "Sugar (granulated white)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 198,
-    "gPerMl": 0.8369
+    "gPerMl": 0.8369,
+    "origin": "king-arthur"
   },
   {
     "name": "Sugar substitute (Splenda)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 25,
-    "gPerMl": 0.1057
+    "gPerMl": 0.1057,
+    "origin": "king-arthur"
   },
   {
     "name": "Sundried tomatoes (dry pack)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 170,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Sunflower oil",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 222,
+    "gPerMl": 0.938,
+    "origin": "consensus",
+    "evidence": "evidence/sunflower-oil.json",
+    "sources": 3,
+    "agreementPct": 4.3,
+    "scale": "physical"
+  },
+  {
+    "name": "Sunflower seed butter",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 254,
+    "gPerMl": 1.0742,
+    "origin": "consensus",
+    "evidence": "evidence/sunflower-butter.json",
+    "sources": 2,
+    "agreementPct": 1.4,
+    "scale": "physical"
   },
   {
     "name": "Sunflower seeds",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 35,
-    "gPerMl": 0.5917
+    "gPerMl": 0.5917,
+    "origin": "king-arthur"
   },
   {
     "name": "Super 10 Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 106,
-    "gPerMl": 0.448
+    "gPerMl": 0.448,
+    "origin": "king-arthur"
   },
   {
     "name": "Swedish Pearl Sugar",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 49,
-    "gPerMl": 0.8284
+    "gPerMl": 0.8284,
+    "origin": "king-arthur"
   },
   {
     "name": "Sweetened condensed coconut milk",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 288,
-    "gPerMl": 1.2173
+    "gPerMl": 1.2173,
+    "origin": "king-arthur"
   },
   {
     "name": "Sweetened condensed milk",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 78,
-    "gPerMl": 1.3187
+    "gPerMl": 1.3187,
+    "origin": "king-arthur"
   },
   {
     "name": "Tahini paste",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 128,
-    "gPerMl": 1.082
+    "gPerMl": 1.082,
+    "origin": "king-arthur"
   },
   {
     "name": "Tapioca (quick cooking)",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 21,
-    "gPerMl": 0.7101
+    "gPerMl": 0.7101,
+    "origin": "king-arthur"
   },
   {
     "name": "Tapioca starch or flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Teff flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 135,
-    "gPerMl": 0.5706
+    "gPerMl": 0.5706,
+    "origin": "king-arthur"
   },
   {
     "name": "The Works Bread Topping",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 35,
-    "gPerMl": 0.5917
+    "gPerMl": 0.5917,
+    "origin": "king-arthur"
   },
   {
     "name": "Toasted Almond Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 96,
-    "gPerMl": 0.4058
+    "gPerMl": 0.4058,
+    "origin": "king-arthur"
   },
   {
     "name": "Toffee chunks",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 156,
-    "gPerMl": 0.6594
+    "gPerMl": 0.6594,
+    "origin": "king-arthur"
   },
   {
     "name": "Tomato paste",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 29,
-    "gPerMl": 0.9806
+    "gPerMl": 0.9806,
+    "origin": "king-arthur"
+  },
+  {
+    "name": "Tomato purée",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 253,
+    "gPerMl": 1.071,
+    "origin": "consensus",
+    "evidence": "evidence/tomato-puree.json",
+    "sources": 2,
+    "agreementPct": 0.5,
+    "scale": "king-arthur"
+  },
+  {
+    "name": "Tomatoes (canned, diced)",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 242,
+    "gPerMl": 1.0234,
+    "origin": "consensus",
+    "evidence": "evidence/tomatoes-canned-diced.json",
+    "sources": 2,
+    "agreementPct": 1.4,
+    "scale": "king-arthur"
   },
   {
     "name": "Tropical Fruit Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 135,
-    "gPerMl": 0.5706
+    "gPerMl": 0.5706,
+    "origin": "king-arthur"
   },
   {
     "name": "Turbinado sugar (raw)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 180,
-    "gPerMl": 0.7608
+    "gPerMl": 0.7608,
+    "origin": "king-arthur"
   },
   {
     "name": "Unbleached Cake Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 120,
-    "gPerMl": 0.5072
+    "gPerMl": 0.5072,
+    "origin": "king-arthur"
   },
   {
     "name": "Vanilla Extract",
     "volume": "1 tablespoon",
     "volumeMl": 14.787,
     "grams": 14,
-    "gPerMl": 0.9468
+    "gPerMl": 0.9468,
+    "origin": "king-arthur"
   },
   {
     "name": "Vegetable oil",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 198,
-    "gPerMl": 0.8369
+    "gPerMl": 0.8369,
+    "origin": "king-arthur"
   },
   {
     "name": "Vegetable shortening",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 46,
-    "gPerMl": 0.7777
+    "gPerMl": 0.7777,
+    "origin": "king-arthur"
   },
   {
     "name": "Vital Wheat Gluten",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
     "grams": 18,
-    "gPerMl": 0.6086
+    "gPerMl": 0.6086,
+    "origin": "king-arthur"
   },
   {
     "name": "Walnuts (chopped)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Walnuts (whole)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 64,
-    "gPerMl": 0.541
+    "gPerMl": 0.541,
+    "origin": "king-arthur"
   },
   {
     "name": "Water",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Wheat berries (red)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 184,
-    "gPerMl": 0.7777
+    "gPerMl": 0.7777,
+    "origin": "king-arthur"
   },
   {
     "name": "Wheat bran",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 32,
-    "gPerMl": 0.2705
+    "gPerMl": 0.2705,
+    "origin": "king-arthur"
   },
   {
     "name": "Wheat germ",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
     "grams": 28,
-    "gPerMl": 0.4734
+    "gPerMl": 0.4734,
+    "origin": "king-arthur"
   },
   {
     "name": "White Chocolate Chips",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 170,
-    "gPerMl": 0.7185
+    "gPerMl": 0.7185,
+    "origin": "king-arthur"
   },
   {
     "name": "White Rye Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 106,
-    "gPerMl": 0.448
+    "gPerMl": 0.448,
+    "origin": "king-arthur"
   },
   {
     "name": "Whole Grain Flour Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Whole Wheat Flour (Premium 100%)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 113,
-    "gPerMl": 0.4776
+    "gPerMl": 0.4776,
+    "origin": "king-arthur"
   },
   {
     "name": "Whole Wheat Pastry Flour / Graham Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 96,
-    "gPerMl": 0.4058
+    "gPerMl": 0.4058,
+    "origin": "king-arthur"
   },
   {
     "name": "Yeast (instant)",
     "volume": "2 teaspoons",
     "volumeMl": 9.858,
     "grams": 6,
-    "gPerMl": 0.6086
+    "gPerMl": 0.6086,
+    "origin": "king-arthur"
   },
   {
     "name": "Yogurt",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 227,
-    "gPerMl": 0.9595
+    "gPerMl": 0.9595,
+    "origin": "king-arthur"
   },
   {
     "name": "Yuletide Cheer Fruit Blend",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 130,
-    "gPerMl": 0.5495
+    "gPerMl": 0.5495,
+    "origin": "king-arthur"
   },
   {
     "name": "Zucchini (shredded)",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 135.5,
-    "gPerMl": 0.5727
+    "gPerMl": 0.5727,
+    "origin": "king-arthur"
   }
 ]

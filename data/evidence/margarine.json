@@ -1,0 +1,304 @@
+{
+ "id": "margarine",
+ "name": "Margarine (stick)",
+ "gPerMl": 0.9442,
+ "scale": "physical",
+ "cluster_values_raw": {
+  "label": 0.9333,
+  "usda": 0.9547
+ },
+ "cluster_values_corrected": {
+  "label": 0.9333,
+  "usda": 0.9548
+ },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 2.3,
+ "agreement_pct": 1.2,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "80% fat stick margarine; spreads, tubs, light excluded.",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Margarine, cooking",
+   "measure": "density",
+   "grams": 0.95,
+   "gPerMl": 0.95,
+   "snippet": "14305005 | F005408 | Margarine, cooking | 43490 | 1 | density |  |  |  | 0.95 | 0"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Margarine, stick, canola and/or soybean oil",
+   "measure": "5 ml",
+   "grams": 4.797,
+   "gPerMl": 0.9594,
+   "snippet": "7458,6,439,4.797,2017-12-20"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Margarine, stick, canola and/or soybean oil",
+   "measure": "15 ml",
+   "grams": 14.392,
+   "gPerMl": 0.9595,
+   "snippet": "7458,6,385,14.392,2017-12-20"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Margarine, stick, canola and/or soybean oil",
+   "measure": "100 ml",
+   "grams": 95.947,
+   "gPerMl": 0.9595,
+   "snippet": "7458,6,341,95.947,2017-12-20"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Margarine, stick, palm and soybean oils",
+   "measure": "5 ml",
+   "grams": 4.797,
+   "gPerMl": 0.9594,
+   "snippet": "7459,6,439,4.797,2017-12-20"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Margarine, stick, palm and soybean oils",
+   "measure": "15 ml",
+   "grams": 14.392,
+   "gPerMl": 0.9595,
+   "snippet": "7459,6,385,14.392,2017-12-20"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Margarine, stick, palm and soybean oils",
+   "measure": "100 ml",
+   "grams": 95.947,
+   "gPerMl": 0.9595,
+   "snippet": "7459,6,341,95.947,2017-12-20"
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Margarine, NFS",
+   "measure": "1 tablespoon",
+   "grams": 14.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"309476\",\"2710158\",\"2\",\"\",\"9999\",\"1 tablespoon\",\"21000\",\"14.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Margarine, NFS",
+   "measure": "1 cup",
+   "grams": 224.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"309475\",\"2710158\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"224.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Margarine, stick",
+   "measure": "1 tablespoon",
+   "grams": 14.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"309484\",\"2710159\",\"2\",\"\",\"9999\",\"1 tablespoon\",\"21000\",\"14.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-fndds",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Margarine, stick",
+   "measure": "1 cup",
+   "grams": 224.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"309483\",\"2710159\",\"1\",\"\",\"9999\",\"1 cup\",\"10205\",\"224.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Margarine, regular, 80% fat, composite, stick, without salt, with added vitamin D",
+   "measure": "1 tbsp",
+   "grams": 14.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"87832\",\"171040\",\"1\",\"1\",\"9999\",\"\",\"tbsp\",\"14\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Margarine, regular, 80% fat, composite, stick, without salt, with added vitamin D",
+   "measure": "1 cup",
+   "grams": 229.0,
+   "gPerMl": 0.9679,
+   "snippet": "\"87833\",\"171040\",\"2\",\"1\",\"9999\",\"\",\"cup\",\"229\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Margarine, regular, 80% fat, composite, stick, without salt, with added vitamin D",
+   "measure": "1 teaspoon",
+   "grams": 4.8,
+   "gPerMl": 0.9738,
+   "snippet": "\"87834\",\"171040\",\"3\",\"1\",\"9999\",\"\",\"teaspoon\",\"4.8\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Margarine, regular, 80% fat, composite, stick, with salt, with added vitamin D",
+   "measure": "1 tablespoon",
+   "grams": 14.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"88718\",\"171435\",\"1\",\"1\",\"9999\",\"\",\"tablespoon\",\"14\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Margarine, regular, 80% fat, composite, stick, with salt, with added vitamin D",
+   "measure": "1 cup",
+   "grams": 227.0,
+   "gPerMl": 0.9595,
+   "snippet": "\"88719\",\"171435\",\"2\",\"1\",\"9999\",\"\",\"cup\",\"227\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Margarine, regular, 80% fat, composite, stick, with salt",
+   "measure": "1 tbsp",
+   "grams": 14.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"90401\",\"172346\",\"1\",\"1\",\"9999\",\"\",\"tbsp\",\"14\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Margarine, regular, 80% fat, composite, stick, with salt",
+   "measure": "1 cup",
+   "grams": 227.0,
+   "gPerMl": 0.9595,
+   "snippet": "\"90402\",\"172346\",\"2\",\"1\",\"9999\",\"\",\"cup\",\"227\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Margarine, regular, 80% fat, composite, stick, with salt",
+   "measure": "1 tsp",
+   "grams": 4.7,
+   "gPerMl": 0.9535,
+   "snippet": "\"90403\",\"172346\",\"3\",\"1\",\"9999\",\"\",\"tsp\",\"4.7\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Margarine, regular, 80% fat, composite, stick, without salt",
+   "measure": "1 tbsp",
+   "grams": 14.2,
+   "gPerMl": 0.9603,
+   "snippet": "\"92882\",\"173585\",\"1\",\"1\",\"9999\",\"\",\"tbsp\",\"14.2\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Margarine, regular, 80% fat, composite, stick, without salt",
+   "measure": "1 cup",
+   "grams": 227.0,
+   "gPerMl": 0.9595,
+   "snippet": "\"92883\",\"173585\",\"2\",\"1\",\"9999\",\"\",\"cup\",\"227\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 6,
+  "median_gPerMl": 0.9333,
+  "iqr": [
+   0.9333,
+   0.9333
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Margarine quarters",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0688267099489 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Margarine sticks",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0038259109137 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "AS stick 80% vegetable oil margarine",
+    "serving": "1 Tbsp (14 g)",
+    "grams": 14.0,
+    "snippet": "code=0070038362265 serving_size=1 Tbsp (14 g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "SUPER A, 4 QUARTERS MARGARINE",
+    "serving": "1 Tbsp",
+    "grams": 14.0,
+    "snippet": "fdc_id=407931 serving_size=14.0g household=1 Tbsp"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "MARGARINE QUARTERS STICKS",
+    "serving": "1 Tbsp",
+    "grams": 14.0,
+    "snippet": "fdc_id=522075 serving_size=14.0g household=1 Tbsp"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "YELLOW QUARTERS MARGARINE, YELLOW",
+    "serving": "1 Tbsp",
+    "grams": 14.0,
+    "snippet": "fdc_id=2553062 serving_size=14.0GRM household=1 Tbsp"
+   }
+  ]
+ }
+}
