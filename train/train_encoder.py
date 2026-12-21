@@ -142,6 +142,7 @@ def main():
     ap.add_argument("--seed", type=int, default=13)
     ap.add_argument("--no-export", action="store_true")
     ap.add_argument("--limit", type=int, default=0, help="debug: use only N training rows")
+    ap.add_argument("--repeat-free", type=int, default=1, help="repeat free-form rows (source free-*) N times in training")
     a = ap.parse_args()
 
     random.seed(a.seed)
@@ -151,6 +152,7 @@ def main():
     device = "cuda" if torch.cuda.is_available() else "cpu"
     splits = load_splits()
     train = splits["train"][: a.limit] if a.limit else splits["train"]
+    train = train + [r for r in train if str(r.get("source", "")).startswith("free-")] * (a.repeat_free - 1)
 
     ing_l = [NONE] + ingredient_names()
     unit_l = [NONE, COUNT] + UNITS

@@ -1,0 +1,120 @@
+{"input": "2 cups King Arthur all-purpose flour", "ingredient": "All-Purpose Flour", "quantity": 2, "unit": "cup"}
+{"input": "Gold Medal AP, 350 g", "ingredient": "All-Purpose Flour", "quantity": 350, "unit": "gram"}
+{"input": "a 5 lb bag of Gold Medal unbleached", "ingredient": "All-Purpose Flour", "quantity": 5, "unit": "pound"}
+{"input": "KA unbleached all purpose — 3¾ cups", "ingredient": "All-Purpose Flour", "quantity": 3.75, "unit": "cup"}
+{"input": "Gold Medal all-purpose flour 1kg", "ingredient": "All-Purpose Flour", "quantity": 1, "unit": "kilogram"}
+{"input": "3 tbsp KA lemon juice powder", "ingredient": "Lemon Juice Powder", "quantity": 3, "unit": "tablespoon"}
+{"input": "lemon juice powder from King Arthur, 1 tsp", "ingredient": "Lemon Juice Powder", "quantity": 1, "unit": "teaspoon"}
+{"input": "King Arthur Maple Cinnamon French Toast Sugar, 1/4 cup for the topping", "ingredient": "Maple Cinnamon French Toast Sugar", "quantity": 0.25, "unit": "cup"}
+{"input": "ka french toast sugar 2 tbsp", "ingredient": "Maple Cinnamon French Toast Sugar", "quantity": 2, "unit": "tablespoon"}
+{"input": "½ cup Jammy Bits (the King Arthur raspberry ones)", "ingredient": "Jammy Bits", "quantity": 0.5, "unit": "cup"}
+{"input": "King Arthur Jammy Bits, 90 g", "ingredient": "Jammy Bits", "quantity": 90, "unit": "gram"}
+{"input": "1 1/2 cups cooked Ben's Original brown rice", "ingredient": "Brown rice (cooked)", "quantity": 1.5, "unit": "cup"}
+{"input": "Ben's Original Ready Rice brown rice, cooked, 250 g", "ingredient": "Brown rice (cooked)", "quantity": 250, "unit": "gram"}
+{"input": "2 tablespoons fresh ginger, sliced thin", "ingredient": "Ginger (fresh, sliced)", "quantity": 2, "unit": "tablespoon"}
+{"input": "King Arthur Chocolate Mousse Mix, 1 cup", "ingredient": "Chocolate Mousse Mix", "quantity": 1, "unit": "cup"}
+{"input": "three quarters of a cup of KA chocolate mousse mix", "ingredient": "Chocolate Mousse Mix", "quantity": 0.75, "unit": "cup"}
+{"input": "one 20 oz can Dole crushed pineapple in juice, don't drain it", "ingredient": "Pineapple (crushed, canned in juice, undrained)", "quantity": 20, "unit": "ounce"}
+{"input": "Dole crushed pineapple, juice and all, 1 cup", "ingredient": "Pineapple (crushed, canned in juice, undrained)", "quantity": 1, "unit": "cup"}
+{"input": "Athenos crumbled feta 4 oz", "ingredient": "Cheese (Feta)", "quantity": 4, "unit": "ounce"}
+{"input": "1 cup Athenos feta, crumbled", "ingredient": "Cheese (Feta)", "quantity": 1, "unit": "cup"}
+{"input": "fresh breadcrumbs, 1 cup, torn from a few slices of Pepperidge Farm white", "ingredient": "Breadcrumbs (fresh)", "quantity": 1, "unit": "cup"}
+{"input": "Quaker quick grits, ¾ cup, uncooked", "ingredient": "Grits (dry)", "quantity": 0.75, "unit": "cup"}
+{"input": "Bob's Red Mill corn grits dry 160g", "ingredient": "Grits (dry)", "quantity": 160, "unit": "gram"}
+{"input": "KA cinnamon-sugar 2 Tbsp", "ingredient": "Cinnamon-Sugar", "quantity": 2, "unit": "tablespoon"}
+{"input": "McCormick cinnamon sugar, a third of a cup", "ingredient": "Cinnamon-Sugar", "quantity": 0.3333, "unit": "cup"}
+{"input": "King Arthur dried whole egg powder, 1/3 cup", "ingredient": "Dried whole egg powder", "quantity": 0.3333, "unit": "cup"}
+{"input": "15 oz tub of Galbani whole milk ricotta", "ingredient": "Cheese (Ricotta)", "quantity": 15, "unit": "ounce"}
+{"input": "Polly-O ricotta 2 cups", "ingredient": "Cheese (Ricotta)", "quantity": 2, "unit": "cup"}
+{"input": "Rao's pizza sauce, half a cup", "ingredient": "Pizza sauce", "quantity": 0.5, "unit": "cup"}
+{"input": "Bob's Red Mill tapioca flour 60g", "ingredient": "Tapioca starch or flour", "quantity": 60, "unit": "gram"}
+{"input": "¼ c Bob's tapioca starch", "ingredient": "Tapioca starch or flour", "quantity": 0.25, "unit": "cup"}
+{"input": "Bob's potato starch: 3 tablespoons", "ingredient": "Potato starch", "quantity": 3, "unit": "tablespoon"}
+{"input": "Bob's Red Mill potato starch, 1/2 cup", "ingredient": "Potato starch", "quantity": 0.5, "unit": "cup"}
+{"input": "canned Oregon dark sweet cherries, pitted and drained, 1 cup", "ingredient": "Cherries (canned, pitted, drained)", "quantity": 1, "unit": "cup"}
+{"input": "Nido whole milk powder (Nestlé) 1/2 cup", "ingredient": "Dried whole milk (powdered)", "quantity": 0.5, "unit": "cup"}
+{"input": "Nestle Nido 30 g", "ingredient": "Dried whole milk (powdered)", "quantity": 30, "unit": "gram"}
+{"input": "KA pistachio paste 100 g", "ingredient": "Pistachio Paste", "quantity": 100, "unit": "gram"}
+{"input": "Sue Bee honey, 1/3 c", "ingredient": "Honey", "quantity": 0.3333, "unit": "cup"}
+{"input": "Nature Nate's raw honey 2 Tbsp", "ingredient": "Honey", "quantity": 2, "unit": "tablespoon"}
+{"input": "yolks from 4 Eggland's Best eggs", "ingredient": "Egg yolk (fresh)", "quantity": 4, "unit": null}
+{"input": "Darigold buttermilk 1 cup + 2 tbsp", "ingredient": "Buttermilk", "quantity": 1.125, "unit": "cup"}
+{"input": "Land O Lakes buttermilk, two cups", "ingredient": "Buttermilk", "quantity": 2, "unit": "cup"}
+{"input": "McCormick caraway seed, 2 tsp", "ingredient": "Caraway seeds", "quantity": 2, "unit": "teaspoon"}
+{"input": "Carnation evaporated coconut milk, one 11 fl oz can", "ingredient": "Coconut milk (evaporated)", "quantity": 11, "unit": "fluid_ounce"}
+{"input": "Madhava agave nectar 3 tablespoons", "ingredient": "Agave syrup", "quantity": 3, "unit": "tablespoon"}
+{"input": "Wholesome blue agave, 1/4 cup", "ingredient": "Agave syrup", "quantity": 0.25, "unit": "cup"}
+{"input": "R.W. Knudsen blueberry juice ⅔ cup", "ingredient": "Blueberry juice", "quantity": 0.6667, "unit": "cup"}
+{"input": "Bob's Red Mill hulled millet, 200 grams", "ingredient": "Millet (whole)", "quantity": 200, "unit": "gram"}
+{"input": "1/2 c Bob's whole millet", "ingredient": "Millet (whole)", "quantity": 0.5, "unit": "cup"}
+{"input": "1 tsp King Arthur espresso powder", "ingredient": "Espresso Powder", "quantity": 1, "unit": "teaspoon"}
+{"input": "KA espresso powder 2-3 teaspoons depending how mocha you want it", "ingredient": "Espresso Powder", "quantity": 2.5, "unit": "teaspoon"}
+{"input": "King Arthur gluten-free bread flour 2 1/4 cups", "ingredient": "Gluten-Free Bread Flour", "quantity": 2.25, "unit": "cup"}
+{"input": "400g King Arthur GF bread flour", "ingredient": "Gluten-Free Bread Flour", "quantity": 400, "unit": "gram"}
+{"input": "Kellogg's All-Bran, 1 cup", "ingredient": "Bran cereal", "quantity": 1, "unit": "cup"}
+{"input": "All-Bran Original 1 and a half cups", "ingredient": "Bran cereal", "quantity": 1.5, "unit": "cup"}
+{"input": "Odense marzipan, 7 oz tube", "ingredient": "Marzipan", "quantity": 7, "unit": "ounce"}
+{"input": "KA Baker's Special Dry Milk ¼ cup", "ingredient": "Dried milk (Baker's Special Dry Milk)", "quantity": 0.25, "unit": "cup"}
+{"input": "one 15-ounce can of Coco López", "ingredient": "Cream of coconut", "quantity": 15, "unit": "ounce"}
+{"input": "Coco Lopez cream of coconut, 1/2 cup", "ingredient": "Cream of coconut", "quantity": 0.5, "unit": "cup"}
+{"input": "Hunt's tomato paste, 2 tbsp", "ingredient": "Tomato paste", "quantity": 2, "unit": "tablespoon"}
+{"input": "a 6 oz can of Contadina tomato paste", "ingredient": "Tomato paste", "quantity": 6, "unit": "ounce"}
+{"input": "Dromedary chopped dates 8 oz package", "ingredient": "Dates (chopped)", "quantity": 8, "unit": "ounce"}
+{"input": "1 cup Dromedary chopped dates", "ingredient": "Dates (chopped)", "quantity": 1, "unit": "cup"}
+{"input": "KA everything bagel topping 3 Tbsp", "ingredient": "Everything Bagel Topping", "quantity": 3, "unit": "tablespoon"}
+{"input": "Del Monte cream style corn, 14.75 oz can", "ingredient": "Creamed corn", "quantity": 14.75, "unit": "ounce"}
+{"input": "King Arthur sprouted wheat flour, 1 3/4 c", "ingredient": "Sprouted Wheat Flour", "quantity": 1.75, "unit": "cup"}
+{"input": "240 g KA sprouted whole wheat", "ingredient": "Sprouted Wheat Flour", "quantity": 240, "unit": "gram"}
+{"input": "¼ cup snipped fresh chives", "ingredient": "Chives (fresh)", "quantity": 0.25, "unit": "cup"}
+{"input": "Ghirardelli semi-sweet chips, 1 cup", "ingredient": "Chocolate Chips", "quantity": 1, "unit": "cup"}
+{"input": "Ghirardelli 60% cacao chips, 10 oz bag", "ingredient": "Chocolate Chips", "quantity": 10, "unit": "ounce"}
+{"input": "Ghirardelli unsweetened cocoa, 6 tablespoons", "ingredient": "Cocoa (unsweetened)", "quantity": 6, "unit": "tablespoon"}
+{"input": "Ghirardelli classic white chips 170g", "ingredient": "White Chocolate Chips", "quantity": 170, "unit": "gram"}
+{"input": "4 oz Ghirardelli 60% bittersweet bar, chopped", "ingredient": "Chocolate (chopped)", "quantity": 4, "unit": "ounce"}
+{"input": "a box of Ghirardelli double chocolate brownie mix", "ingredient": null, "quantity": null, "unit": null}
+{"input": "Toll House semi-sweet morsels 12 oz bag", "ingredient": "Chocolate Chips", "quantity": 12, "unit": "ounce"}
+{"input": "Nestlé Toll House mini morsels, 1/2 cup", "ingredient": "Mini chocolate chips", "quantity": 0.5, "unit": "cup"}
+{"input": "Toll House butterscotch morsels 1 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "Toll House chocolate chunks, one 11.5 oz bag", "ingredient": "Chocolate Chunks", "quantity": 11.5, "unit": "ounce"}
+{"input": "nestle toll house premier white morsels 2/3 cup", "ingredient": "White Chocolate Chips", "quantity": 0.6667, "unit": "cup"}
+{"input": "Carnation evaporated milk 12 fl oz can", "ingredient": "Milk (evaporated)", "quantity": 12, "unit": "fluid_ounce"}
+{"input": "Nestlé Carnation sweetened condensed milk, 14 oz", "ingredient": "Sweetened condensed milk", "quantity": 14, "unit": "ounce"}
+{"input": "Libby's pumpkin, 15 oz can", "ingredient": "Pumpkin purée", "quantity": 15, "unit": "ounce"}
+{"input": "Carnation malted milk powder 3 tbsp", "ingredient": "Malted Milk Powder", "quantity": 3, "unit": "tablespoon"}
+{"input": "Domino granulated, 1 and 1/2 cups", "ingredient": "Sugar (granulated white)", "quantity": 1.5, "unit": "cup"}
+{"input": "Domino dark brown sugar, packed, 3/4 cup", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 0.75, "unit": "cup"}
+{"input": "Domino 10X powdered sugar 2 cups", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 2, "unit": "cup"}
+{"input": "Domino superfine 100 g", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "quantity": 100, "unit": "gram"}
+{"input": "Domino Demerara, 2 tablespoons for sprinkling", "ingredient": "Demerara sugar", "quantity": 2, "unit": "tablespoon"}
+{"input": "C&H golden brown 1 c packed", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 1, "unit": "cup"}
+{"input": "C&H powdered sugar, 1 lb box", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 1, "unit": "pound"}
+{"input": "a 2 lb bag of C&H granulated", "ingredient": "Sugar (granulated white)", "quantity": 2, "unit": "pound"}
+{"input": "Bob's Red Mill coconut flour 1/3 cup", "ingredient": "Coconut Flour", "quantity": 0.3333, "unit": "cup"}
+{"input": "Bob's super-fine almond flour 2 cups", "ingredient": "Almond Flour", "quantity": 2, "unit": "cup"}
+{"input": "Bob's golden flaxseed meal, 2 Tbsp", "ingredient": "Flax meal", "quantity": 2, "unit": "tablespoon"}
+{"input": "Bob's steel cut oats 1 cup", "ingredient": "Steel cut oats", "quantity": 1, "unit": "cup"}
+{"input": "Gold Medal Better for Bread flour, 4 cups", "ingredient": "Bread Flour", "quantity": 4, "unit": "cup"}
+{"input": "Gold Medal self-rising 2 c", "ingredient": "Self-Rising Flour", "quantity": 2, "unit": "cup"}
+{"input": "Wondra flour, 2 tbsp", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 cup Crisco", "ingredient": "Vegetable shortening", "quantity": 1, "unit": "cup"}
+{"input": "Crisco butter flavor shortening, 1/2 c", "ingredient": "Vegetable shortening", "quantity": 0.5, "unit": "cup"}
+{"input": "Crisco canola oil 1/3 cup", "ingredient": "Canola oil", "quantity": 0.3333, "unit": "cup"}
+{"input": "Hershey's cocoa ½ cup", "ingredient": "Cocoa (unsweetened)", "quantity": 0.5, "unit": "cup"}
+{"input": "Hershey's Special Dark cocoa, 3 tablespoons", "ingredient": "Cocoa (unsweetened)", "quantity": 3, "unit": "tablespoon"}
+{"input": "Hershey's chocolate syrup 1/4 cup", "ingredient": "Chocolate syrup", "quantity": 0.25, "unit": "cup"}
+{"input": "24 Hershey's Kisses, unwrapped", "ingredient": null, "quantity": null, "unit": null}
+{"input": "Hershey's Reese's peanut butter chips, 1 cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "Philadelphia cream cheese, two 8 oz blocks", "ingredient": "Cream cheese", "quantity": 16, "unit": "ounce"}
+{"input": "Philly cream cheese 225 g", "ingredient": "Cream cheese", "quantity": 225, "unit": "gram"}
+{"input": "Karo light corn syrup, 1/2 cup", "ingredient": "Corn syrup", "quantity": 0.5, "unit": "cup"}
+{"input": "dark Karo, 2 tablespoons, wait no, make it 3", "ingredient": "Corn syrup", "quantity": 3, "unit": "tablespoon"}
+{"input": "Kerrygold butter, 2 sticks", "ingredient": "Butter", "quantity": 2, "unit": "stick"}
+{"input": "half a stick of Kerrygold unsalted", "ingredient": "Butter", "quantity": 0.5, "unit": "stick"}
+{"input": "Kerrygold aged cheddar, grated, 1 cup", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "quantity": 1, "unit": "cup"}
+{"input": "King Arthur bread flour 500g", "ingredient": "Bread Flour", "quantity": 500, "unit": "gram"}
+{"input": "KA unbleached cake flour, 2 1/4 cups", "ingredient": "Unbleached Cake Flour", "quantity": 2.25, "unit": "cup"}
+{"input": "King Arthur Measure for Measure, 1 cup", "ingredient": "Gluten-Free Measure for Measure Flour", "quantity": 1, "unit": "cup"}
+{"input": "KA '00' pizza flour 3 cups", "ingredient": "'00' Pizza Flour", "quantity": 3, "unit": "cup"}
+{"input": "Hi-Maize fiber from King Arthur, 2 Tbsp", "ingredient": "Hi-Maize Natural Fiber", "quantity": 2, "unit": "tablespoon"}
+{"input": "King Arthur Swedish pearl sugar ¼ c", "ingredient": "Swedish Pearl Sugar", "quantity": 0.25, "unit": "cup"}
+{"input": "Pillsbury sugar cookie dough, 1 roll", "ingredient": null, "quantity": null, "unit": null}

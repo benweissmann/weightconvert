@@ -16,4 +16,5 @@ models/
 data/training-raw.jsonl
 
 .pnpm-store
-.claude
+.claudedata/nl/free/blind/aliases.json
+data/nl/free/blind/ingredients.json

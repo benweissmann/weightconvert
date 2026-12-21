@@ -1,0 +1,120 @@
+{"input": "250 gr yogurt natural", "ingredient": "Yogurt", "quantity": 250, "unit": "gram"}
+{"input": "0,5 l water lukewarm", "ingredient": "Water", "quantity": 0.5, "unit": "liter"}
+{"input": "artisan bread flour 1,5 kg", "ingredient": "Artisan Bread Flour", "quantity": 1.5, "unit": "kilogram"}
+{"input": "baking soda 1 teaspoon", "ingredient": "Baking soda", "quantity": 1, "unit": "teaspoon"}
+{"input": "7 gr yeast instant", "ingredient": "Yeast (instant)", "quantity": 7, "unit": "gram"}
+{"input": "nutella 200 gr", "ingredient": "Nutella", "quantity": 200, "unit": "gram"}
+{"input": "0,25 l buttermilk", "ingredient": "Buttermilk", "quantity": 0.25, "unit": "liter"}
+{"input": "cocoa butter 37,5 g", "ingredient": "Cocoa butter", "quantity": 37.5, "unit": "gram"}
+{"input": "coconut desiccated unsweetened, 80 gr", "ingredient": "Coconut (unsweetened, desiccated)", "quantity": 80, "unit": "gram"}
+{"input": "2 EL vanilla extract", "ingredient": "Vanilla Extract", "quantity": 2, "unit": "tablespoon"}
+{"input": "apples peeled and sliced 0,75 kg", "ingredient": "Apples (peeled, sliced)", "quantity": 0.75, "unit": "kilogram"}
+{"input": "1 cucharada pizza dough flavor", "ingredient": "Pizza Dough Flavor", "quantity": 1, "unit": "tablespoon"}
+{"input": "150 g cranberries frozen", "ingredient": "Cranberries (fresh or frozen)", "quantity": 150, "unit": "gram"}
+{"input": "hazelnut praline paste 125 gr", "ingredient": "Hazelnut Praline Paste", "quantity": 125, "unit": "gram"}
+{"input": "tapioca starch 2 tablespoons", "ingredient": "Tapioca starch or flour", "quantity": 2, "unit": "tablespoon"}
+{"input": "malted wheat flakes 60 gr", "ingredient": "Malted Wheat Flakes", "quantity": 60, "unit": "gram"}
+{"input": "40 g candied lemon peel, cut small", "ingredient": "Candied Lemon Peel", "quantity": 40, "unit": "gram"}
+{"input": "whole grain corn flour 300 gr", "ingredient": "Corn Flour (whole grain)", "quantity": 300, "unit": "gram"}
+{"input": "artisan bread topping 3 tbsp", "ingredient": "Artisan Bread Topping", "quantity": 3, "unit": "tablespoon"}
+{"input": "1 can creamed corn of 400 gr", "ingredient": "Creamed corn", "quantity": 400, "unit": "gram"}
+{"input": "cherry concentrate 30 ml", "ingredient": "Cherry Concentrate", "quantity": 30, "unit": "milliliter"}
+{"input": "0,2 kg wheat berries red", "ingredient": "Wheat berries (red)", "quantity": 0.2, "unit": "kilogram"}
+{"input": "gluten free sourdough starter made with gluten free bread flour, 120 gr", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)", "quantity": 120, "unit": "gram"}
+{"input": "lemon juice powder 1,5 teaspoon", "ingredient": "Lemon Juice Powder", "quantity": 1.5, "unit": "teaspoon"}
+{"input": "sourdough starter gluten-free (from measure for measure flour) 0,1 kg", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)", "quantity": 0.1, "unit": "kilogram"}
+{"input": "cacao nibs 2,5 tablespoons", "ingredient": "Cacao nibs", "quantity": 2.5, "unit": "tablespoon"}
+{"input": "chocolate mousse mix 150 gr", "ingredient": "Chocolate Mousse Mix", "quantity": 150, "unit": "gram"}
+{"input": "non-diastatic malt powder 5 gr", "ingredient": "Non-Diastatic Malt Powder", "quantity": 5, "unit": "gram"}
+{"input": "corn frozen 200 g", "ingredient": "Corn (fresh or frozen)", "quantity": 200, "unit": "gram"}
+{"input": "swedish pearl sugar 50 gr for on top", "ingredient": "Swedish Pearl Sugar", "quantity": 50, "unit": "gram"}
+{"input": "gluten-free measure for measure flour 0,4 kg", "ingredient": "Gluten-Free Measure for Measure Flour", "quantity": 0.4, "unit": "kilogram"}
+{"input": "pizza sauce 0,2 l", "ingredient": "Pizza sauce", "quantity": 0.2, "unit": "liter"}
+{"input": "quinoa whole 180 gr, washed", "ingredient": "Quinoa (whole)", "quantity": 180, "unit": "gram"}
+{"input": "baking sugar alternative 100 gr", "ingredient": "Baking Sugar Alternative", "quantity": 100, "unit": "gram"}
+{"input": "leeks diced 250 gr", "ingredient": "Leeks (diced)", "quantity": 250, "unit": "gram"}
+{"input": "pesto of basil 3 tablespoons", "ingredient": "Basil pesto", "quantity": 3, "unit": "tablespoon"}
+{"input": "whole grain flour blend 0,5 kg", "ingredient": "Whole Grain Flour Blend", "quantity": 0.5, "unit": "kilogram"}
+{"input": "buttermilk powder 25 gr", "ingredient": "Buttermilk powder", "quantity": 25, "unit": "gram"}
+{"input": "egg whites 90 ml", "ingredient": "Egg whites (by volume)", "quantity": 90, "unit": "milliliter"}
+{"input": "boiled cider 2 tablespoons", "ingredient": "Boiled cider", "quantity": 2, "unit": "tablespoon"}
+{"input": "apple butter 0,3 kg", "ingredient": "Apple butter", "quantity": 0.3, "unit": "kilogram"}
+{"input": "pumpkin seeds 75 gr", "ingredient": "Pumpkin seeds", "quantity": 75, "unit": "gram"}
+{"input": "butter 250 gr, soft", "ingredient": "Butter", "quantity": 250, "unit": "gram"}
+{"input": "sugar 0,2 kg", "ingredient": "Sugar (granulated white)", "quantity": 0.2, "unit": "kilogram"}
+{"input": "0,75 l milk", "ingredient": "Milk (fresh)", "quantity": 0.75, "unit": "liter"}
+{"input": "3 eggs size M", "ingredient": "Egg (fresh)", "quantity": 3, "unit": null}
+{"input": "salt 10 gr", "ingredient": "Salt (table)", "quantity": 10, "unit": "gram"}
+{"input": "50 ml oil of olive", "ingredient": "Olive oil", "quantity": 50, "unit": "milliliter"}
+{"input": "1,5 EL honey", "ingredient": "Honey", "quantity": 1.5, "unit": "tablespoon"}
+{"input": "flour 1 kilo", "ingredient": "All-Purpose Flour", "quantity": 1, "unit": "kilogram"}
+{"input": "quarter kilo of butter", "ingredient": "Butter", "quantity": 0.25, "unit": "kilogram"}
+{"input": "half liter of milk", "ingredient": "Milk (fresh)", "quantity": 0.5, "unit": "liter"}
+{"input": "200 gr no sorry 250 gr sugar", "ingredient": "Sugar (granulated white)", "quantity": 250, "unit": "gram"}
+{"input": "1 TL baking soda", "ingredient": "Baking soda", "quantity": 1, "unit": "teaspoon"}
+{"input": "2 cucharaditas vanilla extract", "ingredient": "Vanilla Extract", "quantity": 2, "unit": "teaspoon"}
+{"input": "yogurt 1 Tasse", "ingredient": "Yogurt", "quantity": 1, "unit": "cup"}
+{"input": "1 taza quinoa", "ingredient": "Quinoa (whole)", "quantity": 1, "unit": "cup"}
+{"input": "300 gramos apples sliced, without skin", "ingredient": "Apples (peeled, sliced)", "quantity": 300, "unit": "gram"}
+{"input": "cacao nibs 30 Gramm", "ingredient": "Cacao nibs", "quantity": 30, "unit": "gram"}
+{"input": "2 cuillères à soupe pumpkin seeds", "ingredient": "Pumpkin seeds", "quantity": 2, "unit": "tablespoon"}
+{"input": "1 cucchiaio basil pesto", "ingredient": "Basil pesto", "quantity": 1, "unit": "tablespoon"}
+{"input": "1 eetlepel cherry concentrate", "ingredient": "Cherry Concentrate", "quantity": 1, "unit": "tablespoon"}
+{"input": "1 litro water", "ingredient": "Water", "quantity": 1, "unit": "liter"}
+{"input": "0,125 l pizza sauce", "ingredient": "Pizza sauce", "quantity": 0.125, "unit": "liter"}
+{"input": "yeast instant 3,5 gr", "ingredient": "Yeast (instant)", "quantity": 3.5, "unit": "gram"}
+{"input": "i need 0,35 kg from the artisan bread flour", "ingredient": "Artisan Bread Flour", "quantity": 0.35, "unit": "kilogram"}
+{"input": "for the cake 120 gr nutella", "ingredient": "Nutella", "quantity": 120, "unit": "gram"}
+{"input": "candied lemon peel 0,05 kg", "ingredient": "Candied Lemon Peel", "quantity": 0.05, "unit": "kilogram"}
+{"input": "tapioca flour 45 gr", "ingredient": "Tapioca starch or flour", "quantity": 45, "unit": "gram"}
+{"input": "12,5 gr non diastatic malt powder", "ingredient": "Non-Diastatic Malt Powder", "quantity": 12.5, "unit": "gram"}
+{"input": "pearl sugar swedish, 2 tablespoons", "ingredient": "Swedish Pearl Sugar", "quantity": 2, "unit": "tablespoon"}
+{"input": "frozen corn 0,3 kg", "ingredient": "Corn (fresh or frozen)", "quantity": 0.3, "unit": "kilogram"}
+{"input": "hazelnut praline paste 2 EL", "ingredient": "Hazelnut Praline Paste", "quantity": 2, "unit": "tablespoon"}
+{"input": "60 gr cocoa butter melted", "ingredient": "Cocoa butter", "quantity": 60, "unit": "gram"}
+{"input": "400 gr flour gluten-free measure for measure", "ingredient": "Gluten-Free Measure for Measure Flour", "quantity": 400, "unit": "gram"}
+{"input": "want to put 15 gr buttermilk powder", "ingredient": "Buttermilk powder", "quantity": 15, "unit": "gram"}
+{"input": "creamed corn 0,25 kg", "ingredient": "Creamed corn", "quantity": 0.25, "unit": "kilogram"}
+{"input": "1,5 tablespoon artisan bread topping", "ingredient": "Artisan Bread Topping", "quantity": 1.5, "unit": "tablespoon"}
+{"input": "coconut unsweetened desiccated 100-120 gr", "ingredient": "Coconut (unsweetened, desiccated)", "quantity": 110, "unit": "gram"}
+{"input": "wheat berries red 150 gr, soaked the night before", "ingredient": "Wheat berries (red)", "quantity": 150, "unit": "gram"}
+{"input": "apple butter 3 tablespoons", "ingredient": "Apple butter", "quantity": 3, "unit": "tablespoon"}
+{"input": "0,5 TL lemon juice powder", "ingredient": "Lemon Juice Powder", "quantity": 0.5, "unit": "teaspoon"}
+{"input": "leeks in dice 0,2 kg", "ingredient": "Leeks (diced)", "quantity": 0.2, "unit": "kilogram"}
+{"input": "mix for chocolate mousse 0,1 kg", "ingredient": "Chocolate Mousse Mix", "quantity": 0.1, "unit": "kilogram"}
+{"input": "baking sugar alternative 2,5 EL", "ingredient": "Baking Sugar Alternative", "quantity": 2.5, "unit": "tablespoon"}
+{"input": "0,6 kg whole grain flour blend", "ingredient": "Whole Grain Flour Blend", "quantity": 0.6, "unit": "kilogram"}
+{"input": "malted wheat flakes 3 cucharadas", "ingredient": "Malted Wheat Flakes", "quantity": 3, "unit": "tablespoon"}
+{"input": "corn flour whole grain 0,25 kg", "ingredient": "Corn Flour (whole grain)", "quantity": 0.25, "unit": "kilogram"}
+{"input": "pizza dough flavor 2 teaspoon", "ingredient": "Pizza Dough Flavor", "quantity": 2, "unit": "teaspoon"}
+{"input": "cranberries fresh 0,34 kg", "ingredient": "Cranberries (fresh or frozen)", "quantity": 0.34, "unit": "kilogram"}
+{"input": "boiled cider 60 ml", "ingredient": "Boiled cider", "quantity": 60, "unit": "milliliter"}
+{"input": "starter gluten free sourdough, the one with gluten-free bread flour, 75 gr", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)", "quantity": 75, "unit": "gram"}
+{"input": "quinoa 0,2 kg", "ingredient": "Quinoa (whole)", "quantity": 0.2, "unit": "kilogram"}
+{"input": "egg whites 0,15 l", "ingredient": "Egg whites (by volume)", "quantity": 0.15, "unit": "liter"}
+{"input": "yoghurt greek 0,5 kg", "ingredient": "Yogurt", "quantity": 0.5, "unit": "kilogram"}
+{"input": "1,2 kg flour for the bread", "ingredient": "All-Purpose Flour", "quantity": 1.2, "unit": "kilogram"}
+{"input": "cream for whipping 0,2 l", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 0.2, "unit": "liter"}
+{"input": "icing sugar 125 gr", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 125, "unit": "gram"}
+{"input": "cocoa powder without sugar 30 gr", "ingredient": "Cocoa (unsweetened)", "quantity": 30, "unit": "gram"}
+{"input": "16 gr baking powder", "ingredient": "Baking powder", "quantity": 16, "unit": "gram"}
+{"input": "almonds ground 150 gr", "ingredient": "Almond meal", "quantity": 150, "unit": "gram"}
+{"input": "dulce de leche 0,4 kg", "ingredient": "Dulce de leche", "quantity": 0.4, "unit": "kilogram"}
+{"input": "mascarpone 250 gr", "ingredient": "Mascarpone cheese", "quantity": 250, "unit": "gram"}
+{"input": "ricotta 0,25 kg", "ingredient": "Cheese (Ricotta)", "quantity": 0.25, "unit": "kilogram"}
+{"input": "spelt flour 0,5 kg", "ingredient": "Spelt Flour", "quantity": 0.5, "unit": "kilogram"}
+{"input": "2 egg yolks", "ingredient": "Egg yolk (fresh)", "quantity": 2, "unit": null}
+{"input": "raisins 80 gr", "ingredient": "Raisins (loose)", "quantity": 80, "unit": "gram"}
+{"input": "sunflower oil 0,1 l", "ingredient": "Sunflower oil", "quantity": 0.1, "unit": "liter"}
+{"input": "masa harina 2 tazas", "ingredient": "Masa Harina", "quantity": 2, "unit": "cup"}
+{"input": "lemon juice 2 cucharadas", "ingredient": "Lemon juice", "quantity": 2, "unit": "tablespoon"}
+{"input": "jam 150 gr for filling", "ingredient": "Jam or preserves", "quantity": 150, "unit": "gram"}
+{"input": "quark 250 gr", "ingredient": null, "quantity": null, "unit": null}
+{"input": "vanilla sugar 1 sachet", "ingredient": null, "quantity": null, "unit": null}
+{"input": "500 gr chicken thighs", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1,5 kg potatoes", "ingredient": null, "quantity": null, "unit": null}
+{"input": "tomatoes 4 pieces", "ingredient": null, "quantity": null, "unit": null}
+{"input": "0,33 l beer", "ingredient": null, "quantity": null, "unit": null}
+{"input": "jamón serrano 100 gr", "ingredient": null, "quantity": null, "unit": null}
+{"input": "rum 2 tablespoons", "ingredient": null, "quantity": null, "unit": null}
+{"input": "sesame seeds 20 gr", "ingredient": "Sesame seeds", "quantity": 20, "unit": "gram"}

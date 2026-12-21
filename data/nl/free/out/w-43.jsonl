@@ -1,0 +1,120 @@
+{"input": "one point five cups of peanut butter", "ingredient": "Peanut butter", "quantity": 1.5, "unit": "cup"}
+{"input": "a quarter of a cup of molasses", "ingredient": "Molasses", "quantity": 0.25, "unit": "cup"}
+{"input": "three fourths cup almond flour", "ingredient": "Almond Flour", "quantity": 0.75, "unit": "cup"}
+{"input": "two and three quarter cups pastry flour", "ingredient": "Pastry Flour", "quantity": 2.75, "unit": "cup"}
+{"input": "a half a cup of dark brown sugar packed", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 0.5, "unit": "cup"}
+{"input": "one and a third cups dried cherries", "ingredient": "Cherries (dried)", "quantity": 1.3333, "unit": "cup"}
+{"input": "zero point two five cups corn syrup", "ingredient": "Corn syrup", "quantity": 0.25, "unit": "cup"}
+{"input": "a couple tablespoons of vegetable oil", "ingredient": "Vegetable oil", "quantity": 2, "unit": "tablespoon"}
+{"input": "a dozen eggs", "ingredient": "Egg (fresh)", "quantity": 12, "unit": null}
+{"input": "half a dozen egg whites", "ingredient": "Egg white (fresh)", "quantity": 6, "unit": null}
+{"input": "uh one cup grits dry", "ingredient": "Grits (dry)", "quantity": 1, "unit": "cup"}
+{"input": "two thirds of a cup desiccated coconut unsweetened", "ingredient": "Coconut (unsweetened, desiccated)", "quantity": 0.6667, "unit": "cup"}
+{"input": "three tablespoons dried egg whites", "ingredient": "Egg whites (dried)", "quantity": 3, "unit": "tablespoon"}
+{"input": "one half cup malted wheat flakes", "ingredient": "Malted Wheat Flakes", "quantity": 0.5, "unit": "cup"}
+{"input": "toasted almond flour one and one half cups", "ingredient": "Toasted Almond Flour", "quantity": 1.5, "unit": "cup"}
+{"input": "potato starch two point five tablespoons", "ingredient": "Potato starch", "quantity": 2.5, "unit": "tablespoon"}
+{"input": "red wheat berries one cup and a half", "ingredient": "Wheat berries (red)", "quantity": 1.5, "unit": "cup"}
+{"input": "a third cup candied orange peel", "ingredient": "Candied Orange Peel", "quantity": 0.3333, "unit": "cup"}
+{"input": "cookie crumbs one and a quarter cup", "ingredient": "Cookie crumbs", "quantity": 1.25, "unit": "cup"}
+{"input": "malt syrup, two tablespoons, no, make that three", "ingredient": "Malt syrup", "quantity": 3, "unit": "tablespoon"}
+{"input": "three quarters of a cup of dried pineapple", "ingredient": "Pineapple (dried)", "quantity": 0.75, "unit": "cup"}
+{"input": "brown sugar one cup packed firmly", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 1, "unit": "cup"}
+{"input": "cherry concentrate a couple tablespoons", "ingredient": "Cherry Concentrate", "quantity": 2, "unit": "tablespoon"}
+{"input": "baker's fruit blend one and a half cups", "ingredient": "Baker's Fruit Blend", "quantity": 1.5, "unit": "cup"}
+{"input": "baking sugar alternative three quarter cup", "ingredient": "Baking Sugar Alternative", "quantity": 0.75, "unit": "cup"}
+{"input": "lemon crumbles one quarter cup", "ingredient": "Lemon Crumbles", "quantity": 0.25, "unit": "cup"}
+{"input": "sesame oil one teaspoon and a half", "ingredient": "Sesame oil", "quantity": 1.5, "unit": "teaspoon"}
+{"input": "paleo baking flour two and one fourth cups", "ingredient": "Paleo Baking Flour", "quantity": 2.25, "unit": "cup"}
+{"input": "apple butter half of a cup", "ingredient": "Apple butter", "quantity": 0.5, "unit": "cup"}
+{"input": "almond flour two cups even", "ingredient": "Almond Flour", "quantity": 2, "unit": "cup"}
+{"input": "chocolate syrup four tablespoons", "ingredient": "Chocolate syrup", "quantity": 4, "unit": "tablespoon"}
+{"input": "light corn syrup two thirds cup", "ingredient": "Corn syrup", "quantity": 0.6667, "unit": "cup"}
+{"input": "liquid egg whites three quarters of a cup", "ingredient": "Egg whites (by volume)", "quantity": 0.75, "unit": "cup"}
+{"input": "easy roll dough improver two tablespoons", "ingredient": "Easy Roll Dough Improver", "quantity": 2, "unit": "tablespoon"}
+{"input": "vegetable oil one third of a cup", "ingredient": "Vegetable oil", "quantity": 0.3333, "unit": "cup"}
+{"input": "chopped dates one and three quarters cups", "ingredient": "Dates (chopped)", "quantity": 1.75, "unit": "cup"}
+{"input": "fresh cranberries, twelve ounces", "ingredient": "Cranberries (fresh or frozen)", "quantity": 12, "unit": "ounce"}
+{"input": "uncooked brown rice one cup", "ingredient": "Rice (brown, dry)", "quantity": 1, "unit": "cup"}
+{"input": "pastry flour three and a half cups", "ingredient": "Pastry Flour", "quantity": 3.5, "unit": "cup"}
+{"input": "whole grain flour blend one point two five cups", "ingredient": "Whole Grain Flour Blend", "quantity": 1.25, "unit": "cup"}
+{"input": "ricotta fifteen ounces", "ingredient": "Cheese (Ricotta)", "quantity": 15, "unit": "ounce"}
+{"input": "creamed corn one fourteen and three quarter ounce can", "ingredient": "Creamed corn", "quantity": 14.75, "unit": "ounce"}
+{"input": "chocolate wafer crumbs one and a half cup", "ingredient": "Chocolate wafer crumbs", "quantity": 1.5, "unit": "cup"}
+{"input": "dried blueberry powder three tablespoons", "ingredient": "Dried Blueberry Powder", "quantity": 3, "unit": "tablespoon"}
+{"input": "sparkling sugar two tablespoons for the top", "ingredient": "Sparkling Sugar", "quantity": 2, "unit": "tablespoon"}
+{"input": "half and half one cup", "ingredient": "Half-and-half", "quantity": 1, "unit": "cup"}
+{"input": "peanut butter three quarters cup creamy", "ingredient": "Peanut butter", "quantity": 0.75, "unit": "cup"}
+{"input": "grits, three fourths of a cup, quick", "ingredient": "Grits (dry)", "quantity": 0.75, "unit": "cup"}
+{"input": "molasses one third cup dark", "ingredient": "Molasses", "quantity": 0.3333, "unit": "cup"}
+{"input": "two fresh egg whites", "ingredient": "Egg white (fresh)", "quantity": 2, "unit": null}
+{"input": "dried cherries, zero point seven five cup", "ingredient": "Cherries (dried)", "quantity": 0.75, "unit": "cup"}
+{"input": "dried egg whites one tablespoon and a half", "ingredient": "Egg whites (dried)", "quantity": 1.5, "unit": "tablespoon"}
+{"input": "malted wheat flakes a quarter cup", "ingredient": "Malted Wheat Flakes", "quantity": 0.25, "unit": "cup"}
+{"input": "toasted almond flour three quarters of a cup", "ingredient": "Toasted Almond Flour", "quantity": 0.75, "unit": "cup"}
+{"input": "potato starch one quarter cup", "ingredient": "Potato starch", "quantity": 0.25, "unit": "cup"}
+{"input": "wheat berries two cups", "ingredient": "Wheat berries (red)", "quantity": 2, "unit": "cup"}
+{"input": "candied orange peel half a cup chopped", "ingredient": "Candied Orange Peel", "quantity": 0.5, "unit": "cup"}
+{"input": "cookie crumbs two cups", "ingredient": "Cookie crumbs", "quantity": 2, "unit": "cup"}
+{"input": "malt syrup one point five tablespoons", "ingredient": "Malt syrup", "quantity": 1.5, "unit": "tablespoon"}
+{"input": "dried pineapple one cup diced", "ingredient": "Pineapple (dried)", "quantity": 1, "unit": "cup"}
+{"input": "light brown sugar two and a third cups", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 2.3333, "unit": "cup"}
+{"input": "cherry concentrate one quarter of a cup", "ingredient": "Cherry Concentrate", "quantity": 0.25, "unit": "cup"}
+{"input": "bakers fruit blend three quarters cup", "ingredient": "Baker's Fruit Blend", "quantity": 0.75, "unit": "cup"}
+{"input": "baking sugar alternative one cup and a quarter", "ingredient": "Baking Sugar Alternative", "quantity": 1.25, "unit": "cup"}
+{"input": "lemon crumbles two tablespoons", "ingredient": "Lemon Crumbles", "quantity": 2, "unit": "tablespoon"}
+{"input": "toasted sesame oil, a couple teaspoons", "ingredient": "Sesame oil", "quantity": 2, "unit": "teaspoon"}
+{"input": "paleo baking flour one and two thirds cups", "ingredient": "Paleo Baking Flour", "quantity": 1.6667, "unit": "cup"}
+{"input": "apple butter one third cup", "ingredient": "Apple butter", "quantity": 0.3333, "unit": "cup"}
+{"input": "chocolate syrup a quarter cup", "ingredient": "Chocolate syrup", "quantity": 0.25, "unit": "cup"}
+{"input": "karo syrup one half of a cup", "ingredient": "Corn syrup", "quantity": 0.5, "unit": "cup"}
+{"input": "carton egg whites one cup", "ingredient": "Egg whites (by volume)", "quantity": 1, "unit": "cup"}
+{"input": "dough improver one tablespoon and a half", "ingredient": "Easy Roll Dough Improver", "quantity": 1.5, "unit": "tablespoon"}
+{"input": "chopped dates, two thirds cup", "ingredient": "Dates (chopped)", "quantity": 0.6667, "unit": "cup"}
+{"input": "cranberries one and one half cups fresh", "ingredient": "Cranberries (fresh or frozen)", "quantity": 1.5, "unit": "cup"}
+{"input": "dry brown rice one and a half cups", "ingredient": "Rice (brown, dry)", "quantity": 1.5, "unit": "cup"}
+{"input": "whole grain flour blend three cups", "ingredient": "Whole Grain Flour Blend", "quantity": 3, "unit": "cup"}
+{"input": "ricotta cheese one and a quarter cups", "ingredient": "Cheese (Ricotta)", "quantity": 1.25, "unit": "cup"}
+{"input": "cream style corn one cup", "ingredient": "Creamed corn", "quantity": 1, "unit": "cup"}
+{"input": "dried blueberry powder a quarter of a cup", "ingredient": "Dried Blueberry Powder", "quantity": 0.25, "unit": "cup"}
+{"input": "half and half, two thirds of a cup", "ingredient": "Half-and-half", "quantity": 0.6667, "unit": "cup"}
+{"input": "unsweetened desiccated coconut one cup and a half", "ingredient": "Coconut (unsweetened, desiccated)", "quantity": 1.5, "unit": "cup"}
+{"input": "sugar, one and a half cups", "ingredient": "Sugar (granulated white)", "quantity": 1.5, "unit": "cup"}
+{"input": "flour two and one quarter cups", "ingredient": "All-Purpose Flour", "quantity": 2.25, "unit": "cup"}
+{"input": "butter one stick and a half", "ingredient": "Butter", "quantity": 1.5, "unit": "stick"}
+{"input": "butter, two sticks", "ingredient": "Butter", "quantity": 2, "unit": "stick"}
+{"input": "milk three quarters of a cup", "ingredient": "Milk (fresh)", "quantity": 0.75, "unit": "cup"}
+{"input": "baking soda one half teaspoon", "ingredient": "Baking soda", "quantity": 0.5, "unit": "teaspoon"}
+{"input": "baking powder one and a half teaspoons", "ingredient": "Baking powder", "quantity": 1.5, "unit": "teaspoon"}
+{"input": "salt a quarter teaspoon", "ingredient": "Salt (table)", "quantity": 0.25, "unit": "teaspoon"}
+{"input": "vanilla, a couple teaspoons", "ingredient": "Vanilla Extract", "quantity": 2, "unit": "teaspoon"}
+{"input": "honey one third cup", "ingredient": "Honey", "quantity": 0.3333, "unit": "cup"}
+{"input": "cocoa zero point five cups", "ingredient": "Cocoa (unsweetened)", "quantity": 0.5, "unit": "cup"}
+{"input": "four egg yolks", "ingredient": "Egg yolk (fresh)", "quantity": 4, "unit": null}
+{"input": "three large eggs", "ingredient": "Egg (fresh)", "quantity": 3, "unit": null}
+{"input": "one dozen and a half eggs", "ingredient": "Egg (fresh)", "quantity": 18, "unit": null}
+{"input": "buttermilk one and one third cups", "ingredient": "Buttermilk", "quantity": 1.3333, "unit": "cup"}
+{"input": "sour cream three fourths cup", "ingredient": "Sour cream", "quantity": 0.75, "unit": "cup"}
+{"input": "cream cheese eight ounces", "ingredient": "Cream cheese", "quantity": 8, "unit": "ounce"}
+{"input": "powdered sugar two cups and a half", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 2.5, "unit": "cup"}
+{"input": "rolled oats one and a half cups", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 1.5, "unit": "cup"}
+{"input": "maple syrup a quarter of a cup", "ingredient": "Maple syrup", "quantity": 0.25, "unit": "cup"}
+{"input": "water one and one quarter cups warm", "ingredient": "Water", "quantity": 1.25, "unit": "cup"}
+{"input": "bread flour four and a half cups", "ingredient": "Bread Flour", "quantity": 4.5, "unit": "cup"}
+{"input": "instant yeast two and a quarter teaspoons", "ingredient": "Yeast (instant)", "quantity": 2.25, "unit": "teaspoon"}
+{"input": "chocolate chips one point five cups", "ingredient": "Chocolate Chips", "quantity": 1.5, "unit": "cup"}
+{"input": "heavy cream one pint", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 1, "unit": "pint"}
+{"input": "pumpkin puree fifteen ounces", "ingredient": "Pumpkin purée", "quantity": 15, "unit": "ounce"}
+{"input": "sweetened condensed milk one fourteen ounce can", "ingredient": "Sweetened condensed milk", "quantity": 14, "unit": "ounce"}
+{"input": "whole wheat flour one pound", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 1, "unit": "pound"}
+{"input": "a couple tablespoons of lemon juice", "ingredient": "Lemon juice", "quantity": 2, "unit": "tablespoon"}
+{"input": "chopped walnuts three fourths of a cup", "ingredient": "Walnuts (chopped)", "quantity": 0.75, "unit": "cup"}
+{"input": "cornstarch two tablespoons and a half", "ingredient": "Cornstarch", "quantity": 2.5, "unit": "tablespoon"}
+{"input": "frozen peas one and a half cups", "ingredient": null, "quantity": null, "unit": null}
+{"input": "a dozen chicken wings", "ingredient": null, "quantity": null, "unit": null}
+{"input": "ground nutmeg a quarter teaspoon", "ingredient": null, "quantity": null, "unit": null}
+{"input": "cream of tartar one half teaspoon", "ingredient": null, "quantity": null, "unit": null}
+{"input": "almond milk one point five cups", "ingredient": null, "quantity": null, "unit": null}
+{"input": "orange juice, a third of a cup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "three quarters of a cup of diced cucumber", "ingredient": null, "quantity": null, "unit": null}
+{"input": "brewed coffee one half cup", "ingredient": null, "quantity": null, "unit": null}

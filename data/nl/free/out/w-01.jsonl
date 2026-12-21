@@ -1,0 +1,120 @@
+{"input": "200g gluten-free baking mix", "ingredient": "Gluten-Free All-Purpose Baking Mix", "quantity": 200, "unit": "gram"}
+{"input": "gluten free baking mix, 1.2kg for the big batch", "ingredient": "Gluten-Free All-Purpose Baking Mix", "quantity": 1.2, "unit": "kilogram"}
+{"input": "3 tbsp skimmed milk powder", "ingredient": "Dried nonfat milk (powdered)", "quantity": 3, "unit": "tablespoon"}
+{"input": "skimmed milk powder 25 g", "ingredient": "Dried nonfat milk (powdered)", "quantity": 25, "unit": "gram"}
+{"input": "50g whole milk powder", "ingredient": "Dried whole milk (powdered)", "quantity": 50, "unit": "gram"}
+{"input": "full cream milk powder - 2 heaped tablespoons", "ingredient": "Dried whole milk (powdered)", "quantity": 2, "unit": "tablespoon"}
+{"input": "2 tbsp marmalade", "ingredient": "Orange marmalade", "quantity": 2, "unit": "tablespoon"}
+{"input": "orange marmalade, one 340g jar", "ingredient": "Orange marmalade", "quantity": 340, "unit": "gram"}
+{"input": "a 400ml tin of coconut milk", "ingredient": "Coconut milk; canned, well shaken", "quantity": 400, "unit": "milliliter"}
+{"input": "2 x 400 ml tins coconut milk", "ingredient": "Coconut milk; canned, well shaken", "quantity": 800, "unit": "milliliter"}
+{"input": "Coconut milk 165ml", "ingredient": "Coconut milk; canned, well shaken", "quantity": 165, "unit": "milliliter"}
+{"input": "1 tbsp poppy seeds", "ingredient": "Poppy seeds", "quantity": 1, "unit": "tablespoon"}
+{"input": "poppy seeds, forty grams", "ingredient": "Poppy seeds", "quantity": 40, "unit": "gram"}
+{"input": "how heavy is 2 litres of popped popcorn?", "ingredient": "Corn (popped)", "quantity": 2, "unit": "liter"}
+{"input": "30g popped corn", "ingredient": "Corn (popped)", "quantity": 30, "unit": "gram"}
+{"input": "175 g cake flour", "ingredient": "Unbleached Cake Flour", "quantity": 175, "unit": "gram"}
+{"input": "unbleached cake flour 0.25 kg", "ingredient": "Unbleached Cake Flour", "quantity": 0.25, "unit": "kilogram"}
+{"input": "150g tinned pitted cherries, drained", "ingredient": "Cherries (canned, pitted, drained)", "quantity": 150, "unit": "gram"}
+{"input": "canned cherries (drained) 425 g", "ingredient": "Cherries (canned, pitted, drained)", "quantity": 425, "unit": "gram"}
+{"input": "100g soft caramels", "ingredient": "Caramel (14-16 individual pieces, 1\" squares)", "quantity": 100, "unit": "gram"}
+{"input": "caramel squares, 1/4 kg", "ingredient": "Caramel (14-16 individual pieces, 1\" squares)", "quantity": 0.25, "unit": "kilogram"}
+{"input": "2 tbsp Biscoff spread", "ingredient": "Cookie butter", "quantity": 2, "unit": "tablespoon"}
+{"input": "biscoff spread, the whole 400g jar", "ingredient": "Cookie butter", "quantity": 400, "unit": "gram"}
+{"input": "speculoos spread 1 heaped tsp", "ingredient": "Cookie butter", "quantity": 1, "unit": "teaspoon"}
+{"input": "80g porridge oats", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 80, "unit": "gram"}
+{"input": "Rolled oats – 1 kg bag", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 1, "unit": "kilogram"}
+{"input": "three tablespoons of porridge oats", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 3, "unit": "tablespoon"}
+{"input": "a 400g tin of diced tomatoes", "ingredient": "Tomatoes (canned, diced)", "quantity": 400, "unit": "gram"}
+{"input": "canned diced tomatoes, 2 x 400g", "ingredient": "Tomatoes (canned, diced)", "quantity": 800, "unit": "gram"}
+{"input": "120g paleo flour", "ingredient": "Paleo Baking Flour", "quantity": 120, "unit": "gram"}
+{"input": "paleo baking flour 2 tbsp", "ingredient": "Paleo Baking Flour", "quantity": 2, "unit": "tablespoon"}
+{"input": "20g fresh ginger, sliced", "ingredient": "Ginger (fresh, sliced)", "quantity": 20, "unit": "gram"}
+{"input": "sliced fresh ginger 1 tbsp", "ingredient": "Ginger (fresh, sliced)", "quantity": 1, "unit": "tablespoon"}
+{"input": "quinoa 185 g", "ingredient": "Quinoa (whole)", "quantity": 185, "unit": "gram"}
+{"input": "half a kilo of uncooked quinoa", "ingredient": "Quinoa (whole)", "quantity": 0.5, "unit": "kilogram"}
+{"input": "3 eggs", "ingredient": "Egg (fresh)", "quantity": 3, "unit": null}
+{"input": "2 large eggs, beaten in one at a time", "ingredient": "Egg (fresh)", "quantity": 2, "unit": null}
+{"input": "one egg", "ingredient": "Egg (fresh)", "quantity": 1, "unit": null}
+{"input": "gram flour, 2 tablespoons", "ingredient": "Chickpea flour", "quantity": 2, "unit": "tablespoon"}
+{"input": "besan 250g", "ingredient": "Chickpea flour", "quantity": 250, "unit": "gram"}
+{"input": "Chickpea flour 1 kg", "ingredient": "Chickpea flour", "quantity": 1, "unit": "kilogram"}
+{"input": "instant milk powder 4 tbsp", "ingredient": "Dried nonfat milk (instant)", "quantity": 4, "unit": "tablespoon"}
+{"input": "250g mashed banana", "ingredient": "Bananas (mashed)", "quantity": 250, "unit": "gram"}
+{"input": "mashed bananas, about 300 to 350g", "ingredient": "Bananas (mashed)", "quantity": 325, "unit": "gram"}
+{"input": "diced carrots 150g", "ingredient": "Carrots (diced)", "quantity": 150, "unit": "gram"}
+{"input": "carrots, diced - 0.5kg", "ingredient": "Carrots (diced)", "quantity": 0.5, "unit": "kilogram"}
+{"input": "1 tbsp barley malt syrup", "ingredient": "Barley malt syrup", "quantity": 1, "unit": "tablespoon"}
+{"input": "barley malt syrup 20 ml", "ingredient": "Barley malt syrup", "quantity": 20, "unit": "milliliter"}
+{"input": "225g caster sugar", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "quantity": 225, "unit": "gram"}
+{"input": "Caster sugar, 4oz", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "quantity": 4, "unit": "ounce"}
+{"input": "2 level tbsp caster sugar", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "quantity": 2, "unit": "tablespoon"}
+{"input": "golden wheat flour, 450 g", "ingredient": "Golden Wheat Flour", "quantity": 450, "unit": "gram"}
+{"input": "250g digestive biscuit crumbs", "ingredient": "Graham cracker crumbs (store-bought or crushed from whole)", "quantity": 250, "unit": "gram"}
+{"input": "graham cracker crumbs 180g (it's an American recipe)", "ingredient": "Graham cracker crumbs (store-bought or crushed from whole)", "quantity": 180, "unit": "gram"}
+{"input": "2 tsp sesame oil", "ingredient": "Sesame oil", "quantity": 2, "unit": "teaspoon"}
+{"input": "toasted sesame oil 15ml", "ingredient": "Sesame oil", "quantity": 15, "unit": "milliliter"}
+{"input": "King Arthur rolled oats 90g", "ingredient": "Oats (King Arthur Rolled)", "quantity": 90, "unit": "gram"}
+{"input": "300 g pears, peeled and diced", "ingredient": "Pears (peeled and diced)", "quantity": 300, "unit": "gram"}
+{"input": "diced pears 2 tbsp", "ingredient": "Pears (peeled and diced)", "quantity": 2, "unit": "tablespoon"}
+{"input": "rice flour 1½ tbsp", "ingredient": "Rice flour (white)", "quantity": 1.5, "unit": "tablespoon"}
+{"input": "white rice flour 140g", "ingredient": "Rice flour (white)", "quantity": 140, "unit": "gram"}
+{"input": "cottage cheese, 250g tub", "ingredient": "Cottage cheese", "quantity": 250, "unit": "gram"}
+{"input": "3 tbsp cottage cheese", "ingredient": "Cottage cheese", "quantity": 3, "unit": "tablespoon"}
+{"input": "peaches, peeled & diced, 400g", "ingredient": "Peaches (peeled and diced)", "quantity": 400, "unit": "gram"}
+{"input": "350g sprouted wheat flour", "ingredient": "Sprouted Wheat Flour", "quantity": 350, "unit": "gram"}
+{"input": "brown rice flour 75 g", "ingredient": "Brown rice flour", "quantity": 75, "unit": "gram"}
+{"input": "60g panko breadcrumbs", "ingredient": "Breadcrumbs (Japanese Panko)", "quantity": 60, "unit": "gram"}
+{"input": "panko, 4 tbsp", "ingredient": "Breadcrumbs (Japanese Panko)", "quantity": 4, "unit": "tablespoon"}
+{"input": "malt extract 1 tbsp", "ingredient": "Malt syrup", "quantity": 1, "unit": "tablespoon"}
+{"input": "malt syrup, 1 tbsp plus 1 tsp", "ingredient": "Malt syrup", "quantity": 1.3333, "unit": "tablespoon"}
+{"input": "gluten free pizza flour 500g", "ingredient": "Gluten-Free Pizza Flour", "quantity": 500, "unit": "gram"}
+{"input": "lemon juice 2 tbsp", "ingredient": "Lemon juice", "quantity": 2, "unit": "tablespoon"}
+{"input": "50ml fresh lemon juice", "ingredient": "Lemon juice", "quantity": 50, "unit": "milliliter"}
+{"input": "1 tsp dried blueberry powder", "ingredient": "Dried Blueberry Powder", "quantity": 1, "unit": "teaspoon"}
+{"input": "chocolate mousse mix 85g", "ingredient": "Chocolate Mousse Mix", "quantity": 85, "unit": "gram"}
+{"input": "100 g homemade marshmallow spread", "ingredient": "Marshmallow spread, homemade", "quantity": 100, "unit": "gram"}
+{"input": "200g plain flour", "ingredient": "All-Purpose Flour", "quantity": 200, "unit": "gram"}
+{"input": "plain flour 1lb 2oz", "ingredient": "All-Purpose Flour", "quantity": 1.125, "unit": "pound"}
+{"input": "a kilo and a half of plain flour", "ingredient": "All-Purpose Flour", "quantity": 1.5, "unit": "kilogram"}
+{"input": "self-raising flour 225g (8oz)", "ingredient": "Self-Rising Flour", "quantity": 225, "unit": "gram"}
+{"input": "6 oz self raising flour", "ingredient": "Self-Rising Flour", "quantity": 6, "unit": "ounce"}
+{"input": "icing sugar 500g", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 500, "unit": "gram"}
+{"input": "2 tbsp icing sugar for dusting", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 2, "unit": "tablespoon"}
+{"input": "1 tsp bicarbonate of soda", "ingredient": "Baking soda", "quantity": 1, "unit": "teaspoon"}
+{"input": "a heaped tsp of bicarb", "ingredient": "Baking soda", "quantity": 1, "unit": "teaspoon"}
+{"input": "½ tsp baking powder", "ingredient": "Baking powder", "quantity": 0.5, "unit": "teaspoon"}
+{"input": "three hundred mils of double cream", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 300, "unit": "milliliter"}
+{"input": "double cream, 1 pint", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 1, "unit": "pint"}
+{"input": "150 ml single cream", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 150, "unit": "milliliter"}
+{"input": "125g unsalted butter, softened", "ingredient": "Butter", "quantity": 125, "unit": "gram"}
+{"input": "butter - 250 g block", "ingredient": "Butter", "quantity": 250, "unit": "gram"}
+{"input": "568ml whole milk", "ingredient": "Milk (fresh)", "quantity": 568, "unit": "milliliter"}
+{"input": "half a litre of semi-skimmed milk", "ingredient": "Milk (fresh)", "quantity": 0.5, "unit": "liter"}
+{"input": "water 1.5 l", "ingredient": "Water", "quantity": 1.5, "unit": "liter"}
+{"input": "2 tbsp golden syrup", "ingredient": null, "quantity": null, "unit": null}
+{"input": "100g dark chocolate, 70%", "ingredient": null, "quantity": null, "unit": null}
+{"input": "50g mixed peel", "ingredient": null, "quantity": null, "unit": null}
+{"input": "shredded suet 110g", "ingredient": null, "quantity": null, "unit": null}
+{"input": "clotted cream, 113g pot", "ingredient": null, "quantity": null, "unit": null}
+{"input": "1 tbsp black treacle", "ingredient": "Molasses", "quantity": 1, "unit": "tablespoon"}
+{"input": "soft brown sugar 175g", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 175, "unit": "gram"}
+{"input": "demerara sugar 2 tsp", "ingredient": "Demerara sugar", "quantity": 2, "unit": "teaspoon"}
+{"input": "Bread flour 500g", "ingredient": "Bread Flour", "quantity": 500, "unit": "gram"}
+{"input": "wholemeal flour 400 g", "ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 400, "unit": "gram"}
+{"input": "7g fast action yeast", "ingredient": "Yeast (instant)", "quantity": 7, "unit": "gram"}
+{"input": "cornflour 2 tbsp", "ingredient": "Cornstarch", "quantity": 2, "unit": "tablespoon"}
+{"input": "desiccated coconut 75g", "ingredient": "Coconut (unsweetened, desiccated)", "quantity": 75, "unit": "gram"}
+{"input": "sultanas 150g", "ingredient": "Raisins (loose)", "quantity": 150, "unit": "gram"}
+{"input": "ground almonds 100g", "ingredient": "Almond meal", "quantity": 100, "unit": "gram"}
+{"input": "flaked almonds, 25g", "ingredient": "Almonds (sliced)", "quantity": 25, "unit": "gram"}
+{"input": "cocoa powder 3 tbsp", "ingredient": "Cocoa (unsweetened)", "quantity": 3, "unit": "tablespoon"}
+{"input": "1-2 tsp vanilla extract", "ingredient": "Vanilla Extract", "quantity": 1.5, "unit": "teaspoon"}
+{"input": "sunflower oil 120ml", "ingredient": "Sunflower oil", "quantity": 120, "unit": "milliliter"}
+{"input": "rapeseed oil 3 tbsp", "ingredient": "Canola oil", "quantity": 3, "unit": "tablespoon"}
+{"input": "crème fraîche 200ml", "ingredient": "Crème fraiche", "quantity": 200, "unit": "milliliter"}
+{"input": "soured cream 150ml, no sorry, 200ml", "ingredient": "Sour cream", "quantity": 200, "unit": "milliliter"}
+{"input": "natural yoghurt 150g", "ingredient": "Yogurt", "quantity": 150, "unit": "gram"}
+{"input": "mascarpone 250g", "ingredient": "Mascarpone cheese", "quantity": 250, "unit": "gram"}
+{"input": "condensed milk, 397g tin", "ingredient": "Sweetened condensed milk", "quantity": 397, "unit": "gram"}
+{"input": "2 egg yolks", "ingredient": "Egg yolk (fresh)", "quantity": 2, "unit": null}

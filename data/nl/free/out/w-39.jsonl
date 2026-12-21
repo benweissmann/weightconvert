@@ -1,0 +1,120 @@
+{"input": "ok so for the frosting I'm going to need two cups of powdered sugar, hang on the oven's beeping", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 2, "unit": "cup"}
+{"input": "um, rice krispies, like six cups? yeah, six cups", "ingredient": "Rice Krispies", "quantity": 6, "unit": "cup"}
+{"input": "espresso powder, one teaspoon, no wait, make that two teaspoons", "ingredient": "Espresso Powder", "quantity": 2, "unit": "teaspoon"}
+{"input": "peanut butter, half a cup, Max get DOWN from the counter, sorry, half a cup", "ingredient": "Peanut butter", "quantity": 0.5, "unit": "cup"}
+{"input": "for the salad I need one cup of quinoa, dry, like uncooked quinoa", "ingredient": "Quinoa (whole)", "quantity": 1, "unit": "cup"}
+{"input": "candied cherries, I think a quarter cup, actually make it a third of a cup", "ingredient": "Cherries (candied)", "quantity": 0.3333, "unit": "cup"}
+{"input": "caraway seeds, one tablespoon, for the rye, yeah one tablespoon", "ingredient": "Caraway seeds", "quantity": 1, "unit": "tablespoon"}
+{"input": "a can of crushed pineapple in juice, the 20 ounce can, don't drain it", "ingredient": "Pineapple (crushed, canned in juice, undrained)", "quantity": 20, "unit": "ounce"}
+{"input": "dried cranberries, um, three quarters of a cup, honey can you grab those for me", "ingredient": "Cranberries (dried)", "quantity": 0.75, "unit": "cup"}
+{"input": "pumpkin seeds, pepitas, whatever you call them, half a cup", "ingredient": "Pumpkin seeds", "quantity": 0.5, "unit": "cup"}
+{"input": "lemon crumbles, two ounces, no sorry, three ounces", "ingredient": "Lemon Crumbles", "quantity": 3, "unit": "ounce"}
+{"input": "and then the marshmallow fluff, one jar, the seven and a half ounce jar", "ingredient": "Marshmallow Fluff®", "quantity": 7.5, "unit": "ounce"}
+{"input": "wheat germ, two tablespoons, I mean, a quarter cup", "ingredient": "Wheat germ", "quantity": 0.25, "unit": "cup"}
+{"input": "cacao nibs on top, like, a couple of... two tablespoons, yeah", "ingredient": "Cacao nibs", "quantity": 2, "unit": "tablespoon"}
+{"input": "boiled cider, a third cup, it's in the fridge door, a third of a cup", "ingredient": "Boiled cider", "quantity": 0.3333, "unit": "cup"}
+{"input": "dried cherries, one cup, scratch that, a cup and a half", "ingredient": "Cherries (dried)", "quantity": 1.5, "unit": "cup"}
+{"input": "for the quiche, sliced mushrooms, two cups of sliced mushrooms, the baby bellas", "ingredient": "Mushrooms (sliced)", "quantity": 2, "unit": "cup"}
+{"input": "confectioners' sugar, unsifted, three and a half cups, okay okay", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 3.5, "unit": "cup"}
+{"input": "passion fruit purée, half a cup, it's frozen so hang on a sec", "ingredient": "Passion fruit purée", "quantity": 0.5, "unit": "cup"}
+{"input": "baker's fruit blend, one cup, Lily don't eat it out of the bag, one cup", "ingredient": "Baker's Fruit Blend", "quantity": 1, "unit": "cup"}
+{"input": "pearl sugar for the top, Swedish pearl sugar, two tablespoons, maybe three, let's say three", "ingredient": "Swedish Pearl Sugar", "quantity": 3, "unit": "tablespoon"}
+{"input": "parmesan, grated, half a cup... no, three quarters of a cup", "ingredient": "Cheese (grated Parmesan)", "quantity": 0.75, "unit": "cup"}
+{"input": "balsamic, a tablespoon, wait no, two tablespoons for the glaze", "ingredient": "Balsamic vinegar", "quantity": 2, "unit": "tablespoon"}
+{"input": "hi-maize fiber, two tablespoons, it's the one in the white bag, two tablespoons", "ingredient": "Hi-Maize Natural Fiber", "quantity": 2, "unit": "tablespoon"}
+{"input": "cashew butter, a quarter cup, oh that's the timer, ok, a quarter cup", "ingredient": "Cashew butter", "quantity": 0.25, "unit": "cup"}
+{"input": "tropical fruit blend, one cup, I mean one and a quarter cups", "ingredient": "Tropical Fruit Blend", "quantity": 1.25, "unit": "cup"}
+{"input": "dulce de leche, the whole can, 13.4 ounces, the whole thing goes in", "ingredient": "Dulce de leche", "quantity": 13.4, "unit": "ounce"}
+{"input": "chopped dates, ok, one cup chopped dates, buddy please sit, good boy, one cup", "ingredient": "Dates (chopped)", "quantity": 1, "unit": "cup"}
+{"input": "agave, two tablespoons, actually three, it's not very sweet", "ingredient": "Agave syrup", "quantity": 3, "unit": "tablespoon"}
+{"input": "unsweetened coconut cream, one cup, not the sweet stuff, the unsweetened one", "ingredient": "Coconut cream (unsweetened)", "quantity": 1, "unit": "cup"}
+{"input": "shallots, peeled and sliced, about half a cup, my eyes are watering", "ingredient": "Shallots (peeled and sliced)", "quantity": 0.5, "unit": "cup"}
+{"input": "sesame oil, one teaspoon, toasted sesame oil, one teaspoon", "ingredient": "Sesame oil", "quantity": 1, "unit": "teaspoon"}
+{"input": "egg whites, um, four of them, four egg whites", "ingredient": "Egg white (fresh)", "quantity": 4, "unit": null}
+{"input": "semolina for dusting, a quarter cup, no, half a cup, half", "ingredient": "Semolina Flour", "quantity": 0.5, "unit": "cup"}
+{"input": "minced garlic two teaspoons, wait, make it a tablespoon, we like garlic", "ingredient": "Garlic (minced)", "quantity": 1, "unit": "tablespoon"}
+{"input": "toffee chunks, one cup, ok the dog is barking again, one cup", "ingredient": "Toffee chunks", "quantity": 1, "unit": "cup"}
+{"input": "potato starch, two tablespoons, it's for the gravy, uh, the gravy", "ingredient": "Potato starch", "quantity": 2, "unit": "tablespoon"}
+{"input": "whole milk powder, like a third of a cup, the dried whole milk", "ingredient": "Dried whole milk (powdered)", "quantity": 0.3333, "unit": "cup"}
+{"input": "cinnamon sugar, a quarter cup for rolling, kids, wash your hands please, quarter cup", "ingredient": "Cinnamon-Sugar", "quantity": 0.25, "unit": "cup"}
+{"input": "heavy cream, one pint, a pint of heavy cream, where'd I put the whisk", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 1, "unit": "pint"}
+{"input": "cake enhancer, one tablespoon, I think the bag says one tablespoon per layer", "ingredient": "Cake Enhancer", "quantity": 1, "unit": "tablespoon"}
+{"input": "okay the brownies, the brownies, I need three quarters of a cup of unsweetened cocoa", "ingredient": "Cocoa (unsweetened)", "quantity": 0.75, "unit": "cup"}
+{"input": "flour, two cups, two and a quarter, sorry, two and a quarter cups of flour", "ingredient": "All-Purpose Flour", "quantity": 2.25, "unit": "cup"}
+{"input": "butter, one stick, no, two sticks, it's a double batch", "ingredient": "Butter", "quantity": 2, "unit": "stick"}
+{"input": "sugar, um, one cup, Ellie stop poking your brother, one cup of sugar", "ingredient": "Sugar (granulated white)", "quantity": 1, "unit": "cup"}
+{"input": "hang on, vanilla, one teaspoon, yeah, one teaspoon of vanilla", "ingredient": "Vanilla Extract", "quantity": 1, "unit": "teaspoon"}
+{"input": "milk, a cup and a half, no, one cup, the recipe says one cup", "ingredient": "Milk (fresh)", "quantity": 1, "unit": "cup"}
+{"input": "honey, two tablespoons, it's all crystallized so I'll microwave it first", "ingredient": "Honey", "quantity": 2, "unit": "tablespoon"}
+{"input": "baking powder, two teaspoons, wait is that right, yep, two teaspoons", "ingredient": "Baking powder", "quantity": 2, "unit": "teaspoon"}
+{"input": "eggs, three large eggs, hold on, let me check the fridge, three", "ingredient": "Egg (fresh)", "quantity": 3, "unit": null}
+{"input": "ok and then for dinner two pounds of chicken thighs, boneless", "ingredient": null, "quantity": null, "unit": null}
+{"input": "a bag of frozen peas, the one pound bag, toss it in at the end", "ingredient": null, "quantity": null, "unit": null}
+{"input": "fresh basil, a big handful, from the garden, the kids picked it", "ingredient": null, "quantity": null, "unit": null}
+{"input": "tomatoes, four of them, the roma ones, chopped up", "ingredient": null, "quantity": null, "unit": null}
+{"input": "rice krispies, five cups, no six, it says six right there", "ingredient": "Rice Krispies", "quantity": 6, "unit": "cup"}
+{"input": "marshmallows, no, scratch that, I'm using fluff, one cup of fluff", "ingredient": "Marshmallow Fluff®", "quantity": 1, "unit": "cup"}
+{"input": "peanut butter, creamy, three quarters of a cup, ugh the jar's almost empty", "ingredient": "Peanut butter", "quantity": 0.75, "unit": "cup"}
+{"input": "quinoa, uncooked, 200 grams, maybe 180, no, 200", "ingredient": "Quinoa (whole)", "quantity": 200, "unit": "gram"}
+{"input": "candied cherries, red and green ones, four ounces for the fruitcake", "ingredient": "Cherries (candied)", "quantity": 4, "unit": "ounce"}
+{"input": "caraway, two teaspoons, Dad likes a lot of it, so two teaspoons", "ingredient": "Caraway seeds", "quantity": 2, "unit": "teaspoon"}
+{"input": "crushed pineapple, undrained, one cup, don't pour off the juice, I need it", "ingredient": "Pineapple (crushed, canned in juice, undrained)", "quantity": 1, "unit": "cup"}
+{"input": "dried cranberries, 150 grams, I'm weighing these, hang on, 150", "ingredient": "Cranberries (dried)", "quantity": 150, "unit": "gram"}
+{"input": "pumpkin seeds, toasted, a quarter cup for the top, go put your shoes on", "ingredient": "Pumpkin seeds", "quantity": 0.25, "unit": "cup"}
+{"input": "lemon crumbles, a half cup, hmm, yeah, half cup", "ingredient": "Lemon Crumbles", "quantity": 0.5, "unit": "cup"}
+{"input": "fluff, um, one and a half cups, the kids already ate some off the spoon", "ingredient": "Marshmallow Fluff®", "quantity": 1.5, "unit": "cup"}
+{"input": "wheat germ, three tablespoons, the toasted wheat germ, three", "ingredient": "Wheat germ", "quantity": 3, "unit": "tablespoon"}
+{"input": "cacao nibs, one ounce, sorry, two ounces, two", "ingredient": "Cacao nibs", "quantity": 2, "unit": "ounce"}
+{"input": "boiled cider, two tablespoons, it's so sticky, ugh, two tablespoons", "ingredient": "Boiled cider", "quantity": 2, "unit": "tablespoon"}
+{"input": "dried cherries, chopped, half a cup, or, no, two thirds of a cup", "ingredient": "Cherries (dried)", "quantity": 0.6667, "unit": "cup"}
+{"input": "sliced mushrooms, 8 ounces, then the onions, wait, mushrooms first, 8 ounces", "ingredient": "Mushrooms (sliced)", "quantity": 8, "unit": "ounce"}
+{"input": "powdered sugar, one pound, the whole box, just dump it", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 1, "unit": "pound"}
+{"input": "passion fruit puree, 250 milliliters, it's the frozen pack from the freezer", "ingredient": "Passion fruit purée", "quantity": 250, "unit": "milliliter"}
+{"input": "Swedish pearl sugar, a quarter cup, sprinkle it on the buns, Noah don't touch", "ingredient": "Swedish Pearl Sugar", "quantity": 0.25, "unit": "cup"}
+{"input": "grated parmesan, one cup, finely grated, the stuff in the green can's fine", "ingredient": "Cheese (grated Parmesan)", "quantity": 1, "unit": "cup"}
+{"input": "balsamic vinegar, a quarter cup, no wait, a third of a cup for the reduction", "ingredient": "Balsamic vinegar", "quantity": 0.3333, "unit": "cup"}
+{"input": "hi maize, a quarter cup, I'm swapping out some of the flour", "ingredient": "Hi-Maize Natural Fiber", "quantity": 0.25, "unit": "cup"}
+{"input": "cashew butter, two tablespoons, hold on, the phone's ringing, two tablespoons", "ingredient": "Cashew butter", "quantity": 2, "unit": "tablespoon"}
+{"input": "tropical fruit blend, six ounces, hon don't touch, six ounces", "ingredient": "Tropical Fruit Blend", "quantity": 6, "unit": "ounce"}
+{"input": "dulce de leche, half a cup, maybe a little more but say half a cup", "ingredient": "Dulce de leche", "quantity": 0.5, "unit": "cup"}
+{"input": "medjool dates, chopped, three quarters of a cup, pits out obviously", "ingredient": "Dates (chopped)", "quantity": 0.75, "unit": "cup"}
+{"input": "agave syrup, a third of a cup, or, actually, a quarter cup is fine", "ingredient": "Agave syrup", "quantity": 0.25, "unit": "cup"}
+{"input": "coconut cream, unsweetened, one 13.5 ounce can, where's the can opener", "ingredient": "Coconut cream (unsweetened)", "quantity": 13.5, "unit": "ounce"}
+{"input": "shallots, sliced, two tablespoons, um, peel them first obviously", "ingredient": "Shallots (peeled and sliced)", "quantity": 2, "unit": "tablespoon"}
+{"input": "sesame oil, a tablespoon, then the soy, wait, I'll do the soy later", "ingredient": "Sesame oil", "quantity": 1, "unit": "tablespoon"}
+{"input": "two egg whites, no, three, three egg whites for the meringue", "ingredient": "Egg white (fresh)", "quantity": 3, "unit": null}
+{"input": "semolina flour, 300 grams, for the pasta, um, 300", "ingredient": "Semolina Flour", "quantity": 300, "unit": "gram"}
+{"input": "minced garlic, two tablespoons, I love garlic, okay, two", "ingredient": "Garlic (minced)", "quantity": 2, "unit": "tablespoon"}
+{"input": "toffee chunks, half a cup, okay, Biscuit, go lie down, half a cup", "ingredient": "Toffee chunks", "quantity": 0.5, "unit": "cup"}
+{"input": "potato starch, a quarter cup, it's for the gluten free version", "ingredient": "Potato starch", "quantity": 0.25, "unit": "cup"}
+{"input": "dried whole milk, two tablespoons, the full fat powder not the nonfat", "ingredient": "Dried whole milk (powdered)", "quantity": 2, "unit": "tablespoon"}
+{"input": "cinnamon-sugar, two tablespoons, for the top, sprinkle sprinkle sprinkle", "ingredient": "Cinnamon-Sugar", "quantity": 2, "unit": "tablespoon"}
+{"input": "half and half, one cup, no, heavy cream, the recipe says cream, one cup", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 1, "unit": "cup"}
+{"input": "cake enhancer, two tablespoons, it's a double layer cake so two", "ingredient": "Cake Enhancer", "quantity": 2, "unit": "tablespoon"}
+{"input": "molasses, a quarter cup, the regular kind, not blackstrap", "ingredient": "Molasses", "quantity": 0.25, "unit": "cup"}
+{"input": "brown sugar, packed, one cup, no, a cup and a quarter, packed", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 1.25, "unit": "cup"}
+{"input": "sour cream, half a cup, hang on, is this still good, yeah, half a cup", "ingredient": "Sour cream", "quantity": 0.5, "unit": "cup"}
+{"input": "cornstarch two tablespoons, uh, for the pie filling, two", "ingredient": "Cornstarch", "quantity": 2, "unit": "tablespoon"}
+{"input": "yeast, two and a quarter teaspoons, the instant one, hold on", "ingredient": "Yeast (instant)", "quantity": 2.25, "unit": "teaspoon"}
+{"input": "oats, a cup and a half, old fashioned, not the steel cut ones", "ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 1.5, "unit": "cup"}
+{"input": "cream cheese, eight ounces, one block, softened, it's been out since lunch", "ingredient": "Cream cheese", "quantity": 8, "unit": "ounce"}
+{"input": "salt, one teaspoon, regular table salt, one teaspoon", "ingredient": "Salt (table)", "quantity": 1, "unit": "teaspoon"}
+{"input": "chocolate chips, two cups, wait, one and a half, the kids ate some", "ingredient": "Chocolate Chips", "quantity": 1.5, "unit": "cup"}
+{"input": "olive oil, a quarter cup, a glug, okay, a quarter cup", "ingredient": "Olive oil", "quantity": 0.25, "unit": "cup"}
+{"input": "lemon juice, two tablespoons, I mean three, it's a lemony one", "ingredient": "Lemon juice", "quantity": 3, "unit": "tablespoon"}
+{"input": "maple syrup, half a cup, the real stuff, not the pancake syrup", "ingredient": "Maple syrup", "quantity": 0.5, "unit": "cup"}
+{"input": "one 15 ounce can of pumpkin puree, hang on, the oven's preheating", "ingredient": "Pumpkin purée", "quantity": 15, "unit": "ounce"}
+{"input": "raisins, a cup, um, loose, not packed, one cup", "ingredient": "Raisins (loose)", "quantity": 1, "unit": "cup"}
+{"input": "chopped walnuts, three quarters cup, or a cup, let's do a cup", "ingredient": "Walnuts (chopped)", "quantity": 1, "unit": "cup"}
+{"input": "a pinch of love, that's what Grandma always said", "ingredient": null, "quantity": null, "unit": null}
+{"input": "two pounds of ground beef for the lasagna, the lean one", "ingredient": null, "quantity": null, "unit": null}
+{"input": "half a cup of soy sauce, low sodium, hang on", "ingredient": null, "quantity": null, "unit": null}
+{"input": "a cup of coconut water, for the smoothie, not the baking", "ingredient": null, "quantity": null, "unit": null}
+{"input": "three pears, peeled, the bosc ones, babe can you peel them", "ingredient": null, "quantity": null, "unit": null}
+{"input": "chicken broth, two cups, the boxed stuff", "ingredient": null, "quantity": null, "unit": null}
+{"input": "fresh thyme, a few sprigs, wait where's the thyme", "ingredient": null, "quantity": null, "unit": null}
+{"input": "so the dough needs, um, three and a half cups of bread flour, three and a half", "ingredient": "Bread Flour", "quantity": 3.5, "unit": "cup"}
+{"input": "water, one and a quarter cups, warm, like bath warm", "ingredient": "Water", "quantity": 1.25, "unit": "cup"}
+{"input": "buttermilk, one cup, I don't have any, okay, I'll make it, one cup", "ingredient": "Buttermilk", "quantity": 1, "unit": "cup"}
+{"input": "applesauce, half a cup, unsweetened, ok so half a cup applesauce", "ingredient": "Applesauce", "quantity": 0.5, "unit": "cup"}
+{"input": "baking soda, one teaspoon, oh shoot, half a teaspoon, it's a half", "ingredient": "Baking soda", "quantity": 0.5, "unit": "teaspoon"}

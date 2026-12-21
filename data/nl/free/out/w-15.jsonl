@@ -1,0 +1,120 @@
+{"input": "ok so for the frosting I'm gonna need, um, two cups of sugar, no wait, a cup and a half of sugar", "ingredient": "Sugar (granulated white)", "quantity": 1.5, "unit": "cup"}
+{"input": "hang on the oven's beeping... ok where was I, three quarters of a cup of creamed corn", "ingredient": "Creamed corn", "quantity": 0.75, "unit": "cup"}
+{"input": "polenta, polenta, how much polenta, it says one cup, actually make that one and a quarter cups", "ingredient": "Polenta (coarse ground cornmeal)", "quantity": 1.25, "unit": "cup"}
+{"input": "Milo get down! sorry, uh, two cups grated carrots for the cake", "ingredient": "Carrots (grated)", "quantity": 2, "unit": "cup"}
+{"input": "so the sauce wants a can of tomato puree, the fourteen ounce one, no, the twenty eight ounce can", "ingredient": "Tomato purée", "quantity": 28, "unit": "ounce"}
+{"input": "I need like half a cup of slivered almonds, hmm, I mean a third of a cup, for the top", "ingredient": "Almonds (slivered)", "quantity": 0.3333, "unit": "cup"}
+{"input": "alright fruitcake time, two cups of the fruitcake fruit blend, scratch that, grandma always did three cups", "ingredient": "Fruitcake Fruit Blend", "quantity": 3, "unit": "cup"}
+{"input": "next is the Irish style flour, um, four hundred grams, wait let me check, yeah, four hundred and fifty grams", "ingredient": "Irish-Style Flour", "quantity": 450, "unit": "gram"}
+{"input": "one cup unsweetened shredded coconut, no no honey that's not for you, one cup, yes", "ingredient": "Coconut (unsweetened, shredded)", "quantity": 1, "unit": "cup"}
+{"input": "frozen cherries, I've got a bag here, says twelve ounces, I'll use the whole twelve ounce bag", "ingredient": "Cherries (frozen)", "quantity": 12, "unit": "ounce"}
+{"input": "ok ok the King Arthur rolled oats, three cups, three, did I say three, yes three cups", "ingredient": "Oats (King Arthur Rolled)", "quantity": 3, "unit": "cup"}
+{"input": "for the mousse it's a quarter cup of chocolate mousse mix, actually double batch, so half a cup", "ingredient": "Chocolate Mousse Mix", "quantity": 0.5, "unit": "cup"}
+{"input": "bran cereal, um, a cup and a half, hold on the dog wants out, yeah a cup and a half", "ingredient": "Bran cereal", "quantity": 1.5, "unit": "cup"}
+{"input": "eight ounces of sliced mushrooms, wait no, I mean a full pound of sliced mushrooms", "ingredient": "Mushrooms (sliced)", "quantity": 1, "unit": "pound"}
+{"input": "then cottage cheese, one cup, ugh the phone, ok make that two cups of cottage cheese", "ingredient": "Cottage cheese", "quantity": 2, "unit": "cup"}
+{"input": "six cups Rice Krispies for the treats, Emma don't eat the marshmallows yet, six cups", "ingredient": "Rice Krispies", "quantity": 6, "unit": "cup"}
+{"input": "my gluten free sourdough starter, the one made with the measure for measure flour, I need a cup, no, half a cup", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)", "quantity": 0.5, "unit": "cup"}
+{"input": "cream of coconut, the Coco Lopez stuff, fifteen ounce can, the whole can goes in", "ingredient": "Cream of coconut", "quantity": 15, "unit": "ounce"}
+{"input": "brown sugar packed, three quarters cup, wait the recipe card says two thirds, ok two thirds of a cup", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 0.6667, "unit": "cup"}
+{"input": "baking powder, one tablespoon, no hang on that's way too much, one teaspoon baking powder", "ingredient": "Baking powder", "quantity": 1, "unit": "teaspoon"}
+{"input": "castor sugar for the meringue, two hundred grams, actually I mean two hundred twenty five grams", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "quantity": 225, "unit": "gram"}
+{"input": "ok keto pizza night, I need two cups of the keto wheat pizza crust mix, kids wash your hands", "ingredient": "Keto Wheat Pizza Crust Mix", "quantity": 2, "unit": "cup"}
+{"input": "sesame seeds, a tablespoon, make that two tablespoons, I like lots on top", "ingredient": "Sesame seeds", "quantity": 2, "unit": "tablespoon"}
+{"input": "barley malt syrup for the bagels, one teaspoon, um, no, the book says one tablespoon, so one tablespoon", "ingredient": "Barley malt syrup", "quantity": 1, "unit": "tablespoon"}
+{"input": "oat flour next, hmm, a hundred grams, where's my scale, ok yeah, a hundred and twenty grams of oat flour", "ingredient": "Oat Flour", "quantity": 120, "unit": "gram"}
+{"input": "six ounces of chopped chocolate, sorry Biscuit none for dogs, actually let's do eight ounces chopped chocolate", "ingredient": "Chocolate (chopped)", "quantity": 8, "unit": "ounce"}
+{"input": "cheese powder, the Better Cheddar one, a quarter cup, wait, I mean half a cup, it's a double batch", "ingredient": "Better Cheddar Cheese Powder", "quantity": 0.5, "unit": "cup"}
+{"input": "and marzipan, I have a seven ounce log, thought I'd save some... no, use all seven ounces", "ingredient": "Marzipan", "quantity": 7, "unit": "ounce"}
+{"input": "scallions sliced, half a cup, hang on something's burning, ok, half a cup of sliced scallions", "ingredient": "Scallions (sliced)", "quantity": 0.5, "unit": "cup"}
+{"input": "one cup quinoa, the dry whole kind not cooked, gotta rinse it first, one cup", "ingredient": "Quinoa (whole)", "quantity": 1, "unit": "cup"}
+{"input": "sweetened condensed milk, one fourteen ounce can, actually this recipe needs two of the fourteen ounce cans", "ingredient": "Sweetened condensed milk", "quantity": 28, "unit": "ounce"}
+{"input": "sorghum flour, a cup, no, a cup and a third, I always forget", "ingredient": "Sorghum flour", "quantity": 1.3333, "unit": "cup"}
+{"input": "potato flakes, you know the instant mashed potato stuff, a quarter cup, um, make it a third of a cup", "ingredient": "Dried potato flakes (instant mashed potatoes)", "quantity": 0.3333, "unit": "cup"}
+{"input": "masa harina two cups, Leo stop poking your sister, two cups masa harina for the tortillas", "ingredient": "Masa Harina", "quantity": 2, "unit": "cup"}
+{"input": "tahini, uh, three tablespoons, scratch that, a quarter cup of tahini", "ingredient": "Tahini paste", "quantity": 0.25, "unit": "cup"}
+{"input": "Grape Nuts for the pudding, half a cup, wait is it, yes, half a cup Grape Nuts", "ingredient": "Grape Nuts", "quantity": 0.5, "unit": "cup"}
+{"input": "white rice flour, one and a half cups, no, I mean one and three quarter cups", "ingredient": "Rice flour (white)", "quantity": 1.75, "unit": "cup"}
+{"input": "the sweetened condensed coconut milk, eleven ounce can, hmm, label says eleven point two five ounces, so eleven point two five ounces", "ingredient": "Sweetened condensed coconut milk", "quantity": 11.25, "unit": "ounce"}
+{"input": "cake enhancer, two tablespoons, actually just one tablespoon since it's a small cake", "ingredient": "Cake Enhancer", "quantity": 1, "unit": "tablespoon"}
+{"input": "ok my gluten free sourdough starter, the one made with the gluten free bread flour, two hundred grams, no, a hundred and fifty grams", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)", "quantity": 150, "unit": "gram"}
+{"input": "sugar sugar sugar, where's the sugar, ok one cup, no, the kids want it sweeter, one and a quarter cups", "ingredient": "Sugar (granulated white)", "quantity": 1.25, "unit": "cup"}
+{"input": "can of creamed corn, fourteen and three quarter ounces, yep, the whole can", "ingredient": "Creamed corn", "quantity": 14.75, "unit": "ounce"}
+{"input": "I'm thinking two hundred grams polenta, hold on, pot's boiling over, ok, make it two hundred and fifty grams polenta", "ingredient": "Polenta (coarse ground cornmeal)", "quantity": 250, "unit": "gram"}
+{"input": "grated carrots, three cups, wait that's for the big pan, I mean a cup and a half", "ingredient": "Carrots (grated)", "quantity": 1.5, "unit": "cup"}
+{"input": "tomato puree, half a cup, no sweetie that's hot, uh, half a cup tomato puree", "ingredient": "Tomato purée", "quantity": 0.5, "unit": "cup"}
+{"input": "slivered almonds, toasted, like two ounces, make that three ounces", "ingredient": "Almonds (slivered)", "quantity": 3, "unit": "ounce"}
+{"input": "the fruitcake fruit blend, a pound, um, actually a pound and a half", "ingredient": "Fruitcake Fruit Blend", "quantity": 1.5, "unit": "pound"}
+{"input": "Irish style flour for the soda bread, three cups, no four, definitely four cups", "ingredient": "Irish-Style Flour", "quantity": 4, "unit": "cup"}
+{"input": "unsweetened shredded coconut, eighty grams, I mean, ugh, a hundred grams, a hundred", "ingredient": "Coconut (unsweetened, shredded)", "quantity": 100, "unit": "gram"}
+{"input": "two cups frozen cherries, no need to thaw, hang on, timer, ok two cups", "ingredient": "Cherries (frozen)", "quantity": 2, "unit": "cup"}
+{"input": "King Arthur rolled oats one cup... scratch that, one and a half cups, cookies are better oatier", "ingredient": "Oats (King Arthur Rolled)", "quantity": 1.5, "unit": "cup"}
+{"input": "chocolate mousse mix, a hundred grams, wait we're making two batches, make that two hundred grams", "ingredient": "Chocolate Mousse Mix", "quantity": 200, "unit": "gram"}
+{"input": "ok bran cereal for the muffins, two cups, Daisy off the counter, two cups bran cereal", "ingredient": "Bran cereal", "quantity": 2, "unit": "cup"}
+{"input": "sliced mushrooms, um, one cup, actually two cups, they cook down to nothing", "ingredient": "Mushrooms (sliced)", "quantity": 2, "unit": "cup"}
+{"input": "cottage cheese, sixteen ounce tub, no, I mean the twenty four ounce tub, all of it", "ingredient": "Cottage cheese", "quantity": 24, "unit": "ounce"}
+{"input": "Rice Krispies, four cups, no five, the box recipe says five cups Rice Krispies", "ingredient": "Rice Krispies", "quantity": 5, "unit": "cup"}
+{"input": "starter, the gluten free one made with measure for measure flour, a hundred grams, oh wait, a hundred and thirteen grams it says", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)", "quantity": 113, "unit": "gram"}
+{"input": "cream of coconut, half a cup, hmm, two thirds of a cup makes it creamier, yeah two thirds of a cup", "ingredient": "Cream of coconut", "quantity": 0.6667, "unit": "cup"}
+{"input": "light brown sugar, packed, one cup, hold on let me read it again, yeah one cup packed", "ingredient": "Brown sugar (dark or light, packed)", "quantity": 1, "unit": "cup"}
+{"input": "two teaspoons baking powder, no wait, two and a half teaspoons, it's the tall biscuits", "ingredient": "Baking powder", "quantity": 2.5, "unit": "teaspoon"}
+{"input": "superfine sugar, a cup, I mean three quarters of a cup, sorry, baby's crying", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "quantity": 0.75, "unit": "cup"}
+{"input": "keto wheat pizza crust mix, the whole box, it's, let me see, ten ounces, ten ounces", "ingredient": "Keto Wheat Pizza Crust Mix", "quantity": 10, "unit": "ounce"}
+{"input": "a quarter cup sesame seeds, actually no, a third of a cup, I want a thick crust of them", "ingredient": "Sesame seeds", "quantity": 0.3333, "unit": "cup"}
+{"input": "barley malt syrup, two tablespoons, ah it's so sticky, ok make that one and a half tablespoons", "ingredient": "Barley malt syrup", "quantity": 1.5, "unit": "tablespoon"}
+{"input": "half a cup of oat flour, no a whole cup, I mean it, a whole cup of oat flour", "ingredient": "Oat Flour", "quantity": 1, "unit": "cup"}
+{"input": "chopped chocolate, two hundred grams, the dark stuff, wait, make that two hundred and fifty grams", "ingredient": "Chocolate (chopped)", "quantity": 250, "unit": "gram"}
+{"input": "Better Cheddar cheese powder, three tablespoons, um, four tablespoons, yeah four", "ingredient": "Better Cheddar Cheese Powder", "quantity": 4, "unit": "tablespoon"}
+{"input": "marzipan, half a pound, no, a quarter pound is plenty for the stollen", "ingredient": "Marzipan", "quantity": 0.25, "unit": "pound"}
+{"input": "scallions, sliced thin, a quarter cup, make that a third of a cup, I love scallions", "ingredient": "Scallions (sliced)", "quantity": 0.3333, "unit": "cup"}
+{"input": "quinoa, whole, uncooked, a cup and a half, wait, I only have one cup, so one cup", "ingredient": "Quinoa (whole)", "quantity": 1, "unit": "cup"}
+{"input": "condensed milk, the sweetened kind, a third of a cup, scratch that, half a cup", "ingredient": "Sweetened condensed milk", "quantity": 0.5, "unit": "cup"}
+{"input": "sorghum flour, one forty, I mean a hundred and forty grams, sorry I'm talking too fast", "ingredient": "Sorghum flour", "quantity": 140, "unit": "gram"}
+{"input": "instant mashed potato flakes, half a cup, Max leave the cat alone, half a cup", "ingredient": "Dried potato flakes (instant mashed potatoes)", "quantity": 0.5, "unit": "cup"}
+{"input": "masa harina, one pound, no, kilogram, ugh, it's the one kilogram bag, the whole thing", "ingredient": "Masa Harina", "quantity": 1, "unit": "kilogram"}
+{"input": "tahini paste, two tablespoons, wait, the dressing is tripled, so six tablespoons tahini", "ingredient": "Tahini paste", "quantity": 6, "unit": "tablespoon"}
+{"input": "Grape Nuts, one cup, actually three quarters of a cup, they swell up", "ingredient": "Grape Nuts", "quantity": 0.75, "unit": "cup"}
+{"input": "rice flour, the white one, sixty grams, no hang on, seventy five grams", "ingredient": "Rice flour (white)", "quantity": 75, "unit": "gram"}
+{"input": "sweetened condensed coconut milk, a quarter cup, make that a third, a third of a cup", "ingredient": "Sweetened condensed coconut milk", "quantity": 0.3333, "unit": "cup"}
+{"input": "cake enhancer, one tablespoon, hmm, it's a big layer cake, let's go with two tablespoons", "ingredient": "Cake Enhancer", "quantity": 2, "unit": "tablespoon"}
+{"input": "my gluten free sourdough starter that's made with the gluten free bread flour, one cup, um, no, three quarters of a cup", "ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)", "quantity": 0.75, "unit": "cup"}
+{"input": "butter, two sticks, wait is it salted, doesn't matter, two sticks, no, make that one stick", "ingredient": "Butter", "quantity": 1, "unit": "stick"}
+{"input": "flour, three cups, hang on the oven's beeping, ok three and a half cups flour", "ingredient": "All-Purpose Flour", "quantity": 3.5, "unit": "cup"}
+{"input": "milk, a cup, no no, a cup and a quarter, pancakes were too thick last time", "ingredient": "Milk (fresh)", "quantity": 1.25, "unit": "cup"}
+{"input": "two eggs, I mean three eggs, Sophie can you grab the eggs", "ingredient": "Egg (fresh)", "quantity": 3, "unit": null}
+{"input": "honey, a quarter cup, sticky fingers off please, actually a third of a cup honey", "ingredient": "Honey", "quantity": 0.3333, "unit": "cup"}
+{"input": "vanilla extract, one teaspoon, eh, make that two teaspoons, you can never have too much", "ingredient": "Vanilla Extract", "quantity": 2, "unit": "teaspoon"}
+{"input": "cocoa powder, half a cup, wait, three quarters of a cup, it's the double chocolate one", "ingredient": "Cocoa (unsweetened)", "quantity": 0.75, "unit": "cup"}
+{"input": "chocolate chips, one cup, who am I kidding, two cups chocolate chips", "ingredient": "Chocolate Chips", "quantity": 2, "unit": "cup"}
+{"input": "buttermilk, a cup and a half, hmm, I've got exactly a pint, ok use the whole pint of buttermilk", "ingredient": "Buttermilk", "quantity": 1, "unit": "pint"}
+{"input": "table salt, a teaspoon, no, half a teaspoon, don't want it salty again", "ingredient": "Salt (table)", "quantity": 0.5, "unit": "teaspoon"}
+{"input": "confectioners sugar, two cups, I mean three cups, for the glaze, well, frosting", "ingredient": "Confectioners' sugar (unsifted)", "quantity": 3, "unit": "cup"}
+{"input": "olive oil, three tablespoons, scratch that, a quarter cup of olive oil", "ingredient": "Olive oil", "quantity": 0.25, "unit": "cup"}
+{"input": "cream cheese, eight ounces, softened, wait it's a double batch, sixteen ounces", "ingredient": "Cream cheese", "quantity": 16, "unit": "ounce"}
+{"input": "peanut butter, half a cup, Benny that spoon is mine, ok make it two thirds of a cup", "ingredient": "Peanut butter", "quantity": 0.6667, "unit": "cup"}
+{"input": "instant yeast, one teaspoon... no, the recipe says two and a quarter teaspoons", "ingredient": "Yeast (instant)", "quantity": 2.25, "unit": "teaspoon"}
+{"input": "water, lukewarm, three hundred mils, I mean three hundred and twenty milliliters", "ingredient": "Water", "quantity": 320, "unit": "milliliter"}
+{"input": "pumpkin puree, one cup, hold on, the can's fifteen ounces, just dump in the whole fifteen ounces", "ingredient": "Pumpkin purée", "quantity": 15, "unit": "ounce"}
+{"input": "chopped walnuts, a cup, no, half a cup, Dad doesn't like them", "ingredient": "Walnuts (chopped)", "quantity": 0.5, "unit": "cup"}
+{"input": "molasses, a quarter cup, wait wait, a third of a cup, gingerbread needs it", "ingredient": "Molasses", "quantity": 0.3333, "unit": "cup"}
+{"input": "sour cream, half a cup, actually a full cup, the cake was dry last time", "ingredient": "Sour cream", "quantity": 1, "unit": "cup"}
+{"input": "bread flour, five hundred grams, um, no, four hundred and eighty, I'm following the book this time", "ingredient": "Bread Flour", "quantity": 480, "unit": "gram"}
+{"input": "heavy cream, one cup, cold, scratch that, a pint of heavy cream", "ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 1, "unit": "pint"}
+{"input": "baking soda, one teaspoon, hmm, no, three quarters of a teaspoon", "ingredient": "Baking soda", "quantity": 0.75, "unit": "teaspoon"}
+{"input": "applesauce, half a cup, the unsweetened one, make that three quarters of a cup", "ingredient": "Applesauce", "quantity": 0.75, "unit": "cup"}
+{"input": "maple syrup, the real stuff, two tablespoons, actually three, three tablespoons", "ingredient": "Maple syrup", "quantity": 3, "unit": "tablespoon"}
+{"input": "cornstarch, two tablespoons, no wait, one and a half tablespoons, don't want it gluey", "ingredient": "Cornstarch", "quantity": 1.5, "unit": "tablespoon"}
+{"input": "raisins, a cup, ew says my son, fine, half a cup of raisins", "ingredient": "Raisins (loose)", "quantity": 0.5, "unit": "cup"}
+{"input": "yogurt, plain, three quarters of a cup, Coco stop barking, um, one cup yogurt", "ingredient": "Yogurt", "quantity": 1, "unit": "cup"}
+{"input": "pecans, a cup of the whole ones, no, a cup and a half, for the pie top", "ingredient": "Pecans (whole)", "quantity": 1.5, "unit": "cup"}
+{"input": "ricotta, fifteen ounces, wait, this recipe's the big one, sixteen ounces of ricotta", "ingredient": "Cheese (Ricotta)", "quantity": 16, "unit": "ounce"}
+{"input": "lemon juice, two tablespoons, scratch that, three tablespoons, it needs zing", "ingredient": "Lemon juice", "quantity": 3, "unit": "tablespoon"}
+{"input": "ok almond flour, two cups, um, hang on, timer, two and a quarter cups almond flour", "ingredient": "Almond Flour", "quantity": 2.25, "unit": "cup"}
+{"input": "vegetable oil, half a cup, no, a third, a third of a cup of oil", "ingredient": "Vegetable oil", "quantity": 0.3333, "unit": "cup"}
+{"input": "mascarpone for the tiramisu, eight ounces, oh hang on, doorbell, ok make that twelve ounces mascarpone", "ingredient": "Mascarpone cheese", "quantity": 12, "unit": "ounce"}
+{"input": "chicken thighs, two pounds, no, three pounds, everybody's coming over", "ingredient": null, "quantity": null, "unit": null}
+{"input": "ok frozen peas, a cup, wait, a cup and a half, Lily loves peas", "ingredient": null, "quantity": null, "unit": null}
+{"input": "four tomatoes, I mean five, the little ones, hang on the kettle", "ingredient": null, "quantity": null, "unit": null}
+{"input": "ground beef, a pound, um, a pound and a half, for the chili", "ingredient": null, "quantity": null, "unit": null}
+{"input": "a pinch of nutmeg, no, two pinches, oh the dog's got my oven mitt", "ingredient": null, "quantity": null, "unit": null}
+{"input": "fresh basil, a handful, actually two handfuls, where did the scissors go", "ingredient": null, "quantity": null, "unit": null}
