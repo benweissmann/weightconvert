@@ -1,0 +1,52 @@
+name: Stage model release
+
+# A retrained encoder arrives on a short-lived branch model-staging/<version>
+# (main plus models/encoder/<version>/). This turns it into the GitHub release
+# model-<version>, tagged on main, then deletes the branch so the model files
+# never stay in the repository. The deploy workflow publishes releases to S3.
+
+on:
+  push:
+    branches: ['model-staging/**']
+
+permissions:
+  contents: write   # create the release, delete the staging branch
+  actions: write    # re-run the deploy so a waiting version bump goes live
+
+defaults:
+  run:
+    shell: bash   # -eo pipefail
+
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+
+      - name: Read the version from the branch name
+        run: |
+          version=${GITHUB_REF_NAME#model-staging/}
+          [[ "$version" =~ ^[a-z0-9][a-z0-9.-]{1,40}$ ]] || { echo "bad version: $version"; exit 1; }
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - name: Create the release
+        run: |
+          if gh release view "model-$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "model-$VERSION already exists and releases are immutable: stage a new version name"
+            exit 1
+          fi
+          scripts/package-model.sh "models/encoder/$VERSION" "$VERSION"
+          # Tag main, not this branch: the branch is deleted next.
+          gh release create "model-$VERSION" "encoder-$VERSION.tar.gz" "encoder-$VERSION.sha256" \
+            --repo "$GITHUB_REPOSITORY" --target main --latest=false \
+            --title "Encoder model $VERSION" \
+            --notes "Encoder model $VERSION. Staged from ${GITHUB_SHA::7}. Users load the copy the deploy workflow publishes to S3 (dist-v1/model/encoder/$VERSION/)."
+
+      - name: Delete the staging branch
+        if: always()
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME"
+
+      - name: Deploy, in case main already asks for this version
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main

@@ -1,37 +1,37 @@
 # Shipping the encoder model
 
-Users load the model from S3 (the `VITE_MODEL_BASE_URL` location), never from GitHub.
-GitHub releases are the record of what shipped.
+Users load the model from the asset bucket through CloudFront:
+`https://convert-assets.fuzzy.codes/dist-v1/model/encoder/<version>/` (the site's
+`VITE_MODEL_BASE_URL` repository variable is `https://convert-assets.fuzzy.codes/dist-v1/model`).
+No step needs a person.
 
-1. **Release.** Package the folder and attach it to a release tagged `model-<version>`:
-   `scripts/package-model.sh models/encoder/<version> <version>` gives
-   `encoder-<version>.tar.gz` and `encoder-<version>.sha256`.
-2. **Publish.** Run the *Publish model to S3* workflow (Actions tab) with the version.
-   It checks the checksum, assumes an AWS role through GitHub OIDC (15-minute
-   credentials, nothing stored in GitHub), and uploads to
-   `<MODEL_S3_URI>/encoder/<version>/`. It refuses to overwrite a version.
-3. **Point the app at it.** `ENCODER_VERSION` in `src/config.js` names the folder.
-   The model stays off until the repository variable `VITE_MODEL_ENABLED` is `true`
-   (or a visitor adds `?model=1`).
+1. **Stage.** `scripts/stage-model.sh models/encoder/<version> <version>` pushes main plus
+   the four model files to the branch `model-staging/<version>`.
+   `.github/workflows/stage-model.yml` packages them, creates the GitHub release
+   `model-<version>` (tagged on main), deletes the branch, and starts a deploy (so a
+   version bump merged earlier goes live). Staging an existing version name fails:
+   releases are immutable. Model files are never merged into main, so clones don't grow;
+   the unreferenced staging commit may linger on GitHub until it is collected. Don't open
+   a pull request from a staging branch. GitHub refuses files over 100 MB in a push.
+2. **Switch.** Set `ENCODER_VERSION` in `src/config.js` and merge to main.
+3. **Publish (in the deploy workflow, before the site build).** The `publish-model` job
+   assumes the `github-weightconvert` role through GitHub OIDC (15-minute credentials,
+   nothing stored), skips the upload if the version is already on S3, otherwise downloads
+   the release, checks its checksum and contents, uploads the four files (`model.onnx`
+   last) and invalidates that path on CloudFront. It then checks the CDN serves
+   `model.onnx` with a CORS header for `https://convert.fuzzy.codes`. While the model is
+   on (`VITE_MODEL_ENABLED=true`), a failure here stops the site deploy, so the site never
+   points at a missing model; while it is off, the site deploys anyway.
+4. **Clean up.** The same job keeps the release of the current version, the one before
+   it by creation date (rollback) and any newer staged ones, and deletes older `model-*`
+   releases and tags. Pruning never blocks the deploy. A pruned version can still be
+   rolled back to while its files are on S3 (the upload is skipped).
+   The role cannot delete from S3, so old model folders stay in the bucket (~45 MB each).
+5. **Turn on.** `VITE_MODEL_ENABLED=true` (or `?model=1` per visit).
 
-## One-time setup in the production AWS account (owner)
+## AWS side (set up by the owner)
 
-- IAM identity provider for `token.actions.githubusercontent.com` (audience `sts.amazonaws.com`), if not there yet.
-- A GitHub environment `model-publish` in this repository, with you as required reviewer.
-- A role, e.g. `weightconvert-model-publisher`, trusted only by that environment of this repository:
-
-```json
-{"Effect": "Allow", "Principal": {"Federated": "arn:aws:iam::<account>:oidc-provider/token.actions.githubusercontent.com"},
- "Action": "sts:AssumeRoleWithWebIdentity",
- "Condition": {"StringEquals": {"token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-   "token.actions.githubusercontent.com:sub": "repo:benweissmann/weightconvert:environment:model-publish"}}}
-```
-
-- Its only permissions: `s3:PutObject` and `s3:GetObject` on `arn:aws:s3:::<bucket>/<prefix>/encoder/*`,
-  and `s3:ListBucket` on the bucket with an `s3:prefix` condition of `<prefix>/encoder/*`.
-  Uploads use S3 conditional writes (`If-None-Match: *`), so an existing version is never
-  overwritten. Bucket versioning adds a second safety net.
-- The checksum file comes from the same release, so it catches a corrupted download, not a
-  tampered release: only people who can publish releases should have write access to the repo.
-- The bucket (or its CDN) must allow `GET` from the site's origin (CORS), as it already does for the data files.
-- Repository variables: `AWS_MODEL_ROLE_ARN`, `MODEL_S3_URI` (`s3://<bucket>/<prefix>`), `AWS_REGION`.
+- Role `github-weightconvert` trusts only `repo:benweissmann/weightconvert:ref:refs/heads/main`,
+  so only runs on main can publish, and the job must not set `environment:`.
+- It may list the bucket, put objects under `dist-v*/`, and invalidate the one distribution.
+  It cannot read or delete objects. The publish job prints the OIDC `sub` claim.
