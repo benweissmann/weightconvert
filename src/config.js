@@ -8,8 +8,9 @@ export const DATA_BASE_URL = (import.meta.env.VITE_DATA_BASE_URL ?? '').replace(
 // VITE_MODEL_BASE_URL is empty in dev and for same-origin builds (served from /model).
 export const ENCODER_VERSION = 'ettin32m-v4'
 
-// The model stays off until it beats the parser alone on a fresh blind test set.
-// Turn it on per build with VITE_MODEL_ENABLED=true, or per visit with ?model=1.
+// Production builds turn the model on (VITE_MODEL_ENABLED=true from the deploy workflow;
+// set the repository variable VITE_MODEL_ENABLED=false to switch it off). Local builds
+// leave it off unless VITE_MODEL_ENABLED=true or the page has ?model=1.
 export const MODEL_ENABLED = import.meta.env.VITE_MODEL_ENABLED === 'true'
   || new URLSearchParams(globalThis.location?.search ?? '').get('model') === '1'
 const MODEL_BASE = (import.meta.env.VITE_MODEL_BASE_URL ?? '').replace(/\/$/, '')
