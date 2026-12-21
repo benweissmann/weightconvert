@@ -1,14 +1,20 @@
 {
  "id": "peanut-oil",
  "name": "Peanut oil",
- "gPerMl": 0.9266,
+ "gPerMl": 0.9265,
  "scale": "physical",
- "cluster_values": {
+ "cluster_values_raw": {
   "label": 0.9333,
   "usda": 0.92
  },
+ "cluster_values_corrected": {
+  "label": 0.9333,
+  "usda": 0.92
+ },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 1.5,
  "agreement_pct": 0.7,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "",
  "observations": [
   {

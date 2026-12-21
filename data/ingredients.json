@@ -32,18 +32,6 @@
     "origin": "king-arthur"
   },
   {
-    "name": "Allspice (ground)",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 97,
-    "gPerMl": 0.411,
-    "origin": "consensus",
-    "evidence": "evidence/allspice.json",
-    "sources": 2,
-    "agreementPct": 9.8,
-    "scale": "king-arthur"
-  },
-  {
     "name": "Almond butter",
     "volume": "1/4 cup",
     "volumeMl": 59.147,
@@ -112,11 +100,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 277,
-    "gPerMl": 1.1709,
+    "gPerMl": 1.1708,
     "origin": "consensus",
     "evidence": "evidence/apple-butter.json",
     "sources": 2,
-    "agreementPct": 1.0,
+    "agreementPct": 1.9,
     "scale": "physical"
   },
   {
@@ -164,11 +152,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 121,
-    "gPerMl": 0.5131,
+    "gPerMl": 0.513,
     "origin": "consensus",
     "evidence": "evidence/starch-arrowroot.json",
     "sources": 4,
-    "agreementPct": 3.8,
+    "agreementPct": 7.6,
     "scale": "king-arthur"
   },
   {
@@ -192,11 +180,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 219,
-    "gPerMl": 0.9273,
+    "gPerMl": 0.9272,
     "origin": "consensus",
     "evidence": "evidence/avocado-oil.json",
     "sources": 2,
-    "agreementPct": 0.7,
+    "agreementPct": 1.3,
     "scale": "physical"
   },
   {
@@ -252,11 +240,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 246,
-    "gPerMl": 1.0387,
+    "gPerMl": 1.0389,
     "origin": "consensus",
     "evidence": "evidence/vinegar-balsamic.json",
     "sources": 2,
-    "agreementPct": 3.9,
+    "agreementPct": 7.8,
     "scale": "physical"
   },
   {
@@ -344,11 +332,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 119,
-    "gPerMl": 0.5038,
+    "gPerMl": 0.5039,
     "origin": "consensus",
     "evidence": "evidence/black-walnuts.json",
     "sources": 2,
-    "agreementPct": 4.1,
+    "agreementPct": 7.7,
     "scale": "king-arthur"
   },
   {
@@ -371,12 +359,12 @@
     "name": "Blueberries (wild, frozen)",
     "volume": "1 cup",
     "volumeMl": 236.588,
-    "grams": 144,
-    "gPerMl": 0.6093,
+    "grams": 141,
+    "gPerMl": 0.5977,
     "origin": "consensus",
     "evidence": "evidence/blueberries-wild.json",
-    "sources": 3,
-    "agreementPct": 2.4,
+    "sources": 2,
+    "agreementPct": 0.3,
     "scale": "king-arthur"
   },
   {
@@ -536,11 +524,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 124,
-    "gPerMl": 0.5242,
+    "gPerMl": 0.5248,
     "origin": "consensus",
     "evidence": "evidence/flour-cake.json",
     "sources": 2,
-    "agreementPct": 4.1,
+    "agreementPct": 8.1,
     "scale": "king-arthur"
   },
   {
@@ -564,11 +552,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 219,
-    "gPerMl": 0.9273,
+    "gPerMl": 0.9272,
     "origin": "consensus",
     "evidence": "evidence/canola-oil.json",
     "sources": 2,
-    "agreementPct": 0.7,
+    "agreementPct": 1.3,
     "scale": "physical"
   },
   {
@@ -586,18 +574,6 @@
     "grams": 156,
     "gPerMl": 0.6594,
     "origin": "king-arthur"
-  },
-  {
-    "name": "Caramel sauce",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 320,
-    "gPerMl": 1.3545,
-    "origin": "consensus",
-    "evidence": "evidence/caramel-sauce.json",
-    "sources": 3,
-    "agreementPct": 6.3,
-    "scale": "physical"
   },
   {
     "name": "Caraway seeds",
@@ -636,11 +612,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 254,
-    "gPerMl": 1.0744,
+    "gPerMl": 1.0745,
     "origin": "consensus",
     "evidence": "evidence/cashew-butter.json",
     "sources": 2,
-    "agreementPct": 0.7,
+    "agreementPct": 1.4,
     "scale": "physical"
   },
   {
@@ -695,12 +671,12 @@
     "name": "Cheese (pre-shredded cheddar, bagged)",
     "volume": "1 cup",
     "volumeMl": 236.588,
-    "grams": 104,
-    "gPerMl": 0.4396,
+    "grams": 103,
+    "gPerMl": 0.4373,
     "origin": "consensus",
     "evidence": "evidence/cheese-shredded-bagged.json",
     "sources": 2,
-    "agreementPct": 2.7,
+    "agreementPct": 6.2,
     "scale": "king-arthur"
   },
   {
@@ -728,7 +704,7 @@
     "origin": "consensus",
     "evidence": "evidence/cherries-canned-drained.json",
     "sources": 2,
-    "agreementPct": 5.0,
+    "agreementPct": 7.7,
     "scale": "physical"
   },
   {
@@ -783,12 +759,12 @@
     "name": "Chili powder",
     "volume": "1 cup",
     "volumeMl": 236.588,
-    "grams": 126,
-    "gPerMl": 0.5316,
+    "grams": 122,
+    "gPerMl": 0.5171,
     "origin": "consensus",
     "evidence": "evidence/chili-powder.json",
-    "sources": 3,
-    "agreementPct": 6.5,
+    "sources": 2,
+    "agreementPct": 8.7,
     "scale": "king-arthur"
   },
   {
@@ -835,12 +811,12 @@
     "name": "Chocolate syrup",
     "volume": "1 cup",
     "volumeMl": 236.588,
-    "grams": 304,
-    "gPerMl": 1.2856,
+    "grams": 305,
+    "gPerMl": 1.2883,
     "origin": "consensus",
     "evidence": "evidence/chocolate-syrup.json",
-    "sources": 4,
-    "agreementPct": 2.5,
+    "sources": 2,
+    "agreementPct": 3.4,
     "scale": "physical"
   },
   {
@@ -852,7 +828,7 @@
     "origin": "consensus",
     "evidence": "evidence/crumbs-choc-wafer.json",
     "sources": 2,
-    "agreementPct": 0.3,
+    "agreementPct": 0.5,
     "scale": "king-arthur"
   },
   {
@@ -880,18 +856,6 @@
     "origin": "king-arthur"
   },
   {
-    "name": "Cocoa (Dutch-process)",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 89,
-    "gPerMl": 0.3766,
-    "origin": "consensus",
-    "evidence": "evidence/cocoa-dutch.json",
-    "sources": 2,
-    "agreementPct": 9.4,
-    "scale": "king-arthur"
-  },
-  {
     "name": "Cocoa (unsweetened)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
@@ -908,7 +872,7 @@
     "origin": "consensus",
     "evidence": "evidence/cocoa-butter.json",
     "sources": 2,
-    "agreementPct": 1.5,
+    "agreementPct": 2.3,
     "scale": "physical"
   },
   {
@@ -1052,11 +1016,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 111,
-    "gPerMl": 0.4704,
+    "gPerMl": 0.4699,
     "origin": "consensus",
     "evidence": "evidence/flour-corn.json",
     "sources": 3,
-    "agreementPct": 2.6,
+    "agreementPct": 4.8,
     "scale": "king-arthur"
   },
   {
@@ -1064,11 +1028,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 219,
-    "gPerMl": 0.9273,
+    "gPerMl": 0.9272,
     "origin": "consensus",
     "evidence": "evidence/corn-oil.json",
     "sources": 2,
-    "agreementPct": 0.7,
+    "agreementPct": 1.3,
     "scale": "physical"
   },
   {
@@ -1078,30 +1042,6 @@
     "grams": 312,
     "gPerMl": 1.3187,
     "origin": "king-arthur"
-  },
-  {
-    "name": "Cornflakes (whole)",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 29,
-    "gPerMl": 0.1224,
-    "origin": "consensus",
-    "evidence": "evidence/cereal-cornflakes.json",
-    "sources": 3,
-    "agreementPct": 6.8,
-    "scale": "king-arthur"
-  },
-  {
-    "name": "Cornmeal (self-rising)",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 136,
-    "gPerMl": 0.5736,
-    "origin": "consensus",
-    "evidence": "evidence/cornmeal-self-rising.json",
-    "sources": 2,
-    "agreementPct": 8.1,
-    "scale": "king-arthur"
   },
   {
     "name": "Cornmeal (whole)",
@@ -1188,11 +1128,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 256,
-    "gPerMl": 1.0818,
+    "gPerMl": 1.0821,
     "origin": "consensus",
     "evidence": "evidence/corn-creamed.json",
     "sources": 2,
-    "agreementPct": 1.6,
+    "agreementPct": 2.7,
     "scale": "king-arthur"
   },
   {
@@ -1220,7 +1160,7 @@
     "origin": "consensus",
     "evidence": "evidence/date-syrup.json",
     "sources": 2,
-    "agreementPct": 0.2,
+    "agreementPct": 0.3,
     "scale": "physical"
   },
   {
@@ -1260,7 +1200,7 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 68,
-    "gPerMl": 0.2878,
+    "gPerMl": 0.2879,
     "origin": "consensus",
     "evidence": "evidence/milk-dry-nonfat-instant.json",
     "sources": 2,
@@ -1288,11 +1228,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 81,
-    "gPerMl": 0.3438,
+    "gPerMl": 0.3441,
     "origin": "consensus",
     "evidence": "evidence/egg-whole-dried.json",
     "sources": 2,
-    "agreementPct": 1.8,
+    "agreementPct": 3.5,
     "scale": "physical"
   },
   {
@@ -1300,7 +1240,7 @@
     "volume": "1/2 cup",
     "volumeMl": 118.294,
     "grams": 64,
-    "gPerMl": 0.5382,
+    "gPerMl": 0.5396,
     "origin": "override",
     "kaGrams": 50,
     "kaGPerMl": 0.4227,
@@ -1311,11 +1251,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 305,
-    "gPerMl": 1.29,
+    "gPerMl": 1.2881,
     "origin": "consensus",
     "evidence": "evidence/dulce-de-leche.json",
     "sources": 3,
-    "agreementPct": 1.6,
+    "agreementPct": 2.6,
     "scale": "physical"
   },
   {
@@ -1363,7 +1303,7 @@
     "origin": "consensus",
     "evidence": "evidence/egg-white-liquid.json",
     "sources": 2,
-    "agreementPct": 0.2,
+    "agreementPct": 0.5,
     "scale": "physical"
   },
   {
@@ -1385,18 +1325,6 @@
     "origin": "king-arthur"
   },
   {
-    "name": "Egg yolks (by volume)",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 238,
-    "gPerMl": 1.0074,
-    "origin": "consensus",
-    "evidence": "evidence/egg-yolk-liquid.json",
-    "sources": 2,
-    "agreementPct": 3.9,
-    "scale": "physical"
-  },
-  {
     "name": "Eggs (whole, beaten)",
     "volume": "1 cup",
     "volumeMl": 236.588,
@@ -1405,7 +1333,7 @@
     "origin": "consensus",
     "evidence": "evidence/egg-whole-liquid.json",
     "sources": 2,
-    "agreementPct": 1.2,
+    "agreementPct": 2.4,
     "scale": "physical"
   },
   {
@@ -1441,7 +1369,7 @@
     "origin": "consensus",
     "evidence": "evidence/figs-dried-whole.json",
     "sources": 2,
-    "agreementPct": 2.0,
+    "agreementPct": 3.8,
     "scale": "king-arthur"
   },
   {
@@ -1635,11 +1563,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 160,
-    "gPerMl": 0.6758,
+    "gPerMl": 0.6754,
     "origin": "consensus",
     "evidence": "evidence/grits.json",
-    "sources": 3,
-    "agreementPct": 1.5,
+    "sources": 2,
+    "agreementPct": 2.2,
     "scale": "king-arthur"
   },
   {
@@ -1659,7 +1587,7 @@
     "origin": "consensus",
     "evidence": "evidence/half-and-half.json",
     "sources": 2,
-    "agreementPct": 0.9,
+    "agreementPct": 1.8,
     "scale": "physical"
   },
   {
@@ -1699,11 +1627,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 114,
-    "gPerMl": 0.4816,
+    "gPerMl": 0.4817,
     "origin": "consensus",
     "evidence": "evidence/hazelnuts-chopped.json",
     "sources": 2,
-    "agreementPct": 0.5,
+    "agreementPct": 0.9,
     "scale": "king-arthur"
   },
   {
@@ -1787,18 +1715,6 @@
     "origin": "king-arthur"
   },
   {
-    "name": "Kefir (plain)",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 233,
-    "gPerMl": 0.9842,
-    "origin": "consensus",
-    "evidence": "evidence/kefir.json",
-    "sources": 2,
-    "agreementPct": 4.6,
-    "scale": "physical"
-  },
-  {
     "name": "Keto Wheat Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
@@ -1871,18 +1787,6 @@
     "origin": "king-arthur"
   },
   {
-    "name": "Light cream",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 238,
-    "gPerMl": 1.0074,
-    "origin": "consensus",
-    "evidence": "evidence/cream-light.json",
-    "sources": 2,
-    "agreementPct": 0.7,
-    "scale": "physical"
-  },
-  {
     "name": "Lime Juice Powder",
     "volume": "2 tablespoons",
     "volumeMl": 29.574,
@@ -1895,24 +1799,12 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 242,
-    "gPerMl": 1.0249,
+    "gPerMl": 1.0216,
     "origin": "consensus",
     "evidence": "evidence/egg-substitute.json",
     "sources": 3,
-    "agreementPct": 3.5,
+    "agreementPct": 6.2,
     "scale": "physical"
-  },
-  {
-    "name": "M&M's (mini baking bits)",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 194,
-    "gPerMl": 0.8217,
-    "origin": "consensus",
-    "evidence": "evidence/m-and-ms-mini.json",
-    "sources": 2,
-    "agreementPct": 8.8,
-    "scale": "king-arthur"
   },
   {
     "name": "Macadamia nuts (whole)",
@@ -1983,11 +1875,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 223,
-    "gPerMl": 0.9441,
+    "gPerMl": 0.9442,
     "origin": "consensus",
     "evidence": "evidence/margarine.json",
     "sources": 2,
-    "agreementPct": 1.2,
+    "agreementPct": 2.3,
     "scale": "physical"
   },
   {
@@ -1995,11 +1887,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 258,
-    "gPerMl": 1.0915,
+    "gPerMl": 1.0918,
     "origin": "consensus",
     "evidence": "evidence/pasta-sauce.json",
     "sources": 2,
-    "agreementPct": 2.5,
+    "agreementPct": 4.3,
     "scale": "king-arthur"
   },
   {
@@ -2159,11 +2051,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 328,
-    "gPerMl": 1.3847,
+    "gPerMl": 1.3845,
     "origin": "consensus",
     "evidence": "evidence/molasses-blackstrap.json",
     "sources": 2,
-    "agreementPct": 0.1,
+    "agreementPct": 0.2,
     "scale": "physical"
   },
   {
@@ -2181,18 +2073,6 @@
     "grams": 18,
     "gPerMl": 0.6086,
     "origin": "king-arthur"
-  },
-  {
-    "name": "Nonpareils (hundreds & thousands)",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 180,
-    "gPerMl": 0.7609,
-    "origin": "consensus",
-    "evidence": "evidence/nonpareils.json",
-    "sources": 2,
-    "agreementPct": 2.0,
-    "scale": "king-arthur"
   },
   {
     "name": "Nutella",
@@ -2270,12 +2150,12 @@
     "name": "Orange marmalade",
     "volume": "1 cup",
     "volumeMl": 236.588,
-    "grams": 322,
-    "gPerMl": 1.3596,
+    "grams": 318,
+    "gPerMl": 1.3431,
     "origin": "consensus",
     "evidence": "evidence/marmalade.json",
-    "sources": 3,
-    "agreementPct": 2.4,
+    "sources": 2,
+    "agreementPct": 1.4,
     "scale": "physical"
   },
   {
@@ -2335,7 +2215,7 @@
     "origin": "consensus",
     "evidence": "evidence/peaches-canned-drained.json",
     "sources": 2,
-    "agreementPct": 5.9,
+    "agreementPct": 9.1,
     "scale": "physical"
   },
   {
@@ -2355,27 +2235,15 @@
     "origin": "king-arthur"
   },
   {
-    "name": "Peanut butter chips",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 173,
-    "gPerMl": 0.7326,
-    "origin": "consensus",
-    "evidence": "evidence/chips-peanut-butter.json",
-    "sources": 2,
-    "agreementPct": 4.6,
-    "scale": "king-arthur"
-  },
-  {
     "name": "Peanut oil",
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 219,
-    "gPerMl": 0.9266,
+    "gPerMl": 0.9265,
     "origin": "consensus",
     "evidence": "evidence/peanut-oil.json",
     "sources": 2,
-    "agreementPct": 0.7,
+    "agreementPct": 1.5,
     "scale": "physical"
   },
   {
@@ -2439,11 +2307,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 244,
-    "gPerMl": 1.0316,
+    "gPerMl": 1.0317,
     "origin": "consensus",
     "evidence": "evidence/pineapple-crushed-undrained.json",
     "sources": 3,
-    "agreementPct": 2.0,
+    "agreementPct": 3.5,
     "scale": "physical"
   },
   {
@@ -2555,11 +2423,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 159,
-    "gPerMl": 0.6722,
+    "gPerMl": 0.6723,
     "origin": "consensus",
     "evidence": "evidence/prunes.json",
     "sources": 2,
-    "agreementPct": 4.2,
+    "agreementPct": 7.9,
     "scale": "king-arthur"
   },
   {
@@ -2643,18 +2511,6 @@
     "origin": "king-arthur"
   },
   {
-    "name": "Raspberries (frozen)",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 136,
-    "gPerMl": 0.5747,
-    "origin": "consensus",
-    "evidence": "evidence/raspberries-frozen.json",
-    "sources": 3,
-    "agreementPct": 6.8,
-    "scale": "king-arthur"
-  },
-  {
     "name": "Rhubarb (sliced, 1/2\" slices)",
     "volume": "1 cup",
     "volumeMl": 236.588,
@@ -2667,11 +2523,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 190,
-    "gPerMl": 0.8032,
+    "gPerMl": 0.8034,
     "origin": "consensus",
     "evidence": "evidence/rice-brown-dry.json",
     "sources": 2,
-    "agreementPct": 0.9,
+    "agreementPct": 1.4,
     "scale": "king-arthur"
   },
   {
@@ -2687,11 +2543,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 199,
-    "gPerMl": 0.8425,
+    "gPerMl": 0.8429,
     "origin": "consensus",
     "evidence": "evidence/rice-short-dry.json",
     "sources": 2,
-    "agreementPct": 5.8,
+    "agreementPct": 9.7,
     "scale": "king-arthur"
   },
   {
@@ -2709,18 +2565,6 @@
     "grams": 28,
     "gPerMl": 0.1183,
     "origin": "king-arthur"
-  },
-  {
-    "name": "Rye berries",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 174,
-    "gPerMl": 0.7359,
-    "origin": "consensus",
-    "evidence": "evidence/rye-berries.json",
-    "sources": 2,
-    "agreementPct": 0.7,
-    "scale": "king-arthur"
   },
   {
     "name": "Rye Bread Improver",
@@ -2811,7 +2655,7 @@
     "origin": "consensus",
     "evidence": "evidence/sesame-oil.json",
     "sources": 2,
-    "agreementPct": 0.7,
+    "agreementPct": 1.4,
     "scale": "physical"
   },
   {
@@ -2850,12 +2694,9 @@
     "name": "Sorghum flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
-    "grams": 113,
-    "gPerMl": 0.4781,
-    "origin": "override",
-    "kaGrams": 138,
-    "kaGPerMl": 0.5833,
-    "evidence": "evidence/flour-sorghum.json"
+    "grams": 138,
+    "gPerMl": 0.5833,
+    "origin": "king-arthur"
   },
   {
     "name": "Sour cream",
@@ -2898,18 +2739,6 @@
     "origin": "king-arthur"
   },
   {
-    "name": "Sprinkles (jimmies)",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 169,
-    "gPerMl": 0.7146,
-    "origin": "consensus",
-    "evidence": "evidence/sprinkles.json",
-    "sources": 2,
-    "agreementPct": 8.4,
-    "scale": "king-arthur"
-  },
-  {
     "name": "Sprouted Wheat Flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
@@ -2946,11 +2775,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 147,
-    "gPerMl": 0.6194,
+    "gPerMl": 0.6196,
     "origin": "consensus",
     "evidence": "evidence/strawberries-frozen.json",
     "sources": 2,
-    "agreementPct": 3.9,
+    "agreementPct": 6.8,
     "scale": "king-arthur"
   },
   {
@@ -2981,12 +2810,24 @@
     "name": "Sunflower oil",
     "volume": "1 cup",
     "volumeMl": 236.588,
-    "grams": 228,
-    "gPerMl": 0.9648,
+    "grams": 222,
+    "gPerMl": 0.938,
     "origin": "consensus",
     "evidence": "evidence/sunflower-oil.json",
-    "sources": 4,
-    "agreementPct": 8.6,
+    "sources": 3,
+    "agreementPct": 4.3,
+    "scale": "physical"
+  },
+  {
+    "name": "Sunflower seed butter",
+    "volume": "1 cup",
+    "volumeMl": 236.588,
+    "grams": 254,
+    "gPerMl": 1.0742,
+    "origin": "consensus",
+    "evidence": "evidence/sunflower-butter.json",
+    "sources": 2,
+    "agreementPct": 1.4,
     "scale": "physical"
   },
   {
@@ -3098,11 +2939,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 253,
-    "gPerMl": 1.0708,
+    "gPerMl": 1.071,
     "origin": "consensus",
     "evidence": "evidence/tomato-puree.json",
     "sources": 2,
-    "agreementPct": 0.2,
+    "agreementPct": 0.5,
     "scale": "king-arthur"
   },
   {
@@ -3110,11 +2951,11 @@
     "volume": "1 cup",
     "volumeMl": 236.588,
     "grams": 242,
-    "gPerMl": 1.0231,
+    "gPerMl": 1.0234,
     "origin": "consensus",
     "evidence": "evidence/tomatoes-canned-diced.json",
     "sources": 2,
-    "agreementPct": 0.7,
+    "agreementPct": 1.4,
     "scale": "king-arthur"
   },
   {
@@ -3220,18 +3061,6 @@
     "grams": 28,
     "gPerMl": 0.4734,
     "origin": "king-arthur"
-  },
-  {
-    "name": "Whipped cream",
-    "volume": "1 cup",
-    "volumeMl": 236.588,
-    "grams": 125,
-    "gPerMl": 0.5276,
-    "origin": "consensus",
-    "evidence": "evidence/whipped-cream.json",
-    "sources": 2,
-    "agreementPct": 8.0,
-    "scale": "physical"
   },
   {
     "name": "White Chocolate Chips",

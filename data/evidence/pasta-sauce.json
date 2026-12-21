@@ -1,14 +1,20 @@
 {
  "id": "pasta-sauce",
  "name": "Marinara/pasta sauce",
- "gPerMl": 1.0915,
+ "gPerMl": 1.0918,
  "scale": "king-arthur",
- "cluster_values": {
-  "label": 1.0648,
+ "cluster_values_raw": {
+  "label": 1.0417,
+  "usda": 1.099
+ },
+ "cluster_values_corrected": {
+  "label": 1.0655,
   "usda": 1.1116
  },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 4.3,
  "agreement_pct": 2.5,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "Jarred tomato pasta sauce.",
  "observations": [
   {
@@ -104,28 +110,6 @@
    "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
-   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (CT1) - NFY0905GR",
-   "measure": "0.5 cup",
-   "grams": 116.0,
-   "gPerMl": 0.9806,
-   "snippet": "\"121345\",\"331970\",\"\",\"0.5\",\"1000\",\"\",\"\",\"116.0\",\"1\",\"\",\"\""
-  },
-  {
-   "source": "usda-foundation",
-   "cluster": "usda",
-   "tier": 1,
-   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
-   "ingredient": "Sauce, pasta, HUNTS original, canned spaghetti sauce, 26.5 oz container (CO2) - NFY0905G8",
-   "measure": "0.5 cup",
-   "grams": 112.0,
-   "gPerMl": 0.9468,
-   "snippet": "\"121347\",\"331971\",\"\",\"0.5\",\"1000\",\"\",\"\",\"112.0\",\"1\",\"\",\"\""
-  },
-  {
-   "source": "usda-foundation",
-   "cluster": "usda",
-   "tier": 1,
-   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
    "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (MO1) - NFY0905GF",
    "measure": "0.5 cup",
    "grams": 151.0,
@@ -159,17 +143,6 @@
    "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
-   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (IN1) - NFY0905DP",
-   "measure": "0.5 cup",
-   "grams": 116.0,
-   "gPerMl": 0.9806,
-   "snippet": "\"121355\",\"332000\",\"\",\"0.5\",\"1000\",\"\",\"\",\"116.0\",\"1\",\"\",\"\""
-  },
-  {
-   "source": "usda-foundation",
-   "cluster": "usda",
-   "tier": 1,
-   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
    "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (CA1) - NFY0905K2",
    "measure": "0.5 cup",
    "grams": 130.0,
@@ -186,17 +159,6 @@
    "grams": 124.0,
    "gPerMl": 1.0482,
    "snippet": "\"121359\",\"332010\",\"\",\"0.5\",\"1000\",\"\",\"\",\"124.0\",\"1\",\"\",\"\""
-  },
-  {
-   "source": "usda-foundation",
-   "cluster": "usda",
-   "tier": 1,
-   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
-   "ingredient": "Sauce, pasta, RAGU Old World, bottled spaghetti sauce, 26 oz container (CA2) - NFY0905KK",
-   "measure": "0.5 cup",
-   "grams": 118.0,
-   "gPerMl": 0.9975,
-   "snippet": "\"121361\",\"332014\",\"\",\"0.5\",\"1000\",\"\",\"\",\"118.0\",\"1\",\"\",\"\""
   },
   {
    "source": "usda-foundation",

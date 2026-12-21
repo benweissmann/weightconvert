@@ -7,7 +7,7 @@
   "usda": 323.0
  },
  "agreement_pct": 2.1,
- "rule": ">=2 independent origins, all within ±10% of consensus",
+ "rule": ">=2 independent origins, every pair within 10%",
  "note": "Raw zucchini, whole (trimmed ends negligible). NMSU 1 medium = 5-6 oz as purchased.",
  "observations": [
   {

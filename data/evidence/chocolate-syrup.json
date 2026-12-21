@@ -1,21 +1,25 @@
 {
  "id": "chocolate-syrup",
  "name": "Chocolate syrup",
- "gPerMl": 1.2856,
+ "gPerMl": 1.2883,
  "scale": "physical",
- "cluster_values": {
-  "cnf": 1.3176,
-  "hersheys": 1.2667,
+ "cluster_values_raw": {
   "label": 1.2667,
   "usda": 1.3096
  },
- "agreement_pct": 2.5,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "cluster_values_corrected": {
+  "label": 1.2667,
+  "usda": 1.3096
+ },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 3.4,
+ "agreement_pct": 1.7,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "Thin pourable chocolate syrup; light/lite, fudge-type and milk-added rows excluded.",
  "observations": [
   {
    "source": "cnf",
-   "cluster": "cnf",
+   "cluster": "usda",
    "tier": 1,
    "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
    "ingredient": "Chocolate syrup, thin type",
@@ -37,7 +41,7 @@
   },
   {
    "source": "hersheys",
-   "cluster": "hersheys",
+   "cluster": "label",
    "tier": 2,
    "url": "https://www.hersheyland.com/products/hersheys-chocolate-syrup-24-oz-bottle.html",
    "ingredient": "HERSHEY'S Movie Chocolate Syrup",

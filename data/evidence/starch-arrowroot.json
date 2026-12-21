@@ -1,16 +1,24 @@
 {
  "id": "starch-arrowroot",
  "name": "Arrowroot (starch)",
- "gPerMl": 0.5131,
+ "gPerMl": 0.513,
  "scale": "king-arthur",
- "cluster_values": {
+ "cluster_values_raw": {
+  "ausnut": 0.51,
+  "bobsredmill": 0.6087,
+  "label": 0.5333,
+  "usda": 0.541
+ },
+ "cluster_values_corrected": {
   "ausnut": 0.4951,
   "bobsredmill": 0.5326,
-  "label": 0.5132,
+  "label": 0.5128,
   "usda": 0.5097
  },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 7.6,
  "agreement_pct": 3.8,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "",
  "observations": [
   {

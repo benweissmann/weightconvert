@@ -80,11 +80,11 @@
     "id": "apple-large",
     "name": "Apple (large, with skin, cored)",
     "size": "large",
-    "gramsEach": 230.1,
+    "gramsEach": 229.1,
     "origin": "consensus",
     "evidence": "evidence/apple-large.json",
     "sources": 2,
-    "agreementPct": 4.0,
+    "agreementPct": 4.5,
     "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry."
   },
   {
@@ -97,39 +97,6 @@
     "sources": 2,
     "agreementPct": 1.9,
     "note": "Edible flesh only of one apple (USDA/CNF \"without skin\", AUSNUT peeled)."
-  },
-  {
-    "id": "apple-medium",
-    "name": "Apple (medium, with skin, cored)",
-    "size": "medium",
-    "gramsEach": 165.9,
-    "origin": "consensus",
-    "evidence": "evidence/apple-medium.json",
-    "sources": 2,
-    "agreementPct": 7.2,
-    "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry."
-  },
-  {
-    "id": "apple-peeled-medium",
-    "name": "Apple (medium, peeled and cored)",
-    "size": "medium",
-    "gramsEach": 152.5,
-    "origin": "consensus",
-    "evidence": "evidence/apple-peeled-medium.json",
-    "sources": 2,
-    "agreementPct": 5.9,
-    "note": "Edible flesh only of one apple (USDA/CNF \"without skin\", AUSNUT peeled)."
-  },
-  {
-    "id": "apple-small",
-    "name": "Apple (small, with skin, cored)",
-    "size": "small",
-    "gramsEach": 150.4,
-    "origin": "consensus",
-    "evidence": "evidence/apple-small.json",
-    "sources": 2,
-    "agreementPct": 2.9,
-    "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry."
   },
   {
     "id": "apple-peeled-small",
@@ -185,28 +152,6 @@
     "sources": 2,
     "agreementPct": 3.0,
     "note": "One lime (~2\" dia)."
-  },
-  {
-    "id": "orange-large",
-    "name": "Orange (large, peeled)",
-    "size": "large",
-    "gramsEach": 173.6,
-    "origin": "consensus",
-    "evidence": "evidence/orange-large.json",
-    "sources": 2,
-    "agreementPct": 6.4,
-    "note": "Peeled edible portion."
-  },
-  {
-    "id": "apricot-fresh",
-    "name": "Apricot (fresh)",
-    "size": null,
-    "gramsEach": 37.5,
-    "origin": "consensus",
-    "evidence": "evidence/apricot-fresh.json",
-    "sources": 2,
-    "agreementPct": 7.1,
-    "note": "Raw, pit removed."
   },
   {
     "id": "plum",

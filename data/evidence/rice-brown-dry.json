@@ -1,14 +1,20 @@
 {
  "id": "rice-brown-dry",
  "name": "Rice (brown, dry)",
- "gPerMl": 0.8032,
+ "gPerMl": 0.8034,
  "scale": "king-arthur",
- "cluster_values": {
-  "label": 0.796,
+ "cluster_values_raw": {
+  "label": 0.75,
+  "usda": 0.7819
+ },
+ "cluster_values_corrected": {
+  "label": 0.7964,
   "usda": 0.8078
  },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 1.4,
  "agreement_pct": 0.9,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "Uncooked long-grain brown rice.",
  "observations": [
   {

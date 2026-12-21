@@ -36,9 +36,11 @@ for v in sel['volume']:
     name = v['name']; assert name not in names, name
     g = round(v['gpml'] * 236.588)
     ing.append(dict(name=name, volume='1 cup', volumeMl=236.588, grams=g, gPerMl=v['gpml'], origin='consensus', evidence=f"evidence/{v['id']}.json",
-                    sources=v['n_clusters'], agreementPct=v['band_pct'], scale=v['scale']))
-    evidence(v['id'], 'volume', dict(name=name, gPerMl=v['gpml'], scale=v['scale'], cluster_values=v['clusters'], agreement_pct=v['band_pct'],
-             rule='>=2 independent origins (>=1 tier 1), all within ±10% of consensus', note=v['note']))
+                    sources=v['n_clusters'], agreementPct=v['spread_pct'], scale=v['scale']))
+    evidence(v['id'], 'volume', dict(name=name, gPerMl=v['gpml'], scale=v['scale'], cluster_values_raw=v['raw_clusters'], cluster_values_corrected=v['clusters'],
+             correction='none (physical scale)' if v['scale'] == 'physical' else 'per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group',
+             max_pairwise_spread_pct=v['spread_pct'], agreement_pct=v['band_pct'],
+             rule='>=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g', note=v['note']))
     added.append((v['id'], name))
 count_units = []
 for c in sel['count']:
@@ -48,7 +50,7 @@ for c in sel['count']:
     count_units.append(dict(id=c['id'], name=name, size=size or None, gramsEach=c['grams'], origin='consensus', evidence=f"evidence/{c['id']}.json",
                     sources=c['n_clusters'], agreementPct=c['band_pct'], note=E[c['id']].get('note', '')))
     evidence(c['id'], 'count', dict(name=name, gramsEach=c['grams'], cluster_values=c['clusters'], agreement_pct=c['band_pct'],
-             rule='>=2 independent origins, all within ±10% of consensus', note=c['note']))
+             rule='>=2 independent origins, every pair within 10%', note=c['note']))
 json.dump(count_units, open(f'{REPO}/data/count-units.json', 'w'), indent=2, ensure_ascii=False)
 ing.sort(key=lambda r: r['name'].lower())
 json.dump(ing, open(f'{REPO}/data/ingredients.json', 'w'), indent=2, ensure_ascii=False)

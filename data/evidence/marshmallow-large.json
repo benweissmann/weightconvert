@@ -7,7 +7,7 @@
   "usda": 7.2
  },
  "agreement_pct": 2.1,
- "rule": ">=2 independent origins, all within ±10% of consensus",
+ "rule": ">=2 independent origins, every pair within 10%",
  "note": "Standard US \"large\" marshmallow = USDA/AUSNUT \"regular\" (~7-8 g). AUSNUT \"large\" (15 g) is jumbo/campfire size, excluded.",
  "observations": [
   {

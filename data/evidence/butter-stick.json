@@ -7,7 +7,7 @@
   "usda": 113.0
  },
  "agreement_pct": 0.0,
- "rule": ">=2 independent origins, all within ±10% of consensus",
+ "rule": ">=2 independent origins, every pair within 10%",
  "note": "One US stick = 1/2 cup = 8 tablespoons = 4 oz nominal (113.4 g); 1 tablespoon (stick marking) = 1/8 stick.",
  "observations": [
   {

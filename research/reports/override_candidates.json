@@ -17,6 +17,9 @@
   "clusters":{
    "usda":1.026
   },
+  "raw_clusters":{
+   "usda":1.031
+  },
   "label":null,
   "note":"Fresh cow milk, whole or unspecified fat.",
   "passes":false,
@@ -41,6 +44,10 @@
    "ausnut":1.032,
    "usda":1.06
   },
+  "raw_clusters":{
+   "ausnut":1.08,
+   "usda":1.065
+  },
   "label":null,
   "note":"Whole or unspecified evaporated milk, undiluted.",
   "passes":false,
@@ -52,10 +59,10 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":78,
   "ka_gpml":1.3187,
-  "consensus_gpml":1.3123,
+  "consensus_gpml":1.3117,
   "gap_pct":-0.5,
-  "lo99":1.0819,
-  "hi99":1.5918,
+  "lo99":1.0821,
+  "hi99":1.5898,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -64,7 +71,11 @@
   ],
   "clusters":{
    "eaglebrand":1.342,
-   "usda":1.28
+   "usda":1.279
+  },
+  "raw_clusters":{
+   "eaglebrand":1.342,
+   "usda":1.291
   },
   "label":1.328,
   "note":"Full-fat sweetened condensed milk.",
@@ -77,10 +88,10 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":28,
   "ka_gpml":0.4734,
-  "consensus_gpml":0.528,
-  "gap_pct":11.5,
-  "lo99":0.4385,
-  "hi99":0.6358,
+  "consensus_gpml":0.5299,
+  "gap_pct":11.9,
+  "lo99":0.4415,
+  "hi99":0.636,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -88,8 +99,13 @@
   ],
   "clusters":{
    "ausnut":0.497,
-   "fao-density":0.562,
+   "fao-density":0.564,
    "usda":0.505
+  },
+  "raw_clusters":{
+   "ausnut":0.52,
+   "fao-density":0.56,
+   "usda":0.507
   },
   "label":null,
   "note":"Regular (non-instant) nonfat dry milk powder; instant is much lighter and separate.",
@@ -102,10 +118,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":50,
   "ka_gpml":0.4227,
-  "consensus_gpml":0.5382,
-  "gap_pct":27.3,
-  "lo99":0.453,
-  "hi99":0.6393,
+  "consensus_gpml":0.5396,
+  "gap_pct":27.7,
+  "lo99":0.4556,
+  "hi99":0.6392,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -113,8 +129,13 @@
   ],
   "clusters":{
    "ausnut":0.497,
-   "fao-density":0.562,
+   "fao-density":0.564,
    "usda":0.538
+  },
+  "raw_clusters":{
+   "ausnut":0.52,
+   "fao-density":0.56,
+   "usda":0.541
   },
   "label":0.511,
   "note":"Whole milk powder.",
@@ -127,18 +148,20 @@
   "ka_volume":"1 cup",
   "ka_grams":227,
   "ka_gpml":0.9595,
-  "consensus_gpml":1.0013,
-  "gap_pct":4.4,
-  "lo99":0.8121,
-  "hi99":1.2346,
-  "n_tier1":2,
+  "consensus_gpml":1.0301,
+  "gap_pct":7.4,
+  "lo99":0.7835,
+  "hi99":1.3543,
+  "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
-   "cnf"
+
   ],
   "clusters":{
-   "cnf":0.963,
    "usda":1.03
+  },
+  "raw_clusters":{
+   "usda":1.035
   },
   "label":null,
   "note":"Cultured liquid buttermilk, any fat level.",
@@ -151,10 +174,10 @@
   "ka_volume":"2 tablespoons",
   "ka_grams":18,
   "ka_gpml":0.6086,
-  "consensus_gpml":0.4989,
-  "gap_pct":-18.0,
-  "lo99":0.3987,
-  "hi99":0.6244,
+  "consensus_gpml":0.4987,
+  "gap_pct":-18.1,
+  "lo99":0.3983,
+  "hi99":0.6245,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -163,6 +186,10 @@
   "clusters":{
    "fao-density":0.494,
    "usda":0.503
+  },
+  "raw_clusters":{
+   "fao-density":0.5,
+   "usda":0.507
   },
   "label":null,
   "note":"Dried sweet-cream buttermilk powder.",
@@ -175,17 +202,20 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":35,
   "ka_gpml":0.5917,
-  "consensus_gpml":0.7084,
-  "gap_pct":19.7,
-  "lo99":0.5555,
-  "hi99":0.9034,
+  "consensus_gpml":0.702,
+  "gap_pct":18.6,
+  "lo99":0.5263,
+  "hi99":0.9362,
   "n_tier1":1,
   "has_usda":false,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "cnf":0.708
+   "cnf":0.702
+  },
+  "raw_clusters":{
+   "cnf":0.714
   },
   "label":null,
   "note":"Plain (natural flavor) malted milk powder.",
@@ -210,6 +240,9 @@
   "clusters":{
    "usda":0.984
   },
+  "raw_clusters":{
+   "usda":1.002
+  },
   "label":0.966,
   "note":"Full-fat canned coconut milk. Generic \"coconut milk\" names assumed canned.",
   "passes":false,
@@ -232,6 +265,9 @@
   ],
   "clusters":{
    "usda":0.996
+  },
+  "raw_clusters":{
+   "usda":1.014
   },
   "label":0.841,
   "note":"Unsweetened coconut cream.",
@@ -256,6 +292,9 @@
   "clusters":{
    "usda":1.251
   },
+  "raw_clusters":{
+   "usda":1.259
+  },
   "label":1.211,
   "note":"Sweetened (Coco Lopez style) coconut cream.",
   "passes":false,
@@ -278,6 +317,9 @@
   ],
   "clusters":{
    "ausnut":1.283
+  },
+  "raw_clusters":{
+   "ausnut":1.29
   },
   "label":null,
   "note":"",
@@ -302,6 +344,9 @@
   "clusters":{
    "ausnut":0.517
   },
+  "raw_clusters":{
+   "ausnut":0.52
+  },
   "label":0.475,
   "note":"Spray-dried coconut milk powder.",
   "passes":false,
@@ -315,8 +360,8 @@
   "ka_gpml":0.9595,
   "consensus_gpml":0.9921,
   "gap_pct":3.4,
-  "lo99":0.8297,
-  "hi99":1.1863,
+  "lo99":0.8301,
+  "hi99":1.1857,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -328,6 +373,11 @@
    "ausnut":0.984,
    "fao-density":0.985,
    "usda":1.002
+  },
+  "raw_clusters":{
+   "ausnut":1.03,
+   "fao-density":0.984,
+   "usda":1.008
   },
   "label":null,
   "note":"Liquid (unwhipped) heavy\/whipping cream ~35-40% fat. KA groups heavy, light, half-and-half; this entry uses heavy cream; light cream and half-and-half are separate new entries.",
@@ -352,6 +402,9 @@
   "clusters":{
    "usda":0.971
   },
+  "raw_clusters":{
+   "usda":0.976
+  },
   "label":1.022,
   "note":"Full-fat sour cream.",
   "passes":false,
@@ -363,10 +416,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":113,
   "ka_gpml":0.9552,
-  "consensus_gpml":0.979,
+  "consensus_gpml":0.9791,
   "gap_pct":2.5,
-  "lo99":0.7343,
-  "hi99":1.3053,
+  "lo99":0.7358,
+  "hi99":1.3028,
   "n_tier1":1,
   "has_usda":false,
   "tier1_sides_with_ka":[
@@ -374,6 +427,9 @@
   ],
   "clusters":{
    "fao-density":0.979
+  },
+  "raw_clusters":{
+   "fao-density":0.978
   },
   "label":1.022,
   "note":"Full-fat (~30-40%) cr\u00e8me fra\u00eeche.",
@@ -386,19 +442,24 @@
   "ka_volume":"1 cup",
   "ka_grams":227,
   "ka_gpml":0.9595,
-  "consensus_gpml":1.0298,
-  "gap_pct":7.3,
-  "lo99":0.9204,
-  "hi99":1.1522,
+  "consensus_gpml":1.0268,
+  "gap_pct":7.0,
+  "lo99":0.9132,
+  "hi99":1.1547,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "cnf":1.047,
+   "cnf":1.038,
    "everydaydelicious":1.024,
    "usda":1.03
+  },
+  "raw_clusters":{
+   "cnf":1.056,
+   "everydaydelicious":1.038,
+   "usda":1.036
   },
   "label":0.966,
   "note":"Plain cow-milk yogurt (not Greek), any fat level.",
@@ -423,6 +484,9 @@
   "clusters":{
    "usda":1.003
   },
+  "raw_clusters":{
+   "usda":1.01
+  },
   "label":0.97,
   "note":"Full-fat block cream cheese, unwhipped.",
   "passes":false,
@@ -446,6 +510,9 @@
   "clusters":{
    "ausnut":1.004
   },
+  "raw_clusters":{
+   "ausnut":1.01
+  },
   "label":0.917,
   "note":"",
   "passes":false,
@@ -468,6 +535,9 @@
   ],
   "clusters":{
    "usda":1.037
+  },
+  "raw_clusters":{
+   "usda":1.044
   },
   "label":1.002,
   "note":"Whole-milk ricotta. Foundation \"0.2 cup\" portions dropped (inconsistent with the same records' 0.5\/1 cup values).",
@@ -493,6 +563,10 @@
    "ausnut":1.004,
    "usda":0.923
   },
+  "raw_clusters":{
+   "ausnut":1.01,
+   "usda":0.94
+  },
   "label":0.91,
   "note":"Creamed or low-fat cottage cheese, not packed. Large and small curd both included.",
   "passes":false,
@@ -516,6 +590,9 @@
   "clusters":{
    "usda":0.63
   },
+  "raw_clusters":{
+   "usda":0.634
+  },
   "label":0.451,
   "note":"Crumbled feta.",
   "passes":false,
@@ -538,6 +615,9 @@
   ],
   "clusters":{
    "usda":0.539
+  },
+  "raw_clusters":{
+   "usda":0.542
   },
   "label":null,
   "note":"Crumbled queso fresco (USDA measure \"crumbled\"; FNDDS form unspecified).",
@@ -563,6 +643,10 @@
    "everydaydelicious":0.393,
    "usda":0.469
   },
+  "raw_clusters":{
+   "everydaydelicious":0.417,
+   "usda":0.478
+  },
   "label":0.451,
   "note":"Shredded\/coarsely grated semi-hard cheese (not packed). Measures restricted to shredded\/grated.",
   "passes":false,
@@ -585,6 +669,9 @@
   ],
   "clusters":{
    "usda":0.456
+  },
+  "raw_clusters":{
+   "usda":0.459
   },
   "label":0.485,
   "note":"Dry grated Parmesan (canister-style \/ finely grated). Freshly grated fluffy and shredded Parmesan are separate.",
@@ -609,6 +696,9 @@
   "clusters":{
    "usda":0.471
   },
+  "raw_clusters":{
+   "usda":0.473
+  },
   "label":null,
   "note":"Dried egg white powder, spooned (sifted measures excluded).",
   "passes":false,
@@ -621,20 +711,28 @@
   "ka_grams":113,
   "ka_gpml":0.9552,
   "consensus_gpml":0.9194,
-  "gap_pct":-3.7,
-  "lo99":0.8105,
-  "hi99":1.043,
+  "gap_pct":-3.8,
+  "lo99":0.8107,
+  "hi99":1.0426,
   "n_tier1":4,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "cabot",
+   "everydaydelicious",
+   "fao-density",
    "usda"
   ],
   "clusters":{
    "cabot":0.955,
    "everydaydelicious":0.893,
    "fao-density":0.9,
-   "usda":0.952
+   "usda":0.951
+  },
+  "raw_clusters":{
+   "cabot":0.955,
+   "everydaydelicious":0.944,
+   "fao-density":0.911,
+   "usda":0.96
   },
   "label":0.946,
   "note":"Solid butter (stick), measured by volume. Whipped, light, tub, butter-margarine blends excluded.",
@@ -660,7 +758,11 @@
    "ausnut":0.812,
    "usda":0.861
   },
-  "label":0.953,
+  "raw_clusters":{
+   "ausnut":0.85,
+   "usda":0.866
+  },
+  "label":0.954,
   "note":"Ghee\/clarified butter; includes anhydrous butter oil.",
   "passes":false,
   "near":true
@@ -671,20 +773,22 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":46,
   "ka_gpml":0.7777,
-  "consensus_gpml":0.8191,
-  "gap_pct":5.3,
-  "lo99":0.6608,
-  "hi99":1.0153,
-  "n_tier1":2,
+  "consensus_gpml":0.8617,
+  "gap_pct":10.8,
+  "lo99":0.6499,
+  "hi99":1.1425,
+  "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
-   "cnf"
+
   ],
   "clusters":{
-   "cnf":0.767,
    "usda":0.862
   },
-  "label":0.899,
+  "raw_clusters":{
+   "usda":0.866
+  },
+  "label":0.886,
   "note":"Solid household vegetable shortening (Crisco-type).",
   "passes":false,
   "near":false
@@ -695,10 +799,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":113,
   "ka_gpml":0.9552,
-  "consensus_gpml":0.8701,
+  "consensus_gpml":0.8705,
   "gap_pct":-8.9,
   "lo99":0.7074,
-  "hi99":1.0702,
+  "hi99":1.0711,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -707,6 +811,10 @@
   "clusters":{
    "fao-density":0.928,
    "usda":0.831
+  },
+  "raw_clusters":{
+   "fao-density":0.939,
+   "usda":0.838
   },
   "label":0.878,
   "note":"Solid lard.",
@@ -719,10 +827,10 @@
   "ka_volume":"1 cup",
   "ka_grams":198,
   "ka_gpml":0.8369,
-  "consensus_gpml":0.9197,
+  "consensus_gpml":0.9198,
   "gap_pct":9.9,
-  "lo99":0.8099,
-  "hi99":1.0445,
+  "lo99":0.8103,
+  "hi99":1.0442,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -732,7 +840,11 @@
    "everydaydelicious":0.921,
    "usda":0.916
   },
-  "label":0.953,
+  "raw_clusters":{
+   "everydaydelicious":0.933,
+   "usda":0.921
+  },
+  "label":0.954,
   "note":"Generic liquid vegetable (soybean) oil.",
   "passes":false,
   "near":false
@@ -755,7 +867,10 @@
   "clusters":{
    "usda":0.911
   },
-  "label":0.953,
+  "raw_clusters":{
+   "usda":0.915
+  },
+  "label":0.954,
   "note":"Olive oil, any grade.",
   "passes":false,
   "near":false
@@ -773,10 +888,13 @@
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "usda"
   ],
   "clusters":{
    "usda":0.904
+  },
+  "raw_clusters":{
+   "usda":0.921
   },
   "label":0.902,
   "note":"Coconut oil (liquid density). USDA Foundation \"1 tbsp liquid oil\" records excluded: values vary widely, form unclear (likely solid scooped).",
@@ -789,10 +907,10 @@
   "ka_volume":"1 cup",
   "ka_grams":142,
   "ka_gpml":0.6002,
-  "consensus_gpml":0.5303,
-  "gap_pct":-11.6,
-  "lo99":0.3876,
-  "hi99":0.7257,
+  "consensus_gpml":0.5302,
+  "gap_pct":-11.7,
+  "lo99":0.3875,
+  "hi99":0.7256,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -801,6 +919,10 @@
   "clusters":{
    "fao-density":0.439,
    "usda":0.573
+  },
+  "raw_clusters":{
+   "fao-density":0.46,
+   "usda":0.583
   },
   "label":0.483,
   "note":"Whole natural (skin-on) almonds, raw or dry roasted.",
@@ -813,20 +935,24 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":43,
   "ka_gpml":0.3635,
-  "consensus_gpml":0.3908,
-  "gap_pct":7.5,
-  "lo99":0.3117,
-  "hi99":0.49,
+  "consensus_gpml":0.3914,
+  "gap_pct":7.7,
+  "lo99":0.3161,
+  "hi99":0.4845,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "cnf":0.411,
+   "cnf":0.405,
    "usda":0.386
   },
-  "label":0.468,
+  "raw_clusters":{
+   "cnf":0.402,
+   "usda":0.389
+  },
+  "label":0.469,
   "note":"Sliced\/flaked almonds.",
   "passes":false,
   "near":false
@@ -848,6 +974,9 @@
   ],
   "clusters":{
    "usda":0.448
+  },
+  "raw_clusters":{
+   "usda":0.456
   },
   "label":0.485,
   "note":"",
@@ -871,6 +1000,9 @@
   ],
   "clusters":{
    "usda":0.399
+  },
+  "raw_clusters":{
+   "usda":0.402
   },
   "label":null,
   "note":"Ground almonds \/ almond meal (not partially defatted almond flour).",
@@ -896,6 +1028,10 @@
    "ausnut":0.557,
    "usda":0.415
   },
+  "raw_clusters":{
+   "ausnut":0.56,
+   "usda":0.423
+  },
   "label":0.56,
   "note":"Walnut halves.",
   "passes":false,
@@ -907,18 +1043,20 @@
   "ka_volume":"1 cup",
   "ka_grams":113,
   "ka_gpml":0.4776,
-  "consensus_gpml":0.4961,
-  "gap_pct":3.9,
-  "lo99":0.3983,
-  "hi99":0.6179,
-  "n_tier1":2,
+  "consensus_gpml":0.4913,
+  "gap_pct":2.9,
+  "lo99":0.3855,
+  "hi99":0.6261,
+  "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "usda"
   ],
   "clusters":{
-   "cnf":0.518,
    "usda":0.491
+  },
+  "raw_clusters":{
+   "usda":0.495
   },
   "label":0.485,
   "note":"Chopped English walnuts.",
@@ -944,6 +1082,10 @@
    "ausnut":0.431,
    "usda":0.411
   },
+  "raw_clusters":{
+   "ausnut":0.44,
+   "usda":0.418
+  },
   "label":0.485,
   "note":"Pecan halves.",
   "passes":false,
@@ -962,10 +1104,13 @@
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "usda"
   ],
   "clusters":{
    "usda":0.452
+  },
+  "raw_clusters":{
+   "usda":0.461
   },
   "label":0.485,
   "note":"Chopped\/diced pecans.",
@@ -991,6 +1136,10 @@
    "ausnut":0.51,
    "usda":0.56
   },
+  "raw_clusters":{
+   "ausnut":0.52,
+   "usda":0.571
+  },
   "label":0.483,
   "note":"Whole hazelnuts.",
   "passes":false,
@@ -1002,23 +1151,28 @@
   "ka_volume":"1 cup",
   "ka_grams":113,
   "ka_gpml":0.4776,
-  "consensus_gpml":0.5793,
-  "gap_pct":21.3,
-  "lo99":0.5001,
-  "hi99":0.6712,
+  "consensus_gpml":0.5798,
+  "gap_pct":21.4,
+  "lo99":0.5005,
+  "hi99":0.6717,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "fao-density"
   ],
   "clusters":{
    "everydaydelicious":0.591,
-   "fao-density":0.503,
+   "fao-density":0.506,
    "usda":0.575
+  },
+  "raw_clusters":{
+   "everydaydelicious":0.583,
+   "fao-density":0.5,
+   "usda":0.579
   },
   "label":0.485,
   "note":"Whole cashews (raw or dry roasted; \"halves and whole\" included).",
-  "passes":true,
+  "passes":false,
   "near":false
  },
  {
@@ -1027,10 +1181,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":60,
   "ka_gpml":0.5072,
-  "consensus_gpml":0.531,
-  "gap_pct":4.7,
-  "lo99":0.4389,
-  "hi99":0.6424,
+  "consensus_gpml":0.5321,
+  "gap_pct":4.9,
+  "lo99":0.4377,
+  "hi99":0.6469,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -1039,8 +1193,13 @@
   ],
   "clusters":{
    "ausnut":0.49,
-   "fao-density":0.651,
+   "fao-density":0.654,
    "usda":0.516
+  },
+  "raw_clusters":{
+   "ausnut":0.5,
+   "fao-density":0.646,
+   "usda":0.52
   },
   "label":0.483,
   "note":"Shelled pistachio kernels.",
@@ -1066,6 +1225,10 @@
    "ausnut":0.568,
    "usda":0.548
   },
+  "raw_clusters":{
+   "ausnut":0.58,
+   "usda":0.558
+  },
   "label":0.471,
   "note":"Whole or halves.",
   "passes":false,
@@ -1080,7 +1243,7 @@
   "consensus_gpml":0.5857,
   "gap_pct":-2.4,
   "lo99":0.473,
-  "hi99":0.7254,
+  "hi99":0.7253,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -1089,6 +1252,10 @@
   "clusters":{
    "fao-density":0.506,
    "usda":0.613
+  },
+  "raw_clusters":{
+   "fao-density":0.53,
+   "usda":0.617
   },
   "label":0.507,
   "note":"Shelled peanuts, raw or dry roasted.",
@@ -1101,23 +1268,25 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":71,
   "ka_gpml":0.6002,
-  "consensus_gpml":0.5383,
-  "gap_pct":-10.3,
-  "lo99":0.4302,
-  "hi99":0.6734,
-  "n_tier1":2,
+  "consensus_gpml":0.5602,
+  "gap_pct":-6.7,
+  "lo99":0.4335,
+  "hi99":0.724,
+  "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "cnf":0.475,
    "usda":0.56
+  },
+  "raw_clusters":{
+   "usda":0.571
   },
   "label":0.483,
   "note":"",
   "passes":false,
-  "near":true
+  "near":false
  },
  {
   "entry":"sesame-seeds",
@@ -1138,6 +1307,10 @@
    "ausnut":0.549,
    "usda":0.531
   },
+  "raw_clusters":{
+   "ausnut":0.56,
+   "usda":0.541
+  },
   "label":0.599,
   "note":"Hulled and whole sesame seeds, raw or toasted.",
   "passes":false,
@@ -1156,11 +1329,15 @@
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "usda"
   ],
   "clusters":{
    "ausnut":0.549,
    "usda":0.572
+  },
+  "raw_clusters":{
+   "ausnut":0.56,
+   "usda":0.582
   },
   "label":0.6,
   "note":"",
@@ -1173,18 +1350,22 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":37,
   "ka_gpml":0.6256,
-  "consensus_gpml":0.7123,
-  "gap_pct":13.9,
-  "lo99":0.5703,
-  "hi99":0.8895,
+  "consensus_gpml":0.7119,
+  "gap_pct":13.8,
+  "lo99":0.578,
+  "hi99":0.8767,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "cnf":0.738,
+   "cnf":0.726,
    "usda":0.705
+  },
+  "raw_clusters":{
+   "cnf":0.72,
+   "usda":0.71
   },
   "label":0.776,
   "note":"Whole dry chia.",
@@ -1209,6 +1390,9 @@
   "clusters":{
    "usda":0.705
   },
+  "raw_clusters":{
+   "usda":0.71
+  },
   "label":0.657,
   "note":"Whole flaxseed.",
   "passes":false,
@@ -1232,6 +1416,9 @@
   "clusters":{
    "usda":0.487
   },
+  "raw_clusters":{
+   "usda":0.49
+  },
   "label":0.436,
   "note":"Ground flaxseed.",
   "passes":false,
@@ -1245,16 +1432,20 @@
   "ka_gpml":0.5917,
   "consensus_gpml":0.5607,
   "gap_pct":-5.2,
-  "lo99":0.4395,
-  "hi99":0.7153,
+  "lo99":0.4392,
+  "hi99":0.7158,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "fao-density"
   ],
   "clusters":{
-   "fao-density":0.625,
+   "fao-density":0.627,
    "usda":0.55
+  },
+  "raw_clusters":{
+   "fao-density":0.62,
+   "usda":0.56
   },
   "label":0.483,
   "note":"Hulled kernels. CNF \"kernels, dried\" unlabeled 2000\/2003 portions (in-hull values) excluded.",
@@ -1280,6 +1471,10 @@
    "ausnut":0.568,
    "usda":0.535
   },
+  "raw_clusters":{
+   "ausnut":0.58,
+   "usda":0.545
+  },
   "label":0.483,
   "note":"Hulled green pepitas (raw\/dried). Whole in-shell and CNF roasted kernels (implausible values) excluded.",
   "passes":false,
@@ -1291,19 +1486,22 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":135,
   "ka_gpml":1.1412,
-  "consensus_gpml":1.0593,
-  "gap_pct":-7.2,
-  "lo99":0.9027,
-  "hi99":1.243,
-  "n_tier1":3,
+  "consensus_gpml":1.0897,
+  "gap_pct":-4.5,
+  "lo99":0.8621,
+  "hi99":1.3772,
+  "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "ausnut"
   ],
   "clusters":{
    "ausnut":1.128,
-   "cnf":1.034,
-   "usda":1.077
+   "usda":1.076
+  },
+  "raw_clusters":{
+   "ausnut":1.2,
+   "usda":1.086
   },
   "label":1.081,
   "note":"Regular peanut butter, smooth or chunky.",
@@ -1316,17 +1514,20 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":68,
   "ka_gpml":1.1497,
-  "consensus_gpml":1.0601,
-  "gap_pct":-7.8,
-  "lo99":0.8077,
-  "hi99":1.3915,
+  "consensus_gpml":1.0594,
+  "gap_pct":-7.9,
+  "lo99":0.8054,
+  "hi99":1.3937,
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "usda":1.06
+   "usda":1.059
+  },
+  "raw_clusters":{
+   "usda":1.069
   },
   "label":1.081,
   "note":"",
@@ -1339,10 +1540,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":128,
   "ka_gpml":1.082,
-  "consensus_gpml":0.9802,
-  "gap_pct":-9.4,
-  "lo99":0.7921,
-  "hi99":1.2129,
+  "consensus_gpml":0.9795,
+  "gap_pct":-9.5,
+  "lo99":0.7907,
+  "hi99":1.2135,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -1350,7 +1551,11 @@
   ],
   "clusters":{
    "ausnut":0.939,
-   "usda":1.006
+   "usda":1.005
+  },
+  "raw_clusters":{
+   "ausnut":1.0,
+   "usda":1.014
   },
   "label":0.979,
   "note":"Tahini (hulled sesame paste); whole-seed sesame paste excluded.",
@@ -1375,7 +1580,10 @@
   "clusters":{
    "usda":0.391
   },
-  "label":0.421,
+  "raw_clusters":{
+   "usda":0.393
+  },
+  "label":0.422,
   "note":"Bagged sweetened shredded coconut.",
   "passes":false,
   "near":false
@@ -1386,10 +1594,10 @@
   "ka_volume":"1 cup",
   "ka_grams":85,
   "ka_gpml":0.3593,
-  "consensus_gpml":0.3639,
-  "gap_pct":1.3,
-  "lo99":0.2766,
-  "hi99":0.4787,
+  "consensus_gpml":0.3647,
+  "gap_pct":1.5,
+  "lo99":0.2837,
+  "hi99":0.4688,
   "n_tier1":2,
   "has_usda":false,
   "tier1_sides_with_ka":[
@@ -1397,7 +1605,11 @@
   ],
   "clusters":{
    "ausnut":0.353,
-   "cnf":0.393
+   "cnf":0.383
+  },
+  "raw_clusters":{
+   "ausnut":0.36,
+   "cnf":0.384
   },
   "label":null,
   "note":"Fine unsweetened desiccated coconut.",
@@ -1410,10 +1622,10 @@
   "ka_volume":"1 cup",
   "ka_grams":85,
   "ka_gpml":0.3593,
-  "consensus_gpml":0.3356,
-  "gap_pct":-6.6,
-  "lo99":0.2554,
-  "hi99":0.4409,
+  "consensus_gpml":0.3118,
+  "gap_pct":-13.2,
+  "lo99":0.246,
+  "hi99":0.3952,
   "n_tier1":2,
   "has_usda":false,
   "tier1_sides_with_ka":[
@@ -1421,7 +1633,11 @@
   ],
   "clusters":{
    "ausnut":0.353,
-   "cnf":0.297
+   "cnf":0.292
+  },
+  "raw_clusters":{
+   "ausnut":0.36,
+   "cnf":0.313
   },
   "label":null,
   "note":"Toasted desiccated coconut.",
@@ -1434,10 +1650,10 @@
   "ka_volume":"1 cup",
   "ka_grams":120,
   "ka_gpml":0.5072,
-  "consensus_gpml":0.5054,
-  "gap_pct":-0.4,
-  "lo99":0.4526,
-  "hi99":0.5643,
+  "consensus_gpml":0.5056,
+  "gap_pct":-0.3,
+  "lo99":0.4525,
+  "hi99":0.5649,
   "n_tier1":5,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -1449,10 +1665,17 @@
    "ausnut":0.542,
    "bobsredmill":0.498,
    "everydaydelicious":0.501,
-   "fao-density":0.569,
+   "fao-density":0.599,
    "usda":0.494
   },
-  "label":0.471,
+  "raw_clusters":{
+   "ausnut":0.54,
+   "bobsredmill":0.575,
+   "everydaydelicious":0.522,
+   "fao-density":0.67,
+   "usda":0.528
+  },
+  "label":0.47,
   "note":"Unsifted, spooned\/scooped. Includes generic \"flour\" rows and AU\/UK \"plain flour\". gowintools \"flour\" range rows (dip-and-sweep vs spoon experiment, not separable) excluded. Sources that lump AP\/plain\/self-raising into one row (csun, womensweekly, traditionaloven) are kept here only.",
   "passes":false,
   "near":false
@@ -1466,7 +1689,7 @@
   "consensus_gpml":0.5471,
   "gap_pct":7.9,
   "lo99":0.4269,
-  "hi99":0.7011,
+  "hi99":0.7012,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -1476,7 +1699,11 @@
    "ausnut":0.542,
    "usda":0.55
   },
-  "label":0.471,
+  "raw_clusters":{
+   "ausnut":0.54,
+   "usda":0.579
+  },
+  "label":0.47,
   "note":"Unsifted.",
   "passes":false,
   "near":false
@@ -1499,6 +1726,9 @@
   "clusters":{
    "bobsredmill":0.535
   },
+  "raw_clusters":{
+   "bobsredmill":0.609
+  },
   "label":null,
   "note":"Bob's Red Mill Artisan Bread Flour as the closest generic analogue.",
   "passes":false,
@@ -1510,10 +1740,10 @@
   "ka_volume":"1 cup",
   "ka_grams":116,
   "ka_gpml":0.4903,
-  "consensus_gpml":0.5018,
-  "gap_pct":2.3,
-  "lo99":0.4504,
-  "hi99":0.5591,
+  "consensus_gpml":0.5019,
+  "gap_pct":2.4,
+  "lo99":0.4506,
+  "hi99":0.559,
   "n_tier1":2,
   "has_usda":false,
   "tier1_sides_with_ka":[
@@ -1523,6 +1753,10 @@
   "clusters":{
    "bobsredmill":0.469,
    "everydaydelicious":0.505
+  },
+  "raw_clusters":{
+   "bobsredmill":0.541,
+   "everydaydelicious":0.521
   },
   "label":0.52,
   "note":"Italian 00 flour (BRM \"00 Italian Style\", generic \"00 flour\"\/\"00 pizza flour\").",
@@ -1547,6 +1781,9 @@
   "clusters":{
    "bobsredmill":0.41
   },
+  "raw_clusters":{
+   "bobsredmill":0.473
+  },
   "label":null,
   "note":"Only BRM Super-Fine (unbleached) cake flour is explicitly unbleached; generic cake flour goes to Cake Flour (bleached).",
   "passes":false,
@@ -1558,17 +1795,20 @@
   "ka_volume":"1 cup",
   "ka_grams":96,
   "ka_gpml":0.4058,
-  "consensus_gpml":0.4959,
-  "gap_pct":22.2,
-  "lo99":0.3645,
-  "hi99":0.6748,
+  "consensus_gpml":0.4909,
+  "gap_pct":21.0,
+  "lo99":0.377,
+  "hi99":0.6391,
   "n_tier1":1,
   "has_usda":false,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "cnf":0.496
+   "cnf":0.491
+  },
+  "raw_clusters":{
+   "cnf":0.507
   },
   "label":null,
   "note":"Whole-grain soft wheat flour.",
@@ -1595,6 +1835,11 @@
    "bobsredmill":0.505,
    "usda":0.502
   },
+  "raw_clusters":{
+   "ausnut":0.54,
+   "bobsredmill":0.575,
+   "usda":0.528
+  },
   "label":0.471,
   "note":"White self-rising\/self-raising flour, unsifted.",
   "passes":false,
@@ -1606,10 +1851,10 @@
   "ka_volume":"1 cup",
   "ka_grams":113,
   "ka_gpml":0.4776,
-  "consensus_gpml":0.5034,
+  "consensus_gpml":0.5035,
   "gap_pct":5.4,
-  "lo99":0.4242,
-  "hi99":0.5974,
+  "lo99":0.4249,
+  "hi99":0.5966,
   "n_tier1":4,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -1618,8 +1863,14 @@
   "clusters":{
    "ausnut":0.562,
    "bobsredmill":0.565,
-   "fao-density":0.443,
+   "fao-density":0.449,
    "usda":0.474
+  },
+  "raw_clusters":{
+   "ausnut":0.56,
+   "bobsredmill":0.642,
+   "fao-density":0.55,
+   "usda":0.507
   },
   "label":0.471,
   "note":"Traditional (red) whole wheat flour, stirred\/spooned.",
@@ -1632,19 +1883,22 @@
   "ka_volume":"1 cup",
   "ka_grams":120,
   "ka_gpml":0.5072,
-  "consensus_gpml":0.4936,
-  "gap_pct":-2.7,
-  "lo99":0.3579,
-  "hi99":0.6806,
+  "consensus_gpml":0.4848,
+  "gap_pct":-4.4,
+  "lo99":0.3574,
+  "hi99":0.6578,
   "n_tier1":1,
   "has_usda":false,
   "tier1_sides_with_ka":[
    "cnf"
   ],
   "clusters":{
-   "cnf":0.494
+   "cnf":0.485
   },
-  "label":0.471,
+  "raw_clusters":{
+   "cnf":0.528
+  },
+  "label":0.47,
   "note":"CNF \"wheat flour, white, high gluten\".",
   "passes":false,
   "near":false
@@ -1655,9 +1909,9 @@
   "ka_volume":"1 cup",
   "ka_grams":163,
   "ka_gpml":0.689,
-  "consensus_gpml":0.6525,
-  "gap_pct":-5.3,
-  "lo99":0.5385,
+  "consensus_gpml":0.6539,
+  "gap_pct":-5.1,
+  "lo99":0.5409,
   "hi99":0.7906,
   "n_tier1":3,
   "has_usda":true,
@@ -1667,8 +1921,13 @@
   ],
   "clusters":{
    "bobsredmill":0.659,
-   "fao-density":0.628,
+   "fao-density":0.636,
    "usda":0.66
+  },
+  "raw_clusters":{
+   "bobsredmill":0.761,
+   "fao-density":0.78,
+   "usda":0.706
   },
   "label":null,
   "note":"Durum semolina (USDA\/CNF \"semolina\", BRM semolina flour, AU semolina & semolina flour).",
@@ -1681,21 +1940,27 @@
   "ka_volume":"1 cup",
   "ka_grams":106,
   "ka_gpml":0.448,
-  "consensus_gpml":0.44,
-  "gap_pct":-1.8,
-  "lo99":0.3807,
-  "hi99":0.5085,
+  "consensus_gpml":0.4382,
+  "gap_pct":-2.2,
+  "lo99":0.3801,
+  "hi99":0.5053,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
-   "everydaydelicious"
+   "everydaydelicious",
+   "usda"
   ],
   "clusters":{
    "everydaydelicious":0.439,
-   "fao-density":0.569,
+   "fao-density":0.599,
    "usda":0.403
   },
-  "label":null,
+  "raw_clusters":{
+   "everydaydelicious":0.458,
+   "fao-density":0.67,
+   "usda":0.431
+  },
+  "label":0.481,
   "note":"Generic \"rye flour\" treated as medium rye (the US default). umn \"Rye\" is from the flour section.",
   "passes":false,
   "near":false
@@ -1709,14 +1974,17 @@
   "consensus_gpml":0.403,
   "gap_pct":-10.0,
   "lo99":0.3106,
-  "hi99":0.5228,
+  "hi99":0.5229,
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "usda"
   ],
   "clusters":{
    "usda":0.403
+  },
+  "raw_clusters":{
+   "usda":0.431
   },
   "label":null,
   "note":"Light (white) rye flour.",
@@ -1742,7 +2010,11 @@
    "ausnut":0.542,
    "bobsredmill":0.446
   },
-  "label":null,
+  "raw_clusters":{
+   "ausnut":0.54,
+   "bobsredmill":0.507
+  },
+  "label":0.561,
   "note":"Whole-grain spelt flour.",
   "passes":false,
   "near":false
@@ -1766,7 +2038,11 @@
    "ausnut":0.575,
    "bobsredmill":0.498
   },
-  "label":null,
+  "raw_clusters":{
+   "ausnut":0.6,
+   "bobsredmill":0.575
+  },
+  "label":0.533,
   "note":"Rice\/starch-based GF flour without gums (BRM GF All Purpose, Arrowhead GF AP, AUSNUT\/AWW GF flour mix).",
   "passes":false,
   "near":false
@@ -1788,6 +2064,9 @@
   ],
   "clusters":{
    "bobsredmill":0.55
+  },
+  "raw_clusters":{
+   "bobsredmill":0.626
   },
   "label":null,
   "note":"BRM 1-to-1 (cup-for-cup, contains xanthan) as the generic analogue.",
@@ -1812,7 +2091,10 @@
   "clusters":{
    "bobsredmill":0.337
   },
-  "label":0.413,
+  "raw_clusters":{
+   "bobsredmill":0.389
+  },
+  "label":0.412,
   "note":"BRM Paleo Baking Flour (almond\/cassava\/coconut\/arrowroot blend), analogous to KA's.",
   "passes":false,
   "near":false
@@ -1835,7 +2117,10 @@
   "clusters":{
    "bobsredmill":0.416
   },
-  "label":0.45,
+  "raw_clusters":{
+   "bobsredmill":0.473
+  },
+  "label":0.449,
   "note":"Blanched, finely ground almond flour (BRM Almond Flour, instacart). BRM \"Natural\" (skin-on) goes to Almond meal.",
   "passes":false,
   "near":false
@@ -1857,6 +2142,9 @@
   ],
   "clusters":{
    "bobsredmill":0.416
+  },
+  "raw_clusters":{
+   "bobsredmill":0.473
   },
   "label":null,
   "note":"",
@@ -1881,7 +2169,10 @@
   "clusters":{
    "bobsredmill":0.438
   },
-  "label":0.471,
+  "raw_clusters":{
+   "bobsredmill":0.506
+  },
+  "label":0.47,
   "note":"",
   "passes":false,
   "near":false
@@ -1907,7 +2198,12 @@
    "bobsredmill":0.446,
    "usda":0.369
   },
-  "label":0.501,
+  "raw_clusters":{
+   "ausnut":0.37,
+   "bobsredmill":0.507,
+   "usda":0.389
+  },
+  "label":0.5,
   "note":"Besan \/ garbanzo flour; BRM garbanzo-fava blend excluded.",
   "passes":false,
   "near":false
@@ -1918,10 +2214,10 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":35,
   "ka_gpml":0.5917,
-  "consensus_gpml":0.4085,
-  "gap_pct":-31.0,
-  "lo99":0.2622,
-  "hi99":0.6365,
+  "consensus_gpml":0.4129,
+  "gap_pct":-30.2,
+  "lo99":0.2627,
+  "hi99":0.649,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -1929,8 +2225,13 @@
   ],
   "clusters":{
    "ausnut":0.536,
-   "fao-density":0.539,
+   "fao-density":0.546,
    "usda":0.334
+  },
+  "raw_clusters":{
+   "ausnut":0.56,
+   "fao-density":0.669,
+   "usda":0.357
   },
   "label":null,
   "note":"Full-fat (stirred) soy flour plus generic soy flour; defatted and low-fat excluded.",
@@ -1943,22 +2244,28 @@
   "ka_volume":"1 cup",
   "ka_grams":120,
   "ka_gpml":0.5072,
-  "consensus_gpml":0.5573,
-  "gap_pct":9.9,
-  "lo99":0.5048,
-  "hi99":0.6151,
+  "consensus_gpml":0.5583,
+  "gap_pct":10.1,
+  "lo99":0.5051,
+  "hi99":0.6172,
   "n_tier1":4,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "usda"
   ],
   "clusters":{
    "bobsredmill":0.55,
    "everydaydelicious":0.573,
-   "fao-density":0.557,
+   "fao-density":0.59,
    "usda":0.474
   },
-  "label":null,
+  "raw_clusters":{
+   "bobsredmill":0.626,
+   "everydaydelicious":0.592,
+   "fao-density":0.66,
+   "usda":0.507
+  },
+  "label":0.47,
   "note":"",
   "passes":false,
   "near":false
@@ -1969,18 +2276,22 @@
   "ka_volume":"1 cup",
   "ka_grams":85,
   "ka_gpml":0.3593,
-  "consensus_gpml":0.5674,
-  "gap_pct":57.9,
-  "lo99":0.441,
-  "hi99":0.73,
+  "consensus_gpml":0.5819,
+  "gap_pct":62.0,
+  "lo99":0.445,
+  "hi99":0.761,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "fao-density":0.518,
+   "fao-density":0.545,
    "usda":0.594
+  },
+  "raw_clusters":{
+   "fao-density":0.61,
+   "usda":0.626
   },
   "label":null,
   "note":"Unmalted barley flour.",
@@ -2006,7 +2317,11 @@
    "bobsredmill":0.594,
    "usda":0.635
   },
-  "label":0.621,
+  "raw_clusters":{
+   "bobsredmill":0.676,
+   "usda":0.668
+  },
+  "label":0.6,
   "note":"",
   "passes":false,
   "near":true
@@ -2030,7 +2345,11 @@
    "bobsredmill":0.586,
    "usda":0.635
   },
-  "label":0.642,
+  "raw_clusters":{
+   "bobsredmill":0.676,
+   "usda":0.668
+  },
+  "label":0.641,
   "note":"Regular (non-glutinous) white rice flour; generic \"rice flour\" included.",
   "passes":false,
   "near":false
@@ -2053,6 +2372,9 @@
   "clusters":{
    "bobsredmill":0.594
   },
+  "raw_clusters":{
+   "bobsredmill":0.676
+  },
   "label":null,
   "note":"Sweet\/glutinous (mochi) rice flour.",
   "passes":false,
@@ -2064,10 +2386,10 @@
   "ka_volume":"1 cup",
   "ka_grams":92,
   "ka_gpml":0.3889,
-  "consensus_gpml":0.4337,
-  "gap_pct":11.5,
-  "lo99":0.351,
-  "hi99":0.5357,
+  "consensus_gpml":0.4359,
+  "gap_pct":12.1,
+  "lo99":0.3496,
+  "hi99":0.5436,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -2075,10 +2397,15 @@
   ],
   "clusters":{
    "bobsredmill":0.446,
-   "fao-density":0.45,
+   "fao-density":0.474,
    "usda":0.418
   },
-  "label":0.482,
+  "raw_clusters":{
+   "bobsredmill":0.507,
+   "fao-density":0.53,
+   "usda":0.44
+  },
+  "label":0.481,
   "note":"",
   "passes":false,
   "near":true
@@ -2096,10 +2423,13 @@
   "n_tier1":1,
   "has_usda":false,
   "tier1_sides_with_ka":[
-
+   "bobsredmill"
   ],
   "clusters":{
    "bobsredmill":0.41
+  },
+  "raw_clusters":{
+   "bobsredmill":0.473
   },
   "label":null,
   "note":"",
@@ -2112,23 +2442,28 @@
   "ka_volume":"1 cup",
   "ka_grams":138,
   "ka_gpml":0.5833,
-  "consensus_gpml":0.4781,
+  "consensus_gpml":0.478,
   "gap_pct":-18.0,
-  "lo99":0.3975,
-  "hi99":0.5749,
+  "lo99":0.3984,
+  "hi99":0.5736,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "bobsredmill"
   ],
   "clusters":{
    "bobsredmill":0.512,
-   "fao-density":0.434,
+   "fao-density":0.438,
    "usda":0.478
+  },
+  "raw_clusters":{
+   "bobsredmill":0.592,
+   "fao-density":0.54,
+   "usda":0.511
   },
   "label":null,
   "note":"Whole-grain sorghum flour; refined excluded.",
-  "passes":true,
+  "passes":false,
   "near":false
  },
  {
@@ -2144,10 +2479,13 @@
   "n_tier1":1,
   "has_usda":false,
   "tier1_sides_with_ka":[
-
+   "bobsredmill"
   ],
   "clusters":{
    "bobsredmill":0.512
+  },
+  "raw_clusters":{
+   "bobsredmill":0.592
   },
   "label":null,
   "note":"",
@@ -2162,21 +2500,25 @@
   "ka_gpml":0.7777,
   "consensus_gpml":0.6418,
   "gap_pct":-17.5,
-  "lo99":0.5182,
+  "lo99":0.5181,
   "hi99":0.795,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "bobsredmill"
   ],
   "clusters":{
    "bobsredmill":0.659,
    "usda":0.632
   },
+  "raw_clusters":{
+   "bobsredmill":0.761,
+   "usda":0.676
+  },
   "label":null,
   "note":"Whole dried potato flour. AU\/UK \"potato flour\" (= potato starch) and csun excluded.",
   "passes":false,
-  "near":true
+  "near":false
  },
  {
   "entry":"flour-masa",
@@ -2197,7 +2539,11 @@
    "bobsredmill":0.453,
    "usda":0.458
   },
-  "label":0.482,
+  "raw_clusters":{
+   "bobsredmill":0.515,
+   "usda":0.482
+  },
+  "label":0.481,
   "note":"",
   "passes":false,
   "near":true
@@ -2208,11 +2554,11 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":28,
   "ka_gpml":0.4734,
-  "consensus_gpml":0.4809,
-  "gap_pct":1.6,
-  "lo99":0.3864,
-  "hi99":0.5984,
-  "n_tier1":4,
+  "consensus_gpml":0.463,
+  "gap_pct":-2.2,
+  "lo99":0.3651,
+  "hi99":0.5873,
+  "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "bobsredmill"
@@ -2220,10 +2566,14 @@
   "clusters":{
    "ausnut":0.383,
    "bobsredmill":0.471,
-   "fao-density":0.569,
    "usda":0.514
   },
-  "label":0.574,
+  "raw_clusters":{
+   "ausnut":0.4,
+   "bobsredmill":0.541,
+   "usda":0.541
+  },
+  "label":0.641,
   "note":"Spooned\/loose. FAO \"tightly packed\" row excluded. AU \"cornflour\" = cornstarch (wheaten cornflour row excluded).",
   "passes":false,
   "near":false
@@ -2234,9 +2584,9 @@
   "ka_volume":"1 cup",
   "ka_grams":152,
   "ka_gpml":0.6425,
-  "consensus_gpml":0.638,
+  "consensus_gpml":0.6381,
   "gap_pct":-0.7,
-  "lo99":0.5666,
+  "lo99":0.5669,
   "hi99":0.7184,
   "n_tier1":3,
   "has_usda":false,
@@ -2247,6 +2597,11 @@
    "ausnut":0.536,
    "bobsredmill":0.713,
    "everydaydelicious":0.642
+  },
+  "raw_clusters":{
+   "ausnut":0.56,
+   "bobsredmill":0.812,
+   "everydaydelicious":0.667
   },
   "label":null,
   "note":"AWW \"potato flour\" (Australian usage = potato starch) cannot be separated by name from US potato flour; excluded from both.",
@@ -2271,6 +2626,9 @@
   "clusters":{
    "bobsredmill":0.439
   },
+  "raw_clusters":{
+   "bobsredmill":0.507
+  },
   "label":0.471,
   "note":"",
   "passes":false,
@@ -2282,10 +2640,10 @@
   "ka_volume":"2 tablespoons",
   "ka_grams":18,
   "ka_gpml":0.6086,
-  "consensus_gpml":0.4968,
-  "gap_pct":-18.4,
-  "lo99":0.3901,
-  "hi99":0.6326,
+  "consensus_gpml":0.5004,
+  "gap_pct":-17.8,
+  "lo99":0.3942,
+  "hi99":0.6352,
   "n_tier1":3,
   "has_usda":false,
   "tier1_sides_with_ka":[
@@ -2294,9 +2652,14 @@
   "clusters":{
    "ausnut":0.527,
    "bobsredmill":0.439,
-   "fao-density":0.556
+   "fao-density":0.563
   },
-  "label":0.516,
+  "raw_clusters":{
+   "ausnut":0.55,
+   "bobsredmill":0.507,
+   "fao-density":0.69
+  },
+  "label":0.515,
   "note":"Unsifted. nmsu \"gluten, sifted\" excluded.",
   "passes":false,
   "near":false
@@ -2307,19 +2670,24 @@
   "ka_volume":"1 cup",
   "ka_grams":89,
   "ka_gpml":0.3762,
-  "consensus_gpml":0.3942,
-  "gap_pct":4.8,
-  "lo99":0.3457,
-  "hi99":0.4495,
+  "consensus_gpml":0.3934,
+  "gap_pct":4.6,
+  "lo99":0.3464,
+  "hi99":0.4468,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "cnf"
   ],
   "clusters":{
-   "cnf":0.393,
+   "cnf":0.391,
    "everydaydelicious":0.416,
    "usda":0.35
+  },
+  "raw_clusters":{
+   "cnf":0.4,
+   "everydaydelicious":0.417,
+   "usda":0.339
   },
   "label":0.352,
   "note":"Dry rolled (old-fashioned) and quick oats. FAO generic \"Oats\" and whole oat groats excluded. umn \"Oatmeal\" = dry rolled oats.",
@@ -2344,6 +2712,9 @@
   "clusters":{
    "usda":1.034
   },
+  "raw_clusters":{
+   "usda":1.001
+  },
   "label":null,
   "note":"Cooked oatmeal (regular\/quick), made with water, no fat.",
   "passes":false,
@@ -2366,6 +2737,9 @@
   ],
   "clusters":{
    "usda":0.394
+  },
+  "raw_clusters":{
+   "usda":0.382
   },
   "label":0.533,
   "note":"Raw\/dry oat bran; RTE oat-bran cereals and cooked excluded.",
@@ -2390,6 +2764,9 @@
   "clusters":{
    "usda":0.873
   },
+  "raw_clusters":{
+   "usda":0.845
+  },
   "label":0.699,
   "note":"Uncooked pearl barley. AWW \"Barley\" assumed pearl.",
   "passes":false,
@@ -2413,6 +2790,9 @@
   "clusters":{
    "usda":0.713
   },
+  "raw_clusters":{
+   "usda":0.691
+  },
   "label":null,
   "note":"Cooked pearl barley.",
   "passes":false,
@@ -2424,10 +2804,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":46,
   "ka_gpml":0.3889,
-  "consensus_gpml":0.3858,
+  "consensus_gpml":0.3859,
   "gap_pct":-0.8,
-  "lo99":0.2641,
-  "hi99":0.5636,
+  "lo99":0.2644,
+  "hi99":0.563,
   "n_tier1":1,
   "has_usda":false,
   "tier1_sides_with_ka":[
@@ -2435,6 +2815,9 @@
   ],
   "clusters":{
    "fao-density":0.386
+  },
+  "raw_clusters":{
+   "fao-density":0.359
   },
   "label":null,
   "note":"FAO rolled barley only.",
@@ -2447,20 +2830,26 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":99,
   "ka_gpml":0.8369,
-  "consensus_gpml":0.8105,
-  "gap_pct":-3.2,
-  "lo99":0.7076,
+  "consensus_gpml":0.8106,
+  "gap_pct":-3.1,
+  "lo99":0.7078,
   "hi99":0.9283,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "everydaydelicious",
+   "fao-density",
    "usda"
   ],
   "clusters":{
    "everydaydelicious":0.798,
    "fao-density":0.88,
    "usda":0.807
+  },
+  "raw_clusters":{
+   "everydaydelicious":0.823,
+   "fao-density":0.82,
+   "usda":0.782
   },
   "label":0.792,
   "note":"Uncooked regular long-grain white rice (parboiled excluded).",
@@ -2485,6 +2874,9 @@
   "clusters":{
    "usda":0.859
   },
+  "raw_clusters":{
+   "usda":0.832
+  },
   "label":null,
   "note":"Plain cooked brown rice, no fat.",
   "passes":false,
@@ -2496,10 +2888,10 @@
   "ka_volume":"1 cup",
   "ka_grams":177,
   "ka_gpml":0.7481,
-  "consensus_gpml":0.7596,
-  "gap_pct":1.5,
-  "lo99":0.6646,
-  "hi99":0.8682,
+  "consensus_gpml":0.7597,
+  "gap_pct":1.6,
+  "lo99":0.6649,
+  "hi99":0.8681,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -2509,6 +2901,10 @@
   "clusters":{
    "everydaydelicious":0.768,
    "usda":0.742
+  },
+  "raw_clusters":{
+   "everydaydelicious":0.771,
+   "usda":0.719
   },
   "label":0.8,
   "note":"Uncooked quinoa grain.",
@@ -2533,6 +2929,9 @@
   "clusters":{
    "usda":0.774
   },
+  "raw_clusters":{
+   "usda":0.75
+  },
   "label":null,
   "note":"Plain cooked quinoa.",
   "passes":false,
@@ -2544,10 +2943,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":103,
   "ka_gpml":0.8707,
-  "consensus_gpml":0.7943,
+  "consensus_gpml":0.794,
   "gap_pct":-8.8,
-  "lo99":0.5627,
-  "hi99":1.1213,
+  "lo99":0.5624,
+  "hi99":1.1211,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -2556,6 +2955,10 @@
   "clusters":{
    "fao-density":0.661,
    "usda":0.873
+  },
+  "raw_clusters":{
+   "fao-density":0.64,
+   "usda":0.845
   },
   "label":0.842,
   "note":"Uncooked hulled millet.",
@@ -2570,8 +2973,8 @@
   "ka_gpml":0.7185,
   "consensus_gpml":0.7336,
   "gap_pct":2.1,
-  "lo99":0.6539,
-  "hi99":0.8231,
+  "lo99":0.654,
+  "hi99":0.823,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -2582,6 +2985,11 @@
    "everydaydelicious":0.748,
    "fao-density":0.644,
    "usda":0.742
+  },
+  "raw_clusters":{
+   "everydaydelicious":0.75,
+   "fao-density":0.624,
+   "usda":0.719
   },
   "label":null,
   "note":"Raw (unroasted) buckwheat groats; roasted kasha excluded.",
@@ -2606,6 +3014,9 @@
   "clusters":{
    "usda":0.611
   },
+  "raw_clusters":{
+   "usda":0.592
+  },
   "label":0.55,
   "note":"Dry bulgur.",
   "passes":false,
@@ -2624,10 +3035,13 @@
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "usda"
   ],
   "clusters":{
    "usda":0.838
+  },
+  "raw_clusters":{
+   "usda":0.812
   },
   "label":0.799,
   "note":"Whole hard red wheat kernels.",
@@ -2640,10 +3054,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":32,
   "ka_gpml":0.2705,
-  "consensus_gpml":0.2442,
+  "consensus_gpml":0.2441,
   "gap_pct":-9.7,
   "lo99":0.2021,
-  "hi99":0.295,
+  "hi99":0.2949,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -2652,6 +3066,10 @@
   "clusters":{
    "fao-density":0.223,
    "usda":0.253
+  },
+  "raw_clusters":{
+   "fao-density":0.216,
+   "usda":0.245
   },
   "label":0.264,
   "note":"Unprocessed (miller's) wheat bran; AWW \"Unprocessed\" row is under its bran heading.",
@@ -2671,11 +3089,15 @@
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "usda"
   ],
   "clusters":{
    "ausnut":0.378,
    "usda":0.502
+  },
+  "raw_clusters":{
+   "ausnut":0.4,
+   "usda":0.486
   },
   "label":0.436,
   "note":"Raw and plain toasted wheat germ (densities nearly identical).",
@@ -2700,7 +3122,10 @@
   "clusters":{
    "usda":0.532
   },
-  "label":0.672,
+  "raw_clusters":{
+   "usda":0.516
+  },
+  "label":0.673,
   "note":"Whole-grain (stone-ground) cornmeal.",
   "passes":false,
   "near":false
@@ -2711,10 +3136,10 @@
   "ka_volume":"1 cup",
   "ka_grams":156,
   "ka_gpml":0.6594,
-  "consensus_gpml":0.6769,
-  "gap_pct":2.6,
-  "lo99":0.576,
-  "hi99":0.7953,
+  "consensus_gpml":0.6719,
+  "gap_pct":1.9,
+  "lo99":0.5735,
+  "hi99":0.7872,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -2723,9 +3148,14 @@
    "usda"
   ],
   "clusters":{
-   "cnf":0.661,
+   "cnf":0.65,
    "fao-density":0.687,
    "usda":0.686
+  },
+  "raw_clusters":{
+   "cnf":0.672,
+   "fao-density":0.64,
+   "usda":0.664
   },
   "label":0.634,
   "note":"Degermed (Quaker-type) cornmeal; generic \"cornmeal\" assigned here as the US supermarket default.",
@@ -2750,6 +3180,9 @@
   "clusters":{
    "usda":0.041
   },
+  "raw_clusters":{
+   "usda":0.04
+  },
   "label":0.037,
   "note":"Plain popped popcorn (air- or oil-popped).",
   "passes":false,
@@ -2768,12 +3201,18 @@
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
+   "everydaydelicious",
    "usda"
   ],
   "clusters":{
    "ausnut":0.616,
    "everydaydelicious":0.444,
    "usda":0.471
+  },
+  "raw_clusters":{
+   "ausnut":0.6,
+   "everydaydelicious":0.458,
+   "usda":0.456
   },
   "label":0.54,
   "note":"Plain dry (packaged) breadcrumbs; seasoned excluded.",
@@ -2797,6 +3236,9 @@
   ],
   "clusters":{
    "usda":0.196
+  },
+  "raw_clusters":{
+   "usda":0.19
   },
   "label":null,
   "note":"Soft fresh crumbs. USDA white bread row restricted to the \"1 cup, crumbs\" measure.",
@@ -2822,6 +3264,10 @@
    "everydaydelicious":0.404,
    "usda":0.369
   },
+  "raw_clusters":{
+   "everydaydelicious":0.417,
+   "usda":0.357
+  },
   "label":0.48,
   "note":"Crushed graham crackers. USDA rows limited to \"crushed\" measures.",
   "passes":false,
@@ -2833,18 +3279,23 @@
   "ka_volume":"1 cup",
   "ka_grams":28,
   "ka_gpml":0.1183,
-  "consensus_gpml":0.1168,
-  "gap_pct":-1.3,
-  "lo99":0.0987,
-  "hi99":0.1381,
+  "consensus_gpml":0.1155,
+  "gap_pct":-2.3,
+  "lo99":0.0978,
+  "hi99":0.1365,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
+   "cnf",
    "usda"
   ],
   "clusters":{
-   "cnf":0.112,
+   "cnf":0.11,
    "usda":0.124
+  },
+  "raw_clusters":{
+   "cnf":0.114,
+   "usda":0.12
   },
   "label":0.118,
   "note":"Crisped rice cereal; AUSNUT \"rice, puffed or popped\" (= Rice Bubbles) included, cocoa versions excluded.",
@@ -2864,10 +3315,13 @@
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "usda"
   ],
   "clusters":{
    "usda":0.507
+  },
+  "raw_clusters":{
+   "usda":0.49
   },
   "label":null,
   "note":"",
@@ -2880,10 +3334,10 @@
   "ka_volume":"1 cup",
   "ka_grams":60,
   "ka_gpml":0.2536,
-  "consensus_gpml":0.2484,
-  "gap_pct":-2.1,
-  "lo99":0.1968,
-  "hi99":0.3135,
+  "consensus_gpml":0.2454,
+  "gap_pct":-3.2,
+  "lo99":0.1949,
+  "hi99":0.3088,
   "n_tier1":2,
   "has_usda":false,
   "tier1_sides_with_ka":[
@@ -2891,7 +3345,11 @@
   ],
   "clusters":{
    "ausnut":0.232,
-   "cnf":0.253
+   "cnf":0.249
+  },
+  "raw_clusters":{
+   "ausnut":0.24,
+   "cnf":0.258
   },
   "label":0.249,
   "note":"All-Bran\/100% Bran type (pellets\/buds); bran flakes excluded.",
@@ -2916,6 +3374,9 @@
   "clusters":{
    "usda":0.48
   },
+  "raw_clusters":{
+   "usda":0.465
+  },
   "label":0.449,
   "note":"Plain granola; fruit\/flavored commercial granolas and muesli excluded.",
   "passes":false,
@@ -2927,24 +3388,29 @@
   "ka_volume":"1 teaspoon",
   "ka_grams":4,
   "ka_gpml":0.8115,
-  "consensus_gpml":0.9241,
-  "gap_pct":13.9,
-  "lo99":0.6502,
-  "hi99":1.3133,
+  "consensus_gpml":0.9368,
+  "gap_pct":15.4,
+  "lo99":0.6513,
+  "hi99":1.3474,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
-   "fao-density"
+
   ],
   "clusters":{
    "ausnut":0.957,
-   "fao-density":0.849,
+   "fao-density":0.878,
    "usda":0.936
   },
-  "label":1.005,
+  "raw_clusters":{
+   "ausnut":0.91,
+   "fao-density":0.9,
+   "usda":0.936
+  },
+  "label":1.029,
   "note":"Double-acting baking powder.",
   "passes":false,
-  "near":false
+  "near":true
  },
  {
   "entry":"leaven-baking-soda",
@@ -2965,7 +3431,11 @@
    "ausnut":0.863,
    "usda":0.924
   },
-  "label":0.971,
+  "raw_clusters":{
+   "ausnut":0.91,
+   "usda":0.936
+  },
+  "label":0.988,
   "note":"FAO \"sodium bicarbonate\" (2.2 g\/ml particle density, not bulk) excluded.",
   "passes":false,
   "near":true
@@ -2988,7 +3458,10 @@
   "clusters":{
    "redstar":0.631
   },
-  "label":0.754,
+  "raw_clusters":{
+   "redstar":0.631
+  },
+  "label":0.772,
   "note":"Instant\/rapid-rise yeast (Red Star Platinum).",
   "passes":false,
   "near":false
@@ -2999,20 +3472,22 @@
   "ka_volume":"1 tablespoon",
   "ka_grams":18,
   "ka_gpml":1.2173,
-  "consensus_gpml":1.2417,
-  "gap_pct":2.0,
-  "lo99":0.8939,
-  "hi99":1.7249,
-  "n_tier1":2,
+  "consensus_gpml":1.202,
+  "gap_pct":-1.3,
+  "lo99":0.7978,
+  "hi99":1.811,
+  "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "usda"
   ],
   "clusters":{
-   "fao-density":1.309,
    "usda":1.202
   },
-  "label":1.256,
+  "raw_clusters":{
+   "usda":1.217
+  },
+  "label":1.284,
   "note":"Fine granulated table salt (iodized or plain).",
   "passes":false,
   "near":false
@@ -3035,6 +3510,9 @@
   "clusters":{
    "usda":0.983
   },
+  "raw_clusters":{
+   "usda":0.971
+  },
   "label":0.956,
   "note":"Regular full-fat mayonnaise",
   "passes":false,
@@ -3053,11 +3531,16 @@
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
+   "ausnut",
    "usda"
   ],
   "clusters":{
    "ausnut":0.451,
    "usda":0.469
+  },
+  "raw_clusters":{
+   "ausnut":0.46,
+   "usda":0.465
   },
   "label":null,
   "note":"Raw, peeled, sliced. USDA\/CNF \"without skin, slices\"; AUSNUT peeled \"density, sliced\".",
@@ -3083,6 +3566,10 @@
    "ausnut":0.398,
    "usda":0.369
   },
+  "raw_clusters":{
+   "ausnut":0.4,
+   "usda":0.372
+  },
   "label":null,
   "note":"Dried (not low-moisture) apple, cup measure; USDA\/FNDDS\/AUSNUT do not state the cut (USDA counts it in rings). Dried apple slices\/coarse pieces measured loose are much bulkier (see apples-dried-slices).",
   "passes":false,
@@ -3094,17 +3581,20 @@
   "ka_volume":"1 cup",
   "ka_grams":255,
   "ka_gpml":1.0778,
-  "consensus_gpml":1.0246,
-  "gap_pct":-4.9,
-  "lo99":0.7799,
-  "hi99":1.3461,
+  "consensus_gpml":1.0239,
+  "gap_pct":-5.0,
+  "lo99":0.7811,
+  "hi99":1.3422,
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "usda"
   ],
   "clusters":{
-   "usda":1.025
+   "usda":1.024
+  },
+  "raw_clusters":{
+   "usda":1.033
   },
   "label":1.03,
   "note":"Plain\/unsweetened applesauce. Sweetened, flavored and FNDDS \"regular\" (sweetened by default) rows excluded.",
@@ -3117,17 +3607,20 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":70,
   "ka_gpml":1.1835,
-  "consensus_gpml":1.1724,
-  "gap_pct":-0.9,
-  "lo99":0.8544,
-  "hi99":1.6087,
+  "consensus_gpml":1.1051,
+  "gap_pct":-6.6,
+  "lo99":0.7536,
+  "hi99":1.6207,
   "n_tier1":1,
   "has_usda":false,
   "tier1_sides_with_ka":[
    "cnf"
   ],
   "clusters":{
-   "cnf":1.172
+   "cnf":1.105
+  },
+  "raw_clusters":{
+   "cnf":1.189
   },
   "label":null,
   "note":"Frozen concentrate, undiluted.",
@@ -3152,6 +3645,9 @@
   "clusters":{
    "usda":0.962
   },
+  "raw_clusters":{
+   "usda":0.951
+  },
   "label":null,
   "note":"Ripe banana, mashed. Extension \"1 lb bananas = N cups mashed\" rows excluded (weight includes peel).",
   "passes":false,
@@ -3163,18 +3659,20 @@
   "ka_volume":"1 cup",
   "ka_grams":155,
   "ka_gpml":0.6551,
-  "consensus_gpml":0.6575,
-  "gap_pct":0.4,
-  "lo99":0.4954,
-  "hi99":0.8727,
-  "n_tier1":2,
+  "consensus_gpml":0.64,
+  "gap_pct":-2.3,
+  "lo99":0.4692,
+  "hi99":0.8729,
+  "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "usda"
   ],
   "clusters":{
-   "cnf":0.732,
-   "usda":0.643
+   "usda":0.64
+  },
+  "raw_clusters":{
+   "usda":0.634
   },
   "label":0.595,
   "note":"Whole raw or frozen-unthawed unsweetened (cultivated) blueberries.",
@@ -3199,6 +3697,9 @@
   "clusters":{
    "usda":0.672
   },
+  "raw_clusters":{
+   "usda":0.676
+  },
   "label":0.644,
   "note":"Dried sweetened blueberries.",
   "passes":false,
@@ -3221,6 +3722,9 @@
   ],
   "clusters":{
    "usda":1.043
+  },
+  "raw_clusters":{
+   "usda":1.048
   },
   "label":null,
   "note":"",
@@ -3246,6 +3750,10 @@
    "ausnut":0.627,
    "usda":0.642
   },
+  "raw_clusters":{
+   "ausnut":0.62,
+   "usda":0.634
+  },
   "label":0.595,
   "note":"Frozen mixed berries, unthawed.",
   "passes":false,
@@ -3270,6 +3778,10 @@
    "ausnut":0.546,
    "usda":0.526
   },
+  "raw_clusters":{
+   "ausnut":0.54,
+   "usda":0.52
+  },
   "label":null,
   "note":"Whole raw raspberries. USDA \"1 pint as purchased\" (yield basis) excluded.",
   "passes":false,
@@ -3293,6 +3805,9 @@
   "clusters":{
    "usda":0.71
   },
+  "raw_clusters":{
+   "usda":0.702
+  },
   "label":null,
   "note":"Raw strawberries, sliced.",
   "passes":false,
@@ -3304,19 +3819,25 @@
   "ka_volume":"1 cup",
   "ka_grams":99,
   "ka_gpml":0.4184,
-  "consensus_gpml":0.5185,
-  "gap_pct":23.9,
-  "lo99":0.364,
-  "hi99":0.7386,
+  "consensus_gpml":0.4737,
+  "gap_pct":13.2,
+  "lo99":0.3154,
+  "hi99":0.7114,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
+   "cnf",
    "usda"
   ],
   "clusters":{
    "ausnut":0.638,
-   "cnf":0.482,
+   "cnf":0.382,
    "usda":0.428
+  },
+  "raw_clusters":{
+   "ausnut":0.63,
+   "cnf":0.402,
+   "usda":0.423
   },
   "label":0.448,
   "note":"Whole raw cranberries.",
@@ -3329,24 +3850,27 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":57,
   "ka_gpml":0.4819,
-  "consensus_gpml":0.6541,
-  "gap_pct":35.7,
-  "lo99":0.5502,
-  "hi99":0.7778,
-  "n_tier1":3,
+  "consensus_gpml":0.6423,
+  "gap_pct":33.3,
+  "lo99":0.5336,
+  "hi99":0.7732,
+  "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
    "ausnut":0.607,
-   "cnf":0.735,
    "usda":0.672
+  },
+  "raw_clusters":{
+   "ausnut":0.61,
+   "usda":0.676
   },
   "label":0.49,
   "note":"Sweetened dried cranberries.",
-  "passes":true,
-  "near":false
+  "passes":false,
+  "near":true
  },
  {
   "entry":"cherries-fresh-pitted",
@@ -3365,6 +3889,9 @@
   ],
   "clusters":{
    "usda":0.659
+  },
+  "raw_clusters":{
+   "usda":0.653
   },
   "label":null,
   "note":"Raw sweet or sour cherries without pits (sources give whole pitted, none chopped).",
@@ -3390,6 +3917,10 @@
    "ausnut":0.422,
    "usda":0.663
   },
+  "raw_clusters":{
+   "ausnut":0.43,
+   "usda":0.655
+  },
   "label":0.598,
   "note":"Frozen unsweetened pitted cherries, unthawed.",
   "passes":false,
@@ -3414,6 +3945,10 @@
    "ausnut":0.835,
    "usda":0.672
   },
+  "raw_clusters":{
+   "ausnut":0.84,
+   "usda":0.676
+  },
   "label":0.59,
   "note":"",
   "passes":false,
@@ -3436,6 +3971,9 @@
   ],
   "clusters":{
    "usda":0.657
+  },
+  "raw_clusters":{
+   "usda":0.651
   },
   "label":null,
   "note":"Raw peach, sliced (no diced\/peeled rows exist; USDA slices \"with skin\").",
@@ -3462,6 +4000,10 @@
    "ausnut":0.708,
    "usda":0.687
   },
+  "raw_clusters":{
+   "ausnut":0.7,
+   "usda":0.681
+  },
   "label":null,
   "note":"Raw pear cubes\/diced (AUSNUT \"sliced or cubed\" mixes forms; excluded via m_any on cubes only).",
   "passes":false,
@@ -3473,10 +4015,10 @@
   "ka_volume":"1 cup",
   "ka_grams":256,
   "ka_gpml":1.082,
-  "consensus_gpml":0.8171,
+  "consensus_gpml":0.8166,
   "gap_pct":-24.5,
-  "lo99":0.6259,
-  "hi99":1.0668,
+  "lo99":0.6241,
+  "hi99":1.0685,
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -3484,6 +4026,9 @@
   ],
   "clusters":{
    "usda":0.817
+  },
+  "raw_clusters":{
+   "usda":0.824
   },
   "label":null,
   "note":"Canned crushed pineapple, drained.",
@@ -3503,11 +4048,16 @@
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
+   "ausnut",
    "usda"
   ],
   "clusters":{
    "ausnut":0.759,
    "usda":0.704
+  },
+  "raw_clusters":{
+   "ausnut":0.75,
+   "usda":0.697
   },
   "label":null,
   "note":"Raw pineapple chunks\/diced and canned juice-pack chunks, drained.",
@@ -3533,7 +4083,11 @@
    "ausnut":0.559,
    "usda":0.672
   },
-  "label":0.646,
+  "raw_clusters":{
+   "ausnut":0.57,
+   "usda":0.676
+  },
+  "label":0.647,
   "note":"",
   "passes":false,
   "near":false
@@ -3556,6 +4110,10 @@
   "clusters":{
    "ausnut":0.471,
    "usda":0.521
+  },
+  "raw_clusters":{
+   "ausnut":0.48,
+   "usda":0.516
   },
   "label":null,
   "note":"Raw rhubarb, diced\/sliced stalk.",
@@ -3581,6 +4139,10 @@
    "ausnut":1.089,
    "usda":0.992
   },
+  "raw_clusters":{
+   "ausnut":1.14,
+   "usda":0.998
+  },
   "label":null,
   "note":"Passion fruit pulp (raw pulp with seeds, or canned\/frozen pulp).",
   "passes":false,
@@ -3603,6 +4165,9 @@
   ],
   "clusters":{
    "usda":1.026
+  },
+  "raw_clusters":{
+   "usda":1.031
   },
   "label":null,
   "note":"Fresh or bottled lemon juice.",
@@ -3627,6 +4192,9 @@
   "clusters":{
    "usda":1.035
   },
+  "raw_clusters":{
+   "usda":1.041
+  },
   "label":null,
   "note":"Lime juice, fresh or bottled. Key lime juice has no separate source record; treated as same food.",
   "passes":false,
@@ -3649,6 +4217,9 @@
   ],
   "clusters":{
    "usda":0.602
+  },
+  "raw_clusters":{
+   "usda":0.613
   },
   "label":null,
   "note":"Only rows explicitly \"not packed\"\/\"unpacked\". Rows with unstated packing are excluded (see raisins-unspecified).",
@@ -3673,6 +4244,9 @@
   "clusters":{
    "usda":0.685
   },
+  "raw_clusters":{
+   "usda":0.697
+  },
   "label":null,
   "note":"",
   "passes":false,
@@ -3684,11 +4258,11 @@
   "ka_volume":"1 cup",
   "ka_grams":142,
   "ka_gpml":0.6002,
-  "consensus_gpml":0.5721,
-  "gap_pct":-4.7,
-  "lo99":0.4769,
-  "hi99":0.6862,
-  "n_tier1":3,
+  "consensus_gpml":0.5965,
+  "gap_pct":-0.6,
+  "lo99":0.489,
+  "hi99":0.7276,
+  "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "ausnut",
@@ -3696,8 +4270,11 @@
   ],
   "clusters":{
    "ausnut":0.588,
-   "cnf":0.463,
    "usda":0.602
+  },
+  "raw_clusters":{
+   "ausnut":0.6,
+   "usda":0.609
   },
   "label":0.6,
   "note":"Dried Zante currants.",
@@ -3723,6 +4300,10 @@
    "ausnut":0.756,
    "usda":0.672
   },
+  "raw_clusters":{
+   "ausnut":0.76,
+   "usda":0.676
+  },
   "label":null,
   "note":"Dried apricots, chopped (halves excluded).",
   "passes":false,
@@ -3745,6 +4326,9 @@
   ],
   "clusters":{
    "usda":0.61
+  },
+  "raw_clusters":{
+   "usda":0.621
   },
   "label":0.558,
   "note":"Pitted dates, chopped.",
@@ -3770,6 +4354,10 @@
    "ausnut":0.835,
    "usda":0.672
   },
+  "raw_clusters":{
+   "ausnut":0.84,
+   "usda":0.676
+  },
   "label":null,
   "note":"Dried figs, chopped (NMSU \"cut fine\"); FNDDS\/AUSNUT do not state the cut.",
   "passes":false,
@@ -3792,6 +4380,9 @@
   ],
   "clusters":{
    "usda":1.048
+  },
+  "raw_clusters":{
+   "usda":1.036
   },
   "label":1.025,
   "note":"Canned solid-pack pumpkin pur\u00e9e (not pie filling).",
@@ -3816,6 +4407,9 @@
   "clusters":{
    "usda":1.091
   },
+  "raw_clusters":{
+   "usda":1.078
+  },
   "label":null,
   "note":"Cooked (baked\/boiled) or canned sweet potato, mashed, no added fat. USDA SR boiled-mashed (1.39) and baked-mashed (0.85) bracket the canned\/FNDDS ~1.06-1.08; both are as published.",
   "passes":false,
@@ -3838,6 +4432,9 @@
   ],
   "clusters":{
    "usda":0.973
+  },
+  "raw_clusters":{
+   "usda":0.964
   },
   "label":null,
   "note":"Cooked or canned-drained carrots, mashed; no added fat.",
@@ -3863,6 +4460,10 @@
    "ausnut":0.992,
    "usda":0.979
   },
+  "raw_clusters":{
+   "ausnut":0.98,
+   "usda":0.968
+  },
   "label":null,
   "note":"Prepared mashed potatoes from fresh (home-prepared with milk, or ready-to-eat). Instant (flakes\/granules) excluded.",
   "passes":false,
@@ -3886,6 +4487,10 @@
   "clusters":{
    "fao-density":0.167,
    "usda":0.256
+  },
+  "raw_clusters":{
+   "fao-density":0.21,
+   "usda":0.254
   },
   "label":0.242,
   "note":"Dry instant potato flakes (not granules).",
@@ -3911,6 +4516,10 @@
    "ausnut":0.451,
    "usda":0.546
   },
+  "raw_clusters":{
+   "ausnut":0.46,
+   "usda":0.541
+  },
   "label":null,
   "note":"Raw carrot, chopped\/diced.",
   "passes":false,
@@ -3922,10 +4531,10 @@
   "ka_volume":"1 cup",
   "ka_grams":99,
   "ka_gpml":0.4184,
-  "consensus_gpml":0.4232,
+  "consensus_gpml":0.4235,
   "gap_pct":1.2,
-  "lo99":0.316,
-  "hi99":0.5668,
+  "lo99":0.3153,
+  "hi99":0.5688,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -3933,8 +4542,13 @@
   ],
   "clusters":{
    "ausnut":0.373,
-   "fao-density":0.704,
+   "fao-density":0.708,
    "usda":0.47
+  },
+  "raw_clusters":{
+   "ausnut":0.38,
+   "fao-density":0.71,
+   "usda":0.465
   },
   "label":null,
   "note":"Raw carrot, grated\/shredded.",
@@ -3959,6 +4573,9 @@
   "clusters":{
    "usda":0.431
   },
+  "raw_clusters":{
+   "usda":0.427
+  },
   "label":null,
   "note":"Raw celery, chopped\/diced.",
   "passes":false,
@@ -3982,6 +4599,9 @@
   "clusters":{
    "usda":0.684
   },
+  "raw_clusters":{
+   "usda":0.676
+  },
   "label":0.542,
   "note":"Raw onion chopped\/diced. FAO \"Onions, chopped\/minced\" (0.22\/0.13) look like dried onion and are excluded.",
   "passes":false,
@@ -3993,18 +4613,22 @@
   "ka_volume":"1 cup",
   "ka_grams":64,
   "ka_gpml":0.2705,
-  "consensus_gpml":0.4269,
-  "gap_pct":57.8,
-  "lo99":0.3218,
-  "hi99":0.5662,
+  "consensus_gpml":0.4271,
+  "gap_pct":57.9,
+  "lo99":0.3221,
+  "hi99":0.5664,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "fao-density":0.432,
+   "fao-density":0.435,
    "usda":0.426
+  },
+  "raw_clusters":{
+   "fao-density":0.44,
+   "usda":0.421
   },
   "label":null,
   "note":"Scallions\/green onions incl. tops and bulb, chopped\/sliced.",
@@ -4031,6 +4655,10 @@
    "ausnut":0.373,
    "usda":0.38
   },
+  "raw_clusters":{
+   "ausnut":0.38,
+   "usda":0.376
+  },
   "label":null,
   "note":"Raw leek (white and light green), chopped.",
   "passes":false,
@@ -4053,6 +4681,9 @@
   ],
   "clusters":{
    "usda":0.684
+  },
+  "raw_clusters":{
+   "usda":0.676
   },
   "label":null,
   "note":"Raw shallots; sources give chopped (tbsp\/cup).",
@@ -4077,6 +4708,9 @@
   "clusters":{
    "usda":0.766
   },
+  "raw_clusters":{
+   "usda":0.759
+  },
   "label":null,
   "note":"Raw garlic, minced, by teaspoon\/tablespoon.",
   "passes":false,
@@ -4100,6 +4734,9 @@
   "clusters":{
    "usda":0.58
   },
+  "raw_clusters":{
+   "usda":0.575
+  },
   "label":null,
   "note":"Raw peeled garlic cloves measured by the cup (whole\/sliced cloves; sources do not say sliced).",
   "passes":false,
@@ -4111,23 +4748,25 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":57,
   "ka_gpml":0.9637,
-  "consensus_gpml":0.4009,
-  "gap_pct":-58.4,
-  "lo99":0.3282,
-  "hi99":0.4897,
-  "n_tier1":2,
+  "consensus_gpml":0.4097,
+  "gap_pct":-57.5,
+  "lo99":0.3047,
+  "hi99":0.5508,
+  "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "cnf":0.394,
    "usda":0.41
+  },
+  "raw_clusters":{
+   "usda":0.406
   },
   "label":null,
   "note":"Raw ginger root; USDA \"1 cup slices (1\" dia)\" and CNF slices.",
   "passes":false,
-  "near":true
+  "near":false
  },
  {
   "entry":"bell-peppers",
@@ -4146,6 +4785,9 @@
   ],
   "clusters":{
    "usda":0.639
+  },
+  "raw_clusters":{
+   "usda":0.632
   },
   "label":0.476,
   "note":"Raw bell pepper, chopped (USDA \"1 cup, chopped\"). Sliced (much lighter) excluded.",
@@ -4170,6 +4812,9 @@
   "clusters":{
    "usda":0.299
   },
+  "raw_clusters":{
+   "usda":0.296
+  },
   "label":null,
   "note":"Raw white\/cremini mushrooms, sliced or pieces.",
   "passes":false,
@@ -4192,6 +4837,9 @@
   ],
   "clusters":{
    "usda":0.575
+  },
+  "raw_clusters":{
+   "usda":0.569
   },
   "label":0.544,
   "note":"Canned ripe (black) olives, sliced\/chopped. USDA\/CNF \"1 tbsp\"\/15 ml rows included (a spoon of olives implies cut).",
@@ -4216,6 +4864,9 @@
   "clusters":{
    "usda":0.233
   },
+  "raw_clusters":{
+   "usda":0.23
+  },
   "label":null,
   "note":"Dry-pack (not oil) sun-dried tomatoes.",
   "passes":false,
@@ -4239,7 +4890,10 @@
   "clusters":{
    "usda":1.121
   },
-  "label":1.127,
+  "raw_clusters":{
+   "usda":1.107
+  },
+  "label":1.128,
   "note":"Canned tomato paste.",
   "passes":false,
   "near":false
@@ -4262,7 +4916,10 @@
   "clusters":{
    "usda":1.078
   },
-  "label":1.059,
+  "raw_clusters":{
+   "usda":1.065
+  },
+  "label":1.06,
   "note":"Canned\/jarred pizza sauce.",
   "passes":false,
   "near":false
@@ -4284,6 +4941,9 @@
   ],
   "clusters":{
    "usda":1.078
+  },
+  "raw_clusters":{
+   "usda":1.065
   },
   "label":1.025,
   "note":"Prepared basil pesto.",
@@ -4308,6 +4968,9 @@
   "clusters":{
    "usda":0.64
   },
+  "raw_clusters":{
+   "usda":0.634
+  },
   "label":0.574,
   "note":"Raw or frozen (unprepared) sweet corn kernels.",
   "passes":false,
@@ -4329,6 +4992,9 @@
 
   ],
   "clusters":{
+   "usda":0.203
+  },
+  "raw_clusters":{
    "usda":0.203
   },
   "label":null,
@@ -4354,6 +5020,9 @@
   "clusters":{
    "usda":0.996
   },
+  "raw_clusters":{
+   "usda":1.001
+  },
   "label":null,
   "note":"Plain tap\/bottled water. Mineral water and \"milk, water, juice\" combos excluded.",
   "passes":false,
@@ -4365,21 +5034,26 @@
   "ka_volume":"1 cup",
   "ka_grams":198,
   "ka_gpml":0.8369,
-  "consensus_gpml":0.7938,
-  "gap_pct":-5.1,
-  "lo99":0.6907,
-  "hi99":0.9124,
-  "n_tier1":4,
+  "consensus_gpml":0.8088,
+  "gap_pct":-3.4,
+  "lo99":0.6993,
+  "hi99":0.9354,
+  "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "bakefromscratch",
+   "imperialsugar",
    "usda"
   ],
   "clusters":{
    "bakefromscratch":0.83,
-   "fao-density":0.65,
    "imperialsugar":0.754,
    "usda":0.838
+  },
+  "raw_clusters":{
+   "bakefromscratch":0.845,
+   "imperialsugar":0.807,
+   "usda":0.847
   },
   "label":0.82,
   "note":"Plain white granulated sugar, incl. USDA Foundation brand samples. USDA\/AUSNUT \"granulated or lump\" food codes kept (cup measures can only be granulated).",
@@ -4406,6 +5080,10 @@
    "bakefromscratch":0.908,
    "usda":0.927
   },
+  "raw_clusters":{
+   "bakefromscratch":0.917,
+   "usda":0.931
+  },
   "label":null,
   "note":"Packed only: packing stated in the name (calculatorsite, sallys, atk, instacart, gowintools, Women's Weekly, bakefromscratch) or in the measure (USDA SR, CNF, nmsu). Rows with no packing stated (imperialsugar, umn, jennymorris, instacart\/calculatorsite plain, FNDDS NFS, AUSNUT \"not defined\") and \"lightly packed\" rows excluded. usu\/msstate rows are lost because their names (\"brown sugar\", \"Sugar, brown\") are shared with unpacked-ambiguous sources.",
   "passes":false,
@@ -4417,23 +5095,28 @@
   "ka_volume":"1 cup",
   "ka_grams":113,
   "ka_gpml":0.4776,
-  "consensus_gpml":0.5122,
-  "gap_pct":7.2,
-  "lo99":0.4493,
-  "hi99":0.5839,
-  "n_tier1":5,
+  "consensus_gpml":0.5167,
+  "gap_pct":8.2,
+  "lo99":0.4473,
+  "hi99":0.5968,
+  "n_tier1":4,
   "has_usda":true,
   "tier1_sides_with_ka":[
-   "cnf"
+
   ],
   "clusters":{
    "ausnut":0.515,
-   "cnf":0.476,
-   "fao-density":0.57,
+   "fao-density":0.546,
    "imperialsugar":0.53,
    "usda":0.505
   },
-  "label":0.518,
+  "raw_clusters":{
+   "ausnut":0.56,
+   "fao-density":0.56,
+   "imperialsugar":0.511,
+   "usda":0.507
+  },
+  "label":0.519,
   "note":"Unsifted or not stated (spooned\/scooped, the usual recipe convention). Sifted rows go to the sifted entry. AUSNUT \"icing mixture\" (contains starch) excluded; traditionaloven flour+icing sugar row excluded; umn \"sifted\"\/\"unsifted\" rows excluded (source notes flag OCR misalignment in that table).",
   "passes":false,
   "near":false
@@ -4457,7 +5140,11 @@
    "ausnut":0.752,
    "usda":0.889
   },
-  "label":0.829,
+  "raw_clusters":{
+   "ausnut":0.83,
+   "usda":0.893
+  },
+  "label":0.83,
   "note":"US turbinado plus \"raw sugar\" (instacart, Women's Weekly, AUSNUT), which is the same coarse light-brown crystal. AUSNUT \"low GI\" raw sugar excluded.",
   "passes":false,
   "near":false
@@ -4480,7 +5167,10 @@
   "clusters":{
    "ausnut":0.776
   },
-  "label":0.829,
+  "raw_clusters":{
+   "ausnut":0.83
+  },
+  "label":0.83,
   "note":"",
   "passes":false,
   "near":false
@@ -4502,6 +5192,9 @@
   ],
   "clusters":{
    "usda":0.601
+  },
+  "raw_clusters":{
+   "usda":0.61
   },
   "label":0.621,
   "note":"USDA \"Sugars, maple\" and CNF \"maple, hard\" (granulated\/crumbled maple sugar per tsp\/tbsp).",
@@ -4526,6 +5219,9 @@
   "clusters":{
    "usda":0.831
   },
+  "raw_clusters":{
+   "usda":0.844
+  },
   "label":0.848,
   "note":"",
   "passes":false,
@@ -4537,18 +5233,22 @@
   "ka_volume":"1 cup",
   "ka_grams":25,
   "ka_gpml":0.1057,
-  "consensus_gpml":0.1052,
-  "gap_pct":-0.4,
-  "lo99":0.0827,
-  "hi99":0.1338,
+  "consensus_gpml":0.1046,
+  "gap_pct":-1.1,
+  "lo99":0.0833,
+  "hi99":0.1313,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "usda"
   ],
   "clusters":{
-   "cnf":0.121,
+   "cnf":0.12,
    "usda":0.1
+  },
+  "raw_clusters":{
+   "cnf":0.124,
+   "usda":0.101
   },
   "label":0.102,
   "note":"Granular sucralose (cup-for-cup bulked). Splenda brown and sugar\/sucralose baking blends excluded.",
@@ -4563,16 +5263,21 @@
   "ka_gpml":1.4202,
   "consensus_gpml":1.3643,
   "gap_pct":-3.9,
-  "lo99":1.1402,
-  "hi99":1.6325,
+  "lo99":1.1407,
+  "hi99":1.6318,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
+   "everydaydelicious",
    "usda"
   ],
   "clusters":{
    "everydaydelicious":1.34,
-   "usda":1.416
+   "usda":1.415
+  },
+  "raw_clusters":{
+   "everydaydelicious":1.417,
+   "usda":1.428
   },
   "label":1.43,
   "note":"Liquid honey. Excludes gowintools \"Honey, molasses, syrups\" combined row.",
@@ -4585,17 +5290,20 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":85,
   "ka_gpml":1.4371,
-  "consensus_gpml":1.4122,
-  "gap_pct":-1.7,
-  "lo99":1.0707,
-  "hi99":1.8625,
+  "consensus_gpml":1.4112,
+  "gap_pct":-1.8,
+  "lo99":1.0724,
+  "hi99":1.8571,
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
    "usda"
   ],
   "clusters":{
-   "usda":1.412
+   "usda":1.411
+  },
+  "raw_clusters":{
+   "usda":1.424
   },
   "label":1.42,
   "note":"Regular\/fancy molasses. Blackstrap and AUSNUT \"treacle or molasses\" excluded.",
@@ -4620,6 +5328,9 @@
   "clusters":{
    "usda":1.382
   },
+  "raw_clusters":{
+   "usda":1.389
+  },
   "label":null,
   "note":"Light and dark corn syrup together (same density); high-fructose and table blends excluded.",
   "passes":false,
@@ -4631,19 +5342,20 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":156,
   "ka_gpml":1.3187,
-  "consensus_gpml":1.3469,
-  "gap_pct":2.1,
-  "lo99":1.0896,
-  "hi99":1.665,
-  "n_tier1":2,
+  "consensus_gpml":1.3247,
+  "gap_pct":0.5,
+  "lo99":1.0063,
+  "hi99":1.7438,
+  "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
-   "cnf",
    "usda"
   ],
   "clusters":{
-   "cnf":1.381,
-   "usda":1.324
+   "usda":1.325
+  },
+  "raw_clusters":{
+   "usda":1.332
   },
   "label":null,
   "note":"Pure maple syrup only; pancake\/table blends and maple-flavoured syrups excluded.",
@@ -4656,10 +5368,10 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":84,
   "ka_gpml":1.4202,
-  "consensus_gpml":1.0213,
+  "consensus_gpml":1.0206,
   "gap_pct":-28.1,
-  "lo99":0.7792,
-  "hi99":1.3386,
+  "lo99":0.7769,
+  "hi99":1.3407,
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -4667,6 +5379,9 @@
   ],
   "clusters":{
    "usda":1.021
+  },
+  "raw_clusters":{
+   "usda":1.03
   },
   "label":1.43,
   "note":"Includes AUSNUT \"light & dark\". USDA\/CNF agave 1\/4-cup rows look inconsistent with their own tsp rows; same food, kept.",
@@ -4679,10 +5394,10 @@
   "ka_volume":"2 tablespoons",
   "ka_grams":43,
   "ka_gpml":1.454,
-  "consensus_gpml":1.3369,
-  "gap_pct":-8.1,
-  "lo99":1.0689,
-  "hi99":1.6721,
+  "consensus_gpml":1.337,
+  "gap_pct":-8.0,
+  "lo99":1.0701,
+  "hi99":1.6703,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -4691,6 +5406,10 @@
   "clusters":{
    "ausnut":1.249,
    "usda":1.395
+  },
+  "raw_clusters":{
+   "ausnut":1.33,
+   "usda":1.407
   },
   "label":null,
   "note":"Barley malt syrup. Same food as \"Barley malt syrup\".",
@@ -4703,10 +5422,10 @@
   "ka_volume":"2 tablespoons",
   "ka_grams":42,
   "ka_gpml":1.4202,
-  "consensus_gpml":1.3369,
+  "consensus_gpml":1.337,
   "gap_pct":-5.9,
-  "lo99":1.0686,
-  "hi99":1.6726,
+  "lo99":1.0698,
+  "hi99":1.6708,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -4715,6 +5434,10 @@
   "clusters":{
    "ausnut":1.249,
    "usda":1.395
+  },
+  "raw_clusters":{
+   "ausnut":1.33,
+   "usda":1.407
   },
   "label":null,
   "note":"Same records as malt-syrup (KA lists both names).",
@@ -4727,10 +5450,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":42,
   "ka_gpml":0.355,
-  "consensus_gpml":0.3953,
-  "gap_pct":11.3,
-  "lo99":0.3242,
-  "hi99":0.482,
+  "consensus_gpml":0.3954,
+  "gap_pct":11.4,
+  "lo99":0.3244,
+  "hi99":0.4819,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -4740,7 +5463,11 @@
    "everydaydelicious":0.405,
    "usda":0.362
   },
-  "label":0.337,
+  "raw_clusters":{
+   "everydaydelicious":0.417,
+   "usda":0.362
+  },
+  "label":0.35,
   "note":"Natural or unspecified unsweetened cocoa (joyofbaking row covers natural or Dutch). Explicit Dutch-process rows go to cocoa-dutch.",
   "passes":false,
   "near":false
@@ -4765,6 +5492,10 @@
    "everydaydelicious":0.686,
    "usda":0.701
   },
+  "raw_clusters":{
+   "everydaydelicious":0.708,
+   "usda":0.714
+  },
   "label":0.97,
   "note":"Standard semisweet\/dark chips. Mini and large chips excluded by measure text; CNF 60 ml row without \"chips\" excluded. jennymorris \"regular and mini\" mixed row excluded.",
   "passes":false,
@@ -4787,6 +5518,9 @@
   ],
   "clusters":{
    "usda":0.718
+  },
+  "raw_clusters":{
+   "usda":0.731
   },
   "label":0.97,
   "note":"Semisweet mini chips. USDA SR rows restricted to the \"mini chips\" measure.",
@@ -4811,6 +5545,9 @@
   "clusters":{
    "usda":0.705
   },
+  "raw_clusters":{
+   "usda":0.719
+  },
   "label":0.97,
   "note":"Chips measures only. USDA SR \"1 tbsp\" (form not stated) excluded, which also drops the Hershey's label row (same bare \"1 tbsp\" measure).",
   "passes":false,
@@ -4822,18 +5559,22 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":142,
   "ka_gpml":1.2004,
-  "consensus_gpml":0.7117,
-  "gap_pct":-40.7,
-  "lo99":0.5172,
-  "hi99":0.9794,
+  "consensus_gpml":0.7671,
+  "gap_pct":-36.1,
+  "lo99":0.542,
+  "hi99":1.0855,
   "n_tier1":2,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "cnf":0.884,
+   "cnf":0.868,
    "usda":0.664
+  },
+  "raw_clusters":{
+   "cnf":0.93,
+   "usda":0.676
   },
   "label":null,
   "note":"Wrapped caramel candies measured whole in a cup; form not stated in sources (pieces assumed).",
@@ -4858,6 +5599,9 @@
   "clusters":{
    "usda":0.21
   },
+  "raw_clusters":{
+   "usda":0.211
+  },
   "label":0.181,
   "note":"Miniature marshmallows only; CNF\/USDA rows restricted to \"mini\"\/\"miniature\" measures.",
   "passes":false,
@@ -4869,10 +5613,10 @@
   "ka_volume":"1 cup",
   "ka_grams":123,
   "ka_gpml":0.5199,
-  "consensus_gpml":0.4002,
-  "gap_pct":-23.0,
-  "lo99":0.3059,
-  "hi99":0.5236,
+  "consensus_gpml":0.3999,
+  "gap_pct":-23.1,
+  "lo99":0.305,
+  "hi99":0.5244,
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -4880,6 +5624,9 @@
   ],
   "clusters":{
    "usda":0.4
+  },
+  "raw_clusters":{
+   "usda":0.404
   },
   "label":0.405,
   "note":"FNDDS \"Topping, marshmallow\" = jarred marshmallow creme.",
@@ -4892,10 +5639,10 @@
   "ka_volume":"1 tablespoon",
   "ka_grams":14,
   "ka_gpml":0.9468,
-  "consensus_gpml":0.8713,
+  "consensus_gpml":0.8707,
   "gap_pct":-8.0,
-  "lo99":0.6456,
-  "hi99":1.1757,
+  "lo99":0.6437,
+  "hi99":1.1776,
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -4903,6 +5650,9 @@
   ],
   "clusters":{
    "usda":0.871
+  },
+  "raw_clusters":{
+   "usda":0.879
   },
   "label":null,
   "note":"Pure vanilla extract; jennymorris \"Vanilla\" (1 tsp) assumed extract.",
@@ -4927,7 +5677,10 @@
   "clusters":{
    "usda":0.434
   },
-  "label":0.485,
+  "raw_clusters":{
+   "usda":0.44
+  },
+  "label":0.494,
   "note":"",
   "passes":false,
   "near":false
@@ -4938,19 +5691,25 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":85,
   "ka_gpml":1.4371,
-  "consensus_gpml":1.3447,
+  "consensus_gpml":1.3444,
   "gap_pct":-6.4,
-  "lo99":1.1088,
-  "hi99":1.6309,
+  "lo99":1.1098,
+  "hi99":1.6287,
   "n_tier1":3,
   "has_usda":true,
   "tier1_sides_with_ka":[
-
+   "ausnut",
+   "fao-density"
   ],
   "clusters":{
    "ausnut":1.315,
-   "fao-density":1.364,
-   "usda":1.341
+   "fao-density":1.365,
+   "usda":1.34
+  },
+  "raw_clusters":{
+   "ausnut":1.4,
+   "fao-density":1.381,
+   "usda":1.353
   },
   "label":1.351,
   "note":"Full-sugar jam\/preserves; jelly, reduced\/no-sugar, Double Fruit spreads excluded.",
@@ -4963,10 +5722,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":160,
   "ka_gpml":1.3526,
-  "consensus_gpml":1.1995,
-  "gap_pct":-11.3,
-  "lo99":0.9847,
-  "hi99":1.4613,
+  "consensus_gpml":1.1739,
+  "gap_pct":-13.2,
+  "lo99":0.9528,
+  "hi99":1.4462,
   "n_tier1":4,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -4974,9 +5733,15 @@
   ],
   "clusters":{
    "ausnut":0.892,
-   "cnf":1.232,
+   "cnf":1.162,
    "fao-density":1.245,
-   "usda":1.341
+   "usda":1.34
+  },
+  "raw_clusters":{
+   "ausnut":0.95,
+   "cnf":1.25,
+   "fao-density":1.26,
+   "usda":1.353
   },
   "label":1.25,
   "note":"Chocolate-hazelnut spread incl. Nutella-named rows (same food as the Nutella entry).",
@@ -4989,10 +5754,10 @@
   "ka_volume":"1\/2 cup",
   "ka_grams":149,
   "ka_gpml":1.2596,
-  "consensus_gpml":1.2613,
+  "consensus_gpml":1.2614,
   "gap_pct":0.1,
-  "lo99":0.947,
-  "hi99":1.6799,
+  "lo99":0.949,
+  "hi99":1.6767,
   "n_tier1":1,
   "has_usda":false,
   "tier1_sides_with_ka":[
@@ -5000,6 +5765,9 @@
   ],
   "clusters":{
    "fao-density":1.261
+  },
+  "raw_clusters":{
+   "fao-density":1.26
   },
   "label":null,
   "note":"",
@@ -5012,10 +5780,10 @@
   "ka_volume":"1 cup",
   "ka_grams":259,
   "ka_gpml":1.0947,
-  "consensus_gpml":0.9513,
-  "gap_pct":-13.1,
-  "lo99":0.7287,
-  "hi99":1.2418,
+  "consensus_gpml":0.9506,
+  "gap_pct":-13.2,
+  "lo99":0.7266,
+  "hi99":1.2438,
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
@@ -5023,6 +5791,9 @@
   ],
   "clusters":{
    "usda":0.951
+  },
+  "raw_clusters":{
+   "usda":0.959
   },
   "label":null,
   "note":"Firmly packed.",
@@ -5035,17 +5806,20 @@
   "ka_volume":"1\/4 cup",
   "ka_grams":100,
   "ka_gpml":1.6907,
-  "consensus_gpml":1.341,
+  "consensus_gpml":1.3401,
   "gap_pct":-20.7,
-  "lo99":1.0241,
-  "hi99":1.756,
+  "lo99":1.0211,
+  "hi99":1.7587,
   "n_tier1":1,
   "has_usda":true,
   "tier1_sides_with_ka":[
 
   ],
   "clusters":{
-   "usda":1.341
+   "usda":1.34
+  },
+  "raw_clusters":{
+   "usda":1.353
   },
   "label":1.495,
   "note":"No source data.",

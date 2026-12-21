@@ -7,7 +7,7 @@
   "usda": 227.0
  },
  "agreement_pct": 3.5,
- "rule": ">=2 independent origins, all within ±10% of consensus",
+ "rule": ">=2 independent origins, every pair within 10%",
  "note": "Whole raw pear, edible portion (core removed), with skin.",
  "observations": [
   {

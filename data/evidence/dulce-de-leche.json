@@ -1,15 +1,22 @@
 {
  "id": "dulce-de-leche",
  "name": "Dulce de leche",
- "gPerMl": 1.29,
+ "gPerMl": 1.2881,
  "scale": "physical",
- "cluster_values": {
+ "cluster_values_raw": {
+  "cnf": 1.3102,
+  "label": 1.2832,
+  "usda": 1.2764
+ },
+ "cluster_values_corrected": {
   "cnf": 1.3102,
   "label": 1.2833,
   "usda": 1.2765
  },
- "agreement_pct": 1.6,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 2.6,
+ "agreement_pct": 1.7,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "",
  "observations": [
   {

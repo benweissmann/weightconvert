@@ -1,14 +1,20 @@
 {
  "id": "strawberries-frozen",
  "name": "Strawberries (frozen, whole, unsweetened)",
- "gPerMl": 0.6194,
+ "gPerMl": 0.6196,
  "scale": "king-arthur",
- "cluster_values": {
-  "label": 0.5963,
+ "cluster_values_raw": {
+  "label": 0.5833,
+  "usda": 0.6298
+ },
+ "cluster_values_corrected": {
+  "label": 0.5967,
   "usda": 0.6371
  },
- "agreement_pct": 3.9,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 6.8,
+ "agreement_pct": 3.8,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "Frozen unsweetened, unthawed.",
  "observations": [
   {

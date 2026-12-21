@@ -1,15 +1,20 @@
 {
  "id": "marmalade",
  "name": "Orange marmalade",
- "gPerMl": 1.3596,
+ "gPerMl": 1.3431,
  "scale": "physical",
- "cluster_values": {
-  "cnf": 1.3925,
+ "cluster_values_raw": {
+  "label": 1.3333,
+  "usda": 1.3525
+ },
+ "cluster_values_corrected": {
   "label": 1.3334,
   "usda": 1.3526
  },
- "agreement_pct": 2.4,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 1.4,
+ "agreement_pct": 0.7,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "",
  "observations": [
   {
@@ -25,7 +30,7 @@
   },
   {
    "source": "cnf",
-   "cluster": "cnf",
+   "cluster": "usda",
    "tier": 1,
    "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
    "ingredient": "Sweets, jams and preserves, marmalade, orange",

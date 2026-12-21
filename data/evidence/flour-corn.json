@@ -1,15 +1,22 @@
 {
  "id": "flour-corn",
  "name": "Corn Flour (whole grain)",
- "gPerMl": 0.4704,
+ "gPerMl": 0.4699,
  "scale": "king-arthur",
- "cluster_values": {
+ "cluster_values_raw": {
+  "bobsredmill": 0.5241,
+  "label": 0.4997,
+  "usda": 0.4945
+ },
+ "cluster_values_corrected": {
   "bobsredmill": 0.4586,
-  "label": 0.4809,
+  "label": 0.4805,
   "usda": 0.4659
  },
- "agreement_pct": 2.6,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 4.8,
+ "agreement_pct": 2.5,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "Finely ground whole-grain corn (not cornstarch, not masa). Blue corn and degermed corn flour excluded.",
  "observations": [
   {

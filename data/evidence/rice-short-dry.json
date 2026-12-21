@@ -1,14 +1,20 @@
 {
  "id": "rice-short-dry",
  "name": "Rice (short-grain white, dry)",
- "gPerMl": 0.8425,
+ "gPerMl": 0.8429,
  "scale": "king-arthur",
- "cluster_values": {
-  "label": 0.796,
+ "cluster_values_raw": {
+  "label": 0.75,
+  "usda": 0.8453
+ },
+ "cluster_values_corrected": {
+  "label": 0.7964,
   "usda": 0.8733
  },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 9.7,
  "agreement_pct": 5.8,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "Uncooked short-grain (e.g. for rice pudding / Arborio-type).",
  "observations": [
   {

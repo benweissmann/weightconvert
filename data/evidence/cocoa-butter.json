@@ -3,12 +3,18 @@
  "name": "Cocoa butter",
  "gPerMl": 0.9136,
  "scale": "physical",
- "cluster_values": {
+ "cluster_values_raw": {
+  "ausnut": 0.9,
+  "usda": 0.9206
+ },
+ "cluster_values_corrected": {
   "ausnut": 0.9,
   "usda": 0.9205
  },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 2.3,
  "agreement_pct": 1.5,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "Source densities are for the fat itself (melted/solid block), not wafers or chopped pieces.",
  "observations": [
   {

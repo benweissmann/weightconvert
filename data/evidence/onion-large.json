@@ -7,7 +7,7 @@
   "usda": 150.0
  },
  "agreement_pct": 4.7,
- "rule": ">=2 independent origins, all within ±10% of consensus",
+ "rule": ">=2 independent origins, every pair within 10%",
  "note": "Yellow/brown cooking onion. USDA/CNF/AUSNUT are peeled edible portion (USDA medium 110 g); ATK/Nigella/Reluctant Gourmet are as-bought (\"before peeling\" per Reluctant Gourmet); ATK large 1 lb is an outlier.",
  "observations": [
   {

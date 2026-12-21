@@ -12,8 +12,8 @@ for g, cats in {
     'produce': ['fruit-fresh', 'vegetable', 'other']}.items():
     for c in cats: GROUP[c] = g
 
-# Sources whose values reproduce King Arthur's chart on >=50% of overlapping items (measured in
-# research/reports/source_copying.md). They are treated as King Arthur copies and never used as evidence.
+# Sources whose values reproduce King Arthur's chart on >=50% of overlapping items (measured by
+# research/scripts/source_copying.py; see research/reports/source_copying.md). They are treated as King Arthur copies and never used as evidence.
 KA_COPY_SOURCES = {'instacart', 'gowintools', 'landolakes', 'taste-za', 'quaker'}
 KA_JSON = '/home/user/weightconvert/data/ingredients.json'
 
@@ -22,7 +22,12 @@ def entries():
     return {e['id']: e for e in E}
 
 def ka_table():
-    ka = {r['name']: r for r in json.load(open(KA_JSON))}
+    """King Arthur's own values: rows with origin king-arthur, or the original value kept on an override row."""
+    ka = {}
+    for r in json.load(open(KA_JSON)):
+        o = r.get('origin', 'king-arthur')
+        if o == 'king-arthur': ka[r['name']] = r
+        elif o == 'override': ka[r['name']] = dict(r, grams=r['kaGrams'], gPerMl=r['kaGPerMl'])
     return ka
 
 def load_evidence(volume=True):

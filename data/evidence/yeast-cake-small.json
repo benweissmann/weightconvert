@@ -7,7 +7,7 @@
   "usda": 17.0
  },
  "agreement_pct": 0.0,
- "rule": ">=2 independent origins, all within ±10% of consensus",
+ "rule": ">=2 independent origins, every pair within 10%",
  "note": "Compressed yeast cake, 0.6 oz.",
  "observations": [
   {

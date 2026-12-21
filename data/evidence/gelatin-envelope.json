@@ -7,7 +7,7 @@
   "usda": 7.0
  },
  "agreement_pct": 0.0,
- "rule": ">=2 independent origins, all within ±10% of consensus",
+ "rule": ">=2 independent origins, every pair within 10%",
  "note": "Unflavored gelatin envelope (~7 g, ~2-1/4 tsp). USDA \"1 package (1 oz)\" is a multi-envelope box, excluded.",
  "observations": [
   {

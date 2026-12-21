@@ -1,14 +1,20 @@
 {
  "id": "margarine",
  "name": "Margarine (stick)",
- "gPerMl": 0.9441,
+ "gPerMl": 0.9442,
  "scale": "physical",
- "cluster_values": {
+ "cluster_values_raw": {
+  "label": 0.9333,
+  "usda": 0.9547
+ },
+ "cluster_values_corrected": {
   "label": 0.9333,
   "usda": 0.9548
  },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 2.3,
  "agreement_pct": 1.2,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "80% fat stick margarine; spreads, tubs, light excluded.",
  "observations": [
   {
@@ -186,17 +192,6 @@
    "grams": 227.0,
    "gPerMl": 0.9595,
    "snippet": "\"88719\",\"171435\",\"2\",\"1\",\"9999\",\"\",\"cup\",\"227\",\"\",\"\",\"\""
-  },
-  {
-   "source": "usda-sr",
-   "cluster": "usda",
-   "tier": 1,
-   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
-   "ingredient": "Margarine, regular, 80% fat, composite, stick, with salt, with added vitamin D",
-   "measure": "1 teaspoon",
-   "grams": 4.0,
-   "gPerMl": 0.8115,
-   "snippet": "\"88720\",\"171435\",\"3\",\"1\",\"9999\",\"\",\"teaspoon\",\"4\",\"\",\"\",\"\""
   },
   {
    "source": "usda-sr",

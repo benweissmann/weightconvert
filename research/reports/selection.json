@@ -13,6 +13,10 @@
    "clusters": {
     "usda": 1.0313
    },
+   "raw_clusters": {
+    "usda": 1.0313
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Plain 2% milk."
@@ -30,6 +34,10 @@
    "clusters": {
     "usda": 1.035
    },
+   "raw_clusters": {
+    "usda": 1.035
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Plain skim milk."
@@ -47,6 +55,10 @@
    "clusters": {
     "usda": 1.0725
    },
+   "raw_clusters": {
+    "usda": 1.0725
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Fat-free evaporated milk, undiluted."
@@ -57,7 +69,7 @@
    "category": "dairy",
    "group": "dense",
    "accepted": true,
-   "gpml": 0.2878,
+   "gpml": 0.2879,
    "band_pct": 0.0,
    "n_clusters": 2,
    "n_tier1": 1,
@@ -65,6 +77,11 @@
     "label": 0.2878,
     "usda": 0.2879
    },
+   "raw_clusters": {
+    "label": 0.2878,
+    "usda": 0.2879
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Instant (agglomerated) nonfat dry milk, e.g. Carnation; much lighter than regular."
@@ -82,6 +99,10 @@
    "clusters": {
     "usda": 1.0313
    },
+   "raw_clusters": {
+    "usda": 1.0313
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Carton almond milk (sweetened or not)."
@@ -99,6 +120,10 @@
    "clusters": {
     "usda": 1.0313
    },
+   "raw_clusters": {
+    "usda": 1.0313
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Carton oat milk."
@@ -116,6 +141,10 @@
    "clusters": {
     "usda": 1.0292
    },
+   "raw_clusters": {
+    "usda": 1.0292
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Plain soy milk."
@@ -133,6 +162,10 @@
    "clusters": {
     "usda": 1.0113
    },
+   "raw_clusters": {
+    "usda": 1.0112
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Liquid light whipping cream ~30-33% fat."
@@ -142,15 +175,18 @@
    "name": "Light cream",
    "category": "dairy",
    "group": "dense",
-   "accepted": true,
-   "gpml": 1.0074,
-   "band_pct": 0.7,
-   "n_clusters": 2,
-   "n_tier1": 2,
+   "accepted": false,
+   "gpml": 1.0144,
+   "band_pct": 0.0,
+   "n_clusters": 1,
+   "n_tier1": 1,
    "clusters": {
-    "fao-density": 1.0,
     "usda": 1.0144
    },
+   "raw_clusters": {
+    "usda": 1.0144
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Light/table/coffee cream ~15-20% fat."
@@ -169,6 +205,11 @@
     "label": 1.0,
     "usda": 1.0178
    },
+   "raw_clusters": {
+    "label": 1.0,
+    "usda": 1.0178
+   },
+   "spread_pct": 1.8,
    "dropped": [],
    "scale": "physical",
    "note": "Plain half-and-half."
@@ -178,7 +219,7 @@
    "name": "Whipped cream",
    "category": "dairy",
    "group": "dense",
-   "accepted": true,
+   "accepted": false,
    "gpml": 0.5276,
    "band_pct": 8.0,
    "n_clusters": 2,
@@ -187,6 +228,11 @@
     "ausnut": 0.57,
     "usda": 0.5072
    },
+   "raw_clusters": {
+    "ausnut": 0.57,
+    "usda": 0.5072
+   },
+   "spread_pct": 12.4,
    "dropped": [],
    "scale": "physical",
    "note": "Homemade whipped cream volume; fluid-cream records restricted to their \"whipped\" measures. Aerosol topping excluded."
@@ -197,8 +243,8 @@
    "category": "dairy",
    "group": "dense",
    "accepted": false,
-   "gpml": 1.0804,
-   "band_pct": 14.4,
+   "gpml": 1.0843,
+   "band_pct": 14.8,
    "n_clusters": 4,
    "n_tier1": 3,
    "clusters": {
@@ -207,6 +253,13 @@
     "label": 0.9444,
     "usda": 1.04
    },
+   "raw_clusters": {
+    "cnf": 1.0101,
+    "everydaydelicious": 1.1875,
+    "label": 0.9444,
+    "usda": 1.04
+   },
+   "spread_pct": 25.7,
    "dropped": [],
    "scale": "physical",
    "note": "Plain strained Greek yogurt."
@@ -216,15 +269,18 @@
    "name": "Kefir (plain)",
    "category": "dairy",
    "group": "dense",
-   "accepted": true,
-   "gpml": 0.9842,
-   "band_pct": 4.6,
-   "n_clusters": 2,
-   "n_tier1": 2,
+   "accepted": false,
+   "gpml": 1.0292,
+   "band_pct": 0.0,
+   "n_clusters": 1,
+   "n_tier1": 1,
    "clusters": {
-    "cnf": 0.9417,
     "usda": 1.0292
    },
+   "raw_clusters": {
+    "usda": 1.0292
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Plain cultured kefir."
@@ -235,14 +291,19 @@
    "category": "cheese",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.6254,
-   "band_pct": 44.1,
+   "gpml": 0.6898,
+   "band_pct": 29.8,
    "n_clusters": 2,
    "n_tier1": 2,
    "clusters": {
-    "cnf": 0.9012,
+    "cnf": 0.8951,
     "usda": 0.584
    },
+   "raw_clusters": {
+    "cnf": 0.947,
+    "usda": 0.5917
+   },
+   "spread_pct": 53.3,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Soft fresh goat cheese (ch\u00e8vre), crumbled."
@@ -253,14 +314,19 @@
    "category": "cheese",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.5088,
+   "gpml": 0.509,
    "band_pct": 12.7,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.4517,
+    "label": 0.4518,
     "usda": 0.5632
    },
+   "raw_clusters": {
+    "label": 0.4667,
+    "usda": 0.5706
+   },
+   "spread_pct": 24.7,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Crumbled blue cheese."
@@ -271,14 +337,19 @@
    "category": "cheese",
    "group": "chunky",
    "accepted": true,
-   "gpml": 0.4396,
-   "band_pct": 2.7,
+   "gpml": 0.4373,
+   "band_pct": 3.3,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.4517,
-    "usda": 0.4296
+    "label": 0.4518,
+    "usda": 0.4255
    },
+   "raw_clusters": {
+    "label": 0.4667,
+    "usda": 0.4311
+   },
+   "spread_pct": 6.2,
    "dropped": [],
    "scale": "king-arthur",
    "note": "USDA Foundation pre-shredded bagged cheddar (Kraft and store brands), 1 cup."
@@ -296,6 +367,10 @@
    "clusters": {
     "usda": 0.4505
    },
+   "raw_clusters": {
+    "usda": 0.4565
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Shredded Gruy\u00e8re."
@@ -314,6 +389,11 @@
     "ausnut": 0.4972,
     "everydaydelicious": 0.3721
    },
+   "raw_clusters": {
+    "ausnut": 0.5,
+    "everydaydelicious": 0.375
+   },
+   "spread_pct": 33.6,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Freshly grated on a rasp/small holes; fluffy, lighter than canister grated."
@@ -324,15 +404,21 @@
    "category": "cheese",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.3851,
-   "band_pct": 17.3,
+   "gpml": 0.3875,
+   "band_pct": 16.6,
    "n_clusters": 3,
    "n_tier1": 2,
    "clusters": {
-    "cnf": 0.4022,
-    "label": 0.4517,
-    "usda": 0.3336
+    "cnf": 0.3995,
+    "label": 0.4518,
+    "usda": 0.3337
    },
+   "raw_clusters": {
+    "cnf": 0.4226,
+    "label": 0.4667,
+    "usda": 0.3381
+   },
+   "spread_pct": 35.4,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Shredded Parmesan."
@@ -343,14 +429,19 @@
    "category": "cheese",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.3357,
-   "band_pct": 19.8,
+   "gpml": 0.3537,
+   "band_pct": 12.9,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "cnf": 0.4022,
-    "label": 0.3226
+    "cnf": 0.3995,
+    "label": 0.3227
    },
+   "raw_clusters": {
+    "cnf": 0.4227,
+    "label": 0.3333
+   },
+   "spread_pct": 23.8,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Grated Romano."
@@ -369,6 +460,11 @@
     "label": 1.0025,
     "usda": 1.0271
    },
+   "raw_clusters": {
+    "label": 1.0025,
+    "usda": 1.0271
+   },
+   "spread_pct": 2.4,
    "dropped": [],
    "scale": "physical",
    "note": "Raw whole egg, beaten, by volume."
@@ -387,6 +483,11 @@
     "label": 1.0222,
     "usda": 1.0271
    },
+   "raw_clusters": {
+    "label": 1.0222,
+    "usda": 1.0271
+   },
+   "spread_pct": 0.5,
    "dropped": [],
    "scale": "physical",
    "note": "Raw egg whites (fresh or carton), by volume."
@@ -396,15 +497,18 @@
    "name": "Egg yolks (by volume)",
    "category": "egg",
    "group": "dense",
-   "accepted": true,
-   "gpml": 1.0074,
-   "band_pct": 3.9,
-   "n_clusters": 2,
-   "n_tier1": 2,
+   "accepted": false,
+   "gpml": 1.0271,
+   "band_pct": 0.0,
+   "n_clusters": 1,
+   "n_tier1": 1,
    "clusters": {
-    "ausnut": 0.97,
     "usda": 1.0271
    },
+   "raw_clusters": {
+    "usda": 1.0271
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Raw egg yolks by volume."
@@ -415,7 +519,7 @@
    "category": "egg",
    "group": "dense",
    "accepted": true,
-   "gpml": 0.3438,
+   "gpml": 0.3441,
    "band_pct": 1.8,
    "n_clusters": 2,
    "n_tier1": 2,
@@ -423,6 +527,11 @@
     "fao-density": 0.35,
     "usda": 0.3381
    },
+   "raw_clusters": {
+    "fao-density": 0.35,
+    "usda": 0.3381
+   },
+   "spread_pct": 3.5,
    "dropped": [],
    "scale": "physical",
    "note": "Unsifted."
@@ -433,8 +542,8 @@
    "category": "egg",
    "group": "dense",
    "accepted": true,
-   "gpml": 1.0249,
-   "band_pct": 3.5,
+   "gpml": 1.0216,
+   "band_pct": 3.8,
    "n_clusters": 3,
    "n_tier1": 2,
    "clusters": {
@@ -442,6 +551,12 @@
     "label": 0.9992,
     "usda": 1.0144
    },
+   "raw_clusters": {
+    "cnf": 1.0609,
+    "label": 0.9992,
+    "usda": 1.0144
+   },
+   "spread_pct": 6.2,
    "dropped": [],
    "scale": "physical",
    "note": "Egg Beaters-style liquid egg product."
@@ -452,7 +567,7 @@
    "category": "fat",
    "group": "dense",
    "accepted": true,
-   "gpml": 0.9441,
+   "gpml": 0.9442,
    "band_pct": 1.2,
    "n_clusters": 2,
    "n_tier1": 1,
@@ -460,6 +575,11 @@
     "label": 0.9333,
     "usda": 0.9548
    },
+   "raw_clusters": {
+    "label": 0.9333,
+    "usda": 0.9547
+   },
+   "spread_pct": 2.3,
    "dropped": [],
    "scale": "physical",
    "note": "80% fat stick margarine; spreads, tubs, light excluded."
@@ -478,6 +598,11 @@
     "ausnut": 0.9,
     "usda": 0.9205
    },
+   "raw_clusters": {
+    "ausnut": 0.9,
+    "usda": 0.9206
+   },
+   "spread_pct": 2.3,
    "dropped": [],
    "scale": "physical",
    "note": "Source densities are for the fat itself (melted/solid block), not wafers or chopped pieces."
@@ -488,7 +613,7 @@
    "category": "oil",
    "group": "dense",
    "accepted": true,
-   "gpml": 0.9273,
+   "gpml": 0.9272,
    "band_pct": 0.7,
    "n_clusters": 2,
    "n_tier1": 1,
@@ -496,6 +621,11 @@
     "label": 0.9333,
     "usda": 0.9214
    },
+   "raw_clusters": {
+    "label": 0.9333,
+    "usda": 0.9214
+   },
+   "spread_pct": 1.3,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -506,16 +636,21 @@
    "category": "oil",
    "group": "dense",
    "accepted": true,
-   "gpml": 0.9648,
-   "band_pct": 8.6,
-   "n_clusters": 4,
-   "n_tier1": 3,
+   "gpml": 0.938,
+   "band_pct": 2.3,
+   "n_clusters": 3,
+   "n_tier1": 2,
    "clusters": {
-    "cnf": 1.0482,
     "fao-density": 0.96,
     "label": 0.9333,
     "usda": 0.9207
    },
+   "raw_clusters": {
+    "fao-density": 0.96,
+    "label": 0.9333,
+    "usda": 0.9207
+   },
+   "spread_pct": 4.3,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -526,7 +661,7 @@
    "category": "oil",
    "group": "dense",
    "accepted": true,
-   "gpml": 0.9273,
+   "gpml": 0.9272,
    "band_pct": 0.7,
    "n_clusters": 2,
    "n_tier1": 1,
@@ -534,6 +669,11 @@
     "label": 0.9333,
     "usda": 0.9214
    },
+   "raw_clusters": {
+    "label": 0.9333,
+    "usda": 0.9214
+   },
+   "spread_pct": 1.3,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -544,7 +684,7 @@
    "category": "oil",
    "group": "dense",
    "accepted": true,
-   "gpml": 0.9266,
+   "gpml": 0.9265,
    "band_pct": 0.7,
    "n_clusters": 2,
    "n_tier1": 1,
@@ -552,6 +692,11 @@
     "label": 0.9333,
     "usda": 0.92
    },
+   "raw_clusters": {
+    "label": 0.9333,
+    "usda": 0.92
+   },
+   "spread_pct": 1.5,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -570,6 +715,11 @@
     "label": 0.9333,
     "usda": 0.9207
    },
+   "raw_clusters": {
+    "label": 0.9333,
+    "usda": 0.9207
+   },
+   "spread_pct": 1.4,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -580,7 +730,7 @@
    "category": "oil",
    "group": "dense",
    "accepted": true,
-   "gpml": 0.9273,
+   "gpml": 0.9272,
    "band_pct": 0.7,
    "n_clusters": 2,
    "n_tier1": 1,
@@ -588,6 +738,11 @@
     "label": 0.9333,
     "usda": 0.9214
    },
+   "raw_clusters": {
+    "label": 0.9333,
+    "usda": 0.9214
+   },
+   "spread_pct": 1.3,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -605,6 +760,10 @@
    "clusters": {
     "usda": 0.6048
    },
+   "raw_clusters": {
+    "usda": 0.6129
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole blanched almonds."
@@ -622,6 +781,10 @@
    "clusters": {
     "usda": 0.3337
    },
+   "raw_clusters": {
+    "usda": 0.3381
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -632,14 +795,19 @@
    "category": "nut",
    "group": "chunky",
    "accepted": true,
-   "gpml": 0.5038,
+   "gpml": 0.5039,
    "band_pct": 4.1,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.4839,
+    "label": 0.484,
     "usda": 0.5214
    },
+   "raw_clusters": {
+    "label": 0.5,
+    "usda": 0.5283
+   },
+   "spread_pct": 7.7,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -650,14 +818,19 @@
    "category": "nut",
    "group": "chunky",
    "accepted": true,
-   "gpml": 0.4816,
+   "gpml": 0.4817,
    "band_pct": 0.5,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.4839,
+    "label": 0.484,
     "usda": 0.4797
    },
+   "raw_clusters": {
+    "label": 0.5,
+    "usda": 0.4861
+   },
+   "spread_pct": 0.9,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -675,6 +848,10 @@
    "clusters": {
     "usda": 0.3129
    },
+   "raw_clusters": {
+    "usda": 0.317
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Home-ground hazelnuts (not commercial hazelnut flour)."
@@ -685,16 +862,23 @@
    "category": "nut",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.5524,
-   "band_pct": 15.2,
+   "gpml": 0.5533,
+   "band_pct": 15.0,
    "n_clusters": 4,
    "n_tier1": 3,
    "clusters": {
     "ausnut": 0.6364,
-    "cnf": 0.5632,
-    "label": 0.4839,
+    "cnf": 0.5593,
+    "label": 0.484,
     "usda": 0.5548
    },
+   "raw_clusters": {
+    "ausnut": 0.64,
+    "cnf": 0.5917,
+    "label": 0.5,
+    "usda": 0.5622
+   },
+   "spread_pct": 31.5,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole shelled Brazil nuts."
@@ -712,6 +896,10 @@
    "clusters": {
     "usda": 0.5965
    },
+   "raw_clusters": {
+    "usda": 0.6044
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Roasted, shelled chestnuts."
@@ -722,16 +910,21 @@
    "category": "seed",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.6095,
-   "band_pct": 47.0,
-   "n_clusters": 4,
-   "n_tier1": 3,
+   "gpml": 0.6267,
+   "band_pct": 12.5,
+   "n_clusters": 3,
+   "n_tier1": 2,
    "clusters": {
     "ausnut": 0.5569,
-    "cnf": 0.4146,
-    "label": 0.6452,
+    "label": 0.6453,
     "usda": 0.6671
    },
+   "raw_clusters": {
+    "ausnut": 0.56,
+    "label": 0.6667,
+    "usda": 0.676
+   },
+   "spread_pct": 19.8,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Hulled hemp seeds."
@@ -742,7 +935,7 @@
    "category": "nutbutter",
    "group": "dense",
    "accepted": true,
-   "gpml": 1.0744,
+   "gpml": 1.0745,
    "band_pct": 0.7,
    "n_clusters": 2,
    "n_tier1": 1,
@@ -750,6 +943,11 @@
     "label": 1.0666,
     "usda": 1.082
    },
+   "raw_clusters": {
+    "label": 1.0667,
+    "usda": 1.082
+   },
+   "spread_pct": 1.4,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -759,19 +957,21 @@
    "name": "Sunflower seed butter",
    "category": "nutbutter",
    "group": "dense",
-   "accepted": false,
+   "accepted": true,
    "gpml": 1.0742,
    "band_pct": 0.7,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "cnf": 0.5189,
     "label": 1.0666,
     "usda": 1.0816
    },
-   "dropped": [
-    "cnf"
-   ],
+   "raw_clusters": {
+    "label": 1.0667,
+    "usda": 1.0815
+   },
+   "spread_pct": 1.4,
+   "dropped": [],
    "scale": "physical",
    "note": ""
   },
@@ -781,15 +981,19 @@
    "category": "coconut",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.3831,
-   "band_pct": 28.7,
-   "n_clusters": 3,
-   "n_tier1": 2,
+   "gpml": 0.3907,
+   "band_pct": 23.9,
+   "n_clusters": 2,
+   "n_tier1": 1,
    "clusters": {
-    "cnf": 0.2977,
-    "label": 0.4839,
-    "usda": 0.3292
+    "label": 0.484,
+    "usda": 0.326
    },
+   "raw_clusters": {
+    "label": 0.5,
+    "usda": 0.3303
+   },
+   "spread_pct": 48.5,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Sweetened flaked (Angel Flake-type)."
@@ -800,14 +1004,19 @@
    "category": "flour",
    "group": "flour",
    "accepted": true,
-   "gpml": 0.5242,
-   "band_pct": 4.1,
+   "gpml": 0.5248,
+   "band_pct": 4.0,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.505,
+    "label": 0.5046,
     "usda": 0.5455
    },
+   "raw_clusters": {
+    "label": 0.5248,
+    "usda": 0.5791
+   },
+   "spread_pct": 8.1,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Unsifted. Generic US cake flour (predominantly bleached, e.g. Swans Down). msstate \"Flour, cake\" excluded (sifted status unknown)."
@@ -825,6 +1034,10 @@
    "clusters": {
     "bakefromscratch": 0.4167
    },
+   "raw_clusters": {
+    "bakefromscratch": 0.4227
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Sifted cake flour (name or measure says sifted)."
@@ -844,6 +1057,12 @@
     "bobsredmill": 0.4438,
     "usda": 0.5097
    },
+   "raw_clusters": {
+    "ausnut": 0.44,
+    "bobsredmill": 0.5072,
+    "usda": 0.541
+   },
+   "spread_pct": 19.3,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Dark rye; AUSNUT wholemeal rye flour included (whole-grain rye, fine grind)."
@@ -862,6 +1081,11 @@
     "bobsredmill": 0.5917,
     "usda": 0.4745
    },
+   "raw_clusters": {
+    "bobsredmill": 0.6763,
+    "usda": 0.5037
+   },
+   "spread_pct": 24.7,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Proso millet flour; FAO finger-millet flour excluded (different grain)."
@@ -872,15 +1096,21 @@
    "category": "flour",
    "group": "flour",
    "accepted": false,
-   "gpml": 0.5163,
-   "band_pct": 16.6,
+   "gpml": 0.5236,
+   "band_pct": 12.1,
    "n_clusters": 3,
    "n_tier1": 2,
    "clusters": {
     "bobsredmill": 0.5178,
-    "fao-density": 0.4428,
-    "label": 0.5544
+    "fao-density": 0.4669,
+    "label": 0.5539
    },
+   "raw_clusters": {
+    "bobsredmill": 0.5917,
+    "fao-density": 0.55,
+    "label": 0.5761
+   },
+   "spread_pct": 18.6,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -891,15 +1121,21 @@
    "category": "flour",
    "group": "flour",
    "accepted": true,
-   "gpml": 0.4704,
-   "band_pct": 2.6,
+   "gpml": 0.4699,
+   "band_pct": 2.5,
    "n_clusters": 3,
    "n_tier1": 2,
    "clusters": {
     "bobsredmill": 0.4586,
-    "label": 0.4809,
+    "label": 0.4805,
     "usda": 0.4659
    },
+   "raw_clusters": {
+    "bobsredmill": 0.5241,
+    "label": 0.4997,
+    "usda": 0.4945
+   },
+   "spread_pct": 4.8,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Finely ground whole-grain corn (not cornstarch, not masa). Blue corn and degermed corn flour excluded."
@@ -910,16 +1146,23 @@
    "category": "starch",
    "group": "flour",
    "accepted": true,
-   "gpml": 0.5131,
+   "gpml": 0.513,
    "band_pct": 3.8,
    "n_clusters": 4,
    "n_tier1": 3,
    "clusters": {
     "ausnut": 0.4951,
     "bobsredmill": 0.5326,
-    "label": 0.5132,
+    "label": 0.5128,
     "usda": 0.5097
    },
+   "raw_clusters": {
+    "ausnut": 0.51,
+    "bobsredmill": 0.6087,
+    "label": 0.5333,
+    "usda": 0.541
+   },
+   "spread_pct": 7.6,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -930,14 +1173,19 @@
    "category": "other",
    "group": "produce",
    "accepted": false,
-   "gpml": 0.6311,
-   "band_pct": 14.4,
+   "gpml": 0.6316,
+   "band_pct": 13.9,
    "n_clusters": 2,
    "n_tier1": 2,
    "clusters": {
     "ausnut": 0.6479,
-    "fao-density": 0.5517
+    "fao-density": 0.5546
    },
+   "raw_clusters": {
+    "ausnut": 0.65,
+    "fao-density": 0.72
+   },
+   "spread_pct": 16.8,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Unflavored powdered gelatin; dessert mixes excluded."
@@ -948,14 +1196,17 @@
    "category": "other",
    "group": "produce",
    "accepted": false,
-   "gpml": 0.7137,
-   "band_pct": 14.6,
-   "n_clusters": 2,
+   "gpml": 0.6479,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "ausnut": 0.6479,
-    "label": 0.8178
+    "ausnut": 0.6479
    },
+   "raw_clusters": {
+    "ausnut": 0.65
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Dry powdered pectin; liquid pectin excluded."
@@ -966,14 +1217,19 @@
    "category": "grain",
    "group": "grain",
    "accepted": true,
-   "gpml": 0.8425,
+   "gpml": 0.8429,
    "band_pct": 5.8,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.796,
+    "label": 0.7964,
     "usda": 0.8733
    },
+   "raw_clusters": {
+    "label": 0.75,
+    "usda": 0.8453
+   },
+   "spread_pct": 9.7,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Uncooked short-grain (e.g. for rice pudding / Arborio-type)."
@@ -984,14 +1240,19 @@
    "category": "grain",
    "group": "grain",
    "accepted": true,
-   "gpml": 0.8032,
+   "gpml": 0.8034,
    "band_pct": 0.9,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.796,
+    "label": 0.7964,
     "usda": 0.8078
    },
+   "raw_clusters": {
+    "label": 0.75,
+    "usda": 0.7819
+   },
+   "spread_pct": 1.4,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Uncooked long-grain brown rice."
@@ -1001,15 +1262,18 @@
    "name": "Rye berries",
    "category": "grain",
    "group": "grain",
-   "accepted": true,
-   "gpml": 0.7359,
-   "band_pct": 0.7,
-   "n_clusters": 2,
-   "n_tier1": 2,
+   "accepted": false,
+   "gpml": 0.7379,
+   "band_pct": 0.0,
+   "n_clusters": 1,
+   "n_tier1": 1,
    "clusters": {
-    "fao-density": 0.7312,
     "usda": 0.7379
    },
+   "raw_clusters": {
+    "usda": 0.7143
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole rye kernels."
@@ -1020,14 +1284,19 @@
    "category": "grain",
    "group": "grain",
    "accepted": false,
-   "gpml": 0.4935,
-   "band_pct": 10.9,
+   "gpml": 0.4934,
+   "band_pct": 10.5,
    "n_clusters": 2,
    "n_tier1": 2,
    "clusters": {
-    "fao-density": 0.4451,
+    "fao-density": 0.4466,
     "usda": 0.5153
    },
+   "raw_clusters": {
+    "fao-density": 0.42,
+    "usda": 0.4987
+   },
+   "spread_pct": 15.4,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -1037,15 +1306,20 @@
    "name": "Cornmeal (self-rising)",
    "category": "grain",
    "group": "grain",
-   "accepted": true,
-   "gpml": 0.5736,
+   "accepted": false,
+   "gpml": 0.5739,
    "band_pct": 8.1,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.5307,
+    "label": 0.5309,
     "usda": 0.6026
    },
+   "raw_clusters": {
+    "label": 0.5,
+    "usda": 0.5833
+   },
+   "spread_pct": 13.5,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Self-rising cornmeal (degermed + leavening). Bolted and \"with wheat flour added\" (mix) rows excluded."
@@ -1056,15 +1330,19 @@
    "category": "grain",
    "group": "grain",
    "accepted": true,
-   "gpml": 0.6758,
-   "band_pct": 1.5,
-   "n_clusters": 3,
-   "n_tier1": 2,
+   "gpml": 0.6754,
+   "band_pct": 1.4,
+   "n_clusters": 2,
+   "n_tier1": 1,
    "clusters": {
-    "fao-density": 0.6782,
-    "label": 0.666,
+    "label": 0.6663,
     "usda": 0.6811
    },
+   "raw_clusters": {
+    "label": 0.6275,
+    "usda": 0.6593
+   },
+   "spread_pct": 2.2,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Dry regular/quick corn (hominy) grits; instant excluded."
@@ -1075,13 +1353,17 @@
    "category": "cereal",
    "group": "grain",
    "accepted": false,
-   "gpml": 0.4775,
+   "gpml": 0.4728,
    "band_pct": 0.0,
    "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "cnf": 0.4775
+    "cnf": 0.4728
    },
+   "raw_clusters": {
+    "cnf": 0.4861
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -1097,9 +1379,14 @@
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.4863,
+    "label": 0.4865,
     "usda": 0.489
    },
+   "raw_clusters": {
+    "label": 0.4581,
+    "usda": 0.4734
+   },
+   "spread_pct": 0.5,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Crushed chocolate wafer cookies."
@@ -1117,6 +1404,10 @@
    "clusters": {
     "usda": 0.3493
    },
+   "raw_clusters": {
+    "usda": 0.3381
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "USDA row is the \"lower fat\" vanilla wafer; only crumb measures."
@@ -1134,6 +1425,10 @@
    "clusters": {
     "usda": 0.3057
    },
+   "raw_clusters": {
+    "usda": 0.2959
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Crushed saltines."
@@ -1151,6 +1446,10 @@
    "clusters": {
     "usda": 0.2634
    },
+   "raw_clusters": {
+    "usda": 0.255
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Crushed Ritz-type butter crackers."
@@ -1160,16 +1459,22 @@
    "name": "Cornflakes (whole)",
    "category": "cereal",
    "group": "grain",
-   "accepted": true,
-   "gpml": 0.1224,
-   "band_pct": 6.8,
+   "accepted": false,
+   "gpml": 0.1225,
+   "band_pct": 6.5,
    "n_clusters": 3,
    "n_tier1": 2,
    "clusters": {
-    "fao-density": 0.1146,
+    "fao-density": 0.115,
     "label": 0.1282,
     "usda": 0.1223
    },
+   "raw_clusters": {
+    "fao-density": 0.1082,
+    "label": 0.1208,
+    "usda": 0.1183
+   },
+   "spread_pct": 11.5,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole uncrushed cornflakes."
@@ -1180,13 +1485,17 @@
    "category": "cereal",
    "group": "grain",
    "accepted": false,
-   "gpml": 0.3651,
+   "gpml": 0.3615,
    "band_pct": 0.0,
    "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "cnf": 0.3651
+    "cnf": 0.3615
    },
+   "raw_clusters": {
+    "cnf": 0.3716
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "CNF Kellogg's Corn Flakes, crumbs measure only."
@@ -1197,15 +1506,21 @@
    "category": "cereal",
    "group": "grain",
    "accepted": false,
-   "gpml": 0.0767,
-   "band_pct": 38.2,
+   "gpml": 0.077,
+   "band_pct": 38.1,
    "n_clusters": 3,
    "n_tier1": 2,
    "clusters": {
-    "fao-density": 0.106,
-    "label": 0.0706,
+    "fao-density": 0.1063,
+    "label": 0.0707,
     "usda": 0.0706
    },
+   "raw_clusters": {
+    "fao-density": 0.1,
+    "label": 0.0665,
+    "usda": 0.0683
+   },
+   "spread_pct": 50.6,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Unsweetened puffed whole-grain rice (Quaker-type), lighter than crisped rice."
@@ -1224,6 +1539,11 @@
     "ausnut": 0.9253,
     "usda": 0.6066
    },
+   "raw_clusters": {
+    "ausnut": 0.91,
+    "usda": 0.6104
+   },
+   "spread_pct": 52.5,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -1234,54 +1554,24 @@
    "category": "leavener",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.6597,
-   "band_pct": 22.2,
-   "n_clusters": 4,
+   "gpml": 0.6519,
+   "band_pct": 23.7,
+   "n_clusters": 3,
    "n_tier1": 3,
    "clusters": {
     "fleischmanns": 0.639,
-    "label": 0.7666,
     "redstar": 0.6086,
     "usda": 0.8065
    },
+   "raw_clusters": {
+    "fleischmanns": 0.639,
+    "redstar": 0.6312,
+    "usda": 0.8115
+   },
+   "spread_pct": 32.5,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Active dry yeast; generic \"dry yeast\"/\"yeast\" rows from US sources assigned here. FAO \"Yeast\" (form unknown) excluded."
-  },
-  {
-   "id": "salt-sea-fine",
-   "name": "Sea salt (fine)",
-   "category": "salt",
-   "group": "fine",
-   "accepted": false,
-   "gpml": 1.1976,
-   "band_pct": 0.0,
-   "n_clusters": 1,
-   "n_tier1": 0,
-   "clusters": {
-    "morton": 1.1976
-   },
-   "dropped": [],
-   "scale": "king-arthur",
-   "note": ""
-  },
-  {
-   "id": "salt-sea-coarse",
-   "name": "Sea salt (coarse)",
-   "category": "salt",
-   "group": "fine",
-   "accepted": false,
-   "gpml": 1.1938,
-   "band_pct": 1.9,
-   "n_clusters": 2,
-   "n_tier1": 0,
-   "clusters": {
-    "label": 1.1719,
-    "morton": 1.1976
-   },
-   "dropped": [],
-   "scale": "king-arthur",
-   "note": ""
   },
   {
    "id": "malt-diastatic",
@@ -1289,14 +1579,19 @@
    "category": "flour",
    "group": "flour",
    "accepted": false,
-   "gpml": 0.61,
-   "band_pct": 11.6,
+   "gpml": 0.6235,
+   "band_pct": 8.2,
    "n_clusters": 2,
    "n_tier1": 2,
    "clusters": {
-    "fao-density": 0.5466,
+    "fao-density": 0.5763,
     "usda": 0.6451
    },
+   "raw_clusters": {
+    "fao-density": 0.6788,
+    "usda": 0.6847
+   },
+   "spread_pct": 11.9,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Malted barley flour (the active ingredient of diastatic malt powder)."
@@ -1314,6 +1609,10 @@
    "clusters": {
     "usda": 0.5345
    },
+   "raw_clusters": {
+    "usda": 0.5283
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw apple with skin, quartered or chopped (USDA \"quartered or chopped\")."
@@ -1324,14 +1623,19 @@
    "category": "fruit-dried",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.3572,
-   "band_pct": 55.8,
+   "gpml": 0.3557,
+   "band_pct": 54.6,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "fao-density": 0.2292,
-    "label": 0.3951
+    "fao-density": 0.2301,
+    "label": 0.3952
    },
+   "raw_clusters": {
+    "fao-density": 0.24,
+    "label": 0.4082
+   },
+   "spread_pct": 71.7,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Dried apple slices/rings, loose; FAO and Women's Weekly coarse chopped dried apple (0.24) are both very bulky."
@@ -1349,6 +1653,10 @@
    "clusters": {
     "usda": 1.0482
    },
+   "raw_clusters": {
+    "usda": 1.0482
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Ready-to-drink 100% apple juice."
@@ -1366,6 +1674,10 @@
    "clusters": {
     "usda": 1.0482
    },
+   "raw_clusters": {
+    "usda": 1.0482
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Non-alcoholic apple cider."
@@ -1383,6 +1695,10 @@
    "clusters": {
     "usda": 0.6413
    },
+   "raw_clusters": {
+    "usda": 0.634
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw banana, sliced."
@@ -1393,15 +1709,19 @@
    "category": "fruit-fresh",
    "group": "produce",
    "accepted": true,
-   "gpml": 0.6093,
-   "band_pct": 2.4,
-   "n_clusters": 3,
-   "n_tier1": 2,
+   "gpml": 0.5977,
+   "band_pct": 0.2,
+   "n_clusters": 2,
+   "n_tier1": 1,
    "clusters": {
-    "cnf": 0.6237,
-    "label": 0.5963,
+    "label": 0.5967,
     "usda": 0.5986
    },
+   "raw_clusters": {
+    "label": 0.5833,
+    "usda": 0.5917
+   },
+   "spread_pct": 0.3,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Wild (lowbush) blueberries, smaller berries; separate from cultivated."
@@ -1412,15 +1732,21 @@
    "category": "fruit-fresh",
    "group": "produce",
    "accepted": false,
-   "gpml": 0.6693,
-   "band_pct": 17.7,
+   "gpml": 0.6695,
+   "band_pct": 17.6,
    "n_clusters": 3,
    "n_tier1": 2,
    "clusters": {
     "ausnut": 0.7874,
-    "label": 0.5963,
+    "label": 0.5967,
     "usda": 0.6157
    },
+   "raw_clusters": {
+    "ausnut": 0.79,
+    "label": 0.5833,
+    "usda": 0.6087
+   },
+   "spread_pct": 32.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole raw blackberries."
@@ -1430,16 +1756,22 @@
    "name": "Raspberries (frozen)",
    "category": "fruit-fresh",
    "group": "produce",
-   "accepted": true,
+   "accepted": false,
    "gpml": 0.5747,
    "band_pct": 6.8,
    "n_clusters": 3,
    "n_tier1": 2,
    "clusters": {
     "ausnut": 0.5383,
-    "label": 0.5963,
+    "label": 0.5967,
     "usda": 0.5986
    },
+   "raw_clusters": {
+    "ausnut": 0.54,
+    "label": 0.5833,
+    "usda": 0.5917
+   },
+   "spread_pct": 11.2,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Frozen unsweetened, unthawed."
@@ -1457,6 +1789,10 @@
    "clusters": {
     "usda": 0.6156
    },
+   "raw_clusters": {
+    "usda": 0.6086
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole hulled raw strawberries."
@@ -1474,6 +1810,10 @@
    "clusters": {
     "usda": 0.6499
    },
+   "raw_clusters": {
+    "usda": 0.6424
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw, halved."
@@ -1491,6 +1831,10 @@
    "clusters": {
     "usda": 0.9919
    },
+   "raw_clusters": {
+    "usda": 0.9806
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw strawberries pur\u00e9ed."
@@ -1501,14 +1845,19 @@
    "category": "fruit-fresh",
    "group": "produce",
    "accepted": true,
-   "gpml": 0.6194,
-   "band_pct": 3.9,
+   "gpml": 0.6196,
+   "band_pct": 3.8,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.5963,
+    "label": 0.5967,
     "usda": 0.6371
    },
+   "raw_clusters": {
+    "label": 0.5833,
+    "usda": 0.6298
+   },
+   "spread_pct": 6.8,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Frozen unsweetened, unthawed."
@@ -1526,6 +1875,10 @@
    "clusters": {
     "usda": 0.4703
    },
+   "raw_clusters": {
+    "usda": 0.4649
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw cranberries, chopped."
@@ -1544,6 +1897,11 @@
     "ausnut": 0.67,
     "usda": 0.7214
    },
+   "raw_clusters": {
+    "ausnut": 0.67,
+    "usda": 0.7214
+   },
+   "spread_pct": 7.7,
    "dropped": [],
    "scale": "physical",
    "note": "Canned pitted cherries, drained (tart/sour water pack or sweet in syrup). CNF \"Cherry, sweet, canned, heavy syrup, drained\" excluded: its 1.07 g/ml equals the undrained pack, so the label looks wrong (USDA SR drained = 0.76)."
@@ -1561,6 +1919,10 @@
    "clusters": {
     "usda": 0.6763
    },
+   "raw_clusters": {
+    "usda": 0.6763
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Maraschino cherries, whole, drained."
@@ -1579,6 +1941,11 @@
     "ausnut": 0.86,
     "usda": 0.9383
    },
+   "raw_clusters": {
+    "ausnut": 0.86,
+    "usda": 0.9383
+   },
+   "spread_pct": 9.1,
    "dropped": [],
    "scale": "physical",
    "note": "Canned sliced peaches, drained."
@@ -1596,6 +1963,10 @@
    "clusters": {
     "usda": 0.6674
    },
+   "raw_clusters": {
+    "usda": 0.6763
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Dried peaches, chopped."
@@ -1613,6 +1984,10 @@
    "clusters": {
     "usda": 0.5986
    },
+   "raw_clusters": {
+    "usda": 0.5917
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw pear, sliced."
@@ -1623,7 +1998,7 @@
    "category": "fruit-canned",
    "group": "dense",
    "accepted": true,
-   "gpml": 1.0316,
+   "gpml": 1.0317,
    "band_pct": 2.0,
    "n_clusters": 3,
    "n_tier1": 2,
@@ -1632,6 +2007,12 @@
     "label": 1.0166,
     "usda": 1.0524
    },
+   "raw_clusters": {
+    "ausnut": 1.02,
+    "label": 1.0167,
+    "usda": 1.0524
+   },
+   "spread_pct": 3.5,
    "dropped": [],
    "scale": "physical",
    "note": "Canned in juice, solids and liquid (crushed/chunks/diced share one value)."
@@ -1649,6 +2030,10 @@
    "clusters": {
     "usda": 0.7055
    },
+   "raw_clusters": {
+    "usda": 0.6974
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw mango pieces."
@@ -1659,16 +2044,23 @@
    "category": "fruit-dried",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.5335,
-   "band_pct": 35.0,
+   "gpml": 0.5131,
+   "band_pct": 30.1,
    "n_clusters": 4,
    "n_tier1": 3,
    "clusters": {
     "ausnut": 0.5967,
-    "cnf": 0.4063,
-    "label": 0.3951,
+    "cnf": 0.4035,
+    "label": 0.3952,
     "usda": 0.6674
    },
+   "raw_clusters": {
+    "ausnut": 0.6,
+    "cnf": 0.4269,
+    "label": 0.4082,
+    "usda": 0.6763
+   },
+   "spread_pct": 68.9,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -1686,6 +2078,10 @@
    "clusters": {
     "usda": 1.0445
    },
+   "raw_clusters": {
+    "usda": 1.0444
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -1703,6 +2099,10 @@
    "clusters": {
     "usda": 1.0499
    },
+   "raw_clusters": {
+    "usda": 1.0499
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Ready-to-drink or reconstituted orange juice."
@@ -1720,6 +2120,10 @@
    "clusters": {
     "usda": 1.2003
    },
+   "raw_clusters": {
+    "usda": 1.2003
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -1737,6 +2141,10 @@
    "clusters": {
     "usda": 1.0566
    },
+   "raw_clusters": {
+    "usda": 1.0566
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -1754,6 +2162,10 @@
    "clusters": {
     "usda": 1.0691
    },
+   "raw_clusters": {
+    "usda": 1.0691
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -1771,6 +2183,10 @@
    "clusters": {
     "usda": 0.4063
    },
+   "raw_clusters": {
+    "usda": 0.4063
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Freshly grated lemon zest (USDA/CNF \"Lemon peel, raw\" by tbsp/tsp; Jenny Morris lemon/lime zest). AUSNUT \"Lemon peel, raw\" (0.20) excluded: cut not stated, half the USDA value."
@@ -1788,6 +2204,10 @@
    "clusters": {
     "usda": 0.4063
    },
+   "raw_clusters": {
+    "usda": 0.4063
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Freshly grated orange zest."
@@ -1798,16 +2218,21 @@
    "category": "fruit-dried",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.6867,
-   "band_pct": 15.9,
-   "n_clusters": 4,
+   "gpml": 0.6941,
+   "band_pct": 14.6,
+   "n_clusters": 3,
    "n_tier1": 2,
    "clusters": {
     "ausnut": 0.7956,
-    "label": 0.6452,
-    "sunmaid": 0.6666,
+    "label": 0.6453,
     "usda": 0.6674
    },
+   "raw_clusters": {
+    "ausnut": 0.8,
+    "label": 0.6667,
+    "usda": 0.6763
+   },
+   "spread_pct": 23.3,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raisin/sultana rows with no packing stated; kept separate rather than forced into loose/packed."
@@ -1825,6 +2250,10 @@
    "clusters": {
     "usda": 0.5423
    },
+   "raw_clusters": {
+    "usda": 0.5495
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole dried apricot halves."
@@ -1835,13 +2264,17 @@
    "category": "fruit-dried",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.6452,
+   "gpml": 0.6453,
    "band_pct": 0.0,
    "n_clusters": 1,
    "n_tier1": 0,
    "clusters": {
-    "label": 0.6452
+    "label": 0.6453
    },
+   "raw_clusters": {
+    "label": 0.6667
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole pitted dates (Jenny Morris; Women's Weekly \"seeded\")."
@@ -1853,13 +2286,18 @@
    "group": "chunky",
    "accepted": true,
    "gpml": 0.6323,
-   "band_pct": 2.0,
+   "band_pct": 2.1,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.6452,
+    "label": 0.6453,
     "usda": 0.6215
    },
+   "raw_clusters": {
+    "label": 0.6667,
+    "usda": 0.6298
+   },
+   "spread_pct": 3.8,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole dried figs by the cup."
@@ -1870,14 +2308,19 @@
    "category": "fruit-dried",
    "group": "chunky",
    "accepted": true,
-   "gpml": 0.6722,
+   "gpml": 0.6723,
    "band_pct": 4.2,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.6452,
+    "label": 0.6453,
     "usda": 0.696
    },
+   "raw_clusters": {
+    "label": 0.6667,
+    "usda": 0.7052
+   },
+   "spread_pct": 7.9,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Dried pitted prunes, whole. Rows not stating pitted (UMN, UCANR \"whole\", AUSNUT) excluded."
@@ -1888,14 +2331,19 @@
    "category": "fruit-dried",
    "group": "chunky",
    "accepted": false,
-   "gpml": 1.1592,
-   "band_pct": 21.0,
+   "gpml": 1.097,
+   "band_pct": 15.3,
    "n_clusters": 2,
    "n_tier1": 2,
    "clusters": {
-    "cnf": 0.958,
+    "cnf": 0.9515,
     "usda": 1.2013
    },
+   "raw_clusters": {
+    "cnf": 1.0066,
+    "usda": 1.2173
+   },
+   "spread_pct": 26.3,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Prune pur\u00e9e/lekvar-style fat replacer."
@@ -1913,6 +2361,10 @@
    "clusters": {
     "usda": 0.6413
    },
+   "raw_clusters": {
+    "usda": 0.634
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw potato, diced."
@@ -1930,6 +2382,10 @@
    "clusters": {
     "usda": 0.5216
    },
+   "raw_clusters": {
+    "usda": 0.5157
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw carrot slices/strips."
@@ -1947,6 +2403,10 @@
    "clusters": {
     "usda": 0.4831
    },
+   "raw_clusters": {
+    "usda": 0.4776
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw zucchini, sliced."
@@ -1964,6 +2424,10 @@
    "clusters": {
     "usda": 0.5301
    },
+   "raw_clusters": {
+    "usda": 0.5241
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw zucchini, chopped."
@@ -1981,6 +2445,10 @@
    "clusters": {
     "usda": 0.4917
    },
+   "raw_clusters": {
+    "usda": 0.4861
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw onion, sliced."
@@ -1998,6 +2466,10 @@
    "clusters": {
     "usda": 0.4105
    },
+   "raw_clusters": {
+    "usda": 0.4058
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw ginger, by tsp/tbsp (grated/minced)."
@@ -2015,6 +2487,10 @@
    "clusters": {
     "usda": 0.3848
    },
+   "raw_clusters": {
+    "usda": 0.3804
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw jalape\u00f1o slices/chopped."
@@ -2025,14 +2501,19 @@
    "category": "vegetable",
    "group": "produce",
    "accepted": false,
-   "gpml": 0.7435,
-   "band_pct": 37.5,
+   "gpml": 0.7433,
+   "band_pct": 37.6,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 1.0222,
+    "label": 1.0229,
     "usda": 0.5878
    },
+   "raw_clusters": {
+    "label": 1.0,
+    "usda": 0.5811
+   },
+   "spread_pct": 74.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Canned chopped green chiles, solids and liquid."
@@ -2050,6 +2531,10 @@
    "clusters": {
     "usda": 0.3317
    },
+   "raw_clusters": {
+    "usda": 0.3279
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw mushrooms, chopped/diced."
@@ -2067,6 +2552,10 @@
    "clusters": {
     "usda": 0.667
    },
+   "raw_clusters": {
+    "usda": 0.6594
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Canned button mushroom pieces, drained."
@@ -2084,6 +2573,10 @@
    "clusters": {
     "usda": 0.3907
    },
+   "raw_clusters": {
+    "usda": 0.3863
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw whole button/cremini mushrooms."
@@ -2101,6 +2594,10 @@
    "clusters": {
     "usda": 0.4703
    },
+   "raw_clusters": {
+    "usda": 0.4649
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Oil-packed sun-dried tomatoes, drained."
@@ -2111,14 +2608,19 @@
    "category": "vegetable",
    "group": "produce",
    "accepted": true,
-   "gpml": 1.0708,
-   "band_pct": 0.2,
+   "gpml": 1.071,
+   "band_pct": 0.3,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 1.0734,
+    "label": 1.0739,
     "usda": 1.0689
    },
+   "raw_clusters": {
+    "label": 1.05,
+    "usda": 1.0567
+   },
+   "spread_pct": 0.5,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Canned tomato pur\u00e9e."
@@ -2129,14 +2631,19 @@
    "category": "vegetable",
    "group": "produce",
    "accepted": true,
-   "gpml": 1.0231,
-   "band_pct": 0.7,
+   "gpml": 1.0234,
+   "band_pct": 0.8,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 1.0308,
+    "label": 1.0314,
     "usda": 1.0176
    },
+   "raw_clusters": {
+    "label": 1.0083,
+    "usda": 1.0059
+   },
+   "spread_pct": 1.4,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Canned diced tomatoes with juice."
@@ -2154,6 +2661,10 @@
    "clusters": {
     "usda": 0.7696
    },
+   "raw_clusters": {
+    "usda": 0.7608
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw red tomato, chopped/diced."
@@ -2171,6 +2682,10 @@
    "clusters": {
     "usda": 0.6499
    },
+   "raw_clusters": {
+    "usda": 0.6425
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole cherry/grape tomatoes."
@@ -2181,14 +2696,19 @@
    "category": "vegetable",
    "group": "produce",
    "accepted": true,
-   "gpml": 1.0915,
+   "gpml": 1.0918,
    "band_pct": 2.5,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 1.0648,
+    "label": 1.0655,
     "usda": 1.1116
    },
+   "raw_clusters": {
+    "label": 1.0417,
+    "usda": 1.099
+   },
+   "spread_pct": 4.3,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Jarred tomato pasta sauce."
@@ -2206,6 +2726,10 @@
    "clusters": {
     "usda": 0.6857
    },
+   "raw_clusters": {
+    "usda": 0.6779
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Canned whole-kernel corn, drained (incl. rinsed)."
@@ -2216,14 +2740,19 @@
    "category": "vegetable",
    "group": "produce",
    "accepted": true,
-   "gpml": 1.0818,
+   "gpml": 1.0821,
    "band_pct": 1.6,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 1.0648,
+    "label": 1.0655,
     "usda": 1.0945
    },
+   "raw_clusters": {
+    "label": 1.0417,
+    "usda": 1.082
+   },
+   "spread_pct": 2.7,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Canned cream-style corn."
@@ -2241,6 +2770,10 @@
    "clusters": {
     "usda": 0.1171
    },
+   "raw_clusters": {
+    "usda": 0.1158
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Raw spinach leaves, loosely packed/chopped."
@@ -2251,14 +2784,19 @@
    "category": "vegetable",
    "group": "produce",
    "accepted": false,
-   "gpml": 0.5146,
-   "band_pct": 42.1,
+   "gpml": 0.515,
+   "band_pct": 42.2,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.362,
+    "label": 0.3623,
     "usda": 0.667
    },
+   "raw_clusters": {
+    "label": 0.3542,
+    "usda": 0.6594
+   },
+   "spread_pct": 84.1,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Frozen chopped spinach, unprepared."
@@ -2276,6 +2814,10 @@
    "clusters": {
     "usda": 0.2529
    },
+   "raw_clusters": {
+    "usda": 0.2544
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Fresh parsley, chopped."
@@ -2293,6 +2835,10 @@
    "clusters": {
     "usda": 0.1781
    },
+   "raw_clusters": {
+    "usda": 0.1792
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Fresh basil, chopped. Whole leaves excluded."
@@ -2310,6 +2856,10 @@
    "clusters": {
     "usda": 0.1008
    },
+   "raw_clusters": {
+    "usda": 0.1014
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Fresh basil whole leaves, loosely packed."
@@ -2327,6 +2877,10 @@
    "clusters": {
     "usda": 0.0672
    },
+   "raw_clusters": {
+    "usda": 0.0676
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Fresh cilantro leaves."
@@ -2344,6 +2898,10 @@
    "clusters": {
     "usda": 0.0374
    },
+   "raw_clusters": {
+    "usda": 0.0376
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Fresh dill sprigs."
@@ -2361,6 +2919,10 @@
    "clusters": {
     "usda": 0.127
    },
+   "raw_clusters": {
+    "usda": 0.1278
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Fresh rosemary leaves."
@@ -2378,6 +2940,10 @@
    "clusters": {
     "usda": 0.1613
    },
+   "raw_clusters": {
+    "usda": 0.1623
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Fresh thyme leaves."
@@ -2395,6 +2961,10 @@
    "clusters": {
     "usda": 0.1477
    },
+   "raw_clusters": {
+    "usda": 0.1486
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Fresh mint leaves."
@@ -2412,6 +2982,10 @@
    "clusters": {
     "usda": 1.0021
    },
+   "raw_clusters": {
+    "usda": 1.0084
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Brewed coffee, black."
@@ -2429,6 +3003,10 @@
    "clusters": {
     "usda": 1.008
    },
+   "raw_clusters": {
+    "usda": 1.0144
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -2446,6 +3024,10 @@
    "clusters": {
     "usda": 1.0093
    },
+   "raw_clusters": {
+    "usda": 1.0093
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Regular beer (degassed vs foamy not distinguished by sources)."
@@ -2463,6 +3045,10 @@
    "clusters": {
     "usda": 0.9941
    },
+   "raw_clusters": {
+    "usda": 0.9941
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -2480,6 +3066,10 @@
    "clusters": {
     "usda": 0.9958
    },
+   "raw_clusters": {
+    "usda": 0.9958
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -2497,6 +3087,10 @@
    "clusters": {
     "usda": 0.9941
    },
+   "raw_clusters": {
+    "usda": 0.9941
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -2514,6 +3108,10 @@
    "clusters": {
     "usda": 0.9434
    },
+   "raw_clusters": {
+    "usda": 0.9434
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "80-proof distilled spirits (rum, whiskey/bourbon, brandy all ~0.94 g/ml)."
@@ -2531,6 +3129,10 @@
    "clusters": {
     "usda": 1.0121
    },
+   "raw_clusters": {
+    "usda": 1.0121
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -2548,6 +3150,10 @@
    "clusters": {
     "usda": 1.0108
    },
+   "raw_clusters": {
+    "usda": 1.0108
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Distilled white vinegar."
@@ -2565,6 +3171,10 @@
    "clusters": {
     "usda": 1.0144
    },
+   "raw_clusters": {
+    "usda": 1.0144
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "Generic vinegar."
@@ -2575,7 +3185,7 @@
    "category": "liquid",
    "group": "dense",
    "accepted": true,
-   "gpml": 1.0387,
+   "gpml": 1.0389,
    "band_pct": 3.9,
    "n_clusters": 2,
    "n_tier1": 1,
@@ -2583,6 +3193,11 @@
     "label": 1.0,
     "usda": 1.0778
    },
+   "raw_clusters": {
+    "label": 1.0,
+    "usda": 1.0778
+   },
+   "spread_pct": 7.8,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -2600,6 +3215,10 @@
    "clusters": {
     "usda": 1.0102
    },
+   "raw_clusters": {
+    "usda": 1.0102
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -2617,6 +3236,10 @@
    "clusters": {
     "usda": 0.4191
    },
+   "raw_clusters": {
+    "usda": 0.4227
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Measured after sifting: \"sifted\" in the name (sallys, gowintools) or measure (USDA SR, CNF). USDA/CNF tsp rows with no sifting stated excluded. umn \"sifted\" row (flagged OCR error) not matched."
@@ -2634,6 +3257,10 @@
    "clusters": {
     "ausnut": 0.7547
    },
+   "raw_clusters": {
+    "ausnut": 0.83
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Form not stated (palm sugar is sold in blocks and grated/chopped before measuring). Women's Weekly likely grated & packed; check spread."
@@ -2651,26 +3278,13 @@
    "clusters": {
     "usda": 0.9074
    },
+   "raw_clusters": {
+    "usda": 0.915
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Half-sugar blend; not the same as granular Splenda."
-  },
-  {
-   "id": "sweetener-xylitol",
-   "name": "Xylitol (granulated)",
-   "category": "sweetener",
-   "group": "sugar",
-   "accepted": false,
-   "gpml": 0.8247,
-   "band_pct": 0.0,
-   "n_clusters": 1,
-   "n_tier1": 0,
-   "clusters": {
-    "label": 0.8246
-   },
-   "dropped": [],
-   "scale": "king-arthur",
-   "note": ""
   },
   {
    "id": "molasses-blackstrap",
@@ -2678,7 +3292,7 @@
    "category": "syrup",
    "group": "dense",
    "accepted": true,
-   "gpml": 1.3847,
+   "gpml": 1.3845,
    "band_pct": 0.1,
    "n_clusters": 2,
    "n_tier1": 1,
@@ -2686,6 +3300,11 @@
     "cnf": 1.3862,
     "label": 1.3831
    },
+   "raw_clusters": {
+    "cnf": 1.3863,
+    "label": 1.383
+   },
+   "spread_pct": 0.2,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -2703,6 +3322,10 @@
    "clusters": {
     "ausnut": 1.4399
    },
+   "raw_clusters": {
+    "ausnut": 1.44
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -2720,6 +3343,10 @@
    "clusters": {
     "ausnut": 1.39
    },
+   "raw_clusters": {
+    "ausnut": 1.39
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "fao-density \"Glucose (at 15.6 C)\" excluded (concentration unknown)."
@@ -2737,6 +3364,10 @@
    "clusters": {
     "ausnut": 1.33
    },
+   "raw_clusters": {
+    "ausnut": 1.33
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": "AUSNUT \"rice malt syrup\" is the AU name for brown rice syrup."
@@ -2754,6 +3385,10 @@
    "clusters": {
     "usda": 1.401
    },
+   "raw_clusters": {
+    "usda": 1.4011
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -2772,6 +3407,11 @@
     "ausnut": 1.33,
     "label": 1.3334
    },
+   "raw_clusters": {
+    "ausnut": 1.33,
+    "label": 1.3333
+   },
+   "spread_pct": 0.3,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -2782,16 +3422,19 @@
    "category": "syrup",
    "group": "dense",
    "accepted": true,
-   "gpml": 1.2856,
-   "band_pct": 2.5,
-   "n_clusters": 4,
-   "n_tier1": 2,
+   "gpml": 1.2883,
+   "band_pct": 1.7,
+   "n_clusters": 2,
+   "n_tier1": 1,
    "clusters": {
-    "cnf": 1.3176,
-    "hersheys": 1.2667,
     "label": 1.2667,
     "usda": 1.3096
    },
+   "raw_clusters": {
+    "label": 1.2667,
+    "usda": 1.3096
+   },
+   "spread_pct": 3.4,
    "dropped": [],
    "scale": "physical",
    "note": "Thin pourable chocolate syrup; light/lite, fudge-type and milk-added rows excluded."
@@ -2801,15 +3444,20 @@
    "name": "Cocoa (Dutch-process)",
    "category": "cocoa",
    "group": "fine",
-   "accepted": true,
-   "gpml": 0.3766,
-   "band_pct": 9.4,
+   "accepted": false,
+   "gpml": 0.3793,
+   "band_pct": 10.8,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.4119,
+    "label": 0.4201,
     "usda": 0.3612
    },
+   "raw_clusters": {
+    "label": 0.4,
+    "usda": 0.3635
+   },
+   "spread_pct": 16.3,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Dutch/alkalized unsweetened cocoa. Hi-fat breakfast cocoa and Hershey's Special Dark (blend) excluded."
@@ -2820,15 +3468,19 @@
    "category": "chocolate",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.766,
-   "band_pct": 26.4,
-   "n_clusters": 3,
+   "gpml": 0.8126,
+   "band_pct": 19.1,
+   "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "hersheys": 0.7421,
-    "label": 0.9678,
+    "label": 0.968,
     "usda": 0.7008
    },
+   "raw_clusters": {
+    "label": 1.0,
+    "usda": 0.7101
+   },
+   "spread_pct": 38.1,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Chips form only (Hershey's label row is chips by name)."
@@ -2838,15 +3490,20 @@
    "name": "Peanut butter chips",
    "category": "chocolate",
    "group": "chunky",
-   "accepted": true,
-   "gpml": 0.7326,
-   "band_pct": 4.6,
+   "accepted": false,
+   "gpml": 0.8126,
+   "band_pct": 19.1,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "hersheys": 0.7421,
+    "label": 0.968,
     "usda": 0.7008
    },
+   "raw_clusters": {
+    "label": 1.0,
+    "usda": 0.7101
+   },
+   "spread_pct": 38.1,
    "dropped": [],
    "scale": "king-arthur",
    "note": "USDA SR coating row kept only if measured as chips; Hershey's label row is chips by name."
@@ -2857,14 +3514,19 @@
    "category": "chocolate",
    "group": "chunky",
    "accepted": false,
-   "gpml": 0.8181,
-   "band_pct": 18.3,
+   "gpml": 0.8178,
+   "band_pct": 18.4,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.9678,
+    "label": 0.968,
     "usda": 0.7091
    },
+   "raw_clusters": {
+    "label": 1.0,
+    "usda": 0.7185
+   },
+   "spread_pct": 36.5,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Chips form only."
@@ -2882,6 +3544,10 @@
    "clusters": {
     "usda": 0.5506
    },
+   "raw_clusters": {
+    "usda": 0.5579
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Grated bar chocolate; USDA/CNF rows are unsweetened baking chocolate, grated."
@@ -2891,8 +3557,8 @@
    "name": "Caramel sauce",
    "category": "spread",
    "group": "dense",
-   "accepted": true,
-   "gpml": 1.3545,
+   "accepted": false,
+   "gpml": 1.3548,
    "band_pct": 6.3,
    "n_clusters": 3,
    "n_tier1": 2,
@@ -2901,6 +3567,12 @@
     "label": 1.291,
     "usda": 1.3759
    },
+   "raw_clusters": {
+    "ausnut": 1.44,
+    "label": 1.2909,
+    "usda": 1.3759
+   },
+   "spread_pct": 11.5,
    "dropped": [],
    "scale": "physical",
    "note": "Caramel/butterscotch sundae-style sauce."
@@ -2918,6 +3590,10 @@
    "clusters": {
     "usda": 0.8676
    },
+   "raw_clusters": {
+    "usda": 0.8792
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Plain milk-chocolate M&M's; peanut/almond/PB/pretzel varieties excluded."
@@ -2927,15 +3603,20 @@
    "name": "M&M's (mini baking bits)",
    "category": "candy",
    "group": "chunky",
-   "accepted": true,
-   "gpml": 0.8217,
-   "band_pct": 8.8,
+   "accepted": false,
+   "gpml": 0.8408,
+   "band_pct": 5.6,
    "n_clusters": 2,
    "n_tier1": 1,
    "clusters": {
-    "cnf": 0.8942,
-    "label": 0.8065
+    "cnf": 0.8882,
+    "label": 0.8067
    },
+   "raw_clusters": {
+    "cnf": 0.9396,
+    "label": 0.8333
+   },
+   "spread_pct": 10.1,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -2945,15 +3626,18 @@
    "name": "Sprinkles (jimmies)",
    "category": "candy",
    "group": "chunky",
-   "accepted": true,
-   "gpml": 0.7146,
-   "band_pct": 8.4,
-   "n_clusters": 2,
+   "accepted": false,
+   "gpml": 0.6674,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.7743,
     "usda": 0.6674
    },
+   "raw_clusters": {
+    "usda": 0.6763
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Rod-shaped sprinkles assumed (sources say only \"sprinkles\")."
@@ -2963,15 +3647,18 @@
    "name": "Nonpareils (hundreds & thousands)",
    "category": "candy",
    "group": "chunky",
-   "accepted": true,
-   "gpml": 0.7609,
-   "band_pct": 2.0,
-   "n_clusters": 2,
+   "accepted": false,
+   "gpml": 0.7458,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "ausnut": 0.7459,
-    "label": 0.7743
+    "ausnut": 0.7459
    },
+   "raw_clusters": {
+    "ausnut": 0.75
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -2990,6 +3677,11 @@
     "ausnut": 1.0,
     "usda": 0.8655
    },
+   "raw_clusters": {
+    "ausnut": 1.0,
+    "usda": 0.8655
+   },
+   "spread_pct": 15.5,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -3000,17 +3692,23 @@
    "category": "spice",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.5054,
-   "band_pct": 10.8,
-   "n_clusters": 5,
+   "gpml": 0.4978,
+   "band_pct": 11.6,
+   "n_clusters": 4,
    "n_tier1": 4,
    "clusters": {
     "ausnut": 0.5186,
-    "cnf": 0.4563,
-    "fao-density": 0.5204,
-    "label": 0.5339,
+    "cnf": 0.4458,
+    "fao-density": 0.5314,
     "usda": 0.5242
    },
+   "raw_clusters": {
+    "ausnut": 0.51,
+    "cnf": 0.4644,
+    "fao-density": 0.56,
+    "usda": 0.5275
+   },
+   "spread_pct": 19.2,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3021,15 +3719,19 @@
    "category": "spice",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.4896,
-   "band_pct": 10.1,
-   "n_clusters": 3,
+   "gpml": 0.4893,
+   "band_pct": 10.2,
+   "n_clusters": 2,
    "n_tier1": 2,
    "clusters": {
     "ausnut": 0.539,
-    "label": 0.4908,
     "usda": 0.4574
    },
+   "raw_clusters": {
+    "ausnut": 0.53,
+    "usda": 0.4603
+   },
+   "spread_pct": 17.8,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3040,15 +3742,19 @@
    "category": "spice",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.422,
-   "band_pct": 27.7,
-   "n_clusters": 3,
+   "gpml": 0.4249,
+   "band_pct": 26.9,
+   "n_clusters": 2,
    "n_tier1": 2,
    "clusters": {
     "ausnut": 0.539,
-    "label": 0.4119,
     "usda": 0.3599
    },
+   "raw_clusters": {
+    "ausnut": 0.53,
+    "usda": 0.3622
+   },
+   "spread_pct": 49.7,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3066,6 +3772,10 @@
    "clusters": {
     "usda": 0.4334
    },
+   "raw_clusters": {
+    "usda": 0.4362
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3075,15 +3785,18 @@
    "name": "Allspice (ground)",
    "category": "spice",
    "group": "fine",
-   "accepted": true,
-   "gpml": 0.411,
-   "band_pct": 9.8,
-   "n_clusters": 2,
+   "accepted": false,
+   "gpml": 0.3935,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.4512,
     "usda": 0.3935
    },
+   "raw_clusters": {
+    "usda": 0.396
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3102,6 +3815,11 @@
     "ausnut": 0.539,
     "usda": 0.3969
    },
+   "raw_clusters": {
+    "ausnut": 0.53,
+    "usda": 0.3994
+   },
+   "spread_pct": 35.8,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3119,6 +3837,10 @@
    "clusters": {
     "usda": 0.3499
    },
+   "raw_clusters": {
+    "usda": 0.3521
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3136,6 +3858,10 @@
    "clusters": {
     "usda": 0.4372
    },
+   "raw_clusters": {
+    "usda": 0.4399
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole seed (USDA measure says whole)."
@@ -3153,6 +3879,10 @@
    "clusters": {
     "usda": 0.3969
    },
+   "raw_clusters": {
+    "usda": 0.3994
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Whole seed."
@@ -3170,6 +3900,10 @@
    "clusters": {
     "usda": 0.3596
    },
+   "raw_clusters": {
+    "usda": 0.3619
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3180,14 +3914,17 @@
    "category": "spice",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.4849,
-   "band_pct": 10.1,
-   "n_clusters": 2,
+   "gpml": 0.4637,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.5339,
     "usda": 0.4637
    },
+   "raw_clusters": {
+    "usda": 0.4666
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Ground only; whole peppercorn rows excluded. AUSNUT \"black or white\" mixed row excluded."
@@ -3198,31 +3935,17 @@
    "category": "spice",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.413,
-   "band_pct": 34.3,
-   "n_clusters": 2,
-   "n_tier1": 1,
-   "clusters": {
-    "label": 0.5548,
-    "usda": 0.36
-   },
-   "dropped": [],
-   "scale": "king-arthur",
-   "note": ""
-  },
-  {
-   "id": "red-pepper-flakes",
-   "name": "Red pepper flakes (crushed)",
-   "category": "spice",
-   "group": "fine",
-   "accepted": false,
-   "gpml": 0.3907,
+   "gpml": 0.36,
    "band_pct": 0.0,
    "n_clusters": 1,
-   "n_tier1": 0,
+   "n_tier1": 1,
    "clusters": {
-    "label": 0.3907
+    "usda": 0.36
    },
+   "raw_clusters": {
+    "usda": 0.3623
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3233,16 +3956,19 @@
    "category": "spice",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.4635,
-   "band_pct": 16.3,
-   "n_clusters": 4,
-   "n_tier1": 3,
+   "gpml": 0.486,
+   "band_pct": 10.9,
+   "n_clusters": 2,
+   "n_tier1": 2,
    "clusters": {
     "ausnut": 0.539,
-    "cnf": 0.4211,
-    "label": 0.4672,
-    "usda": 0.4618
+    "usda": 0.4522
    },
+   "raw_clusters": {
+    "ausnut": 0.53,
+    "usda": 0.455
+   },
+   "spread_pct": 19.2,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3253,15 +3979,19 @@
    "category": "spice",
    "group": "fine",
    "accepted": true,
-   "gpml": 0.5316,
-   "band_pct": 6.5,
-   "n_clusters": 3,
+   "gpml": 0.5171,
+   "band_pct": 4.6,
+   "n_clusters": 2,
    "n_tier1": 2,
    "clusters": {
-    "cnf": 0.5094,
-    "label": 0.5663,
+    "cnf": 0.4978,
     "usda": 0.541
    },
+   "raw_clusters": {
+    "cnf": 0.5185,
+    "usda": 0.5444
+   },
+   "spread_pct": 8.7,
    "dropped": [],
    "scale": "king-arthur",
    "note": "US chili powder blend. AUSNUT ground chilli (pure chile) excluded."
@@ -3272,19 +4002,22 @@
    "category": "spice",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.6115,
-   "band_pct": 12.5,
+   "gpml": 0.4941,
+   "band_pct": 62.7,
    "n_clusters": 3,
-   "n_tier1": 2,
+   "n_tier1": 3,
    "clusters": {
-    "cnf": 0.5595,
-    "fao-density": 0.2974,
-    "label": 0.688,
+    "cnf": 0.5467,
+    "fao-density": 0.3036,
     "usda": 0.6383
    },
-   "dropped": [
-    "fao-density"
-   ],
+   "raw_clusters": {
+    "cnf": 0.5695,
+    "fao-density": 0.32,
+    "usda": 0.6423
+   },
+   "spread_pct": 110.2,
+   "dropped": [],
    "scale": "king-arthur",
    "note": ""
   },
@@ -3294,15 +4027,19 @@
    "category": "spice",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.4558,
-   "band_pct": 48.9,
-   "n_clusters": 3,
+   "gpml": 0.4304,
+   "band_pct": 13.4,
+   "n_clusters": 2,
    "n_tier1": 2,
    "clusters": {
-    "fao-density": 0.3717,
-    "label": 0.6787,
+    "fao-density": 0.3795,
     "usda": 0.4743
    },
+   "raw_clusters": {
+    "fao-density": 0.4,
+    "usda": 0.4773
+   },
+   "spread_pct": 25.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3313,14 +4050,17 @@
    "category": "herb",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.2593,
-   "band_pct": 27.1,
-   "n_clusters": 2,
+   "gpml": 0.2319,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.3295,
     "usda": 0.2319
    },
+   "raw_clusters": {
+    "usda": 0.2334
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3331,14 +4071,17 @@
    "category": "herb",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.2162,
-   "band_pct": 29.8,
-   "n_clusters": 2,
+   "gpml": 0.1915,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.2808,
     "usda": 0.1915
    },
+   "raw_clusters": {
+    "usda": 0.1927
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Leaf form; ground rows excluded."
@@ -3349,14 +4092,17 @@
    "category": "herb",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.2151,
-   "band_pct": 14.9,
-   "n_clusters": 2,
+   "gpml": 0.2016,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.2471,
     "usda": 0.2016
    },
+   "raw_clusters": {
+    "usda": 0.2029
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Leaf form; ground rows (and CNF \"oregano, ground\") excluded."
@@ -3367,14 +4113,17 @@
    "category": "herb",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.1889,
-   "band_pct": 86.7,
-   "n_clusters": 2,
+   "gpml": 0.1413,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.3527,
     "usda": 0.1413
    },
+   "raw_clusters": {
+    "usda": 0.1422
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Leaf form; ground rows excluded."
@@ -3385,14 +4134,17 @@
    "category": "herb",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.2177,
-   "band_pct": 13.5,
-   "n_clusters": 2,
+   "gpml": 0.2052,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "n_tier1": 1,
    "clusters": {
-    "label": 0.2471,
     "usda": 0.2052
    },
+   "raw_clusters": {
+    "usda": 0.2065
+   },
+   "spread_pct": 0.0,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3403,15 +4155,19 @@
    "category": "herb",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.0967,
-   "band_pct": 70.5,
-   "n_clusters": 3,
+   "gpml": 0.0842,
+   "band_pct": 23.7,
+   "n_clusters": 2,
    "n_tier1": 2,
    "clusters": {
-    "cnf": 0.072,
-    "label": 0.1648,
+    "cnf": 0.0704,
     "usda": 0.1041
    },
+   "raw_clusters": {
+    "cnf": 0.0733,
+    "usda": 0.1048
+   },
+   "spread_pct": 47.9,
    "dropped": [],
    "scale": "king-arthur",
    "note": ""
@@ -3422,15 +4178,21 @@
    "category": "coffee",
    "group": "fine",
    "accepted": false,
-   "gpml": 0.2383,
-   "band_pct": 52.7,
+   "gpml": 0.2407,
+   "band_pct": 51.2,
    "n_clusters": 3,
    "n_tier1": 3,
    "clusters": {
     "ausnut": 0.3638,
-    "fao-density": 0.2323,
+    "fao-density": 0.2372,
     "usda": 0.1825
    },
+   "raw_clusters": {
+    "ausnut": 0.3578,
+    "fao-density": 0.25,
+    "usda": 0.1836
+   },
+   "spread_pct": 99.4,
    "dropped": [],
    "scale": "king-arthur",
    "note": "Dry instant coffee (regular or decaf); USDA \"1 tsp rounded\" row excluded. Granules vs powder not distinguished by sources."
@@ -3441,15 +4203,19 @@
    "category": "spread",
    "group": "dense",
    "accepted": true,
-   "gpml": 1.3596,
-   "band_pct": 2.4,
-   "n_clusters": 3,
-   "n_tier1": 2,
+   "gpml": 1.3431,
+   "band_pct": 0.7,
+   "n_clusters": 2,
+   "n_tier1": 1,
    "clusters": {
-    "cnf": 1.3925,
     "label": 1.3334,
     "usda": 1.3526
    },
+   "raw_clusters": {
+    "label": 1.3333,
+    "usda": 1.3525
+   },
+   "spread_pct": 1.4,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -3460,7 +4226,7 @@
    "category": "spread",
    "group": "dense",
    "accepted": true,
-   "gpml": 1.1709,
+   "gpml": 1.1708,
    "band_pct": 1.0,
    "n_clusters": 2,
    "n_tier1": 1,
@@ -3468,6 +4234,11 @@
     "label": 1.1821,
     "usda": 1.1601
    },
+   "raw_clusters": {
+    "label": 1.1821,
+    "usda": 1.1601
+   },
+   "spread_pct": 1.9,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -3478,8 +4249,8 @@
    "category": "spread",
    "group": "dense",
    "accepted": true,
-   "gpml": 1.29,
-   "band_pct": 1.6,
+   "gpml": 1.2881,
+   "band_pct": 1.7,
    "n_clusters": 3,
    "n_tier1": 2,
    "clusters": {
@@ -3487,6 +4258,12 @@
     "label": 1.2833,
     "usda": 1.2765
    },
+   "raw_clusters": {
+    "cnf": 1.3102,
+    "label": 1.2832,
+    "usda": 1.2764
+   },
+   "spread_pct": 2.6,
    "dropped": [],
    "scale": "physical",
    "note": ""
@@ -3830,12 +4607,12 @@
    "id": "apple-large",
    "name": "Apple (large, with skin, cored)",
    "accepted": true,
-   "grams": 230.1,
-   "band_pct": 4.0,
+   "grams": 229.1,
+   "band_pct": 4.5,
    "n_clusters": 2,
    "clusters": {
     "ausnut": 239.0,
-    "usda": 221.2
+    "usda": 219.2
    },
    "ka": null,
    "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry."
@@ -3857,13 +4634,12 @@
   {
    "id": "apple-medium",
    "name": "Apple (medium, with skin, cored)",
-   "accepted": true,
-   "grams": 165.9,
-   "band_pct": 7.2,
-   "n_clusters": 2,
+   "accepted": false,
+   "grams": 172.0,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "clusters": {
-    "ausnut": 154.8,
-    "usda": 177.0
+    "usda": 172.0
    },
    "ka": null,
    "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry."
@@ -3871,7 +4647,7 @@
   {
    "id": "apple-peeled-medium",
    "name": "Apple (medium, peeled and cored)",
-   "accepted": true,
+   "accepted": false,
    "grams": 152.5,
    "band_pct": 5.9,
    "n_clusters": 2,
@@ -3885,13 +4661,12 @@
   {
    "id": "apple-small",
    "name": "Apple (small, with skin, cored)",
-   "accepted": true,
-   "grams": 150.4,
-   "band_pct": 2.9,
-   "n_clusters": 2,
+   "accepted": false,
+   "grams": 157.0,
+   "band_pct": 0.0,
+   "n_clusters": 1,
    "clusters": {
-    "ausnut": 146.2,
-    "usda": 154.7
+    "usda": 157.0
    },
    "ka": null,
    "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry."
@@ -3954,11 +4729,11 @@
    "id": "pear-small",
    "name": "Pear (small)",
    "accepted": false,
-   "grams": 150.5,
+   "grams": 152.2,
    "band_pct": 0.0,
    "n_clusters": 1,
    "clusters": {
-    "usda": 150.5
+    "usda": 152.2
    },
    "ka": null,
    "note": "Whole raw pear, edible portion (core removed), with skin."
@@ -4061,7 +4836,7 @@
   {
    "id": "orange-large",
    "name": "Orange (large, peeled)",
-   "accepted": true,
+   "accepted": false,
    "grams": 173.6,
    "band_pct": 6.4,
    "n_clusters": 2,
@@ -4103,11 +4878,11 @@
    "id": "orange-nfs",
    "name": "Orange (one fruit, ~2-5/8\" dia, peeled)",
    "accepted": false,
-   "grams": 140.0,
+   "grams": 145.5,
    "band_pct": 0.0,
    "n_clusters": 1,
    "clusters": {
-    "usda": 140.0
+    "usda": 145.5
    },
    "ka": null,
    "note": "USDA/CNF \"1 fruit (2-5/8\" dia)\" style rows (medium-ish, by variety)."
@@ -4141,7 +4916,7 @@
   {
    "id": "apricot-fresh",
    "name": "Apricot (fresh)",
-   "accepted": true,
+   "accepted": false,
    "grams": 37.5,
    "band_pct": 7.1,
    "n_clusters": 2,
@@ -4402,11 +5177,11 @@
    "id": "onion-medium",
    "name": "Onion (medium)",
    "accepted": false,
-   "grams": 123.5,
-   "band_pct": 12.3,
+   "grams": 126.0,
+   "band_pct": 14.5,
    "n_clusters": 2,
    "clusters": {
-    "ausnut": 137.0,
+    "ausnut": 142.0,
     "usda": 110.0
    },
    "ka": null,
@@ -4416,11 +5191,11 @@
    "id": "onion-small",
    "name": "Onion (small)",
    "accepted": false,
-   "grams": 85.8,
-   "band_pct": 22.5,
+   "grams": 85.0,
+   "band_pct": 21.4,
    "n_clusters": 2,
    "clusters": {
-    "ausnut": 101.5,
+    "ausnut": 100.0,
     "usda": 70.0
    },
    "ka": null,
@@ -4699,7 +5474,7 @@
    "band_pct": 0.0,
    "n_clusters": 1,
    "clusters": {
-    "hersheys": 340.2
+    "label": 340.2
    },
    "ka": null,
    "note": "Standard 12-oz (340 g) bag; Hershey milk chocolate bag is 11.5 oz."
@@ -4752,7 +5527,7 @@
    "band_pct": 0.0,
    "n_clusters": 1,
    "clusters": {
-    "sunmaid": 28.0
+    "label": 28.0
    },
    "ka": null,
    "note": "1-oz snack box (Sun-Maid)."

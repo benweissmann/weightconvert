@@ -1,15 +1,22 @@
 {
  "id": "pineapple-crushed-undrained",
  "name": "Pineapple (crushed, canned in juice, undrained)",
- "gPerMl": 1.0316,
+ "gPerMl": 1.0317,
  "scale": "physical",
- "cluster_values": {
+ "cluster_values_raw": {
+  "ausnut": 1.02,
+  "label": 1.0167,
+  "usda": 1.0524
+ },
+ "cluster_values_corrected": {
   "ausnut": 1.02,
   "label": 1.0166,
   "usda": 1.0524
  },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 3.5,
  "agreement_pct": 2.0,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "Canned in juice, solids and liquid (crushed/chunks/diced share one value).",
  "observations": [
   {

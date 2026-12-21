@@ -1,14 +1,20 @@
 {
  "id": "milk-dry-nonfat-instant",
  "name": "Dried nonfat milk (instant)",
- "gPerMl": 0.2878,
+ "gPerMl": 0.2879,
  "scale": "physical",
- "cluster_values": {
+ "cluster_values_raw": {
   "label": 0.2878,
   "usda": 0.2879
  },
+ "cluster_values_corrected": {
+  "label": 0.2878,
+  "usda": 0.2879
+ },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 0.0,
  "agreement_pct": 0.0,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "Instant (agglomerated) nonfat dry milk, e.g. Carnation; much lighter than regular.",
  "observations": [
   {

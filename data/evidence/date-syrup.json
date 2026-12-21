@@ -3,12 +3,18 @@
  "name": "Date syrup",
  "gPerMl": 1.3322,
  "scale": "physical",
- "cluster_values": {
+ "cluster_values_raw": {
+  "ausnut": 1.33,
+  "label": 1.3333
+ },
+ "cluster_values_corrected": {
   "ausnut": 1.33,
   "label": 1.3334
  },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 0.3,
  "agreement_pct": 0.2,
- "rule": ">=2 independent origins (>=1 tier 1), all within ±10% of consensus",
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
  "note": "",
  "observations": [
   {

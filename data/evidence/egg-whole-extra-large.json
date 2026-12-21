@@ -7,7 +7,7 @@
   "usda": 56.0
  },
  "agreement_pct": 1.9,
- "rule": ">=2 independent origins, all within ±10% of consensus",
+ "rule": ">=2 independent origins, every pair within 10%",
  "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large).",
  "observations": [
   {
