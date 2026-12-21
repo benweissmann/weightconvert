@@ -329,8 +329,13 @@ if (SR) {
     },
     onStateChange: (listening) => micBtn.classList.toggle('listening', listening),
     onError: (code) => {
-      if (code === 'not-allowed' || code === 'service-not-allowed') {
+      // The hint lives in the placeholder, so clear any old text to make it visible.
+      input.value = ''
+      runParse('')
+      if (code === 'not-allowed') {
         flashHint('Microphone is blocked in Settings')
+      } else if (code === 'service-not-allowed') {
+        flashHint('Turn on Siri & Dictation in Settings to use voice')
       } else if (code === 'no-speech') {
         flashHint("Didn't catch that, tap the mic and try again")
       } else {
