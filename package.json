@@ -17,7 +17,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "eval": "node scripts/eval.js",
-    "test": "node scripts/eval.js",
+    "test:parser": "node tests/parser-fixtures.mjs",
+    "test": "node tests/parser-fixtures.mjs && node scripts/eval.js",
     "eval:nl": "node scripts/nl/eval-nl.mjs"
   },
   "packageManager": "pnpm@11.1.2",

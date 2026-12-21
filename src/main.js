@@ -93,7 +93,7 @@ function parserView(result) {
   return {
     ingredient: result.ingredient ?? null, grams: result.grams ?? null,
     quantity: result.quantity ?? null, unit: canonicalUnit(result.unit),
-    shown: result.grams != null && result.confidence >= PARSER_MIN_CONFIDENCE,
+    shown: Number.isFinite(result.grams) && result.confidence >= PARSER_MIN_CONFIDENCE,
     conf: result.confidence ?? 0, steps: (result.debug?.normalizeSteps ?? []).length,
   }
 }
@@ -180,7 +180,19 @@ function showState(name, failedResult) {
     const el = stateError.querySelector('.error-message')
     const phrase = failedResult.debug?.ingredientPhrase
     const det = phrase ? resolveIngredient(phrase) : null
-    if (det?.ingredient) {
+    const why = failedResult.abstain
+    if (why === 'multiple-ingredients') {
+      el.innerHTML = `That looks like more than one ingredient —<br/>try one at a time`
+    } else if (why === 'ambiguous-amount' || why === 'out-of-range') {
+      el.innerHTML = `Not sure about the amount —<br/>try <em>1 cup flour</em>`
+    } else if (why === 'unknown-unit') {
+      el.innerHTML = `Can't convert that unit —<br/>try cups, spoons, ounces or grams`
+    } else if (why === 'no-quantity' || why === 'no-unit') {
+      el.innerHTML = phrase ? `How much <em>${escHtml(phrase)}</em>?<br/>try <em>1 cup ${escHtml(phrase)}</em>` : `Couldn't parse that —<br/>try <em>1 cup flour</em>`
+    } else if (failedResult.grams != null && why && phrase) {
+      // The parser has a guess but declined to show it (unknown or ambiguous ingredient).
+      el.innerHTML = `Not sure what <em>${escHtml(phrase)}</em> is`
+    } else if (det?.ingredient) {
       el.innerHTML = `Couldn't compute weight —<br/><em>${escHtml(det.ingredient.name)}</em> has no volume data`
     } else if (phrase) {
       el.innerHTML = `Couldn't parse <em>${escHtml(phrase)}</em>`

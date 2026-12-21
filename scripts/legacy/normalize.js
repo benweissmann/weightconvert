@@ -1,5 +1,5 @@
 /**
- * Spoken / conversational input normalizer, run before Pipeline A's tokenizer.
+ * Spoken / conversational input normalizer of the ORIGINAL parser (see parse-legacy.mjs). Reference only.
  *
  * Voice dictation produces input the tokenizer was never designed for:
  *   "two cups of brown -- wait no white sugar"
