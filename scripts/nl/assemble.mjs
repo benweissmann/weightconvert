@@ -27,7 +27,7 @@ let typedDropped = 0;
 readJsonl('data/training.jsonl').forEach((r, i) => {
   if (evalInputs.has(key(r.input))) { typedDropped++; return; }
   if (r.ingredient != null && !byName.has(r.ingredient)) return;  // stale names from an older database
-  rows.push({ id: `t-${i}`, input: r.input, quantity: r.quantity, unit: r.unit, ingredient: r.ingredient,
+  rows.push({ id: `t-${i}`, input: r.input, quantity: r.quantity, unit: r.unit === 'each' ? null : r.unit, ingredient: r.ingredient,  // unit null = count of whole items
               grams: r.grams, tags: ['typed'], source: 'typed-v1', split: 'train' });
 });
 // Test rows win duplicates so no held-out utterance also appears in training.

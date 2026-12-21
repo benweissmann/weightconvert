@@ -62,7 +62,7 @@ def quantity_vocab(train_rows):
 def unit_label(row):
     if row.get("ingredient") is None:
         return NONE
-    return COUNT if row.get("unit") is None else row["unit"]
+    return COUNT if row.get("unit") in (None, "each") else row["unit"]
 
 
 class Snapper:

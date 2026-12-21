@@ -2196,7 +2196,7 @@
 {"id":"t-3147","input":"2/3 cup sourdough","quantity":0.6667,"unit":"cup","ingredient":"Sourdough starter","grams":156.01,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-3149","input":"1 T pecan flour","quantity":1,"unit":"tablespoon","ingredient":"Pecan Meal","grams":5,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-3167","input":"1/2 ounce of the oat brain","quantity":0.5,"unit":"ounce","ingredient":"Oat bran","grams":14.17,"tags":["typed"],"source":"typed-v1","split":"train"}
-{"id":"t-3168","input":"4 whole eggs","quantity":4,"unit":"each","ingredient":"Egg (fresh)","grams":200,"tags":["typed"],"source":"typed-v1","split":"train"}
+{"id":"t-3168","input":"4 whole eggs","quantity":4,"unit":null,"ingredient":"Egg (fresh)","grams":200,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-3171","input":"3/4 tsp. of the climate blend","quantity":0.75,"unit":"teaspoon","ingredient":"Climate Blend Flour","grams":1.8,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-3175","input":"1/4 cups of the coffee powder","quantity":0.25,"unit":"cup","ingredient":"Espresso Powder","grams":28,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-3176","input":"1 tsp. jammy bits","quantity":1,"unit":"teaspoon","ingredient":"Jammy Bits","grams":3.83,"tags":["typed"],"source":"typed-v1","split":"train"}
@@ -2245,7 +2245,7 @@
 {"id":"t-3487","input":"30 grams maple syrup","quantity":30,"unit":"gram","ingredient":"Maple syrup","grams":30,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-3491","input":"1/2 c smooth peanut butor","quantity":0.5,"unit":"cup","ingredient":"Peanut butter","grams":135,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-3496","input":"1/2 pounds bread topping","quantity":0.5,"unit":"pound","ingredient":"Artisan Bread Topping","grams":226.8,"tags":["typed"],"source":"typed-v1","split":"train"}
-{"id":"t-3502","input":"3 garlic clove","quantity":3,"unit":"each","ingredient":"Garlic (cloves, in skin for roasting)","grams":339,"tags":["typed"],"source":"typed-v1","split":"train"}
+{"id":"t-3502","input":"3 garlic clove","quantity":3,"unit":null,"ingredient":"Garlic (cloves, in skin for roasting)","grams":339,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-3504","input":"3 tsp whole milk powder","quantity":3,"unit":"teaspoon","ingredient":"Dried whole milk (powdered)","grams":6.25,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-3508","input":"2/3 cups of barley","quantity":0.6667,"unit":"cup","ingredient":"Barley (pearled)","grams":142,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-3509","input":"200g mayonaise","quantity":200,"unit":"gram","ingredient":"Mayonnaise","grams":200,"tags":["typed"],"source":"typed-v1","split":"train"}
@@ -2384,7 +2384,7 @@
 {"id":"t-4266","input":"2 Tbsp of the 00 pizza flour","quantity":2,"unit":"tablespoon","ingredient":"'00' Pizza Flour","grams":14.5,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-4277","input":"30g browned sugar packed (dark/lite)","quantity":30,"unit":"gram","ingredient":"Brown sugar (dark or light, packed)","grams":30,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-4285","input":"50 g of the whole grain millet","quantity":50,"unit":"gram","ingredient":"Millet (whole)","grams":50,"tags":["typed"],"source":"typed-v1","split":"train"}
-{"id":"t-4291","input":"1 whites","quantity":1,"unit":"each","ingredient":"Egg white (fresh)","grams":32.5,"tags":["typed"],"source":"typed-v1","split":"train"}
+{"id":"t-4291","input":"1 whites","quantity":1,"unit":null,"ingredient":"Egg white (fresh)","grams":32.5,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-4295","input":"1 lb of the teff","quantity":1,"unit":"pound","ingredient":"Teff flour","grams":453.59,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-4297","input":"half pound of frozen berrys","quantity":0.5,"unit":"pound","ingredient":"Berries (frozen)","grams":226.8,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-4319","input":"roughly 15 g sweetnd coconut","quantity":15,"unit":"gram","ingredient":"Coconut (sweetened, shredded)","grams":15,"tags":["typed"],"source":"typed-v1","split":"train"}
@@ -2543,7 +2543,7 @@
 {"id":"t-5283","input":"about 1 C cocoa","quantity":1,"unit":"cup","ingredient":"Cocoa (unsweetened)","grams":83.99,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-5286","input":"three cups of whole buckwhete","quantity":3,"unit":"cup","ingredient":"Buckwheat (whole)","grams":509.97,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-5287","input":"1/2 oz. multi grain bleend","quantity":0.5,"unit":"ounce","ingredient":"Harvest Grains Blend","grams":14.17,"tags":["typed"],"source":"typed-v1","split":"train"}
-{"id":"t-5289","input":"four garlic clove","quantity":4,"unit":"each","ingredient":"Garlic (cloves, in skin for roasting)","grams":452,"tags":["typed"],"source":"typed-v1","split":"train"}
+{"id":"t-5289","input":"four garlic clove","quantity":4,"unit":null,"ingredient":"Garlic (cloves, in skin for roasting)","grams":452,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-5291","input":"2 tbsp rolled barley","quantity":2,"unit":"tablespoon","ingredient":"Barley flakes","grams":11.5,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-5292","input":"1 1/2 tsps sugar alternative","quantity":1.5,"unit":"teaspoon","ingredient":"Baking Sugar Alternative","grams":5.31,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-5294","input":"roughly 1/2 t of the pecans chopped","quantity":0.5,"unit":"teaspoon","ingredient":"Pecans (diced)","grams":1.19,"tags":["typed"],"source":"typed-v1","split":"train"}
@@ -2611,7 +2611,7 @@
 {"id":"t-5598","input":"1/4 cups the works bread topping","quantity":0.25,"unit":"cup","ingredient":"The Works Bread Topping","grams":35,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-56","input":"1/2 oz. of the bulgar wheat","quantity":0.5,"unit":"ounce","ingredient":"Bulgur","grams":14.17,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-5603","input":"1 tsp of the rye douhg improver","quantity":1,"unit":"teaspoon","ingredient":"Rye Bread Improver","grams":2.33,"tags":["typed"],"source":"typed-v1","split":"train"}
-{"id":"t-5610","input":"1 egg white","quantity":1,"unit":"each","ingredient":"Egg white (fresh)","grams":32.5,"tags":["typed"],"source":"typed-v1","split":"train"}
+{"id":"t-5610","input":"1 egg white","quantity":1,"unit":null,"ingredient":"Egg white (fresh)","grams":32.5,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-5615","input":"200 g rcie flour (whtie)","quantity":200,"unit":"gram","ingredient":"Rice flour (white)","grams":200,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-5618","input":"1 1/2 C spelt flour","quantity":1.5,"unit":"cup","ingredient":"Spelt Flour","grams":148.48,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-5632","input":"30 graim of 1-to-1 gluten-free flur","quantity":30,"unit":"gram","ingredient":"Gluten-Free Measure for Measure Flour","grams":30,"tags":["typed"],"source":"typed-v1","split":"train"}
@@ -2710,7 +2710,7 @@
 {"id":"t-6243","input":"2 tsp. gluten-free measure-for-measure","quantity":2,"unit":"teaspoon","ingredient":"Gluten-Free Measure for Measure Flour","grams":5,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-6245","input":"1/3 cups of spring onions sliced","quantity":0.3333,"unit":"cup","ingredient":"Scallions (sliced)","grams":21.33,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-6253","input":"1/2 tsps king arthur cake enhancer","quantity":0.5,"unit":"teaspoon","ingredient":"Cake Enhancer","grams":1.17,"tags":["typed"],"source":"typed-v1","split":"train"}
-{"id":"t-6262","input":"3 yolks","quantity":3,"unit":"each","ingredient":"Egg yolk (fresh)","grams":42,"tags":["typed"],"source":"typed-v1","split":"train"}
+{"id":"t-6262","input":"3 yolks","quantity":3,"unit":null,"ingredient":"Egg yolk (fresh)","grams":42,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-6276","input":"3 tsp molasses","quantity":3,"unit":"teaspoon","ingredient":"Molasses","grams":21.25,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-6277","input":"1 tsp. pizza flour blend","quantity":1,"unit":"teaspoon","ingredient":"Pizza Flour Blend","grams":2.58,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-6278","input":"2 tsp of the plant oil","quantity":2,"unit":"teaspoon","ingredient":"Vegetable oil","grams":8.25,"tags":["typed"],"source":"typed-v1","split":"train"}
@@ -3134,7 +3134,7 @@
 {"id":"t-9013","input":"1 c buckwhet","quantity":1,"unit":"cup","ingredient":"Buckwheat (whole)","grams":169.99,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-9016","input":"2 cup almond flour","quantity":2,"unit":"cup","ingredient":"Almond Flour","grams":192.01,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-9018","input":"1 ounces mayo","quantity":1,"unit":"ounce","ingredient":"Mayonnaise","grams":28.35,"tags":["typed"],"source":"typed-v1","split":"train"}
-{"id":"t-9030","input":"one whites","quantity":1,"unit":"each","ingredient":"Egg white (fresh)","grams":32.5,"tags":["typed"],"source":"typed-v1","split":"train"}
+{"id":"t-9030","input":"one whites","quantity":1,"unit":null,"ingredient":"Egg white (fresh)","grams":32.5,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-9031","input":"1/4 c sugar substitute (splenda)","quantity":0.25,"unit":"cup","ingredient":"Sugar substitute (Splenda)","grams":6.25,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-9032","input":"250 g pure maple syrup","quantity":250,"unit":"gram","ingredient":"Maple syrup","grams":250,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-9038","input":"3 Tbsp sesame","quantity":3,"unit":"tablespoon","ingredient":"Sesame seeds","grams":26.63,"tags":["typed"],"source":"typed-v1","split":"train"}
@@ -3234,7 +3234,7 @@
 {"id":"t-9620","input":"30 gram apple juie concentrate","quantity":30,"unit":"gram","ingredient":"Apple juice concentrate","grams":30,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-9623","input":"25 grams nutella","quantity":25,"unit":"gram","ingredient":"Nutella","grams":25,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-9632","input":"3/4 cups matchha power","quantity":0.75,"unit":"cup","ingredient":"Matcha powder","grams":72.01,"tags":["typed"],"source":"typed-v1","split":"train"}
-{"id":"t-9635","input":"four yolks","quantity":4,"unit":"each","ingredient":"Egg yolk (fresh)","grams":56,"tags":["typed"],"source":"typed-v1","split":"train"}
+{"id":"t-9635","input":"four yolks","quantity":4,"unit":null,"ingredient":"Egg yolk (fresh)","grams":56,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-9675","input":"2/3 C paleo baking flour","quantity":0.6667,"unit":"cup","ingredient":"Paleo Baking Flour","grams":69.34,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-9682","input":"two tablespoons sourdough stater","quantity":2,"unit":"tablespoon","ingredient":"Sourdough starter","grams":29.25,"tags":["typed"],"source":"typed-v1","split":"train"}
 {"id":"t-9685","input":"1/2 c dried fruit blend","quantity":0.5,"unit":"cup","ingredient":"Fruitcake Fruit Blend","grams":60,"tags":["typed"],"source":"typed-v1","split":"train"}
