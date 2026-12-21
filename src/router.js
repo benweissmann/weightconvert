@@ -10,11 +10,15 @@ export function unitTable(units) {
   return byCanonical
 }
 
-// Same rule as scripts/nl/label.mjs gramsFor, plus egg sizes named in `text`; null when it can't be computed.
+// Same rule as scripts/nl/label.mjs gramsFor, plus egg sizes named in `text` (training labels ignore sizes:
+// a large egg either way); null when it can't be computed.
 export function gramsFor(ingredientRow, quantity, unit, unitsByCanonical, text = '') {
   if (!ingredientRow || quantity == null || Number.isNaN(quantity)) return null
   const round = x => Math.round(x * 100) / 100
-  if (unit == null) return ingredientRow.perItem ? round(quantity * gramsEachFor(ingredientRow, text)) : null
+  if (unit == null) {
+    const each = ingredientRow.perItem ? gramsEachFor(ingredientRow, text) : null
+    return each == null ? null : round(quantity * each)
+  }
   const u = unitsByCanonical[unit]
   if (!u) return null
   if (u.massG) return round(quantity * u.massG)

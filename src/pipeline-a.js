@@ -154,7 +154,8 @@ export function computeGrams(quantity, unitMl, unitMassG, ingredient, text = '')
   if (unitMassG !== null) return roundGrams(quantity * unitMassG);
   // Unitless count: per-item ingredient (eggs, etc.) — multiply by per-item weight
   if (unitMl === null && unitMassG === null && ingredient.perItem && ingredient.gramsEach) {
-    return roundGrams(quantity * gramsEachFor(ingredient, text));
+    const each = gramsEachFor(ingredient, text);
+    return each == null ? null : roundGrams(quantity * each);
   }
   return null;
 }

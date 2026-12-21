@@ -504,6 +504,13 @@ const CASES = [
   { in: '2 extra-large egg whites', ing: 'Egg white (fresh)', qty: 2, unit: null, grams: 72.8 },
   { in: '1 small egg yolk', ing: 'Egg yolk (fresh)', qty: 1, unit: null, grams: 10.6 },
   { in: '3 eggs', ing: EGG, qty: 3, unit: null, grams: 150 },
+  // a spaced "x" after a number is a multiplier, not "extra"
+  { in: '2 x large eggs', either: [{ abstain: true }, { ing: EGG, qty: 2, unit: null, grams: 100 }] },
+  // a size after the egg counts only when it ends the phrase
+  { in: '2 eggs (small saucepan)', either: [{ abstain: true }, { ing: EGG, qty: 2, unit: null, grams: 100 }] },
+  { in: '1 egg, small pinch salt', either: [{ abstain: true }, { ing: EGG, qty: 1, unit: null, grams: 50 }] },
+  // two different sizes on one egg: no answer
+  { in: '1 small extra large egg', abstain: true },
   // a size only applies to a count: a cup of beaten eggs weighs the same whatever the size
   { in: '1 cup jumbo eggs, beaten', either: [{ abstain: true }, { ing: 'Eggs (whole, beaten)', grams: 240.1 }] },
 ];
