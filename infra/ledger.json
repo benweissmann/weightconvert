@@ -3,7 +3,7 @@
   "region": "us-east-1",
   "budget_usd": 50.0,
   "resources": {
-    "bucket": "weightconvert-ml-257259765677-64741f",
+    "bucket": "weightconvert-ml-<account>-64741f",
     "role": "weightconvert-ml-instance",
     "instance_profile": "weightconvert-ml-instance",
     "security_group": "sg-02d1888cdfc0e1ff2",
@@ -90,14 +90,15 @@
       "az": "us-east-1b",
       "launched": "2026-12-21T01:07:52+00:00",
       "max_hours": 1.0,
-      "ended": null
+      "ended": null,
+      "state": "shutting-down"
     }
   ],
   "events": [
     {
       "at": "2026-12-20T23:13:28+00:00",
       "what": "created bucket",
-      "bucket": "weightconvert-ml-257259765677-64741f"
+      "bucket": "weightconvert-ml-<account>-64741f"
     },
     {
       "at": "2026-12-20T23:13:29+00:00",
@@ -117,7 +118,7 @@
     {
       "at": "2026-12-20T23:13:41+00:00",
       "what": "could not activate cost allocation tag",
-      "error": "An error occurred (AccessDeniedException) when calling the UpdateCostAllocationTagsStatus operation: User: arn:aws:iam::257259765677:user/smokescreen-aws-cloud-agent is not authorized to perform: ce:UpdateCostAllocationTagsStatus on resource: arn:aws:ce:us-east-1:257259765677:/UpdateCostAllocationTagsStatus with an explicit deny in a service control policy: arn:aws:organizations::503726127125:policy/o-bm2cwotkqa/service_control_policy/p-dgd9kxjz"
+      "error": "An error occurred (AccessDeniedException) when calling the UpdateCostAllocationTagsStatus operation: User: arn:aws:iam::<account>:user/smokescreen-aws-cloud-agent is not authorized to perform: ce:UpdateCostAllocationTagsStatus on resource: arn:aws:ce:us-east-1:<account>:/UpdateCostAllocationTagsStatus with an explicit deny in a service control policy: arn:aws:organizations::503726127125:policy/o-bm2cwotkqa/service_control_policy/p-dgd9kxjz"
     },
     {
       "at": "2026-12-20T23:13:55+00:00",
@@ -162,6 +163,5 @@
       "usd_per_hour": 0.7502
     }
   ],
-  "account": "257259765677",
-  "spend_estimate_usd": 1.41
+  "spend_estimate_usd": 1.73
 }
