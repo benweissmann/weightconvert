@@ -1,0 +1,23 @@
+{
+ "id": "tomato-medium",
+ "name": "Tomato (medium)",
+ "gramsEach": 123.0,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
+  "usda": 123.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Tomatoes, red, ripe, raw, year round average",
+   "measure": "1 medium whole (2-3/5\" dia)",
+   "grams": 123.0,
+   "snippet": "\"86686\",\"170457\",\"6\",\"1\",\"9999\",\"\",\"medium whole (2-3/5\"\" dia)\",\"123\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "USDA: Tomatoes, red, ripe, raw, year round average | 1 medium whole (2-3/5\" dia)"
+}

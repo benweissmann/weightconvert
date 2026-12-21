@@ -2,81 +2,79 @@
  "id": "yeast-envelope",
  "name": "Yeast (1 envelope/packet, active dry or instant)",
  "gramsEach": 7.1,
- "cluster_values": {
-  "fleischmanns": 7.1,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
+  "fleischmanns": 7.087,
+  "quaker": 7.087,
   "redstar": 7.0,
   "usda": 7.2
  },
- "agreement_pct": 1.6,
- "rule": ">=2 independent origins, every pair within 10%",
- "note": "1/4-oz (7 g) envelope.",
+ "label_servings": null,
+ "labels_regulatory": false,
  "observations": [
   {
    "source": "fleischmanns",
-   "cluster": "fleischmanns",
    "tier": 1,
    "url": "https://www.fleischmannsyeast.com/frequently-asked-questions/",
    "ingredient": "dry yeast",
    "measure": "¼-ounce packet",
    "grams": 7.087,
-   "gPerMl": null,
    "snippet": "“How much dry yeast is in a ¼-ounce packet?” About 2-¼ teaspoons."
   },
   {
+   "source": "quaker",
+   "tier": 1,
+   "url": "https://www.quakeroats.com/cooking-and-recipes/baking-101/welcome-to-baking-101/ingredients-and-substitutions",
+   "ingredient": "Active dry yeast",
+   "measure": "1 1/4-ounce envelope",
+   "grams": 7.087,
+   "snippet": "Active dry yeast: 1 1/4-ounce envelope"
+  },
+  {
    "source": "redstar",
-   "cluster": "redstar",
    "tier": 1,
    "url": "https://redstaryeast.com/product/all-natural-active-dry-yeast-strip/",
    "ingredient": "Red Star All-Natural Active Dry Yeast",
    "measure": "One (0.25 ounce or 7 gram) packet",
    "grams": 7.0,
-   "gPerMl": null,
    "snippet": "One (0.25 ounce or 7 gram) packet of yeast contains approximately 2 ¼ teaspoons of yeast"
   },
   {
    "source": "redstar",
-   "cluster": "redstar",
    "tier": 1,
    "url": "https://redstaryeast.com/product/platinum-instant-yeast-strip/",
    "ingredient": "Platinum Yeast",
    "measure": "One (0.25 ounce or 7 gram) packet",
    "grams": 7.0,
-   "gPerMl": null,
    "snippet": "One (0.25oz or 7g) packet of yeast contains approximately 2 1/4 teaspoons of yeast"
   },
   {
    "source": "redstar",
-   "cluster": "redstar",
    "tier": 1,
    "url": "https://redstaryeast.com/product/active-dry-yeast-jar/",
    "ingredient": "Red Star Active Dry Yeast",
    "measure": "One (0.25 ounce or 7 gram) packet",
    "grams": 7.0,
-   "gPerMl": null,
    "snippet": "One (0.25 ounce or 7 gram) packet of yeast contains approximately 2 ¼ teaspoons of yeast"
   },
   {
    "source": "redstar",
-   "cluster": "redstar",
    "tier": 1,
    "url": "https://redstaryeast.com/yeast-conversion-chart/",
    "ingredient": "Dry Yeast",
    "measure": "Packages (1/4 oz)",
    "grams": 7.0,
-   "gPerMl": null,
    "snippet": "0-4 1 7 2 1/4"
   },
   {
    "source": "usda-sr",
-   "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
    "ingredient": "Leavening agents, yeast, baker's, active dry",
    "measure": "1 packet",
    "grams": 7.2,
-   "gPerMl": null,
    "snippet": "\"95491\",\"175043\",\"3\",\"1\",\"9999\",\"\",\"packet\",\"7.2\",\"3\",\"\",\"\""
   }
  ],
- "labels": null
+ "note": "USDA: Leavening agents, yeast, baker's, active dry | 1 packet; also fleischmanns, quaker, redstar"
 }

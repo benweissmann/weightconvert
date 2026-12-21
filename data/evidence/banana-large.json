@@ -1,48 +1,23 @@
 {
  "id": "banana-large",
  "name": "Banana (large, peeled)",
- "gramsEach": 140.8,
- "cluster_values": {
-  "ausnut": 145.6,
+ "gramsEach": 136.0,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
   "usda": 136.0
  },
- "agreement_pct": 3.5,
- "rule": ">=2 independent origins, every pair within 10%",
- "note": "Edible portion (peel removed), USDA SR/CNF/AUSNUT. USDA \"extra small\" excluded from small.",
+ "label_servings": null,
+ "labels_regulatory": false,
  "observations": [
   {
-   "source": "ausnut",
-   "cluster": "ausnut",
-   "tier": 1,
-   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
-   "ingredient": "Banana, cavendish, peeled, raw",
-   "measure": "banana, large",
-   "grams": 145.6,
-   "gPerMl": null,
-   "snippet": "16502001 | F000262 | Banana, cavendish, peeled, raw | 44187 | 1 | banana | large |  |  | 145.6 | 0"
-  },
-  {
-   "source": "cnf",
-   "cluster": "usda",
-   "tier": 1,
-   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
-   "ingredient": "Banana, raw",
-   "measure": "1 large (20cm to 22.5cm long)",
-   "grams": 136.0,
-   "gPerMl": null,
-   "snippet": "1704,6,1087,136,2003-05-09"
-  },
-  {
    "source": "usda-sr",
-   "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
    "ingredient": "Bananas, raw",
    "measure": "1 large (8\" to 8-7/8\" long)",
    "grams": 136.0,
-   "gPerMl": null,
    "snippet": "\"93516\",\"173944\",\"6\",\"1\",\"9999\",\"\",\"large (8\"\" to 8-7/8\"\" long)\",\"136\",\"\",\"\",\"\""
   }
  ],
- "labels": null
+ "note": "USDA: Bananas, raw | 1 large (8\" to 8-7/8\" long)"
 }

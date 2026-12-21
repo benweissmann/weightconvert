@@ -1,0 +1,23 @@
+{
+ "id": "carrot-small",
+ "name": "Carrot (small)",
+ "gramsEach": 50.0,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
+  "usda": 50.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Carrots, raw",
+   "measure": "1 small (5-1/2\" long)",
+   "grams": 50.0,
+   "snippet": "\"86560\",\"170393\",\"6\",\"1\",\"9999\",\"\",\"small (5-1/2\"\" long)\",\"50\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "USDA: Carrots, raw | 1 small (5-1/2\" long)"
+}

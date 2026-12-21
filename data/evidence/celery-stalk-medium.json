@@ -1,0 +1,32 @@
+{
+ "id": "celery-stalk-medium",
+ "name": "Celery (1 medium stalk)",
+ "gramsEach": 40.0,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
+  "usda": 40.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Celery, raw",
+   "measure": "1 stalk",
+   "grams": 40.0,
+   "snippet": "\"308233\",\"2709778\",\"3\",\"\",\"9999\",\"1 stalk\",\"62234\",\"40.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Celery, raw",
+   "measure": "1 stalk, medium (7-1/2\" - 8\" long)",
+   "grams": 40.0,
+   "snippet": "\"85828\",\"169988\",\"5\",\"1\",\"9999\",\"\",\"stalk, medium (7-1/2\"\" - 8\"\" long)\",\"40\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "USDA: Celery, raw | 1 stalk; Celery, raw | 1 stalk, medium (7-1/2\" - 8\" long)"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "peach-extra-large",
+ "name": "Peach (extra large, 3\" dia, pitted)",
+ "gramsEach": 224.5,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
+  "usda": 224.5
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-foundation",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG",
+   "measure": "1.0 fruit extra large (3\" dia)",
+   "grams": 225.0,
+   "snippet": "\"119280\",\"325415\",\"\",\"1.0\",\"1028\",\"\",\"extra large (3\"\" dia)\",\"225.0\",\"8\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Peaches, yellow, raw",
+   "measure": "1.0 fruit extra large (3\" dia)",
+   "grams": 225.0,
+   "snippet": "\"119286\",\"325430\",\"5\",\"1.0\",\"1028\",\"\",\"extra large (3\"\" dia)\",\"225.0\",\"8\",\"\",\"2001\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Peaches, yellow, raw",
+   "measure": "1 extra large (3\" dia)",
+   "grams": 224.0,
+   "snippet": "\"85701\",\"169928\",\"5\",\"1\",\"9999\",\"\",\"extra large (3\"\" dia)\",\"224\",\"20\",\"\",\"\""
+  }
+ ],
+ "note": "USDA: Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG | 1.0 fruit extra large (3\" dia); Peaches, yellow, raw | 1 extra large (3\" dia); Peaches, yellow, raw | 1.0 fruit extra large (3\" dia)"
+}

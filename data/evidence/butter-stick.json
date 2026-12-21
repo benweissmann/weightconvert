@@ -1,81 +1,71 @@
 {
  "id": "butter-stick",
  "name": "Butter (1 stick, US)",
- "gramsEach": 113.0,
- "cluster_values": {
+ "gramsEach": 113.2,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
   "cabot": 113.0,
+  "landolakes": 113.398,
+  "quaker": 113.398,
   "usda": 113.0
  },
- "agreement_pct": 0.0,
- "rule": ">=2 independent origins, every pair within 10%",
- "note": "One US stick = 1/2 cup = 8 tablespoons = 4 oz nominal (113.4 g); 1 tablespoon (stick marking) = 1/8 stick.",
+ "label_servings": null,
+ "labels_regulatory": false,
  "observations": [
   {
    "source": "cabot",
-   "cluster": "cabot",
    "tier": 1,
    "url": "https://cabotcreamery.com/blogs/food/how-many-tablespoons-in-a-stick-of-butter",
    "ingredient": "butter",
    "measure": "1 stick",
    "grams": 113.0,
-   "gPerMl": null,
    "snippet": "1 stick = 1/2 cup of butter = 8 tablespoons of butter = 4 ounces of butter (by weight) = 113 grams of butter"
   },
   {
-   "source": "cnf",
-   "cluster": "usda",
+   "source": "landolakes",
    "tier": 1,
-   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
-   "ingredient": "Butter, unsalted",
+   "url": "https://www.landolakes.com/kitchen-reference/ingredients-substitutions/",
+   "ingredient": "Butter",
    "measure": "1 stick",
-   "grams": 113.5,
-   "gPerMl": null,
-   "snippet": "92,6,284,113.5,2013-06-24"
+   "grams": 113.398,
+   "snippet": "Butter Measurements: 2 cups = 4 sticks = 1 pound 1 cup = 2 sticks = 1/2 pound 1/2 cup = 1 stick = 1/4 pound 1/4 cup = 1/2 stick = 4 tablespoons"
   },
   {
-   "source": "cnf",
-   "cluster": "usda",
+   "source": "quaker",
    "tier": 1,
-   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
-   "ingredient": "Butter, regular",
-   "measure": "1 stick",
-   "grams": 113.5,
-   "gPerMl": null,
-   "snippet": "118,6,284,113.5,2013-06-24"
+   "url": "https://www.quakeroats.com/cooking-and-recipes/baking-101/welcome-to-baking-101/ingredients-and-substitutions",
+   "ingredient": "butter",
+   "measure": "1/4-pound sticks",
+   "grams": 113.398,
+   "snippet": "standard 1/4-pound sticks; there are 8 tablespoons butter per stick which is equivalent to 1/2 cup"
   },
   {
    "source": "usda-fndds",
-   "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
    "ingredient": "Butter, stick",
    "measure": "1 stick",
    "grams": 113.0,
-   "gPerMl": null,
    "snippet": "\"309453\",\"2710155\",\"3\",\"\",\"9999\",\"1 stick\",\"62239\",\"113.0\",\"\",\"\",\"\""
   },
   {
    "source": "usda-sr",
-   "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
    "ingredient": "Butter, salted",
    "measure": "1 stick",
    "grams": 113.0,
-   "gPerMl": null,
    "snippet": "\"92459\",\"173410\",\"4\",\"1\",\"9999\",\"\",\"stick\",\"113\",\"\",\"\",\"\""
   },
   {
    "source": "usda-sr",
-   "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
    "ingredient": "Butter, without salt",
    "measure": "1 stick",
    "grams": 113.0,
-   "gPerMl": null,
    "snippet": "\"92514\",\"173430\",\"4\",\"1\",\"9999\",\"\",\"stick\",\"113\",\"\",\"\",\"\""
   }
  ],
- "labels": null
+ "note": "USDA: Butter, salted | 1 stick; Butter, stick | 1 stick; Butter, without salt | 1 stick; also cabot, landolakes, quaker"
 }

@@ -1,0 +1,90 @@
+{
+ "id": "carrot-medium",
+ "name": "Carrot (medium)",
+ "gramsEach": 61.0,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
+  "usda": 61.0,
+  "us-labels": 78.0
+ },
+ "label_servings": {
+  "products": 36,
+  "median": 78.0,
+  "mode_share": 0.97,
+  "examples": [
+   {
+    "product": "CARROTS",
+    "serving": "1 CARROT 7\"\" LONG 1 1/4\"\" DIAMETER",
+    "grams": 78.0,
+    "snippet": "fdc_id=1116339 serving_size=78.0g household=1 CARROT 7\"\" LONG 1 1/4\"\" DIAMETER"
+   },
+   {
+    "product": "CARROTS",
+    "serving": "1 MEDIUM CARROT",
+    "grams": 78.0,
+    "snippet": "fdc_id=1129068 serving_size=78.0g household=1 MEDIUM CARROT"
+   },
+   {
+    "product": "ORGANIC CARROTS",
+    "serving": "1 MEDIUM CARROT",
+    "grams": 78.0,
+    "snippet": "fdc_id=1129069 serving_size=78.0g household=1 MEDIUM CARROT"
+   },
+   {
+    "product": "CARROTS",
+    "serving": "1 MEDIUM CARROT",
+    "grams": 78.0,
+    "snippet": "fdc_id=1129107 serving_size=78.0g household=1 MEDIUM CARROT"
+   },
+   {
+    "product": "WHOLE CARROTS",
+    "serving": "1 MEDIUM CARROT 7\"\" LONG 1.25 DIA",
+    "grams": 78.0,
+    "snippet": "fdc_id=1133913 serving_size=78.0g household=1 MEDIUM CARROT 7\"\" LONG 1.25 DIA"
+   },
+   {
+    "product": "CARROTS",
+    "serving": "1 MEDIUM CARROT",
+    "grams": 78.0,
+    "snippet": "fdc_id=475485 serving_size=78.0g household=1 MEDIUM CARROT"
+   },
+   {
+    "product": "SWEET CARROTS",
+    "serving": "1 MEDIUM CARROT | PER",
+    "grams": 78.0,
+    "snippet": "fdc_id=475486 serving_size=78.0g household=1 MEDIUM CARROT | PER"
+   },
+   {
+    "product": "CARROTS",
+    "serving": "1 CARROT",
+    "grams": 78.0,
+    "snippet": "fdc_id=487520 serving_size=78.0g household=1 CARROT"
+   },
+   {
+    "product": "FRESH WHOLE CARROTS",
+    "serving": "1 MEDIUM CARROT",
+    "grams": 78.0,
+    "snippet": "fdc_id=490232 serving_size=78.0g household=1 MEDIUM CARROT"
+   },
+   {
+    "product": "FRESH WHOLE CARROTS",
+    "serving": "1 MEDIUM CARROT",
+    "grams": 78.0,
+    "snippet": "fdc_id=490248 serving_size=78.0g household=1 MEDIUM CARROT"
+   }
+  ]
+ },
+ "labels_regulatory": true,
+ "observations": [
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Carrots, raw",
+   "measure": "1 medium",
+   "grams": 61.0,
+   "snippet": "\"86559\",\"170393\",\"5\",\"1\",\"9999\",\"\",\"medium\",\"61\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "USDA: Carrots, raw | 1 medium"
+}

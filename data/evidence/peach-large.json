@@ -1,70 +1,41 @@
 {
  "id": "peach-large",
- "name": "Peach (large)",
- "gramsEach": 182.0,
- "cluster_values": {
-  "ausnut": 190.0,
+ "name": "Peach (large, 2-3/4\" dia, pitted)",
+ "gramsEach": 174.0,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
   "usda": 174.0
  },
- "agreement_pct": 4.6,
- "rule": ">=2 independent origins, every pair within 10%",
- "note": "Raw peach, edible portion (pit removed). AUSNUT \"small/medium\" counted as small, \"large/extra large\" as large.",
+ "label_servings": null,
+ "labels_regulatory": false,
  "observations": [
   {
-   "source": "ausnut",
-   "cluster": "ausnut",
-   "tier": 1,
-   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
-   "ingredient": "Peach, white, unpeeled, raw",
-   "measure": "peach, large/extra large",
-   "grams": 201.0,
-   "gPerMl": null,
-   "snippet": "16401005 | F006571 | Peach, white, unpeeled, raw | 44410 | 1 | peach | large/extra large |  |  | 201 | 0"
-  },
-  {
-   "source": "ausnut",
-   "cluster": "ausnut",
-   "tier": 1,
-   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
-   "ingredient": "Peach, yellow, unpeeled, raw",
-   "measure": "peach, large/extra large",
-   "grams": 179.0,
-   "gPerMl": null,
-   "snippet": "16401004 | F006573 | Peach, yellow, unpeeled, raw | 44407 | 1 | peach | large/extra large |  |  | 179 | 0"
-  },
-  {
    "source": "usda-foundation",
-   "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
    "ingredient": "Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG",
    "measure": "1.0 fruit large (2-3/4\" dia)",
    "grams": 173.0,
-   "gPerMl": null,
    "snippet": "\"119279\",\"325415\",\"\",\"1.0\",\"1028\",\"\",\"large (2-3/4\"\" dia)\",\"173.0\",\"9\",\"\",\"\""
   },
   {
    "source": "usda-foundation",
-   "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
    "ingredient": "Peaches, yellow, raw",
    "measure": "1.0 fruit large (2-3/4\" dia)",
    "grams": 173.0,
-   "gPerMl": null,
    "snippet": "\"119285\",\"325430\",\"4\",\"1.0\",\"1028\",\"\",\"large (2-3/4\"\" dia)\",\"173.0\",\"9\",\"\",\"2001\""
   },
   {
    "source": "usda-sr",
-   "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
    "ingredient": "Peaches, yellow, raw",
    "measure": "1 large (2-3/4\" dia)",
    "grams": 175.0,
-   "gPerMl": null,
    "snippet": "\"85700\",\"169928\",\"4\",\"1\",\"9999\",\"\",\"large (2-3/4\"\" dia)\",\"175\",\"20\",\"\",\"\""
   }
  ],
- "labels": null
+ "note": "USDA: Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG | 1.0 fruit large (2-3/4\" dia); Peaches, yellow, raw | 1 large (2-3/4\" dia); Peaches, yellow, raw | 1.0 fruit large (2-3/4\" dia)"
 }

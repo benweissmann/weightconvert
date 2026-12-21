@@ -1,48 +1,23 @@
 {
  "id": "marshmallow-large",
  "name": "Marshmallow (1 large/regular)",
- "gramsEach": 7.3,
- "cluster_values": {
-  "ausnut": 7.5,
+ "gramsEach": 7.2,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
   "usda": 7.2
  },
- "agreement_pct": 2.1,
- "rule": ">=2 independent origins, every pair within 10%",
- "note": "Standard US \"large\" marshmallow = USDA/AUSNUT \"regular\" (~7-8 g). AUSNUT \"large\" (15 g) is jumbo/campfire size, excluded.",
+ "label_servings": null,
+ "labels_regulatory": false,
  "observations": [
   {
-   "source": "ausnut",
-   "cluster": "ausnut",
-   "tier": 1,
-   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
-   "ingredient": "Marshmallow, plain or flavoured",
-   "measure": "marshmallow, regular",
-   "grams": 7.5,
-   "gPerMl": null,
-   "snippet": "28401021 | F005428 | Marshmallow, plain or flavoured | 49096 | 1 | marshmallow | regular |  |  | 7.5 | 0"
-  },
-  {
-   "source": "cnf",
-   "cluster": "usda",
-   "tier": 1,
-   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
-   "ingredient": "Candies, marshmallow",
-   "measure": "1 regular",
-   "grams": 7.2,
-   "gPerMl": null,
-   "snippet": "4183,6,535,7.2,1997-05-01"
-  },
-  {
    "source": "usda-sr",
-   "cluster": "usda",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
    "ingredient": "Candies, marshmallows",
    "measure": "1 regular",
    "grams": 7.2,
-   "gPerMl": null,
    "snippet": "\"82365\",\"167995\",\"3\",\"1\",\"9999\",\"\",\"regular\",\"7.2\",\"\",\"\",\"\""
   }
  ],
- "labels": null
+ "note": "USDA: Candies, marshmallows | 1 regular"
 }

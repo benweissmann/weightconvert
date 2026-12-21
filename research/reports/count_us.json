@@ -1,0 +1,2769 @@
+[
+ {
+  "id": "egg-whole-jumbo",
+  "name": "Egg, whole (jumbo, without shell)",
+  "size": "jumbo",
+  "usda": 63.0,
+  "values": {
+   "usda": 63.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 63.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Egg, whole, raw, fresh | 1 jumbo"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "egg-inshell-jumbo",
+  "name": "Egg, whole (jumbo, in shell, USDA minimum)",
+  "size": "jumbo",
+  "usda": 70.87,
+  "values": {
+   "usda": 70.87
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-ams-eggs": 70.87
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Shell eggs (U.S. Consumer Grades) | Jumbo (minimum net weight per dozen 30 ounces)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": ""
+ },
+ {
+  "id": "egg-whole-extra-large",
+  "name": "Egg, whole (extra large, without shell)",
+  "size": "extra large",
+  "usda": 56.0,
+  "values": {
+   "usda": 56.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 56.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Egg, whole, raw, fresh | 1 extra large"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "egg-inshell-extra-large",
+  "name": "Egg, whole (extra large, in shell, USDA minimum)",
+  "size": "extra large",
+  "usda": 63.79,
+  "values": {
+   "usda": 63.79
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-ams-eggs": 63.79
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Shell eggs (U.S. Consumer Grades) | Extra large (minimum net weight per dozen 27 ounces)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": ""
+ },
+ {
+  "id": "egg-inshell-large",
+  "name": "Egg, whole (large, in shell, USDA minimum)",
+  "size": "large",
+  "usda": 56.7,
+  "values": {
+   "usda": 56.7
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-ams-eggs": 56.7
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Shell eggs (U.S. Consumer Grades) | Large (minimum net weight per dozen 24 ounces)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": ""
+ },
+ {
+  "id": "egg-whole-medium",
+  "name": "Egg, whole (medium, without shell)",
+  "size": "medium",
+  "usda": 44.0,
+  "values": {
+   "usda": 44.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 44.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Egg, whole, raw, fresh | 1 medium"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "egg-inshell-medium",
+  "name": "Egg, whole (medium, in shell, USDA minimum)",
+  "size": "medium",
+  "usda": 49.61,
+  "values": {
+   "usda": 49.61
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-ams-eggs": 49.61
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Shell eggs (U.S. Consumer Grades) | Medium (minimum net weight per dozen 21 ounces)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": ""
+ },
+ {
+  "id": "egg-whole-small",
+  "name": "Egg, whole (small, without shell)",
+  "size": "small",
+  "usda": 38.0,
+  "values": {
+   "usda": 38.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 38.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Egg, whole, raw, fresh | 1 small"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "egg-inshell-small",
+  "name": "Egg, whole (small, in shell, USDA minimum)",
+  "size": "small",
+  "usda": 42.52,
+  "values": {
+   "usda": 42.52
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-ams-eggs": 42.52
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Shell eggs (U.S. Consumer Grades) | Small (minimum net weight per dozen 18 ounces)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": ""
+ },
+ {
+  "id": "butter-stick",
+  "name": "Butter (1 stick, US)",
+  "size": "",
+  "usda": 113.0,
+  "values": {
+   "cabot": 113.0,
+   "landolakes": 113.398,
+   "quaker": 113.398,
+   "usda": 113.0
+  },
+  "agree": {
+   "cabot": 113.0,
+   "landolakes": 113.398,
+   "quaker": 113.398
+  },
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 113.0,
+   "usda-sr": 113.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Butter, salted | 1 stick",
+   "Butter, stick | 1 stick",
+   "Butter, without salt | 1 stick"
+  ],
+  "strict": true,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "butter-pat",
+  "name": "Butter (1 pat)",
+  "size": "",
+  "usda": 6.0,
+  "values": {
+   "usda": 6.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 7.0,
+   "usda-sr": 5.0
+  },
+  "usda_internal_pct": 40.0,
+  "usda_desc": [
+   "Butter, NFS | 1 pat",
+   "Butter, salted | 1 pat (1\" sq, 1/3\" high)",
+   "Butter, stick | 1 pat",
+   "Butter, without salt | 1 pat (1\" sq, 1/3\" high)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-fndds": 7.0,
+    "usda-sr": 5.0
+   }
+  }
+ },
+ {
+  "id": "banana-extra-large",
+  "name": "Banana (extra large, peeled)",
+  "size": "extra large",
+  "usda": 152.0,
+  "values": {
+   "usda": 152.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 152.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Bananas, raw | 1 extra large (9\" or longer)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "banana-large",
+  "name": "Banana (large, peeled)",
+  "size": "large",
+  "usda": 136.0,
+  "values": {
+   "usda": 136.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 136.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Bananas, raw | 1 large (8\" to 8-7/8\" long)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "banana-medium",
+  "name": "Banana (medium, peeled)",
+  "size": "medium",
+  "usda": 118.0,
+  "values": {
+   "usda": 118.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 118.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Bananas, raw | 1 medium (7\" to 7-7/8\" long)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "banana-small",
+  "name": "Banana (small, peeled)",
+  "size": "small",
+  "usda": 101.0,
+  "values": {
+   "usda": 101.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 101.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Bananas, raw | 1 small (6\" to 6-7/8\" long)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "banana-nfs",
+  "name": "Banana (size not stated, peeled)",
+  "size": "",
+  "usda": 126.0,
+  "values": {
+   "usda": 126.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 126.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Banana, raw | 1 banana"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": ""
+ },
+ {
+  "id": "apple-extra-large",
+  "name": "Apple (extra large, with skin, cored)",
+  "size": "extra large",
+  "usda": 295.0,
+  "values": {
+   "usda": 295.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 295.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Apple, raw | 1 extra large"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "unsized": "single FNDDS row; FNDDS runs 12-16% above SR for the apple sizes both define, and SR has no extra large"
+  }
+ },
+ {
+  "id": "apple-large",
+  "name": "Apple (large, with skin, cored)",
+  "size": "large",
+  "usda": 228.5,
+  "values": {
+   "usda": 228.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 242.0,
+   "usda-sr": 215.0
+  },
+  "usda_internal_pct": 21.0,
+  "usda_desc": [
+   "Apple, raw | 1 large",
+   "Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program) | 1 large",
+   "Apples, raw, gala, with skin (Includes foods for USDA's Food Distribution Program) | 1 large",
+   "Apples, raw, golden delicious, with skin | 1 large",
+   "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program) | 1 large",
+   "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program) | 1 large (3-1/4\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-fndds": 242.0,
+    "usda-sr": 215.0
+   }
+  }
+ },
+ {
+  "id": "apple-peeled-large",
+  "name": "Apple (large, peeled and cored)",
+  "size": "large",
+  "usda": 216.0,
+  "values": {
+   "usda": 216.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 216.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Apples, raw, without skin | 1 large (3-1/4\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "apple-medium",
+  "name": "Apple (medium, with skin, cored)",
+  "size": "medium",
+  "usda": 186.0,
+  "values": {
+   "usda": 186.0,
+   "us-labels": 154.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 154.0
+  },
+  "labels": {
+   "products": 106,
+   "median": 154.0,
+   "mode_share": 0.86,
+   "examples": [
+    {
+     "product": "JONAGOLD CRISP, SPICY & SWEET APPLES, JONAGOLD",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1126568 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "APPLES EMPIRE CRISP, SWEET & TART, APPLES",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127850 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "RED DELICIOUS CRUNCHY & SWEET APPLES, RED DELICIOUS",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127852 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "MCINTOSH MILDLY TART & JUICY APPLES, MCINTOSH",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127853 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "MACOUN SWEET & VERY CRISP APPLES, MACOUN",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127864 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "GINGER GOLD SPICY & CRISP APPLES, GINGER GOLD SPICY & CRISP",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127893 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "GALA MILDLY SWEET & CRISP APPLES",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127895 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "ULTRA-HONEYCRISP & JUICY APPLES, HONEYCRISP",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127897 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "APPLES CORTLAND MILDLY SWEET & JUICY, APPLES",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127905 serving_size=154.0g household=1 MEDIUM APPLE"
+    },
+    {
+     "product": "JONAMAC MILD & SWEET APPLES, JONAMAC MILD & SWEET",
+     "serving": "1 MEDIUM APPLE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1127912 serving_size=154.0g household=1 MEDIUM APPLE"
+    }
+   ]
+  },
+  "usda_rows": {
+   "usda-fndds": 200.0,
+   "usda-sr": 172.0
+  },
+  "usda_internal_pct": 19.8,
+  "usda_desc": [
+   "Apple, raw | 1 medium",
+   "Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program) | 1 medium",
+   "Apples, raw, gala, with skin (Includes foods for USDA's Food Distribution Program) | 1 medium",
+   "Apples, raw, golden delicious, with skin | 1 medium",
+   "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program) | 1 medium",
+   "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program) | 1 medium (3\" dia)"
+  ],
+  "strict": false,
+  "usda_only": false,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-fndds": 200.0,
+    "usda-sr": 172.0
+   }
+  }
+ },
+ {
+  "id": "apple-peeled-medium",
+  "name": "Apple (medium, peeled and cored)",
+  "size": "medium",
+  "usda": 161.0,
+  "values": {
+   "usda": 161.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 161.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Apples, raw, without skin | 1 medium (3\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "apple-small",
+  "name": "Apple (small, with skin, cored)",
+  "size": "small",
+  "usda": 161.0,
+  "values": {
+   "usda": 161.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 165.0,
+   "usda-sr": 157.0
+  },
+  "usda_internal_pct": 14.6,
+  "usda_desc": [
+   "Apple, raw | 1 small",
+   "Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program) | 1 small",
+   "Apples, raw, gala, with skin (Includes foods for USDA's Food Distribution Program) | 1 small",
+   "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program) | 1 small",
+   "Apples, raw, red delicious, with skin (Includes foods for USDA's Food Distribution Program) | 1 small",
+   "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program) | 1 small (2-3/4\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-fndds": 165.0,
+    "usda-sr": 157.0
+   }
+  }
+ },
+ {
+  "id": "apple-peeled-small",
+  "name": "Apple (small, peeled and cored)",
+  "size": "small",
+  "usda": 132.0,
+  "values": {
+   "usda": 132.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 132.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Apples, raw, without skin | 1 small (2-3/4\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "pear-large",
+  "name": "Pear (large)",
+  "size": "large",
+  "usda": 228.5,
+  "values": {
+   "usda": 228.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-foundation": 230.0,
+   "usda-sr": 227.0
+  },
+  "usda_internal_pct": 10.5,
+  "usda_desc": [
+   "Pears, bartlett, Pass 2, Region 4, ShopriteSupermarket (store #33) , NY/NJ1 - NFY0107EU | 1.0 each large",
+   "Pears, raw | 1 large",
+   "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1 large",
+   "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1.0 each large",
+   "Pears, raw, bartlett | 1.0 each large",
+   "Pears, raw, bosc (Includes foods for USDA's Food Distribution Program) | 1 large",
+   "Pears, raw, green anjou (Includes foods for USDA's Food Distribution Program) | 1 large",
+   "Pears, raw, red anjou | 1 large"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-foundation": 230.0,
+    "usda-sr": 227.0
+   }
+  }
+ },
+ {
+  "id": "pear-medium",
+  "name": "Pear (medium)",
+  "size": "medium",
+  "usda": 178.0,
+  "values": {
+   "usda": 178.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-foundation": 178.0,
+   "usda-sr": 178.0
+  },
+  "usda_internal_pct": 28.7,
+  "usda_desc": [
+   "Pears, bartlett, Pass 2, Region 4, ShopriteSupermarket (store #33) , NY/NJ1 - NFY0107EU | 1.0 each medium",
+   "Pears, raw | 1 medium",
+   "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1 medium",
+   "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1.0 each medium",
+   "Pears, raw, bartlett | 1.0 each medium",
+   "Pears, raw, bosc (Includes foods for USDA's Food Distribution Program) | 1 medium",
+   "Pears, raw, green anjou (Includes foods for USDA's Food Distribution Program) | 1 medium",
+   "Pears, raw, red anjou | 1 medium"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-foundation": 178.0,
+    "usda-sr": 178.0
+   }
+  }
+ },
+ {
+  "id": "pear-small",
+  "name": "Pear (small)",
+  "size": "small",
+  "usda": 151.75,
+  "values": {
+   "usda": 151.75
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-foundation": 148.0,
+   "usda-sr": 155.5
+  },
+  "usda_internal_pct": 16.2,
+  "usda_desc": [
+   "Pears, bartlett, Pass 2, Region 4, ShopriteSupermarket (store #33) , NY/NJ1 - NFY0107EU | 1.0 each small",
+   "Pears, raw | 1 small",
+   "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1 small",
+   "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1.0 each small",
+   "Pears, raw, bartlett | 1.0 each small",
+   "Pears, raw, bosc (Includes foods for USDA's Food Distribution Program) | 1 small",
+   "Pears, raw, green anjou (Includes foods for USDA's Food Distribution Program) | 1 small"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-foundation": 148.0,
+    "usda-sr": 155.5
+   }
+  }
+ },
+ {
+  "id": "peach-extra-large",
+  "name": "Peach (extra large)",
+  "size": "extra large",
+  "usda": 224.5,
+  "values": {
+   "usda": 224.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-foundation": 225.0,
+   "usda-sr": 224.0
+  },
+  "usda_internal_pct": 0.4,
+  "usda_desc": [
+   "Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG | 1.0 fruit extra large (3\" dia)",
+   "Peaches, yellow, raw | 1 extra large (3\" dia)",
+   "Peaches, yellow, raw | 1.0 fruit extra large (3\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "peach-large",
+  "name": "Peach (large)",
+  "size": "large",
+  "usda": 174.0,
+  "values": {
+   "usda": 174.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-foundation": 173.0,
+   "usda-sr": 175.0
+  },
+  "usda_internal_pct": 1.2,
+  "usda_desc": [
+   "Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG | 1.0 fruit large (2-3/4\" dia)",
+   "Peaches, yellow, raw | 1 large (2-3/4\" dia)",
+   "Peaches, yellow, raw | 1.0 fruit large (2-3/4\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "peach-medium",
+  "name": "Peach (medium)",
+  "size": "medium",
+  "usda": 155.5,
+  "values": {
+   "usda": 155.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-foundation": 161.0,
+   "usda-sr": 150.0
+  },
+  "usda_internal_pct": 7.3,
+  "usda_desc": [
+   "Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG | 1.0 fruit medium (2-2/3\" dia)",
+   "Peaches, yellow, raw | 1 medium (2-2/3\" dia)",
+   "Peaches, yellow, raw | 1.0 fruit medium (2-2/3\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "peach-small",
+  "name": "Peach (small)",
+  "size": "small",
+  "usda": 138.5,
+  "values": {
+   "usda": 138.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-foundation": 147.0,
+   "usda-sr": 130.0
+  },
+  "usda_internal_pct": 13.1,
+  "usda_desc": [
+   "Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG | 1.0 fruit small (2-1/2\" dia)",
+   "Peaches, yellow, raw | 1 small (2-1/2\" dia)",
+   "Peaches, yellow, raw | 1.0 fruit small (2-1/2\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-foundation": 147.0,
+    "usda-sr": 130.0
+   }
+  }
+ },
+ {
+  "id": "lemon",
+  "name": "Lemon (whole, medium)",
+  "size": "",
+  "usda": 61.5,
+  "values": {
+   "usda": 61.5,
+   "us-labels": 90.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 90.0
+  },
+  "labels": {
+   "products": 4,
+   "median": 90.0,
+   "mode_share": 0.5,
+   "examples": [
+    {
+     "product": "LEMONS",
+     "serving": "1 LEMON",
+     "grams": 113.0,
+     "snippet": "fdc_id=1113384 serving_size=113.0g household=1 LEMON"
+    },
+    {
+     "product": "LEMONS",
+     "serving": "1 LEMON",
+     "grams": 90.0,
+     "snippet": "fdc_id=474199 serving_size=90.0g household=1 LEMON"
+    },
+    {
+     "product": "LEMONS",
+     "serving": "1 medium",
+     "grams": 58.0,
+     "snippet": "fdc_id=1999088 serving_size=58.0g household=1 medium"
+    },
+    {
+     "product": "ORGANIC LEMONS",
+     "serving": "1 lemon",
+     "grams": 90.0,
+     "snippet": "fdc_id=2178953 serving_size=90.0g household=1 lemon"
+    }
+   ]
+  },
+  "usda_rows": {
+   "usda-fndds": 65.0,
+   "usda-sr": 58.0
+  },
+  "usda_internal_pct": 12.1,
+  "usda_desc": [
+   "Lemon, raw | 1 fruit",
+   "Lemons, raw, without peel | 1 fruit (2-1/8\" dia)"
+  ],
+  "strict": false,
+  "usda_only": false,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-fndds": 65.0,
+    "usda-sr": 58.0
+   }
+  }
+ },
+ {
+  "id": "lemon-large",
+  "name": "Lemon (whole, large)",
+  "size": "",
+  "usda": 84.0,
+  "values": {
+   "usda": 84.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 84.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Lemons, raw, without peel | 1 fruit (2-3/8\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "lime",
+  "name": "Lime (whole, edible portion)",
+  "size": "",
+  "usda": 66.0,
+  "values": {
+   "usda": 66.0,
+   "us-labels": 67.0
+  },
+  "agree": {
+   "us-labels": 67.0
+  },
+  "disagree": {},
+  "labels": {
+   "products": 3,
+   "median": 67.0,
+   "mode_share": 1.0,
+   "examples": [
+    {
+     "product": "ORGANIC LIMES",
+     "serving": "1 MEDIUM LIME, EDIBLE PORTION ONLY",
+     "grams": 67.0,
+     "snippet": "fdc_id=524995 serving_size=67.0g household=1 MEDIUM LIME, EDIBLE PORTION ONLY"
+    },
+    {
+     "product": "LIMES",
+     "serving": "1 LIME",
+     "grams": 67.0,
+     "snippet": "fdc_id=584516 serving_size=67.0g household=1 LIME"
+    },
+    {
+     "product": "LIMES",
+     "serving": "1 lime, diameter",
+     "grams": 67.0,
+     "snippet": "fdc_id=1163170 serving_size=67.0g household=1 lime, diameter"
+    }
+   ]
+  },
+  "usda_rows": {
+   "usda-fndds": 65.0,
+   "usda-sr": 67.0
+  },
+  "usda_internal_pct": 3.1,
+  "usda_desc": [
+   "Lime, raw | 1 fruit",
+   "Limes, raw | 1 fruit (2\" dia)"
+  ],
+  "strict": true,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "orange-large",
+  "name": "Orange (large, peeled)",
+  "size": "large",
+  "usda": 184.0,
+  "values": {
+   "usda": 184.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 184.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Oranges, raw, all commercial varieties | 1 large (3-1/16\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "orange-medium",
+  "name": "Orange (medium, peeled)",
+  "size": "medium",
+  "usda": null,
+  "values": {
+   "us-labels": 154.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": {
+   "products": 7,
+   "median": 154.0,
+   "mode_share": 0.86,
+   "examples": [
+    {
+     "product": "CALIFORNIA HEIRLOOM NAVELS VINTAGE ORANGES",
+     "serving": "1 MED. ORANGE",
+     "grams": 154.0,
+     "snippet": "fdc_id=1128837 serving_size=154.0g household=1 MED. ORANGE"
+    },
+    {
+     "product": "NAVEL ORANGES",
+     "serving": "1 MED ORANGE",
+     "grams": 154.0,
+     "snippet": "fdc_id=448593 serving_size=154.0g household=1 MED ORANGE"
+    },
+    {
+     "product": "NAVEL ORANGES",
+     "serving": "1 MED ORANGE",
+     "grams": 154.0,
+     "snippet": "fdc_id=555071 serving_size=154.0g household=1 MED ORANGE"
+    },
+    {
+     "product": "NAVEL ORANGES",
+     "serving": "1 MED. ORANGE",
+     "grams": 154.0,
+     "snippet": "fdc_id=561528 serving_size=154.0g household=1 MED. ORANGE"
+    },
+    {
+     "product": "NAVEL ORANGES",
+     "serving": "1 medium",
+     "grams": 154.0,
+     "snippet": "fdc_id=2193573 serving_size=154.0g household=1 medium"
+    },
+    {
+     "product": "ORGANIC ORANGES",
+     "serving": "1 Medium Orange",
+     "grams": 154.0,
+     "snippet": "fdc_id=2297946 serving_size=154.0g household=1 Medium Orange"
+    },
+    {
+     "product": "Fresh Oranges - Various Varieties",
+     "serving": "1 medium (180g)",
+     "grams": 180.0,
+     "snippet": "code=2000000125186 serving_size=1 medium (180g)"
+    }
+   ]
+  },
+  "usda_rows": {},
+  "usda_internal_pct": 0.0,
+  "usda_desc": [],
+  "strict": false,
+  "usda_only": false,
+  "note": ""
+ },
+ {
+  "id": "orange-small",
+  "name": "Orange (small, peeled)",
+  "size": "small",
+  "usda": 96.0,
+  "values": {
+   "usda": 96.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 96.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Oranges, raw, all commercial varieties | 1 small (2-3/8\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "orange-nfs",
+  "name": "Orange (one fruit, ~2-5/8\" dia, peeled)",
+  "size": "",
+  "usda": 147.25,
+  "values": {
+   "usda": 147.25
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 154.0,
+   "usda-sr": 140.5
+  },
+  "usda_internal_pct": 17.6,
+  "usda_desc": [
+   "Orange, raw | 1 fruit",
+   "Oranges, raw, Florida | 1 fruit (2-11/16\" dia)",
+   "Oranges, raw, Florida | 1 fruit (2-5/8\" dia)",
+   "Oranges, raw, all commercial varieties | 1 fruit (2-5/8\" dia)",
+   "Oranges, raw, navels (Includes foods for USDA's Food Distribution Program) | 1 fruit (2-7/8\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": ""
+ },
+ {
+  "id": "date-medjool",
+  "name": "Date (Medjool, pitted)",
+  "size": "",
+  "usda": 24.0,
+  "values": {
+   "usda": 24.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 24.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Dates, medjool | 1 date, pitted"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "date-deglet",
+  "name": "Date (Deglet Noor, pitted)",
+  "size": "",
+  "usda": 7.55,
+  "values": {
+   "usda": 7.55
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 8.0,
+   "usda-sr": 7.1
+  },
+  "usda_internal_pct": 12.7,
+  "usda_desc": [
+   "Date | 1 date",
+   "Dates, deglet noor | 1 date, pitted"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-fndds": 8.0,
+    "usda-sr": 7.1
+   }
+  }
+ },
+ {
+  "id": "apricot-fresh",
+  "name": "Apricot (fresh)",
+  "size": "",
+  "usda": 35.0,
+  "values": {
+   "usda": 35.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 35.0,
+   "usda-sr": 35.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Apricot, raw | 1 apricot",
+   "Apricots, raw | 1 apricot"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "fig-fresh-medium",
+  "name": "Fig (fresh, medium)",
+  "size": "medium",
+  "usda": 50.0,
+  "values": {
+   "usda": 50.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 50.0,
+   "usda-sr": 50.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Fig, raw | 1 fig",
+   "Figs, raw | 1 medium (2-1/4\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "mango",
+  "name": "Mango (whole, edible flesh)",
+  "size": "",
+  "usda": 273.0,
+  "values": {
+   "usda": 273.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 210.0,
+   "usda-sr": 336.0
+  },
+  "usda_internal_pct": 60.0,
+  "usda_desc": [
+   "Mango, raw | 1 mango",
+   "Mangos, raw | 1 fruit without refuse"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-fndds": 210.0,
+    "usda-sr": 336.0
+   }
+  }
+ },
+ {
+  "id": "plum",
+  "name": "Plum (fresh)",
+  "size": "",
+  "usda": 70.5,
+  "values": {
+   "usda": 70.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 75.0,
+   "usda-sr": 66.0
+  },
+  "usda_internal_pct": 13.6,
+  "usda_desc": [
+   "Plum, raw | 1 fruit",
+   "Plums, raw | 1 fruit (2-1/8\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "usda-internal": {
+    "usda-fndds": 75.0,
+    "usda-sr": 66.0
+   }
+  }
+ },
+ {
+  "id": "carrot-large",
+  "name": "Carrot (large)",
+  "size": "large",
+  "usda": 72.0,
+  "values": {
+   "usda": 72.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 72.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Carrots, raw | 1 large (7-1/4\" to 8-/1/2\" long)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "carrot-medium",
+  "name": "Carrot (medium)",
+  "size": "medium",
+  "usda": 61.0,
+  "values": {
+   "usda": 61.0,
+   "us-labels": 78.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 78.0
+  },
+  "labels": {
+   "products": 36,
+   "median": 78.0,
+   "mode_share": 0.97,
+   "examples": [
+    {
+     "product": "CARROTS",
+     "serving": "1 CARROT 7\"\" LONG 1 1/4\"\" DIAMETER",
+     "grams": 78.0,
+     "snippet": "fdc_id=1116339 serving_size=78.0g household=1 CARROT 7\"\" LONG 1 1/4\"\" DIAMETER"
+    },
+    {
+     "product": "CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=1129068 serving_size=78.0g household=1 MEDIUM CARROT"
+    },
+    {
+     "product": "ORGANIC CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=1129069 serving_size=78.0g household=1 MEDIUM CARROT"
+    },
+    {
+     "product": "CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=1129107 serving_size=78.0g household=1 MEDIUM CARROT"
+    },
+    {
+     "product": "WHOLE CARROTS",
+     "serving": "1 MEDIUM CARROT 7\"\" LONG 1.25 DIA",
+     "grams": 78.0,
+     "snippet": "fdc_id=1133913 serving_size=78.0g household=1 MEDIUM CARROT 7\"\" LONG 1.25 DIA"
+    },
+    {
+     "product": "CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=475485 serving_size=78.0g household=1 MEDIUM CARROT"
+    },
+    {
+     "product": "SWEET CARROTS",
+     "serving": "1 MEDIUM CARROT | PER",
+     "grams": 78.0,
+     "snippet": "fdc_id=475486 serving_size=78.0g household=1 MEDIUM CARROT | PER"
+    },
+    {
+     "product": "CARROTS",
+     "serving": "1 CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=487520 serving_size=78.0g household=1 CARROT"
+    },
+    {
+     "product": "FRESH WHOLE CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=490232 serving_size=78.0g household=1 MEDIUM CARROT"
+    },
+    {
+     "product": "FRESH WHOLE CARROTS",
+     "serving": "1 MEDIUM CARROT",
+     "grams": 78.0,
+     "snippet": "fdc_id=490248 serving_size=78.0g household=1 MEDIUM CARROT"
+    }
+   ]
+  },
+  "usda_rows": {
+   "usda-sr": 61.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Carrots, raw | 1 medium"
+  ],
+  "strict": false,
+  "usda_only": false,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "carrot-small",
+  "name": "Carrot (small)",
+  "size": "small",
+  "usda": 50.0,
+  "values": {
+   "usda": 50.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 50.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Carrots, raw | 1 small (5-1/2\" long)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "carrot-nfs",
+  "name": "Carrot (regular, size not stated)",
+  "size": "",
+  "usda": 60.0,
+  "values": {
+   "usda": 60.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 60.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Carrots, raw | 1 regular carrot"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": ""
+ },
+ {
+  "id": "zucchini-large",
+  "name": "Zucchini (large)",
+  "size": "large",
+  "usda": 323.0,
+  "values": {
+   "usda": 323.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 323.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Squash, summer, zucchini, includes skin, raw | 1 large"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "zucchini-medium",
+  "name": "Zucchini (medium)",
+  "size": "medium",
+  "usda": 196.0,
+  "values": {
+   "nmsu-extension": 170.1,
+   "usda": 196.0
+  },
+  "agree": {},
+  "disagree": {
+   "nmsu-extension": 170.1
+  },
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 196.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Squash, summer, zucchini, includes skin, raw | 1 medium"
+  ],
+  "strict": false,
+  "usda_only": false,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "nmsu-extension": 170.1
+  }
+ },
+ {
+  "id": "zucchini-small",
+  "name": "Zucchini (small)",
+  "size": "small",
+  "usda": 118.0,
+  "values": {
+   "usda": 118.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 118.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Squash, summer, zucchini, includes skin, raw | 1 small"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "sweet-potato-medium",
+  "name": "Sweet potato (medium)",
+  "size": "medium",
+  "usda": null,
+  "values": {
+   "us-labels": 130.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": {
+   "products": 8,
+   "median": 130.0,
+   "mode_share": 1.0,
+   "examples": [
+    {
+     "product": "SWEET POTATOES",
+     "serving": "1 MEDIUM 5\" X 2\" POTATO",
+     "grams": 130.0,
+     "snippet": "fdc_id=450186 serving_size=130.0g household=1 MEDIUM 5\" X 2\" POTATO"
+    },
+    {
+     "product": "SWEET POTATOES",
+     "serving": "1 MEDIUM/5 \"LONG & 2\" DIAMETER SWEET POTATO",
+     "grams": 130.0,
+     "snippet": "fdc_id=451194 serving_size=130.0g household=1 MEDIUM/5 \"LONG & 2\" DIAMETER SWEET POTATO"
+    },
+    {
+     "product": "SWEET POTATO",
+     "serving": "1 Medium Sweet Potato",
+     "grams": 130.0,
+     "snippet": "fdc_id=1749244 serving_size=130.0g household=1 Medium Sweet Potato"
+    },
+    {
+     "product": "SWEET POTATO ORGANIC PETITE, WITH ORANGE SKIN, ORANGE FLESH STEAM IN BAG",
+     "serving": "1 Medium Sweet Potato",
+     "grams": 130.0,
+     "snippet": "fdc_id=1832659 serving_size=130.0g household=1 Medium Sweet Potato"
+    },
+    {
+     "product": "WHITE ORGANIC PETITE SWEET POTATOES, WHITE",
+     "serving": "1 Medium Sweet Potato",
+     "grams": 130.0,
+     "snippet": "fdc_id=2274592 serving_size=130.0g household=1 Medium Sweet Potato"
+    },
+    {
+     "product": "PURPLE ORGANIC PETITE SWEET POTATOES, PURPLE",
+     "serving": "1 Medium Sweet Potato",
+     "grams": 130.0,
+     "snippet": "fdc_id=2274593 serving_size=130.0g household=1 Medium Sweet Potato"
+    },
+    {
+     "product": "Premium Sweet Potatoes",
+     "serving": "1 medium (130 g)",
+     "grams": 130.0,
+     "snippet": "code=0033383570051 serving_size=1 medium (130 g)"
+    },
+    {
+     "product": "Organic Sweet Potatoes",
+     "serving": "1 potato (130 g)",
+     "grams": 130.0,
+     "snippet": "code=0194346373819 serving_size=1 potato (130 g)"
+    }
+   ]
+  },
+  "usda_rows": {},
+  "usda_internal_pct": 0.0,
+  "usda_desc": [],
+  "strict": false,
+  "usda_only": false,
+  "note": ""
+ },
+ {
+  "id": "sweet-potato-5in",
+  "name": "Sweet potato (5\" long, raw)",
+  "size": "",
+  "usda": 130.0,
+  "values": {
+   "usda": 130.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 130.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program) | 1 sweetpotato, 5\" long"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "potato-large",
+  "name": "Potato (large, raw, with skin)",
+  "size": "large",
+  "usda": 369.0,
+  "values": {
+   "usda": 369.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 369.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Potatoes, flesh and skin, raw | 1 Potato large (3\" to 4-1/4\" dia)",
+   "Potatoes, red, flesh and skin, raw | 1 potato large (3\" to 4-1/4\" dia)",
+   "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program) | 1 potato large (3\" to 4-1/4\" dia)",
+   "Potatoes, white, flesh and skin, raw | 1 large (3\" to 4-1/4\" dia.)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "potato-medium",
+  "name": "Potato (medium, raw, with skin)",
+  "size": "medium",
+  "usda": 213.0,
+  "values": {
+   "usda": 213.0,
+   "us-labels": 148.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 148.0
+  },
+  "labels": {
+   "products": 53,
+   "median": 148.0,
+   "mode_share": 0.91,
+   "examples": [
+    {
+     "product": "RED POTATOES",
+     "serving": "1 MEDIUM POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=1115891 serving_size=148.0g household=1 MEDIUM POTATO"
+    },
+    {
+     "product": "RUSSET POTATOES",
+     "serving": "1 POTATO, 5.3",
+     "grams": 148.0,
+     "snippet": "fdc_id=450092 serving_size=148.0g household=1 POTATO, 5.3"
+    },
+    {
+     "product": "RUSSET POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=561912 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "RED POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=563622 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "RED POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=571696 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "YELLOW POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=571697 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "RED POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=571700 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "RED POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=571701 serving_size=148.0g household=1 POTATO"
+    },
+    {
+     "product": "RUSSET POTATOES",
+     "serving": "1 MEDIUM",
+     "grams": 148.0,
+     "snippet": "fdc_id=571702 serving_size=148.0g household=1 MEDIUM"
+    },
+    {
+     "product": "RED POTATOES",
+     "serving": "1 POTATO",
+     "grams": 148.0,
+     "snippet": "fdc_id=571703 serving_size=148.0g household=1 POTATO"
+    }
+   ]
+  },
+  "usda_rows": {
+   "usda-sr": 213.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Potatoes, flesh and skin, raw | 1 Potato medium (2-1/4\" to 3-1/4\" dia)",
+   "Potatoes, red, flesh and skin, raw | 1 potato medium (2-1/4\" to 3-1/4\" dia)",
+   "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program) | 1 Potato medium (2-1/4\" to 3-1/4\" dia)",
+   "Potatoes, white, flesh and skin, raw | 1 medium (2+-1/4\" to 3-1/4\" dia.)"
+  ],
+  "strict": false,
+  "usda_only": false,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "potato-small",
+  "name": "Potato (small, raw, with skin)",
+  "size": "small",
+  "usda": 170.0,
+  "values": {
+   "usda": 170.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 170.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Potatoes, flesh and skin, raw | 1 Potato small (1-3/4\" to 2-1/2\" dia)",
+   "Potatoes, red, flesh and skin, raw | 1 potato small (1-3/4\" to 2-1/4\" dia)",
+   "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program) | 1 Potato small (1-3/4\" to 2-1/4\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "onion-large",
+  "name": "Onion (large)",
+  "size": "large",
+  "usda": 150.0,
+  "values": {
+   "atk": 453.59,
+   "reluctantgourmet": 225.0,
+   "usda": 150.0
+  },
+  "agree": {},
+  "disagree": {
+   "atk": 453.59,
+   "reluctantgourmet": 225.0
+  },
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 150.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Onions, raw | 1 large"
+  ],
+  "strict": false,
+  "usda_only": false,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "atk": 453.59,
+   "reluctantgourmet": 225.0
+  }
+ },
+ {
+  "id": "onion-medium",
+  "name": "Onion (medium)",
+  "size": "medium",
+  "usda": 110.0,
+  "values": {
+   "atk": 226.8,
+   "reluctantgourmet": 140.0,
+   "usda": 110.0,
+   "us-labels": 148.0
+  },
+  "agree": {},
+  "disagree": {
+   "atk": 226.8,
+   "reluctantgourmet": 140.0,
+   "us-labels": 148.0
+  },
+  "labels": {
+   "products": 15,
+   "median": 148.0,
+   "mode_share": 0.67,
+   "examples": [
+    {
+     "product": "ORGANIC RED ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=1133286 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "YELLOW ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=448532 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "HANNAFORD, YELLOW ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=448533 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "FRESH RED ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=454089 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "FRESH YELLOW ONION",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=454090 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "ORGANIC YELLOW ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=454097 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "PREMIUM RED ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=522078 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "PREMIUM YELLOW ONIONS",
+     "serving": "1 MEDIUM ONION",
+     "grams": 148.0,
+     "snippet": "fdc_id=522556 serving_size=148.0g household=1 MEDIUM ONION"
+    },
+    {
+     "product": "ORGANIC YELLOW ONIONS",
+     "serving": "1 ONION (2-1/2\" DIA)",
+     "grams": 110.0,
+     "snippet": "fdc_id=556546 serving_size=110.0g household=1 ONION (2-1/2\" DIA)"
+    },
+    {
+     "product": "YELLOW ONIONS",
+     "serving": "1 ONION",
+     "grams": 150.0,
+     "snippet": "fdc_id=638782 serving_size=150.0g household=1 ONION"
+    }
+   ]
+  },
+  "usda_rows": {
+   "usda-sr": 110.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Onions, raw | 1 medium (2-1/2\" dia)"
+  ],
+  "strict": false,
+  "usda_only": false,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "atk": 226.8,
+   "reluctantgourmet": 140.0
+  }
+ },
+ {
+  "id": "onion-small",
+  "name": "Onion (small)",
+  "size": "small",
+  "usda": 70.0,
+  "values": {
+   "atk": 170.1,
+   "reluctantgourmet": 85.0,
+   "usda": 70.0
+  },
+  "agree": {},
+  "disagree": {
+   "atk": 170.1,
+   "reluctantgourmet": 85.0
+  },
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 70.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Onions, raw | 1 small"
+  ],
+  "strict": false,
+  "usda_only": false,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "atk": 170.1,
+   "reluctantgourmet": 85.0
+  }
+ },
+ {
+  "id": "onion-nfs",
+  "name": "Onion (whole, size not stated)",
+  "size": "",
+  "usda": 148.0,
+  "values": {
+   "usda": 148.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 148.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Onions, raw | 1 whole"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": ""
+ },
+ {
+  "id": "onion-sweet",
+  "name": "Onion (sweet, e.g. Vidalia)",
+  "size": "",
+  "usda": 331.0,
+  "values": {
+   "usda": 331.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 331.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Onions, sweet, raw | 1 onion"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "unsized": "USDA \"1 onion\" has no size, and onion sizes are defined inconsistently across US sources"
+  }
+ },
+ {
+  "id": "scallion-medium",
+  "name": "Scallion (medium)",
+  "size": "medium",
+  "usda": 15.0,
+  "values": {
+   "usda": 15.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 15.0,
+   "usda-sr": 15.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Onions, green, raw | 1 whole",
+   "Onions, spring or scallions (includes tops and bulb), raw | 1 medium (4-1/8\" long)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "garlic-clove",
+  "name": "Garlic (1 clove)",
+  "size": "",
+  "usda": 3.0,
+  "values": {
+   "usda": 3.0,
+   "us-labels": 4.0
+  },
+  "agree": {},
+  "disagree": {
+   "us-labels": 4.0
+  },
+  "labels": {
+   "products": 30,
+   "median": 4.0,
+   "mode_share": 0.77,
+   "examples": [
+    {
+     "product": "FRESH PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 5.0,
+     "snippet": "fdc_id=1124665 serving_size=5.0g household=1 CLOVE"
+    },
+    {
+     "product": "O ORGANICS, ORGANIC WHOLE PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 4.0,
+     "snippet": "fdc_id=397606 serving_size=4.0g household=1 CLOVE"
+    },
+    {
+     "product": "PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 15.0,
+     "snippet": "fdc_id=451442 serving_size=15.0g household=1 CLOVE"
+    },
+    {
+     "product": "ORGANIC GARLIC",
+     "serving": "1 CLOVE OF GARLIC",
+     "grams": 4.0,
+     "snippet": "fdc_id=531335 serving_size=4.0g household=1 CLOVE OF GARLIC"
+    },
+    {
+     "product": "CHRISTOPHER RANCH, ORGANIC PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 4.0,
+     "snippet": "fdc_id=576978 serving_size=4.0g household=1 CLOVE"
+    },
+    {
+     "product": "GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 3.0,
+     "snippet": "fdc_id=577280 serving_size=3.0g household=1 CLOVE"
+    },
+    {
+     "product": "FRESH PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 3.0,
+     "snippet": "fdc_id=578321 serving_size=3.0g household=1 CLOVE"
+    },
+    {
+     "product": "PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 4.0,
+     "snippet": "fdc_id=578577 serving_size=4.0g household=1 CLOVE"
+    },
+    {
+     "product": "PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 4.0,
+     "snippet": "fdc_id=690708 serving_size=4.0g household=1 CLOVE"
+    },
+    {
+     "product": "PEELED GARLIC",
+     "serving": "1 CLOVE",
+     "grams": 4.0,
+     "snippet": "fdc_id=690712 serving_size=4.0g household=1 CLOVE"
+    }
+   ]
+  },
+  "usda_rows": {
+   "usda-fndds": 3.0,
+   "usda-sr": 3.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Garlic, raw | 1 clove"
+  ],
+  "strict": false,
+  "usda_only": false,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "bell-pepper-large",
+  "name": "Bell pepper (large)",
+  "size": "large",
+  "usda": 186.0,
+  "values": {
+   "ucanr-extension": 198.45,
+   "usda": 186.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 186.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Peppers, sweet, yellow, raw | 1 pepper, large (3-3/4\" long, 3\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "unsized": "matched only SR yellow (186 g); SR green and red \"1 large\" rows are 164 g (13% apart)"
+  }
+ },
+ {
+  "id": "bell-pepper-medium",
+  "name": "Bell pepper (medium)",
+  "size": "medium",
+  "usda": 119.0,
+  "values": {
+   "usda": 119.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 119.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Peppers, sweet, green, raw | 1 medium (approx 2-3/4\" long, 2-1/2\" dia)",
+   "Peppers, sweet, red, raw | 1 medium (approx 2-3/4\" long, 2-1/2 dia.)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "bell-pepper-small",
+  "name": "Bell pepper (small)",
+  "size": "small",
+  "usda": 74.0,
+  "values": {
+   "usda": 74.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 74.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Peppers, sweet, green, raw | 1 small",
+   "Peppers, sweet, red, raw | 1 small"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "bell-pepper-nfs",
+  "name": "Bell pepper (regular, size not stated)",
+  "size": "",
+  "usda": 120.0,
+  "values": {
+   "usda": 120.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 120.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Peppers, sweet, green, raw | 1 regular",
+   "Peppers, sweet, red, raw | 1 regular"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": ""
+ },
+ {
+  "id": "celery-stalk-medium",
+  "name": "Celery (1 medium stalk)",
+  "size": "medium",
+  "usda": 40.0,
+  "values": {
+   "usda": 40.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 40.0,
+   "usda-sr": 40.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Celery, raw | 1 stalk",
+   "Celery, raw | 1 stalk, medium (7-1/2\" - 8\" long)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "leek",
+  "name": "Leek (whole, trimmed)",
+  "size": "",
+  "usda": 87.0,
+  "values": {
+   "usda": 87.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 85.0,
+   "usda-sr": 89.0
+  },
+  "usda_internal_pct": 4.7,
+  "usda_desc": [
+   "Leeks | 1 whole",
+   "Leeks, (bulb and lower leaf-portion), raw | 1 leek"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "jalapeno",
+  "name": "Jalape\u00f1o (1 pepper)",
+  "size": "",
+  "usda": 14.5,
+  "values": {
+   "usda": 14.5
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 15.0,
+   "usda-sr": 14.0
+  },
+  "usda_internal_pct": 7.1,
+  "usda_desc": [
+   "Peppers, jalapeno, raw | 1 pepper",
+   "Peppers, jalapenos | 1 whole"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "tomato-medium",
+  "name": "Tomato (medium)",
+  "size": "medium",
+  "usda": 123.0,
+  "values": {
+   "usda": 123.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 123.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Tomatoes, red, ripe, raw, year round average | 1 medium whole (2-3/5\" dia)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "yeast-envelope",
+  "name": "Yeast (1 envelope/packet, active dry or instant)",
+  "size": "",
+  "usda": 7.2,
+  "values": {
+   "fleischmanns": 7.087,
+   "quaker": 7.087,
+   "redstar": 7.0,
+   "usda": 7.2
+  },
+  "agree": {
+   "fleischmanns": 7.087,
+   "quaker": 7.087,
+   "redstar": 7.0
+  },
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 7.2
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Leavening agents, yeast, baker's, active dry | 1 packet"
+  ],
+  "strict": true,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "yeast-cake-small",
+  "name": "Fresh yeast (0.6 oz cake)",
+  "size": "",
+  "usda": 17.0,
+  "values": {
+   "fleischmanns": 17.01,
+   "usda": 17.0
+  },
+  "agree": {
+   "fleischmanns": 17.01
+  },
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 17.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Leavening agents, yeast, baker's, compressed | 1 cake (0.6 oz)"
+  ],
+  "strict": true,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "yeast-cake-large",
+  "name": "Fresh yeast (2 oz cake)",
+  "size": "",
+  "usda": null,
+  "values": {
+   "redstar": 56.699
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {},
+  "usda_internal_pct": 0.0,
+  "usda_desc": [],
+  "strict": false,
+  "usda_only": false,
+  "note": ""
+ },
+ {
+  "id": "gelatin-envelope",
+  "name": "Gelatin (1 envelope, unflavored)",
+  "size": "",
+  "usda": 7.0,
+  "values": {
+   "knox": 7.0,
+   "landolakes": 7.087,
+   "usda": 7.0
+  },
+  "agree": {
+   "knox": 7.0,
+   "landolakes": 7.087
+  },
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 7.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Gelatins, dry powder, unsweetened | 1 envelope (1 tbsp)"
+  ],
+  "strict": true,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "can-condensed-milk",
+  "name": "Sweetened condensed milk (1 14-oz can)",
+  "size": "",
+  "usda": null,
+  "values": {
+   "eaglebrand": 396.893
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {},
+  "usda_internal_pct": 0.0,
+  "usda_desc": [],
+  "strict": false,
+  "usda_only": false,
+  "note": ""
+ },
+ {
+  "id": "can-evaporated-milk",
+  "name": "Evaporated milk (1 12-oz can)",
+  "size": "",
+  "usda": 369.0,
+  "values": {
+   "usda": 369.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 369.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Milk, canned, evaporated, with added vitamin D and without added vitamin A | 1 can (13 oz)",
+   "Milk, evaporated, 2% fat, with added vitamin A and vitamin D | 1 can (13 oz)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "cream-cheese-package-3oz",
+  "name": "Cream cheese (1 small 3-oz package)",
+  "size": "",
+  "usda": 85.0,
+  "values": {
+   "usda": 85.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 85.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Cheese, cream | 1 package, small (3 oz)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "chocolate-chips-bag",
+  "name": "Chocolate chips (1 12-oz bag)",
+  "size": "",
+  "usda": null,
+  "values": {
+   "hersheys": 340.194
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {},
+  "usda_internal_pct": 0.0,
+  "usda_desc": [],
+  "strict": false,
+  "usda_only": false,
+  "note": ""
+ },
+ {
+  "id": "baking-chocolate-square",
+  "name": "Baking chocolate (1 square, 1 oz)",
+  "size": "",
+  "usda": 29.0,
+  "values": {
+   "landolakes": 28.349,
+   "quaker": 28.349,
+   "usda": 29.0,
+   "us-labels": 14.0
+  },
+  "agree": {
+   "landolakes": 28.349,
+   "quaker": 28.349
+  },
+  "disagree": {
+   "us-labels": 14.0
+  },
+  "labels": {
+   "products": 16,
+   "median": 14.0,
+   "mode_share": 1.0,
+   "examples": [
+    {
+     "product": "SEMI-SWEET CHOCOLATE 56% CACAO BAKING SQUARES, SEMI-SWEET CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=1131987 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "46% CACAO SWEET CHOCOLATE BAKING SQUARES, SWEET CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=1131989 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "UNSWEETENED CHOCOLATE 100% CACAO BAKING SQUARES, UNSWEETENED CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=1131994 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "SEMI-SWEET BAKING CHOCOLATE SQUARES",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=444330 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "UNSWEETENED CHOCOLATE BAKING SQUARES",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=587084 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "SEMI-SWEET CHOCOLATE BAKING SQUARES, CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=604125 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "ORGANIC SEMI-SWEET CHOCOLATE BAKING BAR, SEMI-SWEET CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=743958 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "100% CACAO UNSWEETENED CHOCOLATE BAKING BAR, UNSWEETENED CHOCOLATE",
+     "serving": "1 SQUARE",
+     "grams": 14.0,
+     "snippet": "fdc_id=744210 serving_size=14.0g household=1 SQUARE"
+    },
+    {
+     "product": "SEMI-SWEET CHOCOLATE BAKING SQUARES, SEMI-SWEET CHOCOLATE",
+     "serving": "1 square",
+     "grams": 14.0,
+     "snippet": "fdc_id=1045465 serving_size=14.0g household=1 square"
+    },
+    {
+     "product": "UNSWEETENED CHOCOLATE BAKING SQUARES, UNSWEETENED CHOCOLATE",
+     "serving": "1 square",
+     "grams": 14.0,
+     "snippet": "fdc_id=1144276 serving_size=14.0g household=1 square"
+    }
+   ]
+  },
+  "usda_rows": {
+   "usda-sr": 29.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Baking chocolate, unsweetened, squares | 1 oz square Bakers"
+  ],
+  "strict": false,
+  "usda_only": false,
+  "note": "",
+  "accepted": false,
+  "decisive_disagreement": {
+   "us-labels": 14.0
+  }
+ },
+ {
+  "id": "graham-cracker-sheet",
+  "name": "Graham cracker (1 full sheet)",
+  "size": "",
+  "usda": 14.75,
+  "values": {
+   "usda": 14.75
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 15.0,
+   "usda-sr": 14.5
+  },
+  "usda_internal_pct": 7.1,
+  "usda_desc": [
+   "Cookies, graham crackers, plain or honey (includes cinnamon) | 1 cracker",
+   "Cookies, graham crackers, plain or honey (includes cinnamon) | 1 large rectangular piece or 2 squares or 4 small rectangular pieces",
+   "Graham crackers | 1 large rectangular piece or 2 squares or 4 small rectangular pieces"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "marshmallow-large",
+  "name": "Marshmallow (1 large/regular)",
+  "size": "",
+  "usda": 7.2,
+  "values": {
+   "usda": 7.2
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-sr": 7.2
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Candies, marshmallows | 1 regular"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "raisin-box-1oz",
+  "name": "Raisins (1 snack box, 1 oz)",
+  "size": "",
+  "usda": null,
+  "values": {
+   "sunmaid": 28.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {},
+  "usda_internal_pct": 0.0,
+  "usda_desc": [],
+  "strict": false,
+  "usda_only": false,
+  "note": ""
+ },
+ {
+  "id": "raisin-box-mini",
+  "name": "Raisins (1 mini box, 0.5 oz)",
+  "size": "",
+  "usda": 14.0,
+  "values": {
+   "usda": 14.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 14.0,
+   "usda-sr": 14.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Raisins | 1 miniature box (.5 oz)",
+   "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program) | 1 miniature box (.5 oz)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ },
+ {
+  "id": "raisin-box-1-5oz",
+  "name": "Raisins (1 small box, 1.5 oz)",
+  "size": "",
+  "usda": 43.0,
+  "values": {
+   "usda": 43.0
+  },
+  "agree": {},
+  "disagree": {},
+  "labels": null,
+  "usda_rows": {
+   "usda-fndds": 43.0,
+   "usda-sr": 43.0
+  },
+  "usda_internal_pct": 0.0,
+  "usda_desc": [
+   "Raisins | 1 small box (1.5 oz)",
+   "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program) | 1 small box (1.5 oz)"
+  ],
+  "strict": false,
+  "usda_only": true,
+  "note": "",
+  "accepted": true,
+  "decisive_disagreement": {}
+ }
+]

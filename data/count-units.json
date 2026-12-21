@@ -3,188 +3,391 @@
     "id": "egg-whole-jumbo",
     "name": "Egg, whole (jumbo, without shell)",
     "size": "jumbo",
-    "gramsEach": 64.5,
-    "origin": "consensus",
+    "gramsEach": 63.0,
+    "origin": "usda",
     "evidence": "evidence/egg-whole-jumbo.json",
-    "sources": 2,
-    "agreementPct": 2.4,
-    "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large)."
+    "sources": 1,
+    "note": "USDA: Egg, whole, raw, fresh | 1 jumbo"
   },
   {
     "id": "egg-whole-extra-large",
     "name": "Egg, whole (extra large, without shell)",
     "size": "extra large",
-    "gramsEach": 57.0,
-    "origin": "consensus",
+    "gramsEach": 56.0,
+    "origin": "usda",
     "evidence": "evidence/egg-whole-extra-large.json",
-    "sources": 2,
-    "agreementPct": 1.9,
-    "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large)."
+    "sources": 1,
+    "note": "USDA: Egg, whole, raw, fresh | 1 extra large"
   },
   {
     "id": "egg-whole-medium",
     "name": "Egg, whole (medium, without shell)",
     "size": "medium",
-    "gramsEach": 44.8,
-    "origin": "consensus",
+    "gramsEach": 44.0,
+    "origin": "usda",
     "evidence": "evidence/egg-whole-medium.json",
-    "sources": 2,
-    "agreementPct": 1.8,
-    "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large)."
+    "sources": 1,
+    "note": "USDA: Egg, whole, raw, fresh | 1 medium"
   },
   {
     "id": "egg-whole-small",
     "name": "Egg, whole (small, without shell)",
     "size": "small",
-    "gramsEach": 38.6,
-    "origin": "consensus",
+    "gramsEach": 38.0,
+    "origin": "usda",
     "evidence": "evidence/egg-whole-small.json",
-    "sources": 2,
-    "agreementPct": 1.5,
-    "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large)."
+    "sources": 1,
+    "note": "USDA: Egg, whole, raw, fresh | 1 small"
   },
   {
     "id": "butter-stick",
     "name": "Butter (1 stick, US)",
     "size": null,
-    "gramsEach": 113.0,
+    "gramsEach": 113.2,
     "origin": "consensus",
     "evidence": "evidence/butter-stick.json",
-    "sources": 2,
-    "agreementPct": 0.0,
-    "note": "One US stick = 1/2 cup = 8 tablespoons = 4 oz nominal (113.4 g); 1 tablespoon (stick marking) = 1/8 stick."
+    "sources": 4,
+    "note": "USDA: Butter, salted | 1 stick; Butter, stick | 1 stick; Butter, without salt | 1 stick; also cabot, landolakes, quaker"
+  },
+  {
+    "id": "banana-extra-large",
+    "name": "Banana (extra large, peeled)",
+    "size": "extra large",
+    "gramsEach": 152.0,
+    "origin": "usda",
+    "evidence": "evidence/banana-extra-large.json",
+    "sources": 1,
+    "note": "USDA: Bananas, raw | 1 extra large (9\" or longer)"
   },
   {
     "id": "banana-large",
     "name": "Banana (large, peeled)",
     "size": "large",
-    "gramsEach": 140.8,
-    "origin": "consensus",
+    "gramsEach": 136.0,
+    "origin": "usda",
     "evidence": "evidence/banana-large.json",
-    "sources": 2,
-    "agreementPct": 3.5,
-    "note": "Edible portion (peel removed), USDA SR/CNF/AUSNUT. USDA \"extra small\" excluded from small."
+    "sources": 1,
+    "note": "USDA: Bananas, raw | 1 large (8\" to 8-7/8\" long)"
   },
   {
     "id": "banana-medium",
     "name": "Banana (medium, peeled)",
     "size": "medium",
-    "gramsEach": 122.7,
-    "origin": "consensus",
+    "gramsEach": 118.0,
+    "origin": "usda",
     "evidence": "evidence/banana-medium.json",
-    "sources": 2,
-    "agreementPct": 4.0,
-    "note": "Edible portion (peel removed), USDA SR/CNF/AUSNUT. USDA \"extra small\" excluded from small."
+    "sources": 1,
+    "note": "USDA: Bananas, raw | 1 medium (7\" to 7-7/8\" long)"
   },
   {
-    "id": "apple-large",
-    "name": "Apple (large, with skin, cored)",
-    "size": "large",
-    "gramsEach": 229.1,
-    "origin": "consensus",
-    "evidence": "evidence/apple-large.json",
-    "sources": 2,
-    "agreementPct": 4.5,
-    "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry."
+    "id": "banana-small",
+    "name": "Banana (small, peeled)",
+    "size": "small",
+    "gramsEach": 101.0,
+    "origin": "usda",
+    "evidence": "evidence/banana-small.json",
+    "sources": 1,
+    "note": "USDA: Bananas, raw | 1 small (6\" to 6-7/8\" long)"
   },
   {
     "id": "apple-peeled-large",
     "name": "Apple (large, peeled and cored)",
     "size": "large",
-    "gramsEach": 212.0,
-    "origin": "consensus",
+    "gramsEach": 216.0,
+    "origin": "usda",
     "evidence": "evidence/apple-peeled-large.json",
-    "sources": 2,
-    "agreementPct": 1.9,
-    "note": "Edible flesh only of one apple (USDA/CNF \"without skin\", AUSNUT peeled)."
+    "sources": 1,
+    "note": "USDA: Apples, raw, without skin | 1 large (3-1/4\" dia)"
+  },
+  {
+    "id": "apple-peeled-medium",
+    "name": "Apple (medium, peeled and cored)",
+    "size": "medium",
+    "gramsEach": 161.0,
+    "origin": "usda",
+    "evidence": "evidence/apple-peeled-medium.json",
+    "sources": 1,
+    "note": "USDA: Apples, raw, without skin | 1 medium (3\" dia)"
   },
   {
     "id": "apple-peeled-small",
     "name": "Apple (small, peeled and cored)",
     "size": "small",
-    "gramsEach": 134.0,
-    "origin": "consensus",
+    "gramsEach": 132.0,
+    "origin": "usda",
     "evidence": "evidence/apple-peeled-small.json",
-    "sources": 2,
-    "agreementPct": 1.5,
-    "note": "Edible flesh only of one apple (USDA/CNF \"without skin\", AUSNUT peeled)."
+    "sources": 1,
+    "note": "USDA: Apples, raw, without skin | 1 small (2-3/4\" dia)"
   },
   {
-    "id": "pear-large",
-    "name": "Pear (large)",
-    "size": "large",
-    "gramsEach": 219.5,
-    "origin": "consensus",
-    "evidence": "evidence/pear-large.json",
-    "sources": 2,
-    "agreementPct": 3.5,
-    "note": "Whole raw pear, edible portion (core removed), with skin."
+    "id": "peach-extra-large",
+    "name": "Peach (extra large, 3\" dia, pitted)",
+    "size": "extra large",
+    "gramsEach": 224.5,
+    "origin": "usda",
+    "evidence": "evidence/peach-extra-large.json",
+    "sources": 1,
+    "note": "USDA: Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG | 1.0 fruit extra large (3\" dia); Peaches, yellow, raw | 1 extra large (3\" dia); Peaches, yellow, raw | 1.0 fruit extra large (3\" dia)"
   },
   {
     "id": "peach-large",
-    "name": "Peach (large)",
+    "name": "Peach (large, 2-3/4\" dia, pitted)",
     "size": "large",
-    "gramsEach": 182.0,
-    "origin": "consensus",
+    "gramsEach": 174.0,
+    "origin": "usda",
     "evidence": "evidence/peach-large.json",
-    "sources": 2,
-    "agreementPct": 4.6,
-    "note": "Raw peach, edible portion (pit removed). AUSNUT \"small/medium\" counted as small, \"large/extra large\" as large."
+    "sources": 1,
+    "note": "USDA: Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG | 1.0 fruit large (2-3/4\" dia); Peaches, yellow, raw | 1 large (2-3/4\" dia); Peaches, yellow, raw | 1.0 fruit large (2-3/4\" dia)"
   },
   {
-    "id": "peach-small",
-    "name": "Peach (small)",
-    "size": "small",
-    "gramsEach": 128.2,
-    "origin": "consensus",
-    "evidence": "evidence/peach-small.json",
-    "sources": 2,
-    "agreementPct": 1.4,
-    "note": "Raw peach, edible portion (pit removed). AUSNUT \"small/medium\" counted as small, \"large/extra large\" as large."
+    "id": "peach-medium",
+    "name": "Peach (medium, 2-2/3\" dia, pitted)",
+    "size": "medium",
+    "gramsEach": 155.5,
+    "origin": "usda",
+    "evidence": "evidence/peach-medium.json",
+    "sources": 1,
+    "note": "USDA: Peaches, Raw, Pass 2, Region 1, AR1, NFY010CIG | 1.0 fruit medium (2-2/3\" dia); Peaches, yellow, raw | 1 medium (2-2/3\" dia); Peaches, yellow, raw | 1.0 fruit medium (2-2/3\" dia)"
+  },
+  {
+    "id": "lemon-large",
+    "name": "Lemon (2-3/8\" dia, peeled flesh)",
+    "size": null,
+    "gramsEach": 84.0,
+    "origin": "usda",
+    "evidence": "evidence/lemon-large.json",
+    "sources": 1,
+    "note": "USDA: Lemons, raw, without peel | 1 fruit (2-3/8\" dia)"
   },
   {
     "id": "lime",
     "name": "Lime (whole, edible portion)",
     "size": null,
-    "gramsEach": 69.0,
-    "origin": "consensus",
+    "gramsEach": 66.0,
+    "origin": "usda",
     "evidence": "evidence/lime.json",
-    "sources": 2,
-    "agreementPct": 3.0,
-    "note": "One lime (~2\" dia)."
+    "sources": 1,
+    "note": "USDA: Lime, raw | 1 fruit; Limes, raw | 1 fruit (2\" dia)"
   },
   {
-    "id": "plum",
-    "name": "Plum (fresh)",
+    "id": "orange-large",
+    "name": "Orange (large, peeled)",
+    "size": "large",
+    "gramsEach": 184.0,
+    "origin": "usda",
+    "evidence": "evidence/orange-large.json",
+    "sources": 1,
+    "note": "USDA: Oranges, raw, all commercial varieties | 1 large (3-1/16\" dia)"
+  },
+  {
+    "id": "orange-small",
+    "name": "Orange (small, peeled)",
+    "size": "small",
+    "gramsEach": 96.0,
+    "origin": "usda",
+    "evidence": "evidence/orange-small.json",
+    "sources": 1,
+    "note": "USDA: Oranges, raw, all commercial varieties | 1 small (2-3/8\" dia)"
+  },
+  {
+    "id": "date-medjool",
+    "name": "Date (Medjool, pitted)",
     "size": null,
-    "gramsEach": 68.2,
-    "origin": "consensus",
-    "evidence": "evidence/plum.json",
-    "sources": 2,
-    "agreementPct": 3.4,
-    "note": ""
+    "gramsEach": 24.0,
+    "origin": "usda",
+    "evidence": "evidence/date-medjool.json",
+    "sources": 1,
+    "note": "USDA: Dates, medjool | 1 date, pitted"
+  },
+  {
+    "id": "apricot-fresh",
+    "name": "Apricot (fresh)",
+    "size": null,
+    "gramsEach": 35.0,
+    "origin": "usda",
+    "evidence": "evidence/apricot-fresh.json",
+    "sources": 1,
+    "note": "USDA: Apricot, raw | 1 apricot; Apricots, raw | 1 apricot"
+  },
+  {
+    "id": "fig-fresh-medium",
+    "name": "Fig (fresh, medium)",
+    "size": "medium",
+    "gramsEach": 50.0,
+    "origin": "usda",
+    "evidence": "evidence/fig-fresh-medium.json",
+    "sources": 1,
+    "note": "USDA: Fig, raw | 1 fig; Figs, raw | 1 medium (2-1/4\" dia)"
+  },
+  {
+    "id": "carrot-large",
+    "name": "Carrot (large)",
+    "size": "large",
+    "gramsEach": 72.0,
+    "origin": "usda",
+    "evidence": "evidence/carrot-large.json",
+    "sources": 1,
+    "note": "USDA: Carrots, raw | 1 large (7-1/4\" to 8-/1/2\" long)"
+  },
+  {
+    "id": "carrot-medium",
+    "name": "Carrot (medium)",
+    "size": "medium",
+    "gramsEach": 61.0,
+    "origin": "usda",
+    "evidence": "evidence/carrot-medium.json",
+    "sources": 1,
+    "note": "USDA: Carrots, raw | 1 medium"
+  },
+  {
+    "id": "carrot-small",
+    "name": "Carrot (small)",
+    "size": "small",
+    "gramsEach": 50.0,
+    "origin": "usda",
+    "evidence": "evidence/carrot-small.json",
+    "sources": 1,
+    "note": "USDA: Carrots, raw | 1 small (5-1/2\" long)"
   },
   {
     "id": "zucchini-large",
     "name": "Zucchini (large)",
     "size": "large",
-    "gramsEach": 316.5,
-    "origin": "consensus",
+    "gramsEach": 323.0,
+    "origin": "usda",
     "evidence": "evidence/zucchini-large.json",
-    "sources": 2,
-    "agreementPct": 2.1,
-    "note": "Raw zucchini, whole (trimmed ends negligible). NMSU 1 medium = 5-6 oz as purchased."
+    "sources": 1,
+    "note": "USDA: Squash, summer, zucchini, includes skin, raw | 1 large"
   },
   {
-    "id": "onion-large",
-    "name": "Onion (large)",
+    "id": "zucchini-small",
+    "name": "Zucchini (small)",
+    "size": "small",
+    "gramsEach": 118.0,
+    "origin": "usda",
+    "evidence": "evidence/zucchini-small.json",
+    "sources": 1,
+    "note": "USDA: Squash, summer, zucchini, includes skin, raw | 1 small"
+  },
+  {
+    "id": "sweet-potato-5in",
+    "name": "Sweet potato (5\" long, raw)",
+    "size": null,
+    "gramsEach": 130.0,
+    "origin": "usda",
+    "evidence": "evidence/sweet-potato-5in.json",
+    "sources": 1,
+    "note": "USDA: Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program) | 1 sweetpotato, 5\" long"
+  },
+  {
+    "id": "potato-large",
+    "name": "Potato (large, raw, with skin)",
     "size": "large",
-    "gramsEach": 157.0,
-    "origin": "consensus",
-    "evidence": "evidence/onion-large.json",
-    "sources": 2,
-    "agreementPct": 4.7,
-    "note": "Yellow/brown cooking onion. USDA/CNF/AUSNUT are peeled edible portion (USDA medium 110 g); ATK/Nigella/Reluctant Gourmet are as-bought (\"before peeling\" per Reluctant Gourmet); ATK large 1 lb is an outlier."
+    "gramsEach": 369.0,
+    "origin": "usda",
+    "evidence": "evidence/potato-large.json",
+    "sources": 1,
+    "note": "USDA: Potatoes, flesh and skin, raw | 1 Potato large (3\" to 4-1/4\" dia); Potatoes, red, flesh and skin, raw | 1 potato large (3\" to 4-1/4\" dia); Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program) | 1 potato large (3\" to 4-1/4\" dia); Potatoes, white, flesh and skin, raw | 1 large (3\" to 4-1/4\" dia.)"
+  },
+  {
+    "id": "potato-medium",
+    "name": "Potato (medium, raw, with skin)",
+    "size": "medium",
+    "gramsEach": 213.0,
+    "origin": "usda",
+    "evidence": "evidence/potato-medium.json",
+    "sources": 1,
+    "note": "USDA: Potatoes, flesh and skin, raw | 1 Potato medium (2-1/4\" to 3-1/4\" dia); Potatoes, red, flesh and skin, raw | 1 potato medium (2-1/4\" to 3-1/4\" dia); Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program) | 1 Potato medium (2-1/4\" to 3-1/4\" dia); Potatoes, white, flesh and skin, raw | 1 medium (2+-1/4\" to 3-1/4\" dia.)"
+  },
+  {
+    "id": "potato-small",
+    "name": "Potato (small, raw, with skin)",
+    "size": "small",
+    "gramsEach": 170.0,
+    "origin": "usda",
+    "evidence": "evidence/potato-small.json",
+    "sources": 1,
+    "note": "USDA: Potatoes, flesh and skin, raw | 1 Potato small (1-3/4\" to 2-1/2\" dia); Potatoes, red, flesh and skin, raw | 1 potato small (1-3/4\" to 2-1/4\" dia); Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program) | 1 Potato small (1-3/4\" to 2-1/4\" dia)"
+  },
+  {
+    "id": "scallion-medium",
+    "name": "Scallion (medium)",
+    "size": "medium",
+    "gramsEach": 15.0,
+    "origin": "usda",
+    "evidence": "evidence/scallion-medium.json",
+    "sources": 1,
+    "note": "USDA: Onions, green, raw | 1 whole; Onions, spring or scallions (includes tops and bulb), raw | 1 medium (4-1/8\" long)"
+  },
+  {
+    "id": "garlic-clove",
+    "name": "Garlic (1 clove)",
+    "size": null,
+    "gramsEach": 3.0,
+    "origin": "usda",
+    "evidence": "evidence/garlic-clove.json",
+    "sources": 1,
+    "note": "USDA: Garlic, raw | 1 clove"
+  },
+  {
+    "id": "bell-pepper-medium",
+    "name": "Bell pepper (medium)",
+    "size": "medium",
+    "gramsEach": 119.0,
+    "origin": "usda",
+    "evidence": "evidence/bell-pepper-medium.json",
+    "sources": 1,
+    "note": "USDA: Peppers, sweet, green, raw | 1 medium (approx 2-3/4\" long, 2-1/2\" dia); Peppers, sweet, red, raw | 1 medium (approx 2-3/4\" long, 2-1/2 dia.)"
+  },
+  {
+    "id": "bell-pepper-small",
+    "name": "Bell pepper (small)",
+    "size": "small",
+    "gramsEach": 74.0,
+    "origin": "usda",
+    "evidence": "evidence/bell-pepper-small.json",
+    "sources": 1,
+    "note": "USDA: Peppers, sweet, green, raw | 1 small; Peppers, sweet, red, raw | 1 small"
+  },
+  {
+    "id": "celery-stalk-medium",
+    "name": "Celery (1 medium stalk)",
+    "size": "medium",
+    "gramsEach": 40.0,
+    "origin": "usda",
+    "evidence": "evidence/celery-stalk-medium.json",
+    "sources": 1,
+    "note": "USDA: Celery, raw | 1 stalk; Celery, raw | 1 stalk, medium (7-1/2\" - 8\" long)"
+  },
+  {
+    "id": "leek",
+    "name": "Leek (whole, trimmed)",
+    "size": null,
+    "gramsEach": 87.0,
+    "origin": "usda",
+    "evidence": "evidence/leek.json",
+    "sources": 1,
+    "note": "USDA: Leeks | 1 whole; Leeks, (bulb and lower leaf-portion), raw | 1 leek"
+  },
+  {
+    "id": "jalapeno",
+    "name": "Jalapeño (1 pepper)",
+    "size": null,
+    "gramsEach": 14.5,
+    "origin": "usda",
+    "evidence": "evidence/jalapeno.json",
+    "sources": 1,
+    "note": "USDA: Peppers, jalapeno, raw | 1 pepper; Peppers, jalapenos | 1 whole"
+  },
+  {
+    "id": "tomato-medium",
+    "name": "Tomato (medium)",
+    "size": "medium",
+    "gramsEach": 123.0,
+    "origin": "usda",
+    "evidence": "evidence/tomato-medium.json",
+    "sources": 1,
+    "note": "USDA: Tomatoes, red, ripe, raw, year round average | 1 medium whole (2-3/5\" dia)"
   },
   {
     "id": "yeast-envelope",
@@ -193,9 +396,8 @@
     "gramsEach": 7.1,
     "origin": "consensus",
     "evidence": "evidence/yeast-envelope.json",
-    "sources": 3,
-    "agreementPct": 1.6,
-    "note": "1/4-oz (7 g) envelope."
+    "sources": 4,
+    "note": "USDA: Leavening agents, yeast, baker's, active dry | 1 packet; also fleischmanns, quaker, redstar"
   },
   {
     "id": "yeast-cake-small",
@@ -205,8 +407,7 @@
     "origin": "consensus",
     "evidence": "evidence/yeast-cake-small.json",
     "sources": 2,
-    "agreementPct": 0.0,
-    "note": "Compressed yeast cake, 0.6 oz."
+    "note": "USDA: Leavening agents, yeast, baker's, compressed | 1 cake (0.6 oz); also fleischmanns"
   },
   {
     "id": "gelatin-envelope",
@@ -215,19 +416,67 @@
     "gramsEach": 7.0,
     "origin": "consensus",
     "evidence": "evidence/gelatin-envelope.json",
-    "sources": 2,
-    "agreementPct": 0.0,
-    "note": "Unflavored gelatin envelope (~7 g, ~2-1/4 tsp). USDA \"1 package (1 oz)\" is a multi-envelope box, excluded."
+    "sources": 3,
+    "note": "USDA: Gelatins, dry powder, unsweetened | 1 envelope (1 tbsp); also knox, landolakes"
+  },
+  {
+    "id": "can-evaporated-milk",
+    "name": "Evaporated milk (1 can, 12 fl oz / 13 oz net)",
+    "size": null,
+    "gramsEach": 369.0,
+    "origin": "usda",
+    "evidence": "evidence/can-evaporated-milk.json",
+    "sources": 1,
+    "note": "USDA: Milk, canned, evaporated, with added vitamin D and without added vitamin A | 1 can (13 oz); Milk, evaporated, 2% fat, with added vitamin A and vitamin D | 1 can (13 oz)"
+  },
+  {
+    "id": "cream-cheese-package-3oz",
+    "name": "Cream cheese (1 small 3-oz package)",
+    "size": null,
+    "gramsEach": 85.0,
+    "origin": "usda",
+    "evidence": "evidence/cream-cheese-package-3oz.json",
+    "sources": 1,
+    "note": "USDA: Cheese, cream | 1 package, small (3 oz)"
+  },
+  {
+    "id": "graham-cracker-sheet",
+    "name": "Graham cracker (1 full sheet)",
+    "size": null,
+    "gramsEach": 14.8,
+    "origin": "usda",
+    "evidence": "evidence/graham-cracker-sheet.json",
+    "sources": 1,
+    "note": "USDA: Cookies, graham crackers, plain or honey (includes cinnamon) | 1 cracker; Cookies, graham crackers, plain or honey (includes cinnamon) | 1 large rectangular piece or 2 squares or 4 small rectangular pieces; Graham crackers | 1 large rectangular piece or 2 squares or 4 small rectangular pieces"
   },
   {
     "id": "marshmallow-large",
     "name": "Marshmallow (1 large/regular)",
     "size": null,
-    "gramsEach": 7.3,
-    "origin": "consensus",
+    "gramsEach": 7.2,
+    "origin": "usda",
     "evidence": "evidence/marshmallow-large.json",
-    "sources": 2,
-    "agreementPct": 2.1,
-    "note": "Standard US \"large\" marshmallow = USDA/AUSNUT \"regular\" (~7-8 g). AUSNUT \"large\" (15 g) is jumbo/campfire size, excluded."
+    "sources": 1,
+    "note": "USDA: Candies, marshmallows | 1 regular"
+  },
+  {
+    "id": "raisin-box-mini",
+    "name": "Raisins (1 mini box, 0.5 oz)",
+    "size": null,
+    "gramsEach": 14.0,
+    "origin": "usda",
+    "evidence": "evidence/raisin-box-mini.json",
+    "sources": 1,
+    "note": "USDA: Raisins | 1 miniature box (.5 oz); Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program) | 1 miniature box (.5 oz)"
+  },
+  {
+    "id": "raisin-box-1-5oz",
+    "name": "Raisins (1 small box, 1.5 oz)",
+    "size": null,
+    "gramsEach": 43.0,
+    "origin": "usda",
+    "evidence": "evidence/raisin-box-1-5oz.json",
+    "sources": 1,
+    "note": "USDA: Raisins | 1 small box (1.5 oz); Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program) | 1 small box (1.5 oz)"
   }
 ]

@@ -1,0 +1,99 @@
+{
+ "id": "garlic-clove",
+ "name": "Garlic (1 clove)",
+ "gramsEach": 3.0,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
+  "usda": 3.0,
+  "us-labels": 4.0
+ },
+ "label_servings": {
+  "products": 30,
+  "median": 4.0,
+  "mode_share": 0.77,
+  "examples": [
+   {
+    "product": "FRESH PEELED GARLIC",
+    "serving": "1 CLOVE",
+    "grams": 5.0,
+    "snippet": "fdc_id=1124665 serving_size=5.0g household=1 CLOVE"
+   },
+   {
+    "product": "O ORGANICS, ORGANIC WHOLE PEELED GARLIC",
+    "serving": "1 CLOVE",
+    "grams": 4.0,
+    "snippet": "fdc_id=397606 serving_size=4.0g household=1 CLOVE"
+   },
+   {
+    "product": "PEELED GARLIC",
+    "serving": "1 CLOVE",
+    "grams": 15.0,
+    "snippet": "fdc_id=451442 serving_size=15.0g household=1 CLOVE"
+   },
+   {
+    "product": "ORGANIC GARLIC",
+    "serving": "1 CLOVE OF GARLIC",
+    "grams": 4.0,
+    "snippet": "fdc_id=531335 serving_size=4.0g household=1 CLOVE OF GARLIC"
+   },
+   {
+    "product": "CHRISTOPHER RANCH, ORGANIC PEELED GARLIC",
+    "serving": "1 CLOVE",
+    "grams": 4.0,
+    "snippet": "fdc_id=576978 serving_size=4.0g household=1 CLOVE"
+   },
+   {
+    "product": "GARLIC",
+    "serving": "1 CLOVE",
+    "grams": 3.0,
+    "snippet": "fdc_id=577280 serving_size=3.0g household=1 CLOVE"
+   },
+   {
+    "product": "FRESH PEELED GARLIC",
+    "serving": "1 CLOVE",
+    "grams": 3.0,
+    "snippet": "fdc_id=578321 serving_size=3.0g household=1 CLOVE"
+   },
+   {
+    "product": "PEELED GARLIC",
+    "serving": "1 CLOVE",
+    "grams": 4.0,
+    "snippet": "fdc_id=578577 serving_size=4.0g household=1 CLOVE"
+   },
+   {
+    "product": "PEELED GARLIC",
+    "serving": "1 CLOVE",
+    "grams": 4.0,
+    "snippet": "fdc_id=690708 serving_size=4.0g household=1 CLOVE"
+   },
+   {
+    "product": "PEELED GARLIC",
+    "serving": "1 CLOVE",
+    "grams": 4.0,
+    "snippet": "fdc_id=690712 serving_size=4.0g household=1 CLOVE"
+   }
+  ]
+ },
+ "labels_regulatory": true,
+ "observations": [
+  {
+   "source": "usda-fndds",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip",
+   "ingredient": "Garlic, raw",
+   "measure": "1 clove",
+   "grams": 3.0,
+   "snippet": "\"308260\",\"2709786\",\"1\",\"\",\"9999\",\"1 clove\",\"60581\",\"3.0\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Garlic, raw",
+   "measure": "1 clove",
+   "grams": 3.0,
+   "snippet": "\"84480\",\"169230\",\"3\",\"1\",\"9999\",\"\",\"clove\",\"3\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "USDA: Garlic, raw | 1 clove"
+}

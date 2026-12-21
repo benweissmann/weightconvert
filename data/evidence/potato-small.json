@@ -1,0 +1,41 @@
+{
+ "id": "potato-small",
+ "name": "Potato (small, raw, with skin)",
+ "gramsEach": 170.0,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
+  "usda": 170.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Potatoes, flesh and skin, raw",
+   "measure": "1 Potato small (1-3/4\" to 2-1/2\" dia)",
+   "grams": 170.0,
+   "snippet": "\"85920\",\"170026\",\"4\",\"1\",\"9999\",\"\",\"Potato small (1-3/4\"\" to 2-1/2\"\" dia)\",\"170\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 Potato small (1-3/4\" to 2-1/4\" dia)",
+   "grams": 170.0,
+   "snippet": "\"85924\",\"170027\",\"4\",\"1\",\"9999\",\"\",\"Potato small (1-3/4\"\" to 2-1/4\"\" dia)\",\"170\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Potatoes, red, flesh and skin, raw",
+   "measure": "1 potato small (1-3/4\" to 2-1/4\" dia)",
+   "grams": 170.0,
+   "snippet": "\"85932\",\"170029\",\"4\",\"1\",\"9999\",\"\",\"potato small (1-3/4\"\" to 2-1/4\"\" dia)\",\"170\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "USDA: Potatoes, flesh and skin, raw | 1 Potato small (1-3/4\" to 2-1/2\" dia); Potatoes, red, flesh and skin, raw | 1 potato small (1-3/4\" to 2-1/4\" dia); Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program) | 1 Potato small (1-3/4\" to 2-1/4\" dia)"
+}

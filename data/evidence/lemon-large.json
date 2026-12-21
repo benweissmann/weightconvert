@@ -1,0 +1,23 @@
+{
+ "id": "lemon-large",
+ "name": "Lemon (2-3/8\" dia, peeled flesh)",
+ "gramsEach": 84.0,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
+ "values": {
+  "usda": 84.0
+ },
+ "label_servings": null,
+ "labels_regulatory": false,
+ "observations": [
+  {
+   "source": "usda-sr",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Lemons, raw, without peel",
+   "measure": "1 fruit (2-3/8\" dia)",
+   "grams": 84.0,
+   "snippet": "\"81884\",\"167746\",\"3\",\"1\",\"9999\",\"\",\"fruit (2-3/8\"\" dia)\",\"84\",\"\",\"\",\"\""
+  }
+ ],
+ "note": "USDA: Lemons, raw, without peel | 1 fruit (2-3/8\" dia)"
+}
