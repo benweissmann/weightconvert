@@ -20,14 +20,15 @@ No step needs a person.
    the release, checks its checksum and contents, uploads the four files (`model.onnx`
    last) and invalidates that path on CloudFront. It then checks the CDN serves
    `model.onnx` with a CORS header for `https://convert.fuzzy.codes`. While the model is
-   on (`VITE_MODEL_ENABLED=true`), a failure here stops the site deploy, so the site never
+   on, a failure here stops the site deploy, so the site never
    points at a missing model; while it is off, the site deploys anyway.
 4. **Clean up.** The same job keeps the release of the current version, the one before
    it by creation date (rollback) and any newer staged ones, and deletes older `model-*`
    releases and tags. Pruning never blocks the deploy. A pruned version can still be
    rolled back to while its files are on S3 (the upload is skipped).
    The role cannot delete from S3, so old model folders stay in the bucket (~45 MB each).
-5. **Turn on.** `VITE_MODEL_ENABLED=true` (or `?model=1` per visit).
+5. **On by default.** The deploy builds with the model on. Setting the repository variable
+   `VITE_MODEL_ENABLED` to exactly `false` switches it off (and stops publishing from blocking deploys).
 
 ## AWS side (set up by the owner)
 
