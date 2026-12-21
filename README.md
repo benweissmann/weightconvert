@@ -31,7 +31,7 @@ Data files are served from `data/` at `/data/`, model files from `models/` at `/
 | Generate training data | `node scripts/gen-training-programmatic.js` | `data/training.jsonl`, `data/eval.jsonl` | [TRAINING_DATA.md](docs/TRAINING_DATA.md) |
 | Generate hard examples | `node scripts/gen-training-hard.js` | appended to training/eval | [TRAINING_DATA.md](docs/TRAINING_DATA.md) |
 
-Run `pnpm eval` to score the deterministic parser against `data/eval.jsonl`.
+Run `pnpm eval` to score the deterministic parser against `data/eval.jsonl`. `pnpm test` runs the parser fixture tests (`tests/parser-fixtures.mjs`, hand-written cases plus a round-trip over every alias; exits non-zero on failure) and then that eval. The original start-anchored parser is kept under `scripts/legacy/` for comparison only.
 
 ## Natural-language data, model and router
 

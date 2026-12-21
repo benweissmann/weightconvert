@@ -31,7 +31,7 @@ export function parserView(result, canonicalUnit) {
   return {
     ingredient: result.ingredient ?? null, grams: result.grams ?? null,
     quantity: result.quantity ?? null, unit: result.unit == null ? null : canonicalUnit(result.unit),
-    shown: result.grams != null && (result.confidence ?? 0) >= PARSER_MIN_CONFIDENCE,
+    shown: Number.isFinite(result.grams) && (result.confidence ?? 0) >= PARSER_MIN_CONFIDENCE,
     conf: result.confidence ?? 0, steps: (result.debug?.normalizeSteps ?? []).length,
     abstain: result.abstain ?? null, signals: result.signals ?? null,
   }
