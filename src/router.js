@@ -109,6 +109,15 @@ export function route(input, enc, par) {
 
 export const routerThreshold = model.threshold
 
+// The model and the parser say the same thing: same ingredient and the same weight
+// as displayed (to 0.1 g). The UI then credits the rule-based parser, since its
+// answer comes with a traceable source row.
+export function sameAnswer(enc, par) {
+  if (!par.shown || !par.ingredient || enc.ingredient !== par.ingredient) return false
+  if (!Number.isFinite(enc.grams) || !Number.isFinite(par.grams)) return false
+  return Math.round(enc.grams * 10) === Math.round(par.grams * 10)
+}
+
 // ─── "Did you mean" ──────────────────────────────────────────────────────────
 const MIN_SUGGESTION_P = 0.15
 

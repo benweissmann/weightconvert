@@ -19,7 +19,8 @@
     "eval": "node scripts/eval.js",
     "test:parser": "node tests/parser-fixtures.mjs",
     "test:voice": "node tests/voice.test.mjs",
-    "test": "node tests/parser-fixtures.mjs && node tests/voice.test.mjs && node scripts/eval.js",
+    "test:router": "node tests/router.test.mjs",
+    "test": "node tests/parser-fixtures.mjs && node tests/voice.test.mjs && node tests/router.test.mjs && node scripts/eval.js",
     "eval:nl": "node scripts/nl/eval-nl.mjs"
   },
   "packageManager": "pnpm@11.1.2",

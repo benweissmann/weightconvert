@@ -4,7 +4,7 @@ import EncoderWorker from './worker-enc.js?worker'
 import { fetchData, MODEL_ENABLED } from './config.js'
 import { createVoiceInput } from './voice.js'
 import { gramsEachFor } from './sizes.js'
-import { route, gramsFor, unitTable, suggestions, notFood, parserView as toParserView, PARSER_MIN_CONFIDENCE } from './router.js'
+import { route, sameAnswer, gramsFor, unitTable, suggestions, notFood, parserView as toParserView, PARSER_MIN_CONFIDENCE } from './router.js'
 
 let ingredients = [], units = { lookup: {} }, aliases = {}
 try {
@@ -127,9 +127,11 @@ function decide(turn, enc) {
   const { text, result, par, speak } = turn
   enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsByCanonical, text)
   const d = route(text, enc, par)
+  // When both read the input the same way, credit the parser.
+  d.agrees = d.choice === 'enc' && sameAnswer(enc, par)
   renderModelSection(null, enc, d)
 
-  if (d.choice === 'par') {
+  if (d.choice === 'par' || d.agrees) {
     renderResult(result, 'det')
     if (speak) speakGrams(result.grams, result.ingredient)
   } else if (d.choice === 'enc') {
@@ -245,7 +247,8 @@ function renderDebugDeterministic(result) {
     ['method',     d.method ?? '—'],
   ]
   if (d.normalized && d.normalized !== result.input) rows.push(['read as', d.normalized])
-  if (d.unitMl)                  rows.push(['volume', d.unitMl.toFixed(2) + ' mL'])
+  // unitMl is per unit; show the volume of the whole amount, and nothing when there is no usable amount.
+  if (d.unitMl && result.quantity > 0) rows.push(['volume', (result.quantity * d.unitMl).toFixed(2) + ' mL'])
   if (d.unitMassG && !d.unitMl)  rows.push(['mass unit', d.unitMassG + ' g/unit'])
 
   debugGrid.innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${escHtml(v)}</dd>`).join('')
@@ -299,6 +302,7 @@ function renderModelSection(state, enc, d) {
         <span class="slm-ingredient">${escHtml(enc.ingredient ?? '—')}</span>
         <span class="slm-detail">${enc.quantity ?? '?'} ${escHtml(enc.unit ?? '')} → ${gramsStr}</span>
         <span class="slm-detail">router: ${pick} (model ${pct(d.pEnc)}, parser ${pct(d.pPar)})</span>
+        ${d.agrees ? '<span class="slm-detail">same answer as the parser: credited to the parser</span>' : ''}
       </div>`
   } else {
     debugSlm.innerHTML = '<span class="debug-slm-idle">—</span>'
