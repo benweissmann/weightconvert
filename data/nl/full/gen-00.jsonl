@@ -1,0 +1,406 @@
+{"id": "s2-0", "variant": "a", "input": "70 grams of hazelnut butter, wait no, homemade marshmallow spread"}
+{"id": "s2-0", "variant": "b", "input": "seventy grams hazelnut cream sorry I mean homemade marshmallow creme"}
+{"id": "s2-1", "variant": "a", "input": "the recipe says a quarter tablespoon of soy flour, how much is that"}
+{"id": "s2-1", "variant": "b", "input": "how much does 1/4 tbsp soy flour weigh"}
+{"id": "s2-2", "variant": "a", "input": "1/2 cup baker's special sugar"}
+{"id": "s2-2", "variant": "b", "input": "half cup ultrafine sugar"}
+{"id": "s2-3", "variant": "a", "input": "3/4 cup frozen cherries"}
+{"id": "s2-3", "variant": "b", "input": "three quarters of a cup of frozen cherries"}
+{"id": "s2-4", "variant": "a", "input": "4 cups tabel salt"}
+{"id": "s2-4", "variant": "b", "input": "4 cpus salt"}
+{"id": "s2-5", "variant": "a", "input": "two hundred fifty grams of bread flour"}
+{"id": "s2-5", "variant": "b", "input": "two hundred and fifty grams artisan bread flour"}
+{"id": "s2-6", "variant": "a", "input": "one twenty five grams whole wheat flour"}
+{"id": "s2-6", "variant": "b", "input": "a hundred and twenty five grams of whole wheat"}
+{"id": "s2-7", "variant": "a", "input": "so I need about four ounces of sliced garlic, wait no, vanilla extract"}
+{"id": "s2-7", "variant": "b", "input": "roughly 4 oz peeled garlic, sorry, vanilla extract for the big batch of frosting"}
+{"id": "s2-8", "variant": "a", "input": "two and a half tablespoons of sliced garlic"}
+{"id": "s2-8", "variant": "b", "input": "2 tablespoons plus half a tablespoon peeled sliced garlic, put that down please"}
+{"id": "s2-9", "variant": "a", "input": "homemade marshmallow spread, two thirds of a cup"}
+{"id": "s2-9", "variant": "b", "input": "the homemade marshmallow creme two thirds cup"}
+{"id": "s2-10", "variant": "a", "input": "please how much weigh four cups cooked oatmeal, no, steel cut oats"}
+{"id": "s2-10", "variant": "b", "input": "I need 4 cup of the cooked oats, sorry, steel cut oats, for my breakfast recipe"}
+{"id": "s2-11", "variant": "a", "input": "um so I need like a quarter teaspoon of cornstarch I guess"}
+{"id": "s2-11", "variant": "b", "input": "let's see uh 1/4 tsp cornstarch"}
+{"id": "s2-12", "variant": "a", "input": "I need two and a half ounces of mini diced ginger for these cookies"}
+{"id": "s2-12", "variant": "b", "input": "two ounces plus another half ounce of diced ginger is what I'm putting in"}
+{"id": "s2-13", "variant": "a", "input": "um six gram baking powder"}
+{"id": "s2-13", "variant": "b", "input": "uh I put like 6 grams of the baking powder"}
+{"id": "s2-14", "variant": "a", "input": "a cup and a half of powdered sugar for the glaze I'm making"}
+{"id": "s2-14", "variant": "b", "input": "I think one and a half cups of confectioners sugar should be enough for the icing"}
+{"id": "s2-15", "variant": "a", "input": "two fluid ounces of buttermilk powder"}
+{"id": "s2-15", "variant": "b", "input": "two fl oz dried buttermilk"}
+{"id": "s2-16", "variant": "a", "input": "two cups crème fraîche"}
+{"id": "s2-16", "variant": "b", "input": "two cups of crème fraiche"}
+{"id": "s2-17", "variant": "a", "input": "thirty grams of hazelnut butter no wait store bought marshmallow spread, hands off honey"}
+{"id": "s2-17", "variant": "b", "input": "30 g hazelnut cream sorry jarred marshmallow spread"}
+{"id": "s2-18", "variant": "a", "input": "1/2 cup teff flour"}
+{"id": "s2-18", "variant": "b", "input": "half a cup of teff flour"}
+{"id": "s2-19", "variant": "a", "input": "the recipe calls for 25 grams of crème fraîche on top"}
+{"id": "s2-19", "variant": "b", "input": "I'm adding 25 g crème fraiche to the sauce, does that sound right to you"}
+{"id": "s2-20", "variant": "a", "input": "three quarters teaspoon buttermilk powder"}
+{"id": "s2-20", "variant": "b", "input": "three fourths of a teaspoon of dried buttermilk"}
+{"id": "s2-21", "variant": "a", "input": "twenty grams cooked brown rice wait no cooked barley"}
+{"id": "s2-21", "variant": "b", "input": "twenty grams of brown rice scratch that cooked barley"}
+{"id": "s2-22", "variant": "a", "input": "I'm making a salad dressing and it needs thirty grams of kombucha"}
+{"id": "s2-22", "variant": "b", "input": "the recipe says 30 grams kombucha so I'll pour that in now"}
+{"id": "s2-23", "variant": "a", "input": "I need two and a half cups of bread flour for this loaf"}
+{"id": "s2-23", "variant": "b", "input": "so I'm using two cups and a half of artisan bread flour for my sandwich bread"}
+{"id": "s2-24", "variant": "a", "input": "1 1/2 cups granola"}
+{"id": "s2-24", "variant": "b", "input": "1.5 cup granola"}
+{"id": "s2-25", "variant": "a", "input": "100 milliliters cream cheese, no, 60 milliliters"}
+{"id": "s2-25", "variant": "b", "input": "one hundred ml of cream cheese, sorry, sixty ml"}
+{"id": "s2-26", "variant": "a", "input": "heavy cream, a scant one and a quarter cups"}
+{"id": "s2-26", "variant": "b", "input": "for the cream it says about 1 1/4 cups"}
+{"id": "s2-27", "variant": "a", "input": "um like two large eggs"}
+{"id": "s2-27", "variant": "b", "input": "uh about 2 eggs I guess"}
+{"id": "s2-28", "variant": "a", "input": "uh 2 c harvest grains blend"}
+{"id": "s2-28", "variant": "b", "input": "so um two cups harvest grains"}
+{"id": "s2-29", "variant": "a", "input": "1/4 tsp rolled oats, no, tbsp"}
+{"id": "s2-29", "variant": "b", "input": "quarter teaspoon, I mean tablespoon, oats"}
+{"id": "s2-30", "variant": "a", "input": "I need 3 tablespoons potato starch, wait, 2"}
+{"id": "s2-30", "variant": "b", "input": "how much does three, no, two tablespoons of potato starch weigh"}
+{"id": "s2-31", "variant": "a", "input": "tablespoon and a half honey"}
+{"id": "s2-31", "variant": "b", "input": "1 tbsp plus 1/2 tbsp honey"}
+{"id": "s2-32", "variant": "a", "input": "one eigth teaspoon heavy creem"}
+{"id": "s2-32", "variant": "b", "input": "an eighth of a teapsoon of cream"}
+{"id": "s2-33", "variant": "a", "input": "one tablespoon baking powder, no, two tablespoons"}
+{"id": "s2-33", "variant": "b", "input": "1, wait, make that 2 tbsp of baking powder, don't touch the oven"}
+{"id": "s2-34", "variant": "a", "input": "two cup of millet"}
+{"id": "s2-34", "variant": "b", "input": "two cups whole millet"}
+{"id": "s2-35", "variant": "a", "input": "one half cup powdered sugar"}
+{"id": "s2-35", "variant": "b", "input": "half a cup of confectioners sugar"}
+{"id": "s2-36", "variant": "a", "input": "1/2 cup rye flour, no, sprouted wheat flour"}
+{"id": "s2-36", "variant": "b", "input": "half cup medium rye, actually sprouted flour"}
+{"id": "s2-37", "variant": "a", "input": "3 cup cooked oatmael"}
+{"id": "s2-37", "variant": "b", "input": "3 cups cookd oats"}
+{"id": "s2-38", "variant": "a", "input": "my lemon muffin recipe uses 4 grams of poppy seeds, is that a lot"}
+{"id": "s2-38", "variant": "b", "input": "I need 4 g poppy seeds for the dressing I'm whisking up"}
+{"id": "s2-39", "variant": "a", "input": "um a quarter tablespoon tapioca starch"}
+{"id": "s2-39", "variant": "b", "input": "uh like 1/4 tbsp tapioca flour"}
+{"id": "s2-40", "variant": "a", "input": "I'm adding half a cup of tomato paste, wait, hazelnut praline paste, obviously"}
+{"id": "s2-40", "variant": "b", "input": "so half a cup of tomato paste, sorry I mean praline paste, goes into the filling"}
+{"id": "s2-41", "variant": "a", "input": "um pumpkin puree, like half a cup"}
+{"id": "s2-41", "variant": "b", "input": "the pumpkin puree uh half a cup, sit down please"}
+{"id": "s2-42", "variant": "a", "input": "heaping tbsp tahini"}
+{"id": "s2-42", "variant": "b", "input": "a good tablespoon of tahini"}
+{"id": "s2-43", "variant": "a", "input": "whole wheat flour, I'll need three cups, no wait, one and a half cups"}
+{"id": "s2-43", "variant": "b", "input": "for the whole wheat flour it's 3, sorry, 1 1/2 cups"}
+{"id": "s2-44", "variant": "a", "input": "3/4 tbsp oil, no, 1/2"}
+{"id": "s2-44", "variant": "b", "input": "three quarters, I mean half a tablespoon vegetable oil"}
+{"id": "s2-45", "variant": "a", "input": "how much is 1/8 tsp malted milk powder, no, buttermilk powder"}
+{"id": "s2-45", "variant": "b", "input": "I need an eighth teaspoon of malted milk, sorry, buttermilk powder"}
+{"id": "s2-46", "variant": "a", "input": "I'm using two cups and a quarter of coconut milk, wait, unsweetened shredded coconut"}
+{"id": "s2-46", "variant": "b", "input": "two and a quarter cups of canned coconut milk, actually I mean unsweetened shredded coconut"}
+{"id": "s2-47", "variant": "a", "input": "three hundred seventy five grams french toast sugar"}
+{"id": "s2-47", "variant": "b", "input": "three seventy five grams maple cinnamon french toast sugar"}
+{"id": "s2-48", "variant": "a", "input": "um fifty grams sugar"}
+{"id": "s2-48", "variant": "b", "input": "uh like 50 g white sugar"}
+{"id": "s2-49", "variant": "a", "input": "um three teaspoons minced garlic, put that down"}
+{"id": "s2-49", "variant": "b", "input": "so like 3 tsp garlic uh"}
+{"id": "s2-50", "variant": "a", "input": "the recipe says 2 1/2 cups buttermilk biscuit flour blend"}
+{"id": "s2-50", "variant": "b", "input": "it says two and a half cups of buttermilk biscuit mix, how much is that"}
+{"id": "s2-51", "variant": "a", "input": "1 1/2 tsp cream cheese"}
+{"id": "s2-51", "variant": "b", "input": "one and a half teaspoon cream cheese"}
+{"id": "s2-52", "variant": "a", "input": "um 2 tablespoons raisins"}
+{"id": "s2-52", "variant": "b", "input": "uh two tablespoons of raisins"}
+{"id": "s2-53", "variant": "a", "input": "1/2 tsp lemon jucie"}
+{"id": "s2-53", "variant": "b", "input": "half teasoon lemmon juice"}
+{"id": "s2-54", "variant": "a", "input": "I need four cups of potato flour for the rolls, hang on"}
+{"id": "s2-54", "variant": "b", "input": "how much do 4 cups potato flour weigh, stop that"}
+{"id": "s2-55", "variant": "a", "input": "dry milk powder 1/3 cup"}
+{"id": "s2-55", "variant": "b", "input": "powdered milk, a third of a cup"}
+{"id": "s2-56", "variant": "a", "input": "grandma's card says 11 grams of honey"}
+{"id": "s2-56", "variant": "b", "input": "the recipe card wants eleven grams of honey for the glaze"}
+{"id": "s2-57", "variant": "a", "input": "1 3/4 cups lemon curd"}
+{"id": "s2-57", "variant": "b", "input": "1 3/4 c lemon curd"}
+{"id": "s2-58", "variant": "a", "input": "um I need two tablespoon of chives for the scone, how much it weigh"}
+{"id": "s2-58", "variant": "b", "input": "uh for my bread I put like 2 tbsp fresh chives"}
+{"id": "s2-59", "variant": "a", "input": "two ounces sour cream"}
+{"id": "s2-59", "variant": "b", "input": "two oz of sour cream"}
+{"id": "s2-60", "variant": "a", "input": "um one and a half cups coconut cream, careful sweetie"}
+{"id": "s2-60", "variant": "b", "input": "uh like 1 1/2 cups of coconut cream"}
+{"id": "s2-61", "variant": "a", "input": "my coffee cake calls for a quarter cup of sour cream"}
+{"id": "s2-61", "variant": "b", "input": "I'm stirring in 1/4 cup of sour cream, how much does that weigh"}
+{"id": "s2-62", "variant": "a", "input": "butter, three teaspoons of it for the pan sauce I'm making"}
+{"id": "s2-62", "variant": "b", "input": "of the butter I want 3 teaspoons for these little cakes"}
+{"id": "s2-63", "variant": "a", "input": "1 tablespoon buttermilk powder, sorry, teaspoon"}
+{"id": "s2-63", "variant": "b", "input": "one tbsp, I mean one tsp of buttermilk powder"}
+{"id": "s2-64", "variant": "a", "input": "one half tablespoon of peaches"}
+{"id": "s2-64", "variant": "b", "input": "half tablespoon diced peaches"}
+{"id": "s2-65", "variant": "a", "input": "carrot puree, 2 cups"}
+{"id": "s2-65", "variant": "b", "input": "pureed carrots 2 cups"}
+{"id": "s2-66", "variant": "a", "input": "the recipe says one quarter cup of chopped walnuts"}
+{"id": "s2-66", "variant": "b", "input": "it says one fourth cup chopped walnuts for the topping"}
+{"id": "s2-67", "variant": "a", "input": "three quarters teaspoon pumpkin seeds wait no tablespoon"}
+{"id": "s2-67", "variant": "b", "input": "three fourths of a teaspoon, sorry, tablespoon of pepitas"}
+{"id": "s2-68", "variant": "a", "input": "how much is 3.5 oz of pecan halfs"}
+{"id": "s2-68", "variant": "b", "input": "I need 3 1/2 ounces whole pecnas for the pie"}
+{"id": "s2-69", "variant": "a", "input": "3 tbsp vegetable oil"}
+{"id": "s2-69", "variant": "b", "input": "3 tablespoons vegetable oil"}
+{"id": "s2-70", "variant": "a", "input": "a scant half cup of cake flour"}
+{"id": "s2-70", "variant": "b", "input": "about 1/2 cup unbleached cake flour"}
+{"id": "s2-71", "variant": "a", "input": "one teaspoon sunflower seeds, no, two teaspoons"}
+{"id": "s2-71", "variant": "b", "input": "1, I mean 2 tsp of sunflower seeds"}
+{"id": "s2-72", "variant": "a", "input": "2 cups cookd quinoa"}
+{"id": "s2-72", "variant": "b", "input": "2 cups cooked quinao"}
+{"id": "s2-73", "variant": "a", "input": "the card says one third cup of cashews"}
+{"id": "s2-73", "variant": "b", "input": "my mother's recipe uses 1/3 cup whole cashews"}
+{"id": "s2-74", "variant": "a", "input": "five hundred grams of diced peaches"}
+{"id": "s2-74", "variant": "b", "input": "five hundred grams peaches peeled and diced"}
+{"id": "s2-75", "variant": "a", "input": "uh half cup dates"}
+{"id": "s2-75", "variant": "b", "input": "um 1/2 cup chopped dates"}
+{"id": "s2-76", "variant": "a", "input": "I need two and a half cups of coconut milk powder, wait, toasted coconut, stop licking that"}
+{"id": "s2-76", "variant": "b", "input": "how much is 2 1/2 cups coconut powder, sorry, toasted coconut"}
+{"id": "s2-77", "variant": "a", "input": "1 1/2 tbsp cooked oatmeel"}
+{"id": "s2-77", "variant": "b", "input": "1.5 tblsp cooked oatmeal"}
+{"id": "s2-78", "variant": "a", "input": "a cup and a half desiccated coconut"}
+{"id": "s2-78", "variant": "b", "input": "one and a half cups unsweetened desiccated coconut"}
+{"id": "s2-79", "variant": "a", "input": "I need about 2 tsp sesame seeds on top"}
+{"id": "s2-79", "variant": "b", "input": "how much is a heaping two teaspoons of sesame seeds"}
+{"id": "s2-80", "variant": "a", "input": "um three cups gluten free flour"}
+{"id": "s2-80", "variant": "b", "input": "uh so like 3 cups gluten free all purpose flour, hold on buddy"}
+{"id": "s2-81", "variant": "a", "input": "half an ounce of corn syrup, no, popped corn"}
+{"id": "s2-81", "variant": "b", "input": "1/2 oz corn syrup, I mean popcorn"}
+{"id": "s2-82", "variant": "a", "input": "a quarter tablespoon, no, quarter cup of rhubarb"}
+{"id": "s2-82", "variant": "b", "input": "1/4 tbsp sliced rhubarb, sorry, cup"}
+{"id": "s2-83", "variant": "a", "input": "a cup and a quarter of panko"}
+{"id": "s2-83", "variant": "b", "input": "one and a quarter cups panko breadcrumbs"}
+{"id": "s2-84", "variant": "a", "input": "one teaspoon vanilla"}
+{"id": "s2-84", "variant": "b", "input": "one teaspoon of vanilla extract"}
+{"id": "s2-85", "variant": "a", "input": "one and a half teaspoons of honey"}
+{"id": "s2-85", "variant": "b", "input": "one and a half teaspoon honey, sticky fingers"}
+{"id": "s2-86", "variant": "a", "input": "four tablespoons pastry flour"}
+{"id": "s2-86", "variant": "b", "input": "four tablespoons of pastry flour, hands off"}
+{"id": "s2-87", "variant": "a", "input": "1 cup plus 2 tbsp whole wheat pastry flour"}
+{"id": "s2-87", "variant": "b", "input": "one cup and two tablespoons graham flour"}
+{"id": "s2-88", "variant": "a", "input": "two and a half cups macadamia nuts"}
+{"id": "s2-88", "variant": "b", "input": "two and a half cups of macadamias"}
+{"id": "s2-89", "variant": "a", "input": "half a tablespoon pearl barley, no, half a cup"}
+{"id": "s2-89", "variant": "b", "input": "1/2 tbsp, I mean cup, of pearled barley"}
+{"id": "s2-90", "variant": "a", "input": "um I need two third cup of sugar for cake"}
+{"id": "s2-90", "variant": "b", "input": "uh how much weigh 2/3 cup white sugar"}
+{"id": "s2-91", "variant": "a", "input": "a tablespoon and a half mashed potatoes"}
+{"id": "s2-91", "variant": "b", "input": "one and a half tablespoons of mashed potatoes"}
+{"id": "s2-92", "variant": "a", "input": "one cup and two tablespoon whole wheat flour"}
+{"id": "s2-92", "variant": "b", "input": "1 cup plus 2 tbsp of whole wheat flour"}
+{"id": "s2-93", "variant": "a", "input": "um cup and a half paleo flour"}
+{"id": "s2-93", "variant": "b", "input": "uh one and a half cups paleo baking flour"}
+{"id": "s2-94", "variant": "a", "input": "a quarter of a tablespoon of salt"}
+{"id": "s2-94", "variant": "b", "input": "one quarter tablespoon table salt"}
+{"id": "s2-95", "variant": "a", "input": "the recipe says one cup buttermilk biscuit flour blend"}
+{"id": "s2-95", "variant": "b", "input": "it calls for 1 cup of buttermilk biscuit mix"}
+{"id": "s2-96", "variant": "a", "input": "a quarter tablespoon morton's kosher salt, no, table salt"}
+{"id": "s2-96", "variant": "b", "input": "1/4 tbsp morton kosher, sorry, regular table salt"}
+{"id": "s2-97", "variant": "a", "input": "1 cup quail eggs"}
+{"id": "s2-97", "variant": "b", "input": "one cup of quail eggs"}
+{"id": "s2-98", "variant": "a", "input": "um one half tablespoon cherry concentrate"}
+{"id": "s2-98", "variant": "b", "input": "uh half a tablespoon of tart cherry concentrate"}
+{"id": "s2-99", "variant": "a", "input": "1 3/4 cups peanut buter"}
+{"id": "s2-99", "variant": "b", "input": "1 3/4 cup peanutbutter"}
+{"id": "s2-100", "variant": "a", "input": "five and a half ounces dried blueberries"}
+{"id": "s2-100", "variant": "b", "input": "five point five ounces of dried blueberries"}
+{"id": "s2-101", "variant": "a", "input": "quarter cup paneer"}
+{"id": "s2-101", "variant": "b", "input": "1/4 cup of paneer"}
+{"id": "s2-102", "variant": "a", "input": "um 1 tbsp buttermilk"}
+{"id": "s2-102", "variant": "b", "input": "uh tablespoon buttermilk"}
+{"id": "s2-103", "variant": "a", "input": "1/4 tsp baking powdr"}
+{"id": "s2-103", "variant": "b", "input": "1/4 tsp bakign powder"}
+{"id": "s2-104", "variant": "a", "input": "two hundred and fifty grams of crushed pineapple, drained"}
+{"id": "s2-104", "variant": "b", "input": "two hundred fifty grams drained crushed pineapple"}
+{"id": "s2-105", "variant": "a", "input": "I need one cup butter for cookie, how much it is"}
+{"id": "s2-105", "variant": "b", "input": "how many weigh is 1 cup of butter"}
+{"id": "s2-106", "variant": "a", "input": "4 cups baker's special sugar wait no maple sugar"}
+{"id": "s2-106", "variant": "b", "input": "four cups ultrafine sugar, scratch that, maple sugar"}
+{"id": "s2-107", "variant": "a", "input": "about a third cup of diced onions, no, diced leeks"}
+{"id": "s2-107", "variant": "b", "input": "a heaping 1/3 cup onions, sorry I mean leeks"}
+{"id": "s2-108", "variant": "a", "input": "the recipe card says one tablespoon of cooked brown rice"}
+{"id": "s2-108", "variant": "b", "input": "my old recipe wants a tablespoon of cooked brown rice in the stuffing"}
+{"id": "s2-109", "variant": "a", "input": "12 g tofu"}
+{"id": "s2-109", "variant": "b", "input": "tofu 12 grams"}
+{"id": "s2-110", "variant": "a", "input": "half cup plus 2 tbsp heavy cream"}
+{"id": "s2-110", "variant": "b", "input": "a half cup and two tablespoons of cream"}
+{"id": "s2-111", "variant": "a", "input": "one cup of ketchup"}
+{"id": "s2-111", "variant": "b", "input": "the recipe says 1 cup ketchup"}
+{"id": "s2-112", "variant": "a", "input": "dried apples, one cup"}
+{"id": "s2-112", "variant": "b", "input": "the diced dried apples, 1 cup"}
+{"id": "s2-113", "variant": "a", "input": "90g red wheat berrys"}
+{"id": "s2-113", "variant": "b", "input": "90 g red wheat berreis"}
+{"id": "s2-114", "variant": "a", "input": "a tablespoon and a half of hazelnut butter"}
+{"id": "s2-114", "variant": "b", "input": "one and a half tablespoons gianduja spread"}
+{"id": "s2-115", "variant": "a", "input": "1/2 cup agar agar"}
+{"id": "s2-115", "variant": "b", "input": "half cup agar"}
+{"id": "s2-116", "variant": "a", "input": "how much is five, no, two and a half ounces of buttermilk powder"}
+{"id": "s2-116", "variant": "b", "input": "I need 5 oz buttermilk powder, sorry, 2.5 oz, put the lid back on"}
+{"id": "s2-117", "variant": "a", "input": "how much is a tbsp chickpea flour"}
+{"id": "s2-117", "variant": "b", "input": "need 1 tablespoon besan"}
+{"id": "s2-118", "variant": "a", "input": "one and a half teaspoons quick cooking tapioca, no, three teaspoons"}
+{"id": "s2-118", "variant": "b", "input": "1 1/2, I mean 3 tsp minute tapioca"}
+{"id": "s2-119", "variant": "a", "input": "I need one egg for this"}
+{"id": "s2-119", "variant": "b", "input": "how much does one egg weigh"}
+{"id": "s2-120", "variant": "a", "input": "I'll toss in a tablespoon and a half of dried cranberries"}
+{"id": "s2-120", "variant": "b", "input": "one and a half tablespoons of craisins for the salad I think"}
+{"id": "s2-121", "variant": "a", "input": "a cup plus two tablespoons brown rice flour, wait no, rice krispies"}
+{"id": "s2-121", "variant": "b", "input": "one cup and 2 tbsp of brown rice flour, sorry, rice krispies cereal"}
+{"id": "s2-122", "variant": "a", "input": "one large egg, no, three large eggs"}
+{"id": "s2-122", "variant": "b", "input": "one, actually make that three large eggs"}
+{"id": "s2-123", "variant": "a", "input": "half a tablespoon of cream cheese, no wait, half a cup for the frosting"}
+{"id": "s2-123", "variant": "b", "input": "I need 1/2 tbsp, I mean 1/2 cup, of cream cheese for the cheesecake bars"}
+{"id": "s2-124", "variant": "a", "input": "packed raisins, 3 oz, how much"}
+{"id": "s2-124", "variant": "b", "input": "raisins packed, three ounces, need it"}
+{"id": "s2-125", "variant": "a", "input": "a pound and a half of sugar, careful"}
+{"id": "s2-125", "variant": "b", "input": "one and a half pounds of granulated sugar"}
+{"id": "s2-126", "variant": "a", "input": "two cups milk"}
+{"id": "s2-126", "variant": "b", "input": "two cups of milk, stop splashing"}
+{"id": "s2-127", "variant": "a", "input": "um half cup measure for measure"}
+{"id": "s2-127", "variant": "b", "input": "uh 1/2 cup measure for measure flour"}
+{"id": "s2-128", "variant": "a", "input": "2 tbsp packed raisins"}
+{"id": "s2-128", "variant": "b", "input": "2 tablespoons packed raisins"}
+{"id": "s2-129", "variant": "a", "input": "so um I'm thinking half a cup of hazelnut butter"}
+{"id": "s2-129", "variant": "b", "input": "uh like 1/2 cup of the cocoa hazelnut spread I guess"}
+{"id": "s2-130", "variant": "a", "input": "three quarters tablespoon tapioca starch, no, teaspoon"}
+{"id": "s2-130", "variant": "b", "input": "3/4 tbsp, sorry, tsp of tapioca flour"}
+{"id": "s2-131", "variant": "a", "input": "1/2 cup sliced appels"}
+{"id": "s2-131", "variant": "b", "input": "1/2 c slcied apples"}
+{"id": "s2-132", "variant": "a", "input": "two tablespoons diced peaches, no, diced carrots"}
+{"id": "s2-132", "variant": "b", "input": "2 tbsp peaches, I mean diced carrots"}
+{"id": "s2-133", "variant": "a", "input": "tablespoon and a half brown rice flour"}
+{"id": "s2-133", "variant": "b", "input": "one and a half tbsp brown rice flour"}
+{"id": "s2-134", "variant": "a", "input": "3 cups spelt flor"}
+{"id": "s2-134", "variant": "b", "input": "3 c splet flour"}
+{"id": "s2-135", "variant": "a", "input": "one cup plus two tablespoons of cream cheese"}
+{"id": "s2-135", "variant": "b", "input": "a cup and two tablespoons cream cheese"}
+{"id": "s2-136", "variant": "a", "input": "half, no, a quarter tablespoon of sugar"}
+{"id": "s2-136", "variant": "b", "input": "1/2 tbsp sugar, wait, 1/4"}
+{"id": "s2-137", "variant": "a", "input": "buttermilk biscuit flour blend, 55 grams"}
+{"id": "s2-137", "variant": "b", "input": "buttermilk biscuit mix 55 g"}
+{"id": "s2-138", "variant": "a", "input": "how much is 1 3/4 cups powdered sugar"}
+{"id": "s2-138", "variant": "b", "input": "need 1 3/4 cups icing sugar for this"}
+{"id": "s2-139", "variant": "a", "input": "100 grams whole wheat pastry flour, no, pecans"}
+{"id": "s2-139", "variant": "b", "input": "one hundred grams graham flour, sorry, pecan halves"}
+{"id": "s2-140", "variant": "a", "input": "the card calls for three teaspoons of blueberry powder, no, cheddar cheese powder"}
+{"id": "s2-140", "variant": "b", "input": "it says 3 tsp dried blueberry powder, I mean cheese powder, for the crackers"}
+{"id": "s2-141", "variant": "a", "input": "the recipe says two thirds cup dried pineapple"}
+{"id": "s2-141", "variant": "b", "input": "it calls for 2/3 cup dried pineapple"}
+{"id": "s2-142", "variant": "a", "input": "1/4 cup whole wheat pastery flour"}
+{"id": "s2-142", "variant": "b", "input": "1/4 cup grahm flour"}
+{"id": "s2-143", "variant": "a", "input": "pecans, 2 cup"}
+{"id": "s2-143", "variant": "b", "input": "whole pecans, two cups please"}
+{"id": "s2-144", "variant": "a", "input": "I need three quarters of a teaspoon of peanut butter for the sauce"}
+{"id": "s2-144", "variant": "b", "input": "how much does three fourths teaspoon peanut butter weigh"}
+{"id": "s2-145", "variant": "a", "input": "um quarter cup chopped pecans"}
+{"id": "s2-145", "variant": "b", "input": "uh one fourth cup diced pecans"}
+{"id": "s2-146", "variant": "a", "input": "uh 1/2 cup wheat gem"}
+{"id": "s2-146", "variant": "b", "input": "um half cup wheat grem"}
+{"id": "s2-147", "variant": "a", "input": "one cup and half corn syrup"}
+{"id": "s2-147", "variant": "b", "input": "cup and a half of corn syrup"}
+{"id": "s2-148", "variant": "a", "input": "three cups cinnamon sugar, no, brown sugar"}
+{"id": "s2-148", "variant": "b", "input": "3 cups of cinnamon-sugar, I mean packed brown sugar"}
+{"id": "s2-149", "variant": "a", "input": "2 cup carrot puree, no, grated carrots"}
+{"id": "s2-149", "variant": "b", "input": "two cups pureed carrots, sorry, shredded carrots"}
+{"id": "s2-150", "variant": "a", "input": "need 1 1/2 tbsp parmesan"}
+{"id": "s2-150", "variant": "b", "input": "how much is 1.5 tbsp grated parmesan"}
+{"id": "s2-151", "variant": "a", "input": "one and a half teaspoons of malt syrup, no, two teaspoons for the bagels"}
+{"id": "s2-151", "variant": "b", "input": "I'll add 1 1/2, actually 2 tsp barley malt syrup"}
+{"id": "s2-152", "variant": "a", "input": "three cups of corn syrup, wait, agave"}
+{"id": "s2-152", "variant": "b", "input": "3 cups corn syrup, scratch that, agave nectar"}
+{"id": "s2-153", "variant": "a", "input": "two cup and a half hazelnut flour"}
+{"id": "s2-153", "variant": "b", "input": "two and half cups of hazelnut flour"}
+{"id": "s2-154", "variant": "a", "input": "one half cup almond meal"}
+{"id": "s2-154", "variant": "b", "input": "half a cup of almond meal, one sec sweetie"}
+{"id": "s2-155", "variant": "a", "input": "I need thirty grams of dry milk powder for the bread"}
+{"id": "s2-155", "variant": "b", "input": "thirty grams of powdered milk goes in the dough"}
+{"id": "s2-156", "variant": "a", "input": "um half tablespoon breadcrumbs"}
+{"id": "s2-156", "variant": "b", "input": "uh like 1/2 tbsp dried breadcrumbs"}
+{"id": "s2-157", "variant": "a", "input": "cookie crumbs, no, cornstarch, two tablespoons"}
+{"id": "s2-157", "variant": "b", "input": "the cookie crumbs, sorry, cornstarch, 2 tbsp of that"}
+{"id": "s2-158", "variant": "a", "input": "quarter tablespoon pickle relish"}
+{"id": "s2-158", "variant": "b", "input": "1/4 tbsp of the pickle relish"}
+{"id": "s2-159", "variant": "a", "input": "cream cheese um 225 grams"}
+{"id": "s2-159", "variant": "b", "input": "uh cream cheese, like 225 g"}
+{"id": "s2-160", "variant": "a", "input": "um I need two tablespoons of sugar for the topping"}
+{"id": "s2-160", "variant": "b", "input": "uh how much is 2 tbsp sugar, give it here"}
+{"id": "s2-161", "variant": "a", "input": "the card says a tablespoon and a half of raisins"}
+{"id": "s2-161", "variant": "b", "input": "mother's recipe calls for one and a half tablespoons raisins"}
+{"id": "s2-162", "variant": "a", "input": "two cups italian style flour"}
+{"id": "s2-162", "variant": "b", "input": "two cups of italian flour"}
+{"id": "s2-163", "variant": "a", "input": "two cup, no, one and half cup brown sugar"}
+{"id": "s2-163", "variant": "b", "input": "2 cups brown sugar, sorry, a cup and a half"}
+{"id": "s2-164", "variant": "a", "input": "need 2 cups sundried tomatoes"}
+{"id": "s2-164", "variant": "b", "input": "2 cups sun-dried tomatoes, how much"}
+{"id": "s2-165", "variant": "a", "input": "um 3/4 cup cream of coconut"}
+{"id": "s2-165", "variant": "b", "input": "uh three quarter cup of cream of coconut"}
+{"id": "s2-166", "variant": "a", "input": "the recipe says two cups of lard, no, one cup"}
+{"id": "s2-166", "variant": "b", "input": "it calls for 2, sorry, 1 cup lard for the crust"}
+{"id": "s2-167", "variant": "a", "input": "about 3 tsp diced ginger, no, diced leeks"}
+{"id": "s2-167", "variant": "b", "input": "a heaping three teaspoons of mini diced ginger, sorry, leeks, stop pulling"}
+{"id": "s2-168", "variant": "a", "input": "whole wheat flour, one cup"}
+{"id": "s2-168", "variant": "b", "input": "premium whole wheat flour, 1 cup"}
+{"id": "s2-169", "variant": "a", "input": "two bell peppers, no, two egg yolks"}
+{"id": "s2-169", "variant": "b", "input": "2 bell peppers, I mean egg yolks"}
+{"id": "s2-170", "variant": "a", "input": "seven ounce turbinado sugar, no, white sugar"}
+{"id": "s2-170", "variant": "b", "input": "seven ounces of raw sugar, sorry, granulated sugar"}
+{"id": "s2-171", "variant": "a", "input": "I need one hundred grams of cornstarch for the shortbread"}
+{"id": "s2-171", "variant": "b", "input": "a hundred grams of cornstarch goes into this cake batter"}
+{"id": "s2-172", "variant": "a", "input": "self rising flour, how much is three cups"}
+{"id": "s2-172", "variant": "b", "input": "the self-rising flour, I need 3 cups"}
+{"id": "s2-173", "variant": "a", "input": "um the recipe says 225 grams of sour cream"}
+{"id": "s2-173", "variant": "b", "input": "so it calls for uh 225 g sour cream"}
+{"id": "s2-174", "variant": "a", "input": "um one cup walnuts"}
+{"id": "s2-174", "variant": "b", "input": "uh 1 cup walnut halves"}
+{"id": "s2-175", "variant": "a", "input": "um a tablespoon and a half of golden wheat flour"}
+{"id": "s2-175", "variant": "b", "input": "uh one and a half tablespoons golden wheat flour"}
+{"id": "s2-176", "variant": "a", "input": "90 grams cooked barley, wait no, cooked quinoa"}
+{"id": "s2-176", "variant": "b", "input": "90 g cooked barley sorry quinoa cooked"}
+{"id": "s2-177", "variant": "a", "input": "about a quarter tablespoon of pecans"}
+{"id": "s2-177", "variant": "b", "input": "roughly one quarter tablespoon whole pecans, stop it"}
+{"id": "s2-178", "variant": "a", "input": "I need half a cup plus two tablespoons of toasted almond flour"}
+{"id": "s2-178", "variant": "b", "input": "the recipe wants a half cup and 2 tbsp toasted almond flour"}
+{"id": "s2-179", "variant": "a", "input": "one cup and half bread flour"}
+{"id": "s2-179", "variant": "b", "input": "a cup and a half of artisan bread flour"}
+{"id": "s2-180", "variant": "a", "input": "quarter tbsp tofu"}
+{"id": "s2-180", "variant": "b", "input": "1/4 tablespoon tofu"}
+{"id": "s2-181", "variant": "a", "input": "tablespoon and a half veggie oil"}
+{"id": "s2-181", "variant": "b", "input": "1 1/2 tbsp of oil"}
+{"id": "s2-182", "variant": "a", "input": "a cup and three quarters of candied orange peel for the panettone"}
+{"id": "s2-182", "variant": "b", "input": "I'm adding one and three quarter cups of candied orange peel"}
+{"id": "s2-183", "variant": "a", "input": "cream cheese, 2 tablespoons"}
+{"id": "s2-183", "variant": "b", "input": "the cream cheese, two tablespoons"}
+{"id": "s2-184", "variant": "a", "input": "need 1 gram baking powder"}
+{"id": "s2-184", "variant": "b", "input": "how many spoons is 1 g baking powder"}
+{"id": "s2-185", "variant": "a", "input": "um so two cups of bulgur, wait no, masa harina for the tortillas"}
+{"id": "s2-185", "variant": "b", "input": "uh I'll need two cups bulgur, I mean masa, for the pupusas I guess"}
+{"id": "s2-186", "variant": "a", "input": "um one and half tablespoon butter"}
+{"id": "s2-186", "variant": "b", "input": "uh tablespoon and half of butter"}
+{"id": "s2-187", "variant": "a", "input": "two tablespoons quail eggs, careful"}
+{"id": "s2-187", "variant": "b", "input": "2 tbsp of quail eggs"}
+{"id": "s2-188", "variant": "a", "input": "1/4 tbsp peanut butter, no, 1/2"}
+{"id": "s2-188", "variant": "b", "input": "quarter, I mean half tablespoon peanut butter"}
+{"id": "s2-189", "variant": "a", "input": "2 1/2 tbsp keto flour"}
+{"id": "s2-189", "variant": "b", "input": "two and a half tablespoons keto wheat flour"}
+{"id": "s2-190", "variant": "a", "input": "I need three egg yolks, no, three whole eggs, don't crack those"}
+{"id": "s2-190", "variant": "b", "input": "how much do 3 yolks, sorry, 3 eggs weigh"}
+{"id": "s2-191", "variant": "a", "input": "2 cups sugar"}
+{"id": "s2-191", "variant": "b", "input": "2 cups granulated sugar"}
+{"id": "s2-192", "variant": "a", "input": "the recipe says two teaspoons of cooked oatmeal"}
+{"id": "s2-192", "variant": "b", "input": "it calls for 2 tsp cooked oats"}
+{"id": "s2-193", "variant": "a", "input": "half a cup plus two tablespoons water"}
+{"id": "s2-193", "variant": "b", "input": "1/2 cup and 2 tbsp of water, careful with that cup"}
+{"id": "s2-194", "variant": "a", "input": "4 g lime juice powder, no, buttermilk powder"}
+{"id": "s2-194", "variant": "b", "input": "four grams lime powder, I mean buttermilk powder"}
+{"id": "s2-195", "variant": "a", "input": "I'm going with a scant cup of molasses for the gingerbread"}
+{"id": "s2-195", "variant": "b", "input": "about one cup of molasses for these cookies I'm making"}
+{"id": "s2-196", "variant": "a", "input": "um two thirds cup peanut butter"}
+{"id": "s2-196", "variant": "b", "input": "uh like 2/3 cup of peanut butter, hold the bowl"}
+{"id": "s2-197", "variant": "a", "input": "the recipe says 35 grams of homemade marshmallow spread"}
+{"id": "s2-197", "variant": "b", "input": "it calls for thirty five grams of homemade marshmallow creme"}
+{"id": "s2-198", "variant": "a", "input": "1 1/2 tablespoons raisins, wait no, teaspoons"}
+{"id": "s2-198", "variant": "b", "input": "one and a half tbsp, sorry, tsp raisins"}
+{"id": "s2-199", "variant": "a", "input": "tablespoon and a half baking powder"}
+{"id": "s2-199", "variant": "b", "input": "1 tbsp plus 1/2 tbsp baking powder"}
+{"id": "s2-200", "variant": "a", "input": "one and a half tablespoons vegetable oil"}
+{"id": "s2-200", "variant": "b", "input": "a tablespoon and a half of vegetable oil"}
+{"id": "s2-201", "variant": "a", "input": "twenty grams of cocoa"}
+{"id": "s2-201", "variant": "b", "input": "twenty grams unsweetened cocoa powder"}
+{"id": "s2-202", "variant": "a", "input": "1 tbsp cooked brown rice, no, 1/2"}
+{"id": "s2-202", "variant": "b", "input": "one, I mean half a tablespoon cooked brown rice"}

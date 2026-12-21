@@ -1,0 +1,402 @@
+{"id": "b19-0", "variant": "-", "input": "it says 125 grams cookie butter, sorry, 125 grams peanut butter"}
+{"id": "b19-1", "variant": "-", "input": "i'm going to stir in a quarter cup of millet, sorry, a quarter cup of whole grain flour blend"}
+{"id": "b19-2", "variant": "-", "input": "seventy, scratch that, a hundred fifty grams of sunflower seeds"}
+{"id": "b19-3", "variant": "-", "input": "350 g moonbeams"}
+{"id": "b19-4", "variant": "-", "input": "how much is a cup and a half of walnuts, please don't climb on that"}
+{"id": "b19-5", "variant": "-", "input": "uh 3 tablespons of baking soda i guess"}
+{"id": "b19-6", "variant": "-", "input": "the card reads two cups of potato flour, oh wait, that's half a cup of potato flour"}
+{"id": "b19-7", "variant": "-", "input": "um two third cup of molasses"}
+{"id": "b19-8", "variant": "-", "input": "so ninety grams oats i guess"}
+{"id": "b19-9", "variant": "-", "input": "125 grams of gochujang, don't lick that it's spicy"}
+{"id": "b19-10", "variant": "-", "input": "instant clearjel, one and half tablespoon"}
+{"id": "b19-11", "variant": "-", "input": "one and a half tablespoons caraway seeds, hang on you two"}
+{"id": "b19-12", "variant": "-", "input": "I just want 1 tablespoon of jamy bits for the scones"}
+{"id": "b19-13", "variant": "-", "input": "chickpea flour one and a half pounds"}
+{"id": "b19-14", "variant": "-", "input": "gluten-free flour, three tablespoons"}
+{"id": "b19-15", "variant": "-", "input": "let's do roughly a hundred fifty grams of olives on top of this bread"}
+{"id": "b19-16", "variant": "-", "input": "so um i'm making a giant batch and need like 800 grams of almond butter"}
+{"id": "b19-17", "variant": "-", "input": "grandmother's card says two cups of moonbeams"}
+{"id": "b19-18", "variant": "-", "input": "three and a half ounces superfine sugar, no wait, one and a half ounces"}
+{"id": "b19-19", "variant": "-", "input": "so i need 1 1/2 cups of sour cream for the dip, oh sorry, it's 1 cup"}
+{"id": "b19-20", "variant": "-", "input": "1 tbsp barly flakes, no 2 tbsp"}
+{"id": "b19-21", "variant": "-", "input": "for the pecans it says 3/4 of a cup"}
+{"id": "b19-22", "variant": "-", "input": "gochujang one hundred twenty five grams, one sec kiddo"}
+{"id": "b19-23", "variant": "-", "input": "so the plan is 3 cups, wait, make that 2 cups of whole wheat flour for the loaf"}
+{"id": "b19-24", "variant": "-", "input": "about half cup of mashed banana"}
+{"id": "b19-25", "variant": "-", "input": "for the caramel corn it's two cups plus a half cup of popped corn if you can believe it"}
+{"id": "b19-26", "variant": "-", "input": "add two whole eggs, room temperature"}
+{"id": "b19-27", "variant": "-", "input": "baking powder, one and a half tablespoons"}
+{"id": "b19-28", "variant": "-", "input": "one quarter cup rye flakes"}
+{"id": "b19-29", "variant": "-", "input": "three cups of the walnuts"}
+{"id": "b19-30", "variant": "-", "input": "my recipe wants a cup and an eighth of dried potato flakes which seems oddly specific"}
+{"id": "b19-31", "variant": "-", "input": "let's see the pudding needs like 2 teaspoons of cornstarch, wait no, 2 tablespoons"}
+{"id": "b19-32", "variant": "-", "input": "1 1/2 cups of italian-style flour, ugh i mean unbleached cake flour"}
+{"id": "b19-33", "variant": "-", "input": "two cups almond milk, so that's 2 cups of the almond milk"}
+{"id": "b19-34", "variant": "-", "input": "how much is 125 grams cheddar cheese powder"}
+{"id": "b19-35", "variant": "-", "input": "pie filling enhancer, two and a half cups, so pie filling enhancer 2 1/2 cups"}
+{"id": "b19-36", "variant": "-", "input": "so i guess i'll just toss in like 2 grams of caraway seeds for the rye"}
+{"id": "b19-37", "variant": "-", "input": "four cups gluten free sourdough starter, i mean pumpernickel, four cups pumpernickel flour"}
+{"id": "b19-38", "variant": "-", "input": "it looks like one and a half cups of sour cream, oh wait, it's three quarters of a cup"}
+{"id": "b19-39", "variant": "-", "input": "1 tbsp instant yeast, no, 2"}
+{"id": "b19-40", "variant": "-", "input": "dried pineaple, 2 cups plus 1/2 cup"}
+{"id": "b19-41", "variant": "-", "input": "about 2 grams of matcha powder"}
+{"id": "b19-42", "variant": "-", "input": "60 g unobtanium"}
+{"id": "b19-43", "variant": "-", "input": "a tablespoon and a half chocolate chips"}
+{"id": "b19-44", "variant": "-", "input": "it says 300 grams hazelnut praline paste, wait, 80 grams hazelnut praline paste"}
+{"id": "b19-45", "variant": "-", "input": "my granola gets one tablespoon plus half a tablespoon of honey every single time"}
+{"id": "b19-46", "variant": "-", "input": "one cup cornmeal, no wait, three quarters of a cup"}
+{"id": "b19-47", "variant": "-", "input": "i'm putting 100 milliliters of vegetable oil in this cake"}
+{"id": "b19-48", "variant": "-", "input": "gluten free all purpose flour, 3 tbsp"}
+{"id": "b19-49", "variant": "-", "input": "1/4 tsp cron syrup"}
+{"id": "b19-50", "variant": "-", "input": "1 tbsp dry milk, no, 3"}
+{"id": "b19-51", "variant": "-", "input": "it calls for one hundred twenty five grams diced pecans, what is that"}
+{"id": "b19-52", "variant": "-", "input": "thirty gram of pretzels"}
+{"id": "b19-53", "variant": "-", "input": "how much weigh four egg whites please"}
+{"id": "b19-54", "variant": "-", "input": "prepared oats, one and a half cups"}
+{"id": "b19-55", "variant": "-", "input": "baker's fruit blend two ounces plus a half ounce, one moment sweetie"}
+{"id": "b19-56", "variant": "-", "input": "a quarter cup, no wait, half a cup of non-diastatic malt powder, stop that"}
+{"id": "b19-57", "variant": "-", "input": "pour in 2 cups of almond milk"}
+{"id": "b19-58", "variant": "-", "input": "20g cherry concentrte"}
+{"id": "b19-59", "variant": "-", "input": "um one teaspoon of vanilla extract, uh, don't drink that"}
+{"id": "b19-60", "variant": "-", "input": "diced pecans, quarter cup"}
+{"id": "b19-61", "variant": "-", "input": "1 cup, scratch that, 3/4 cup yellow cornmeal"}
+{"id": "b19-62", "variant": "-", "input": "half a tablespoon slivered almonds"}
+{"id": "b19-63", "variant": "-", "input": "so, green onions, like 2 tablespoons i think"}
+{"id": "b19-64", "variant": "-", "input": "three hundred grams of almond meal, no, of flax meal"}
+{"id": "b19-65", "variant": "-", "input": "i need three hundred gram almond meal, sorry, flax meal i wanted to say"}
+{"id": "b19-66", "variant": "-", "input": "three tablespoon of irish style flour, no, two tablespoon"}
+{"id": "b19-67", "variant": "-", "input": "the honey, we need one teaspoon of it, how much is that, fingers out please"}
+{"id": "b19-68", "variant": "-", "input": "almond meal 85 grams, hold on kids"}
+{"id": "b19-69", "variant": "-", "input": "long grain rice, half a cup, no wait, two cups"}
+{"id": "b19-70", "variant": "-", "input": "one quarter cup malt powder, sorry, one half cup, sit down please"}
+{"id": "b19-71", "variant": "-", "input": "one thousand, wait, three hundred and fifty grams of boiled cider"}
+{"id": "b19-72", "variant": "-", "input": "2 cups potato flour, no dear me, it's 1/2 cup, my eyes aren't what they were"}
+{"id": "b19-73", "variant": "-", "input": "1 3/4 cups, sorry, 3 cups of oat bran"}
+{"id": "b19-74", "variant": "-", "input": "need three quarters cup pastry flour"}
+{"id": "b19-75", "variant": "-", "input": "pretzels 30 grams please"}
+{"id": "b19-76", "variant": "-", "input": "about two and a half ounces of salt"}
+{"id": "b19-77", "variant": "-", "input": "shallots three hundred grams peeled and sliced"}
+{"id": "b19-78", "variant": "-", "input": "2 cuos toasted almond flour"}
+{"id": "b19-79", "variant": "-", "input": "we need four teaspoons buttermilk powder for the pancakes, hold on guys"}
+{"id": "b19-80", "variant": "-", "input": "need a tablespoon of whole almonds for garnish, weight on that"}
+{"id": "b19-81", "variant": "-", "input": "artisan bread flour, one cup plus three quarters of a cup, hang on bud"}
+{"id": "b19-82", "variant": "-", "input": "35 grams whole almods"}
+{"id": "b19-83", "variant": "-", "input": "a quarter cup of rye flakes"}
+{"id": "b19-84", "variant": "-", "input": "3.5 ounces dried whole milk, sorry, graham cracker crumbs, hold still"}
+{"id": "b19-85", "variant": "-", "input": "quick how much is two cups of cream cheese"}
+{"id": "b19-86", "variant": "-", "input": "2 tsp blueberry juice"}
+{"id": "b19-87", "variant": "-", "input": "i'm making sandwich bread with three cups of whole wheat flour, actually no, two cups"}
+{"id": "b19-88", "variant": "-", "input": "2 cups toasted almnd flour"}
+{"id": "b19-89", "variant": "-", "input": "three quarters teaspoon vegetable oil, so three quarters of a teaspoon of oil"}
+{"id": "b19-90", "variant": "-", "input": "amaranth flour a tablespoon and a half please"}
+{"id": "b19-91", "variant": "-", "input": "uh a third of a cup of walnuts"}
+{"id": "b19-92", "variant": "-", "input": "so i think um two thirds of a cup of chopped pecans goes into the filling"}
+{"id": "b19-93", "variant": "-", "input": "one ounce of butter, don't eat that"}
+{"id": "b19-94", "variant": "-", "input": "2/3 cup frist clear flour"}
+{"id": "b19-95", "variant": "-", "input": "so, raisins, uh, 1 cup i think"}
+{"id": "b19-96", "variant": "-", "input": "thinking I'll add 1 tablespon of jammy bits to the batter"}
+{"id": "b19-97", "variant": "-", "input": "one half cup of chocolate chips"}
+{"id": "b19-98", "variant": "-", "input": "okay so like one third cup whole walnuts"}
+{"id": "b19-99", "variant": "-", "input": "25 grams of buttermilk, wait, 55 grams, please stop shaking the table"}
+{"id": "b19-100", "variant": "-", "input": "okay so 1/3 cup steel cut oats, uh wait, 1/4 cup"}
+{"id": "b19-101", "variant": "-", "input": "my mother's card calls for 40 grams of honey, how much is that, dear"}
+{"id": "b19-102", "variant": "-", "input": "i think i'll throw in about 150 grams of sliced olives for the focaccia"}
+{"id": "b19-103", "variant": "-", "input": "um i'm thinking two grams of caraway seeds would be plenty for this loaf"}
+{"id": "b19-104", "variant": "-", "input": "it says 1 1/2 cups of bell peppers, wait, that's 1 1/2 cups of milk"}
+{"id": "b19-105", "variant": "-", "input": "butter, one ounce please"}
+{"id": "b19-106", "variant": "-", "input": "1 oz plus a half oz almond butter"}
+{"id": "b19-107", "variant": "-", "input": "this one gets two teaspoons of cake enhancer"}
+{"id": "b19-108", "variant": "-", "input": "um two teaspoons of chia seeds, uh, don't spill those"}
+{"id": "b19-109", "variant": "-", "input": "tofu, a quarter of the teaspoon please"}
+{"id": "b19-110", "variant": "-", "input": "2 and a half cups dried pinapple"}
+{"id": "b19-111", "variant": "-", "input": "1 tbsp soy sauce"}
+{"id": "b19-112", "variant": "-", "input": "4 tsp nonfat dry milk, scant"}
+{"id": "b19-113", "variant": "-", "input": "one quarter teaspoon of tofu"}
+{"id": "b19-114", "variant": "-", "input": "60 grams of protein powder, shoes off the chair please"}
+{"id": "b19-115", "variant": "-", "input": "uh 90 g rolled oats"}
+{"id": "b19-116", "variant": "-", "input": "um one third cup walnuts"}
+{"id": "b19-117", "variant": "-", "input": "70 grams sunflower seeds, no wait, 150 grams"}
+{"id": "b19-118", "variant": "-", "input": "two tabelspoons of baking soda"}
+{"id": "b19-119", "variant": "-", "input": "i want to sprinkle the tops so how much is 90 grams of turbinado sugar"}
+{"id": "b19-120", "variant": "-", "input": "1 1/2 cups sour cream, no, mother wrote 3/4 cup sour cream"}
+{"id": "b19-121", "variant": "-", "input": "uh 1 tablespoon cream cheese"}
+{"id": "b19-122", "variant": "-", "input": "so this loaf gets 1/4 cup millet, wait no, 1/4 cup of the whole grain flour blend"}
+{"id": "b19-123", "variant": "-", "input": "roughly 2.5 oz table salt"}
+{"id": "b19-124", "variant": "-", "input": "quick how much is three quarters of a cup of french style flour"}
+{"id": "b19-125", "variant": "-", "input": "um two and a quarter cups mashed potatoes, so like two cups plus a quarter cup of mashed potatoes"}
+{"id": "b19-126", "variant": "-", "input": "a heaping teaspoon of cornstarch"}
+{"id": "b19-127", "variant": "-", "input": "a cup and a half, no wait, two thirds of a cup of gluten free sourdough starter, careful sweetie"}
+{"id": "b19-128", "variant": "-", "input": "let's see i guess it comes to eight hundred grams of almond butter for all these bars"}
+{"id": "b19-129", "variant": "-", "input": "let's see, it says uh 1 cup of cream cheese softened"}
+{"id": "b19-130", "variant": "-", "input": "2 tablespoons olive oil, no, 4"}
+{"id": "b19-131", "variant": "-", "input": "two teaspoons cake flour, sorry, two teaspoons cake enhancer"}
+{"id": "b19-132", "variant": "-", "input": "a tablespoon and a half of caraway seeds, keep the lid on please"}
+{"id": "b19-133", "variant": "-", "input": "flax meal one tablespoon"}
+{"id": "b19-134", "variant": "-", "input": "how much is 4 teaspoons of buttermilk powder, please stop poking your brother"}
+{"id": "b19-135", "variant": "-", "input": "almond butter, an ounce and a half"}
+{"id": "b19-136", "variant": "-", "input": "of the baking powder i need 1 1/2 tablespoons"}
+{"id": "b19-137", "variant": "-", "input": "so um i need like two tablespoons of baking soda for the pretzel bath"}
+{"id": "b19-138", "variant": "-", "input": "need 125 g better cheddar cheese powder"}
+{"id": "b19-139", "variant": "-", "input": "3/4 c peanut buttr"}
+{"id": "b19-140", "variant": "-", "input": "let's see i guess i need a hundred twenty five grams of buttermilk for this ranch bread"}
+{"id": "b19-141", "variant": "-", "input": "one unpeeled garlic clove for roasting, don't touch the oven"}
+{"id": "b19-142", "variant": "-", "input": "this recipe takes 10.5 ounces of nutella"}
+{"id": "b19-143", "variant": "-", "input": "twenty five grams of white rye flour, put the spoon down honey"}
+{"id": "b19-144", "variant": "-", "input": "whole wheat flour, one and a quarter cup please"}
+{"id": "b19-145", "variant": "-", "input": "oh um it's 1 3/4 cups cookie butter i believe"}
+{"id": "b19-146", "variant": "-", "input": "buttermilk, one half cup please"}
+{"id": "b19-147", "variant": "-", "input": "grape nuts, one half of a cup"}
+{"id": "b19-148", "variant": "-", "input": "i like to drizzle in a tablespoon and a half of honey with the yeast"}
+{"id": "b19-149", "variant": "-", "input": "i only want a tablespoon and a half of fresh cranberries to decorate the top"}
+{"id": "b19-150", "variant": "-", "input": "so um about 1 and a half cups of semolina i guess"}
+{"id": "b19-151", "variant": "-", "input": "1 3/4 cups sliced olives, actually 1 1/2"}
+{"id": "b19-152", "variant": "-", "input": "baking powder, one tablespoon, that's what the card says"}
+{"id": "b19-153", "variant": "-", "input": "how much is 11 grams honey"}
+{"id": "b19-154", "variant": "-", "input": "half tablespoon buttermilk powder, sorry, half teaspoon"}
+{"id": "b19-155", "variant": "-", "input": "85 grams of almond meal, sit down please"}
+{"id": "b19-156", "variant": "-", "input": "we need 1 1/2 cups walnuts for the banana bread, hold on a minute"}
+{"id": "b19-157", "variant": "-", "input": "um i'm going to try a hundred grams of amaranth flour i guess and see how it goes"}
+{"id": "b19-158", "variant": "-", "input": "cooked oatmeal, 1 1/2 cups"}
+{"id": "b19-159", "variant": "-", "input": "it says 2 cups of all purpose flour, wait, that line is medium rye flour, 2 cups"}
+{"id": "b19-160", "variant": "-", "input": "sixty grams protein powder, hang on mommy's measuring"}
+{"id": "b19-161", "variant": "-", "input": "so like 6 tablespoons whole walnuts i guess, one second sweetie"}
+{"id": "b19-162", "variant": "-", "input": "the recipe my sister sent calls for roughly 15 ml of vegetable oil, how much is that"}
+{"id": "b19-163", "variant": "-", "input": "one and a quarter cups of french toast sugar, no wait, brown sugar"}
+{"id": "b19-164", "variant": "-", "input": "one teaspoon instant potato flakes, no wait, instant yeast"}
+{"id": "b19-165", "variant": "-", "input": "about two and a half cups of chocolate chips, stop eating them"}
+{"id": "b19-166", "variant": "-", "input": "1.5 oz unsweetned cocoa, i mean 3 oz"}
+{"id": "b19-167", "variant": "-", "input": "1/2 cup coconut flour"}
+{"id": "b19-168", "variant": "-", "input": "okay two and one half ounces biscoff cookie butter"}
+{"id": "b19-169", "variant": "-", "input": "the scone recipe i found says ninety grams of raw sugar, what's that come out to"}
+{"id": "b19-170", "variant": "-", "input": "so three quarters cup buttermilk i guess"}
+{"id": "b19-171", "variant": "-", "input": "one tablespoon almond flour"}
+{"id": "b19-172", "variant": "-", "input": "so like one cup plus a quarter cup mini chocolate chips"}
+{"id": "b19-173", "variant": "-", "input": "half a cup of coconut flour, sit tight guys"}
+{"id": "b19-174", "variant": "-", "input": "1/2 tbsp of slivered almonds"}
+{"id": "b19-175", "variant": "-", "input": "of the barley flakes i need 3/4 cup"}
+{"id": "b19-176", "variant": "-", "input": "about 1 tablespoon malt syrup please"}
+{"id": "b19-177", "variant": "-", "input": "i'm making pinwheels tonight and it wants 6 tablespoons of basil pesto, how much is that"}
+{"id": "b19-178", "variant": "-", "input": "one cup of the white sugar"}
+{"id": "b19-179", "variant": "-", "input": "two cups all-purpose flour, sorry, two cups medium rye flour"}
+{"id": "b19-180", "variant": "-", "input": "two tablespoon cornstarch, sorry, one tablespoon"}
+{"id": "b19-181", "variant": "-", "input": "roughly two grams matcha"}
+{"id": "b19-182", "variant": "-", "input": "for the molasses it's 1/3 cup"}
+{"id": "b19-183", "variant": "-", "input": "one cup of cornmeal, wait, two cups of cornmeal, off the counter please"}
+{"id": "b19-184", "variant": "-", "input": "let's see, one and three quarters cups of cookie butter, um, my granddaughter's recipe"}
+{"id": "b19-185", "variant": "-", "input": "i always add 2 teaspoons of cake enhancer to my yellow cake"}
+{"id": "b19-186", "variant": "-", "input": "one teaspoon of pretzels, yes you can crush them"}
+{"id": "b19-187", "variant": "-", "input": "wheat berries, forty five grams please"}
+{"id": "b19-188", "variant": "-", "input": "so like one teaspoon vanilla, hold on honey"}
+{"id": "b19-189", "variant": "-", "input": "35 grms of whole almonds"}
+{"id": "b19-190", "variant": "-", "input": "it reads 3 1/2 oz pecans, what does that weigh out to"}
+{"id": "b19-191", "variant": "-", "input": "1 1/2 cups gluten free sourdough starter, sorry, 2/3 cup, quit splashing"}
+{"id": "b19-192", "variant": "-", "input": "so like 2/3 c oats"}
+{"id": "b19-193", "variant": "-", "input": "one tablespoon and half of amaranth flour"}
+{"id": "b19-194", "variant": "-", "input": "now the baking powder, it's 1 tablespoon on aunt ruth's recipe"}
+{"id": "b19-195", "variant": "-", "input": "2/3 cup first clear flor"}
+{"id": "b19-196", "variant": "-", "input": "so i've got um two thirds of a cup of shredded zucchini going into this bread"}
+{"id": "b19-197", "variant": "-", "input": "need one and a half cups confectioners sugar"}
+{"id": "b19-198", "variant": "-", "input": "1/4 teaspoon corn syrp"}
+{"id": "b19-199", "variant": "-", "input": "add three hundred, sorry, eighty grams of praline paste"}
+{"id": "b19-200", "variant": "-", "input": "of the instant clearjel i take 1.5 tablespoons"}
+{"id": "b19-201", "variant": "-", "input": "i'm using ten and a half ounces of nutella for the brownies"}
+{"id": "b19-202", "variant": "-", "input": "need 350 grams of moonbeams on the bench"}
+{"id": "b19-203", "variant": "-", "input": "one and a half tablespoons chocolate chips"}
+{"id": "b19-204", "variant": "-", "input": "two and a half cups of wheat germ, hands out of the bowl please"}
+{"id": "b19-205", "variant": "-", "input": "uh it says a scant one and a half cups semolina flour, so like scant 1 1/2 cups semolina"}
+{"id": "b19-206", "variant": "-", "input": "20 grams chery concentrate"}
+{"id": "b19-207", "variant": "-", "input": "two teaspoons blueberry juice"}
+{"id": "b19-208", "variant": "-", "input": "um one cup cream cheese, so like a cup of cream cheese"}
+{"id": "b19-209", "variant": "-", "input": "one and three quarters, sorry, one and a half cups olives"}
+{"id": "b19-210", "variant": "-", "input": "one tablespoon flax meal"}
+{"id": "b19-211", "variant": "-", "input": "half cup flour"}
+{"id": "b19-212", "variant": "-", "input": "uh mini chocolate chips, cup and a quarter"}
+{"id": "b19-213", "variant": "-", "input": "uh about half a pound of pizza flour blend"}
+{"id": "b19-214", "variant": "-", "input": "chopped pecans, 1/4 cup"}
+{"id": "b19-215", "variant": "-", "input": "please i need to know 3 teaspoons of butter, sorry i mean 1 teaspoon"}
+{"id": "b19-216", "variant": "-", "input": "amaranth flour uh one cup"}
+{"id": "b19-217", "variant": "-", "input": "2 cups moonbeams, that's what she wrote down here"}
+{"id": "b19-218", "variant": "-", "input": "1 tbsp almond flour"}
+{"id": "b19-219", "variant": "-", "input": "so the caramel bits, like, 3 tablespoons i think"}
+{"id": "b19-220", "variant": "-", "input": "so um i'm weighing out like 125 grams of buttermilk for the biscuits"}
+{"id": "b19-221", "variant": "-", "input": "um a cup and a quarter of packed raisins, hey leave some for the cookies"}
+{"id": "b19-222", "variant": "-", "input": "1 cup, no, make that 2 cups yellow cornmeal, hang on buddy"}
+{"id": "b19-223", "variant": "-", "input": "one cup of pickle relish, don't touch the stove"}
+{"id": "b19-224", "variant": "-", "input": "1 cup graham flour, no, i mean oat flour, hang on sweetie"}
+{"id": "b19-225", "variant": "-", "input": "one teaspoon of nutritional yeast please"}
+{"id": "b19-226", "variant": "-", "input": "molasses, one third cup, so molasses a third of a cup"}
+{"id": "b19-227", "variant": "-", "input": "one and a half cups of pearl sugar"}
+{"id": "b19-228", "variant": "-", "input": "i'm going to season this dough with 4 grams, actually make that 2 grams of diamond crystal kosher salt"}
+{"id": "b19-229", "variant": "-", "input": "so for the gluten free bread it's 3/4 cup sorghum flour, wait, i doubled it, 1 1/2 cups"}
+{"id": "b19-230", "variant": "-", "input": "uh rolled oats two thirds cup"}
+{"id": "b19-231", "variant": "-", "input": "okay so the amaranth flour, like a cup"}
+{"id": "b19-232", "variant": "-", "input": "0.75 cup peanut btuter"}
+{"id": "b19-233", "variant": "-", "input": "the batter takes 100 ml of vegetable oil"}
+{"id": "b19-234", "variant": "-", "input": "it reads 1 cup whole walnuts, what does that weigh"}
+{"id": "b19-235", "variant": "-", "input": "okay so like roughly a half pound of the pizza flour blend"}
+{"id": "b19-236", "variant": "-", "input": "i need 2 cups cream cheese for this frosting what's that weigh"}
+{"id": "b19-237", "variant": "-", "input": "um one cup of raisins"}
+{"id": "b19-238", "variant": "-", "input": "um it says 3 tablespoons baking soad, so 3 tbsp"}
+{"id": "b19-239", "variant": "-", "input": "twenty five, no, fifty five grams buttermilk, hold on honey"}
+{"id": "b19-240", "variant": "-", "input": "need three quarters cup rye chops, make that one cup"}
+{"id": "b19-241", "variant": "-", "input": "butter one ounce, hold on a sec guys"}
+{"id": "b19-242", "variant": "-", "input": "it says one thousand grams boiled cider, sorry, three hundred fifty grams boiled cider"}
+{"id": "b19-243", "variant": "-", "input": "how much is 3/4 cup, no, 1 cup rye chops"}
+{"id": "b19-244", "variant": "-", "input": "we're making popcorn balls so i need two and a half cups of popped popcorn"}
+{"id": "b19-245", "variant": "-", "input": "one cup of whole wheat pastry flour, wait, oat flour, put the whisk down"}
+{"id": "b19-246", "variant": "-", "input": "a heaping two and a half cups chocolate chips, hey save some for the dough"}
+{"id": "b19-247", "variant": "-", "input": "so uh 1 and a quarter cups raisins packed down, hang on bud"}
+{"id": "b19-248", "variant": "-", "input": "so, 3/4 cup, uh sorry, 1/2 cup candied lemon peel"}
+{"id": "b19-249", "variant": "-", "input": "whole wheat flour one and one half cups"}
+{"id": "b19-250", "variant": "-", "input": "so the dinner rolls i'm making want a cup and a half of potato flour"}
+{"id": "b19-251", "variant": "-", "input": "the recipe is asking 4 egg whites, what is the weight"}
+{"id": "b19-252", "variant": "-", "input": "the recipe says 125 grams chopped pecans, so how much is 125 grams of chopped pecans"}
+{"id": "b19-253", "variant": "-", "input": "two and a half ounces of cookie butter"}
+{"id": "b19-254", "variant": "-", "input": "one quarter cup baking powder, so a quarter cup of baking powder"}
+{"id": "b19-255", "variant": "-", "input": "for the sliced almonds i'll go with three ounces, actually no, an ounce and a half is plenty"}
+{"id": "b19-256", "variant": "-", "input": "a cup of pickle relish please, hang on kiddo"}
+{"id": "b19-257", "variant": "-", "input": "half a cup chocolate chips"}
+{"id": "b19-258", "variant": "-", "input": "um three quarter cup of candied lemon peel, no, half cup"}
+{"id": "b19-259", "variant": "-", "input": "so um i thicken the pie filling with two teaspoons, i mean two tablespoons of cornstarch"}
+{"id": "b19-260", "variant": "-", "input": "half cup of grape nuts"}
+{"id": "b19-261", "variant": "-", "input": "i need 2 tablespoons, no i mean 1 tablespoon of cornstarch"}
+{"id": "b19-262", "variant": "-", "input": "i put one half cup, sorry i mean two cup of tropical fruit blend"}
+{"id": "b19-263", "variant": "-", "input": "it says one fourth cup baking powder"}
+{"id": "b19-264", "variant": "-", "input": "let's see i've got like 2/3 cup of diced pecans for these sticky buns i guess"}
+{"id": "b19-265", "variant": "-", "input": "one cup and one quarter of whole wheat flour"}
+{"id": "b19-266", "variant": "-", "input": "four teaspoons rye bread improver"}
+{"id": "b19-267", "variant": "-", "input": "i'm greasing the pan with one tablespoon, sorry, one teaspoon of vegetable oil"}
+{"id": "b19-268", "variant": "-", "input": "one and a half tablespoons salt"}
+{"id": "b19-269", "variant": "-", "input": "the loaf needs four grams of kosher salt, wait no, two grams of kosher salt i think"}
+{"id": "b19-270", "variant": "-", "input": "one cup of the milk"}
+{"id": "b19-271", "variant": "-", "input": "forty five gram of red wheat berries"}
+{"id": "b19-272", "variant": "-", "input": "how heavy is three teaspoon, no, one teaspoon of butter"}
+{"id": "b19-273", "variant": "-", "input": "how much is 3/4 cup pastry flour"}
+{"id": "b19-274", "variant": "-", "input": "1 teaspoon of potato flakes, ugh i mean yeast, instant yeast"}
+{"id": "b19-275", "variant": "-", "input": "white chocolate chips one cup, hold on sweetie"}
+{"id": "b19-276", "variant": "-", "input": "i'm putting three quarters of a cup, actually no, a cup and a half of sorghum flour in these pancakes"}
+{"id": "b19-277", "variant": "-", "input": "so let's see i think i want like 100 grams of amaranth flour in this batch"}
+{"id": "b19-278", "variant": "-", "input": "milk, one cup, please"}
+{"id": "b19-279", "variant": "-", "input": "walnuts whole, three cups please"}
+{"id": "b19-280", "variant": "-", "input": "so the dressing gets a tablespoon of vegetable oil, wait no, a teaspoon of vegetable oil"}
+{"id": "b19-281", "variant": "-", "input": "sixty grams of unobtanium"}
+{"id": "b19-282", "variant": "-", "input": "i need 3/4 cup french-style flour for these baguettes what's that"}
+{"id": "b19-283", "variant": "-", "input": "let's see it reads mashed potatoes two and one quarter cups, uh yeah"}
+{"id": "b19-284", "variant": "-", "input": "uh 1 tsp table salt"}
+{"id": "b19-285", "variant": "-", "input": "it reads three fourths of a teaspoon vegetable oil"}
+{"id": "b19-286", "variant": "-", "input": "two thirds cup grated cheese, sorry, cottage cheese"}
+{"id": "b19-287", "variant": "-", "input": "i've got to measure out one cup plus another half cup of potato flour for this bread"}
+{"id": "b19-288", "variant": "-", "input": "one and a quarter cups maple cinnamon french toast sugar, ugh i mean packed brown sugar"}
+{"id": "b19-289", "variant": "-", "input": "sugar one cup please"}
+{"id": "b19-290", "variant": "-", "input": "about 1 tsp cornstarch"}
+{"id": "b19-291", "variant": "-", "input": "how much is weighing two third cup of rye flour blend"}
+{"id": "b19-292", "variant": "-", "input": "okay kids how much is three cups of the pasta flour blend, careful with that"}
+{"id": "b19-293", "variant": "-", "input": "so a teaspoon of salt i guess"}
+{"id": "b19-294", "variant": "-", "input": "for the pie filling enhancer it says 2.5 cups"}
+{"id": "b19-295", "variant": "-", "input": "honey, how much does a teaspoon weigh, hang on let me finish"}
+{"id": "b19-296", "variant": "-", "input": "now what would forty grams of honey be for this old honey cake"}
+{"id": "b19-297", "variant": "-", "input": "two and a half ounces, no, an ounce and a half of pine nuts"}
+{"id": "b19-298", "variant": "-", "input": "1/2 cup oats old fashoned"}
+{"id": "b19-299", "variant": "-", "input": "um a quarter cup white rye flour, so like 1/4 cup of white rye"}
+{"id": "b19-300", "variant": "-", "input": "2 cups saffron threads, hold on i'm measuring"}
+{"id": "b19-301", "variant": "-", "input": "wheat germ, two cups plus another half cup, hang on buddy"}
+{"id": "b19-302", "variant": "-", "input": "uh buttermilk 3/4 cup"}
+{"id": "b19-303", "variant": "-", "input": "55 grams packed brown sugar"}
+{"id": "b19-304", "variant": "-", "input": "i take 3 tablespoons, sorry, 2 tablespoons irish-style flour"}
+{"id": "b19-305", "variant": "-", "input": "caramel bits, um, three tablespoon"}
+{"id": "b19-306", "variant": "-", "input": "how much is a cup and a half powdered sugar"}
+{"id": "b19-307", "variant": "-", "input": "what's 1 tbsp whole almonds come to"}
+{"id": "b19-308", "variant": "-", "input": "1/3 cup confectoners sugar"}
+{"id": "b19-309", "variant": "-", "input": "let's see i grated up like 2/3 cup of zucchini from the garden i guess"}
+{"id": "b19-310", "variant": "-", "input": "one cup of white chocolate chips, stop sneaking them"}
+{"id": "b19-311", "variant": "-", "input": "so i'm going to need one cup plus two tablespoons of potato flakes for these rolls"}
+{"id": "b19-312", "variant": "-", "input": "the upside down cake wants one cup plus two tablespoons of diced pineapple, go figure"}
+{"id": "b19-313", "variant": "-", "input": "1 tablspoon barley flakes, i mean 2"}
+{"id": "b19-314", "variant": "-", "input": "half a tablespoon of potato flakes, no, instant yeast"}
+{"id": "b19-315", "variant": "-", "input": "it says two teaspoons of unbleached cake flour, wait, that's cake enhancer"}
+{"id": "b19-316", "variant": "-", "input": "uh 200 grams sugar"}
+{"id": "b19-317", "variant": "-", "input": "so like 2 teaspoons chia seeds i guess, hang on bud"}
+{"id": "b19-318", "variant": "-", "input": "one and three quarter cups oat bran, no wait, three cups"}
+{"id": "b19-319", "variant": "-", "input": "1/2 cup self rising flour, no, that smudge is a 1/4, so 1/4 cup self rising flour"}
+{"id": "b19-320", "variant": "-", "input": "3.5 oz, scratch that, 1.5 oz of baker's special sugar"}
+{"id": "b19-321", "variant": "-", "input": "okay let's see a third of a cup of walnuts i guess"}
+{"id": "b19-322", "variant": "-", "input": "1 1/2 cups baking powder, no, baking mix"}
+{"id": "b19-323", "variant": "-", "input": "one, make that two tablespoons yeast"}
+{"id": "b19-324", "variant": "-", "input": "one and a half cups bell peppers, sorry wrong line, one and a half cups milk"}
+{"id": "b19-325", "variant": "-", "input": "the recipe says three and a half ounces whole pecans, so how much is 3.5 ounces of pecans"}
+{"id": "b19-326", "variant": "-", "input": "one and a half cups italian style flour, no wait, cake flour"}
+{"id": "b19-327", "variant": "-", "input": "rye bread improver four teaspoons"}
+{"id": "b19-328", "variant": "-", "input": "2 tablespoon bakng soda"}
+{"id": "b19-329", "variant": "-", "input": "one and a half cups buttermilk"}
+{"id": "b19-330", "variant": "-", "input": "um six tablespoons of walnuts, uh, leave the dog alone please"}
+{"id": "b19-331", "variant": "-", "input": "55 gram of brown sugar"}
+{"id": "b19-332", "variant": "-", "input": "i'm making the coffee cake and it takes a cup and a half, no wait, just one cup of sour cream"}
+{"id": "b19-333", "variant": "-", "input": "pecans, three quarters cup, so whole pecans 3/4 cup"}
+{"id": "b19-334", "variant": "-", "input": "two, make that four tablespoons olive oil"}
+{"id": "b19-335", "variant": "-", "input": "three hundred grams sliced shallots"}
+{"id": "b19-336", "variant": "-", "input": "two cups of saffron threads, please get down from there"}
+{"id": "b19-337", "variant": "-", "input": "one hundred twenty five grams of cookie butter, wait, that's peanut butter"}
+{"id": "b19-338", "variant": "-", "input": "two and a half ounces of baker's fruit blend, put the scissors back"}
+{"id": "b19-339", "variant": "-", "input": "white rice, 1/2 cup, scratch that, 2 cups"}
+{"id": "b19-340", "variant": "-", "input": "sliced almonds for the topping, let's say 3 ounces, wait, make it 1.5 ounces"}
+{"id": "b19-341", "variant": "-", "input": "the muffin recipe from my neighbor calls for two cups of applesauce, how much is that"}
+{"id": "b19-342", "variant": "-", "input": "1/3 c powderd sugar"}
+{"id": "b19-343", "variant": "-", "input": "i measured a cup and an eighth of pineapple for the carrot cake batter"}
+{"id": "b19-344", "variant": "-", "input": "of the butter i want 1 ounce"}
+{"id": "b19-345", "variant": "-", "input": "i'm swapping out the oil so could you tell me what 2 cups of applesauce weighs"}
+{"id": "b19-346", "variant": "-", "input": "1.5 tablespoon of table salt"}
+{"id": "b19-347", "variant": "-", "input": "half of one cup buttermilk"}
+{"id": "b19-348", "variant": "-", "input": "my fruitcake recipe asks for 1 cup of the yuletide cheer fruit blend, what does that weigh"}
+{"id": "b19-349", "variant": "-", "input": "4 cups of gluten free sourdough starter, wait no, pumpernickel flour, sit still please"}
+{"id": "b19-350", "variant": "-", "input": "one heaping half cup of the mashed bananas"}
+{"id": "b19-351", "variant": "-", "input": "let's see i guess it's 2 tablespoons baking soda going into the water"}
+{"id": "b19-352", "variant": "-", "input": "one half cup all purpose flour"}
+{"id": "b19-353", "variant": "-", "input": "i put 1 teaspoon nutritional yeast"}
+{"id": "b19-354", "variant": "-", "input": "need 40 grams cinnamon filling"}
+{"id": "b19-355", "variant": "-", "input": "what's 12 oz white chocolate chips come to"}
+{"id": "b19-356", "variant": "-", "input": "um tablespoon of cream cheese i guess"}
+{"id": "b19-357", "variant": "-", "input": "the recipe says one cup walnuts, so how much is 1 cup of walnuts"}
+{"id": "b19-358", "variant": "-", "input": "forty grams of almond paste, sorry, almond meal"}
+{"id": "b19-359", "variant": "-", "input": "so what would six tablespoons of pesto weigh, i want to get this right"}
+{"id": "b19-360", "variant": "-", "input": "need weight on 12 ounces white chocolate chips"}
+{"id": "b19-361", "variant": "-", "input": "cup and a half baking powder, sorry, all-purpose baking mix"}
+{"id": "b19-362", "variant": "-", "input": "1 1/2 cups swedish pearl sugar"}
+{"id": "b19-363", "variant": "-", "input": "half cup tropical fruit blend, no, two cups"}
+{"id": "b19-364", "variant": "-", "input": "one clove of garlic still in its skin, hang on kiddo"}
+{"id": "b19-365", "variant": "-", "input": "three and a half ounces of whole milk powder, no, graham cracker crumbs, quit throwing those"}
+{"id": "b19-366", "variant": "-", "input": "let's see it says uh one fourth cup white rye flour"}
+{"id": "b19-367", "variant": "-", "input": "1.5 oz cocoa powdr, no wait 3 oz"}
+{"id": "b19-368", "variant": "-", "input": "tablespoon of soy sauce"}
+{"id": "b19-369", "variant": "-", "input": "um two tablespoon of sliced scallions"}
+{"id": "b19-370", "variant": "-", "input": "a pound and a half of chickpea flour"}
+{"id": "b19-371", "variant": "-", "input": "please, i need 2/3 cup of the rye flour blend, what is weight"}
+{"id": "b19-372", "variant": "-", "input": "buttermilk one and one half cups"}
+{"id": "b19-373", "variant": "-", "input": "could you tell me what about 15 milliliters of vegetable oil comes to for my muffins"}
+{"id": "b19-374", "variant": "-", "input": "half cup of roled oats"}
+{"id": "b19-375", "variant": "-", "input": "one, make that three tablespoons baker's special dry milk"}
+{"id": "b19-376", "variant": "-", "input": "a teaspoon of pretzels, hang on i'm talking to the phone"}
+{"id": "b19-377", "variant": "-", "input": "of the tropical fruit blend i need 3 cups"}
+{"id": "b19-378", "variant": "-", "input": "1/2 tablespoon instant mashed potato flakes, wait, instant yeast, half a tablespoon"}
+{"id": "b19-379", "variant": "-", "input": "2/3 cup shredded cheese, no, cottage cheese"}
+{"id": "b19-380", "variant": "-", "input": "we need three cups of pasta flour blend for the noodles, sit down please"}
+{"id": "b19-381", "variant": "-", "input": "pine nuts two and a half ounces, scratch that, one and a half ounces"}
+{"id": "b19-382", "variant": "-", "input": "okay so like two hundred grams of granulated sugar"}
+{"id": "b19-383", "variant": "-", "input": "a cup and three quarters of artisan bread flour, hands to yourself please"}
+{"id": "b19-384", "variant": "-", "input": "i take forty gram almond paste, no, i mean the almond meal"}
+{"id": "b19-385", "variant": "-", "input": "2 cups gf bread flour sourdough startr"}
+{"id": "b19-386", "variant": "-", "input": "for the garnish i'm thinking one tablespoon plus a half tablespoon of cranberries, just a few"}
+{"id": "b19-387", "variant": "-", "input": "2 cups gluten free bread flour sourdoug starter"}
+{"id": "b19-388", "variant": "-", "input": "tropical fruit blend, three cups"}
+{"id": "b19-389", "variant": "-", "input": "the card says half a cup of self-rising flour, oh wait, a quarter cup"}
+{"id": "b19-390", "variant": "-", "input": "um a third of a cup, no, a quarter cup of steel cut oats"}
+{"id": "b19-391", "variant": "-", "input": "i'm finally doing the holiday stollen so how much is one cup of yuletide cheer fruit blend"}
+{"id": "b19-392", "variant": "-", "input": "one heaping tablespoon of malt syrup"}
+{"id": "b19-393", "variant": "-", "input": "1/2 tbsp, no, 1/2 tsp buttermilk powder"}
+{"id": "b19-394", "variant": "-", "input": "barley flakes, three quarters of a cup"}
+{"id": "b19-395", "variant": "-", "input": "one and a half cups whole wheat flour"}
+{"id": "b19-396", "variant": "-", "input": "how much is 40 g baker's cinnamon filling"}
+{"id": "b19-397", "variant": "-", "input": "about 4 tsp nonfat milk powder"}
+{"id": "b19-398", "variant": "-", "input": "white rye flour twenty five grams, hold on a second you two"}
+{"id": "b19-399", "variant": "-", "input": "so, uh, molasses two thirds of a cup i think"}
+{"id": "b19-400", "variant": "-", "input": "two large eggs, so 2 large eggs"}
+{"id": "b19-401", "variant": "-", "input": "need 11 g of honey"}

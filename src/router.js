@@ -1,0 +1,87 @@
+// Learned router (train/router.py): decide whether to show the encoder's answer,
+// the parser's answer, or ask "did you mean ...?". The weights live in
+// router-model.json and must be refit whenever the parser or the encoder changes.
+import model from './router-model.json' with { type: 'json' }
+
+export function unitTable(units) {
+  const byCanonical = {}
+  for (const u of Object.values(units.lookup)) byCanonical[u.canonical] ??= u
+  return byCanonical
+}
+
+// Same rule as scripts/nl/label.mjs gramsFor; null when it can't be computed.
+export function gramsFor(ingredientRow, quantity, unit, unitsByCanonical) {
+  if (!ingredientRow || quantity == null || Number.isNaN(quantity)) return null
+  const round = x => Math.round(x * 100) / 100
+  if (unit == null) return ingredientRow.perItem ? round(quantity * ingredientRow.gramsEach) : null
+  const u = unitsByCanonical[unit]
+  if (!u) return null
+  if (u.massG) return round(quantity * u.massG)
+  if (u.ml && ingredientRow.gPerMl) return round(quantity * u.ml * ingredientRow.gPerMl)
+  return null
+}
+
+const logit = p => { const q = Math.min(Math.max(p, 1e-4), 1 - 1e-4); return Math.log(q / (1 - q)) }
+const sigmoid = z => 1 / (1 + Math.exp(-z))
+
+// enc: Encoder.predict() result plus .grams; par: { ingredient, grams, shown, conf, steps }
+export function features(input, enc, par) {
+  const eg = enc.shown ? enc.grams : null
+  const pg = par.shown ? par.grams : null
+  const sameGrams = eg != null && pg != null && Math.abs(eg - pg) <= 0.05 * Math.max(eg, pg)
+  const f = {
+    enc_p_ing: enc.p[0], enc_p_unit: enc.p[1], enc_p_qty: enc.p[2], enc_logit_conf: logit(enc.conf),
+    enc_shown: +enc.shown, par_shown: +par.shown, par_conf: par.conf,
+    par_steps: Math.min(par.steps ?? 0, 5) / 5,
+    same_ing: +(enc.ingredient != null && enc.ingredient === par.ingredient),
+    same_grams: +sameGrams,
+    words: Math.min(input.trim().split(/\s+/).length, 30) / 30,
+    has_digit: +/\d/.test(input),
+  }
+  return model.features.map(k => f[k])
+}
+
+// Ingredients the encoder was trained on. Newer database rows are left to the parser.
+const known = new Set(model.known_ingredients ?? [])
+const encoderKnows = name => !known.size || known.has(name)
+
+const score = (head, x) => sigmoid(head.intercept + head.coef.reduce((s, c, i) => s + c * x[i], 0))
+
+// Returns { choice: 'enc' | 'par' | 'ask', prob, pEnc, pPar }
+export function route(input, enc, par) {
+  const x = features(input, enc, par)
+  const parserOnlyIngredient = par.shown && par.ingredient && !encoderKnows(par.ingredient)
+  const pEnc = enc.shown && enc.grams != null && !parserOnlyIngredient ? score(model.encoder, x) : 0
+  const pPar = par.shown && par.grams != null ? score(model.parser, x) : 0
+  // the encoder overrides a parser answer only when clearly more likely right
+  const margin = par.shown && par.grams != null ? (model.margin ?? 0) : 0
+  const [src, prob] = pEnc >= pPar + margin ? ['enc', pEnc] : ['par', pPar]
+  return { choice: prob >= model.threshold ? src : 'ask', prob, pEnc, pPar }
+}
+
+export const routerThreshold = model.threshold
+
+// ─── "Did you mean" ──────────────────────────────────────────────────────────
+const MIN_SUGGESTION_P = 0.15
+
+// The model is sure there is no known ingredient here (its top label is "none").
+export const notFood = enc => !enc.shown && enc.topIngredients.every(x => x.p < 0.05) && enc.p[0] >= 0.9
+
+// Up to three options: the parser's answer when it is plausible (the router gives
+// it at least even odds, or the model also considers that ingredient), then the
+// model's likely ingredients at its amount. Unlikely options are left out, so
+// nonsense input ("a pinch of love") gets "couldn't parse" instead.
+export function suggestions(enc, par, d, byName, unitsByCanonical) {
+  const out = []
+  const add = (o) => { if (o.grams != null && !out.some(x => x.ingredient === o.ingredient)) out.push(o) }
+  const modelAgrees = enc.topIngredients.some(x => x.label === par.ingredient && x.p >= 0.05)
+  if (par.shown && par.ingredient && !notFood(enc) && (d.pPar >= 0.5 || modelAgrees)) add({ ...par })
+  if (enc.quantity != null) {
+    for (const { label, p } of enc.topIngredients) {
+      if (p < MIN_SUGGESTION_P) continue
+      add({ ingredient: label, quantity: enc.quantity, unit: enc.unit,
+            grams: gramsFor(byName.get(label), enc.quantity, enc.unit, unitsByCanonical) })
+    }
+  }
+  return out.slice(0, 3)
+}

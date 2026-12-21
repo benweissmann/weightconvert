@@ -1,0 +1,400 @@
+{"id":"s3-3800","variant":"a","input":"half a tablespoon, sorry, half a teaspoon of chia seeds, put the spoon down sweetie"}
+{"id":"s3-3800","variant":"b","input":"ok chia seeds one half tablespoon, hands off the bowl please, I mean one half teaspoon"}
+{"id":"s3-3801","variant":"a","input":"one cup chopped walnuts"}
+{"id":"s3-3801","variant":"b","input":"walnut pieces one cup"}
+{"id":"s3-3802","variant":"a","input":"one quarter of cup feta cheese"}
+{"id":"s3-3802","variant":"b","input":"feta, a quarter cup please"}
+{"id":"s3-3803","variant":"a","input":"granola 2 and a half cups, no, 1 and three quarters"}
+{"id":"s3-3803","variant":"b","input":"two and a half, make that one and three quarter cups granola"}
+{"id":"s3-3804","variant":"a","input":"add one teaspoon honey, sorry, it reads two teaspoons honey"}
+{"id":"s3-3804","variant":"b","input":"1 teaspoon of honey, wait, the card says 2 teaspoons of honey, so two teaspoons"}
+{"id":"s3-3805","variant":"a","input":"peanuts whole ones, two thirds of cup, no, one cup"}
+{"id":"s3-3805","variant":"b","input":"the shelled peanuts, I take two thirds cup, sorry, one full cup"}
+{"id":"s3-3806","variant":"a","input":"three egg yolks, so that is three yolks"}
+{"id":"s3-3806","variant":"b","input":"it says yolks of three eggs, three egg yolks then"}
+{"id":"s3-3807","variant":"a","input":"how heavy is two eggs please"}
+{"id":"s3-3807","variant":"b","input":"for my cake I must put 2 eggs, what is the weight"}
+{"id":"s3-3808","variant":"a","input":"one teaspoon quail eggs, so a teaspoon of quail eggs"}
+{"id":"s3-3808","variant":"b","input":"it reads quail eggs 1 tsp, that's one teaspoon of quail eggs"}
+{"id":"s3-3809","variant":"a","input":"1 and a half tablespoons splenda, no, demerara sugar"}
+{"id":"s3-3809","variant":"b","input":"tablespoon and a half sugar substitute, scratch that, demerara"}
+{"id":"s3-3810","variant":"a","input":"four teaspoons of instant yeast, sorry, four tablespoons"}
+{"id":"s3-3810","variant":"b","input":"the yeast I need four teaspoon, no, I mean four tablespoon"}
+{"id":"s3-3811","variant":"a","input":"2 tablespons of maple cream"}
+{"id":"s3-3811","variant":"b","input":"mapel cream 2 tbsp please"}
+{"id":"s3-3812","variant":"a","input":"two cups of cooked oatmeal"}
+{"id":"s3-3812","variant":"b","input":"mother's card says two cups prepared oats, the cooked kind"}
+{"id":"s3-3813","variant":"a","input":"1 cup all-purpse flour, so one cup of flour"}
+{"id":"s3-3813","variant":"b","input":"Add 1 cuo of all purpose flour"}
+{"id":"s3-3814","variant":"a","input":"uh 15 grams pasta flour blend"}
+{"id":"s3-3814","variant":"b","input":"um pasta flour, fifteen grams"}
+{"id":"s3-3815","variant":"a","input":"the recipe says one and a half cups whole macadamia nuts, so a cup and a half of macadamias"}
+{"id":"s3-3815","variant":"b","input":"it reads stir in 1 1/2 cups macadamia nuts, what does that weigh"}
+{"id":"s3-3816","variant":"a","input":"2 tablespoons cookie crumms"}
+{"id":"s3-3816","variant":"b","input":"cookie crumbs, 2 tablspoons"}
+{"id":"s3-3817","variant":"a","input":"half a cup of raisins"}
+{"id":"s3-3817","variant":"b","input":"raisins half cup, sit down buddy"}
+{"id":"s3-3818","variant":"a","input":"need 2 cups buttermilk biscuit flour blend for the morning batch"}
+{"id":"s3-3818","variant":"b","input":"what's two cups of biscuit flour blend come to"}
+{"id":"s3-3819","variant":"a","input":"so for the frosting it's powdered sugar and I'm going to need one cup of it"}
+{"id":"s3-3819","variant":"b","input":"confectioners sugar, let me tell you, I only want one cup this time"}
+{"id":"s3-3820","variant":"a","input":"four cups cornstarch"}
+{"id":"s3-3820","variant":"b","input":"cornstarch four cups"}
+{"id":"s3-3821","variant":"a","input":"how much is a quarter teaspoon, no, an eighth teaspoon of easy roll dough improver"}
+{"id":"s3-3821","variant":"b","input":"quick I need one quarter, wait, one eighth of a teaspoon of dough improver for these rolls"}
+{"id":"s3-3822","variant":"a","input":"one and a half cups fresh raspberries, don't eat them all"}
+{"id":"s3-3822","variant":"b","input":"raspberries, hold on kiddo, one and a half cups"}
+{"id":"s3-3823","variant":"a","input":"so I've got this masa harina and I'd love to know what a cup and a half of it weighs"}
+{"id":"s3-3823","variant":"b","input":"it's the masa harina for my tortillas, the recipe wants 1 and a half cups of it"}
+{"id":"s3-3824","variant":"a","input":"about 2 pounds whole walnuts"}
+{"id":"s3-3824","variant":"b","input":"walnut halves roughly two lbs"}
+{"id":"s3-3825","variant":"a","input":"brwn sugar half a tablespoon"}
+{"id":"s3-3825","variant":"b","input":"brown sugar packed, 1/2 tblespoon"}
+{"id":"s3-3826","variant":"a","input":"3 cups vegetable shortening, wait, palm shortening"}
+{"id":"s3-3826","variant":"b","input":"three cups of crisco, no, I mean the palm shortening"}
+{"id":"s3-3827","variant":"a","input":"half a teaspoon buttermilk powder"}
+{"id":"s3-3827","variant":"b","input":"buttermilk powder, hang on guys, half teaspoon"}
+{"id":"s3-3828","variant":"a","input":"quarter teaspoon saffron threads go"}
+{"id":"s3-3828","variant":"b","input":"ok saffron threads one fourth of a teaspoon quick"}
+{"id":"s3-3829","variant":"a","input":"half a cup instant clearjel, stay off the counter"}
+{"id":"s3-3829","variant":"b","input":"instant clearjel one half cup, give me a second honey"}
+{"id":"s3-3830","variant":"a","input":"powdered sugar 2 cups"}
+{"id":"s3-3830","variant":"b","input":"confectioners sugar, two cups"}
+{"id":"s3-3831","variant":"a","input":"I'm making blondies tonight and they call for half a cup of white chocolate chips"}
+{"id":"s3-3831","variant":"b","input":"could you tell me what a half cup of white chocolate chips would weigh for my cookies"}
+{"id":"s3-3832","variant":"a","input":"um a tablespoon and a half easy roll dough improver"}
+{"id":"s3-3832","variant":"b","input":"uh dough improver one tablespoon plus one and a half teaspoons"}
+{"id":"s3-3833","variant":"a","input":"an eighth teaspoon bread flour, no, rye bread improver"}
+{"id":"s3-3833","variant":"b","input":"1/8 teaspoon of bread flour, ugh, I mean rye improver"}
+{"id":"s3-3834","variant":"a","input":"uh chocolate chips two cups, make that one and a quarter"}
+{"id":"s3-3834","variant":"b","input":"so 2 cups choc chips, um, no, 1 and a quarter cups"}
+{"id":"s3-3835","variant":"a","input":"half cup of packed raisins, sorry, the loose raisins"}
+{"id":"s3-3835","variant":"b","input":"I put one half cup raisins pressed and packed, no, raisins loose not packed"}
+{"id":"s3-3836","variant":"a","input":"one teaspoon xanthan gum hurry"}
+{"id":"s3-3836","variant":"b","input":"xanthan gum a teaspoon"}
+{"id":"s3-3837","variant":"a","input":"water a third cup, no, one and a quarter cups"}
+{"id":"s3-3837","variant":"b","input":"one third, scratch that, 1 1/4 cups water"}
+{"id":"s3-3838","variant":"a","input":"the card says twenty grams of honey, oh sorry, that's eleven grams"}
+{"id":"s3-3838","variant":"b","input":"honey 20 grams, wait, my eyes, it's 11 grams of honey"}
+{"id":"s3-3839","variant":"a","input":"a heaping cup of sugar, I mean powdered sugar"}
+{"id":"s3-3839","variant":"b","input":"about one cup granulated sugar, no no, confectioners sugar"}
+{"id":"s3-3840","variant":"a","input":"around 200 gram of whole pecans"}
+{"id":"s3-3840","variant":"b","input":"I have pecans, approximately two hundred grams"}
+{"id":"s3-3841","variant":"a","input":"um how much weight is one tablespoon of table salt"}
+{"id":"s3-3841","variant":"b","input":"so the recipe is saying, uh, salt one tablespoon, I need to know it"}
+{"id":"s3-3842","variant":"a","input":"need one and three quarter cups raisins"}
+{"id":"s3-3842","variant":"b","input":"how much is 1 3/4 cups raisins"}
+{"id":"s3-3843","variant":"a","input":"about a cup and three quarters hazelnut praline paste, leave the jar alone"}
+{"id":"s3-3843","variant":"b","input":"praline paste, roughly one and a half cups plus a quarter cup, get down from there"}
+{"id":"s3-3844","variant":"a","input":"gluten free all purpose baking mix half a tablespoon"}
+{"id":"s3-3844","variant":"b","input":"of the gluten free baking mix I need half a tablespoon"}
+{"id":"s3-3845","variant":"a","input":"it's the unsweetened coconut cream, and I only want five milliliters of it for the glaze"}
+{"id":"s3-3845","variant":"b","input":"coconut cream, the unsweetened kind you know, I'll take 5 ml"}
+{"id":"s3-3846","variant":"a","input":"one cup of pastry flour blend, sorry, I mean yuletide cheer fruit blend"}
+{"id":"s3-3846","variant":"b","input":"I want one cup pastry blend, no, it is the yuletide cheer fruit blend"}
+{"id":"s3-3847","variant":"a","input":"a cup and a half of packed raisins, quit poking your sister, wait, one cup"}
+{"id":"s3-3847","variant":"b","input":"raisins packed down, one and a half cups, I mean one cup, give that back"}
+{"id":"s3-3848","variant":"a","input":"an eighth teaspoon pizza sauce, sorry, it reads pizza seasoning, an eighth teaspoon"}
+{"id":"s3-3848","variant":"b","input":"1/8 teaspoon of pizza sauce, wait, that says pizza seasoning"}
+{"id":"s3-3849","variant":"a","input":"about three cups fruitcake fruit blend"}
+{"id":"s3-3849","variant":"b","input":"fruitcake fruit blend, 3 generous cups"}
+{"id":"s3-3850","variant":"a","input":"um everything bagel topping, like, 150 grams, stop licking that"}
+{"id":"s3-3850","variant":"b","input":"ok so, uh, a hundred fifty grams of everything bagel topping I guess"}
+{"id":"s3-3851","variant":"a","input":"let's see, four tablespoons lemon crumbles, so um 4 tablespoons"}
+{"id":"s3-3851","variant":"b","input":"uh it says sprinkle with lemon crumbles, four tablespoons, so like four tablespoons lemon crumbles"}
+{"id":"s3-3852","variant":"a","input":"um two and a half cups yuletide cheer fruit blend"}
+{"id":"s3-3852","variant":"b","input":"ok so like 2 1/2 cups of the, uh, yuletide cheer blend"}
+{"id":"s3-3853","variant":"a","input":"the card reads six tablespoons of unobtanium"}
+{"id":"s3-3853","variant":"b","input":"grandmother wrote unobtanium, 6 tablespoons"}
+{"id":"s3-3854","variant":"a","input":"cooked oatmeal, one quarter of cup"}
+{"id":"s3-3854","variant":"b","input":"of the prepared oats I use a quarter cup"}
+{"id":"s3-3855","variant":"a","input":"how much do 3 cups of chocolate chips weigh, quick"}
+{"id":"s3-3855","variant":"b","input":"I need three cups chocolate chips for this dough"}
+{"id":"s3-3856","variant":"a","input":"two cups and one quarter cup of dried blueberry powder"}
+{"id":"s3-3856","variant":"b","input":"blueberry powder, I need two and a quarter cups"}
+{"id":"s3-3857","variant":"a","input":"one teaspoon, no, tablespoon whole grain flour blend"}
+{"id":"s3-3857","variant":"b","input":"whole grain flour blend 1 tsp, make that tbsp"}
+{"id":"s3-3858","variant":"a","input":"I'm trying that hearty loaf again and it takes three cups of six grain blend"}
+{"id":"s3-3858","variant":"b","input":"so my bread wants three whole cups of the six grain blend if you can believe it"}
+{"id":"s3-3859","variant":"a","input":"I'd like to add 30 grams of dried bluberry powder to my frosting"}
+{"id":"s3-3859","variant":"b","input":"my smoothie bowl gets 30 grms of blueberry powdr on top"}
+{"id":"s3-3860","variant":"a","input":"about a cup of tropical fruit blend, that's hot don't touch, I mean three quarters of a cup"}
+{"id":"s3-3860","variant":"b","input":"tropical fruit blend, roughly 1 cup, wait, three quarter cup, who spilled this"}
+{"id":"s3-3861","variant":"a","input":"my muffins are getting one hundred fifty grams of fresh blueberries today"}
+{"id":"s3-3861","variant":"b","input":"well I've got frozen blueberries here and I want a hundred and fifty grams of them"}
+{"id":"s3-3862","variant":"a","input":"two grams of yeast instant"}
+{"id":"s3-3862","variant":"b","input":"instant yeast, only two gram"}
+{"id":"s3-3863","variant":"a","input":"the gingerbread I make every winter takes twelve ounces of molasses"}
+{"id":"s3-3863","variant":"b","input":"I've got a whole jar so let's do twelve ounces molasses for the cookies"}
+{"id":"s3-3864","variant":"a","input":"How much is 1 and a quarter cups of lrad for my tamales?"}
+{"id":"s3-3864","variant":"b","input":"Please I need 1 1/4 cupps lard, how heavy"}
+{"id":"s3-3865","variant":"a","input":"my sister said to use one cup of superfine sugar, actually she said splenda"}
+{"id":"s3-3865","variant":"b","input":"so for the pie I'm putting in a cup of caster sugar, oh wait, a cup of splenda"}
+{"id":"s3-3866","variant":"a","input":"um one teaspoon cocoa powder I guess"}
+{"id":"s3-3866","variant":"b","input":"ok uh unsweetened cocoa, like one teaspoon"}
+{"id":"s3-3867","variant":"a","input":"15 grams of packed raisins, sorry dear, loose raisins it says"}
+{"id":"s3-3867","variant":"b","input":"fifteen grams raisins firmly packed, no, the card says raisins, loose"}
+{"id":"s3-3868","variant":"a","input":"a tablespoon and a half of olive oil"}
+{"id":"s3-3868","variant":"b","input":"olive oil one tablespoon plus a teaspoon and a half"}
+{"id":"s3-3869","variant":"a","input":"one half cup of hazelnut spread"}
+{"id":"s3-3869","variant":"b","input":"the hazelnut spread, I take half of one cup"}
+{"id":"s3-3870","variant":"a","input":"I'm finally trying those fluffy biscuits and need a cup and a half of buttermilk biscuit flour blend"}
+{"id":"s3-3870","variant":"b","input":"can you tell me how heavy 1 1/2 cups of that buttermilk biscuit flour blend is"}
+{"id":"s3-3871","variant":"a","input":"um a cup and a quarter dried pineapple"}
+{"id":"s3-3871","variant":"b","input":"ok so dried pineapple, like one cup plus a quarter cup"}
+{"id":"s3-3872","variant":"a","input":"an eighth teaspoon fresh chives"}
+{"id":"s3-3872","variant":"b","input":"chives one eighth of a teaspoon"}
+{"id":"s3-3873","variant":"a","input":"one cup plus two tablespoons raisins, shoes off the chair"}
+{"id":"s3-3873","variant":"b","input":"raisins, a cup and an eighth, hang on I'm coming"}
+{"id":"s3-3874","variant":"a","input":"uh hazelnut spread 150 g"}
+{"id":"s3-3874","variant":"b","input":"so, um, one fifty grams hazelnut spread for the filling"}
+{"id":"s3-3875","variant":"a","input":"um 225 grams dried breadcrumbs"}
+{"id":"s3-3875","variant":"b","input":"uh breadcrumbs 225 g"}
+{"id":"s3-3876","variant":"a","input":"my grandkids are coming over so I want half a cup of chocolate chips for pancakes"}
+{"id":"s3-3876","variant":"b","input":"I'd love to know what half a cup of chocolate chips weighs before I start"}
+{"id":"s3-3877","variant":"a","input":"about 325 grams of sliced strawberries"}
+{"id":"s3-3877","variant":"b","input":"fresh strawberries, sliced, a scant 325 grams"}
+{"id":"s3-3878","variant":"a","input":"half a cup of lemon curd"}
+{"id":"s3-3878","variant":"b","input":"lemon curd one half cup"}
+{"id":"s3-3879","variant":"a","input":"60 grams gochujang, don't touch the stove"}
+{"id":"s3-3879","variant":"b","input":"gochujang, one sec bud, sixty grams"}
+{"id":"s3-3880","variant":"a","input":"a tablespoon and a half baker's cinnamon filling"}
+{"id":"s3-3880","variant":"b","input":"cinnamon filling one tablespoon plus one and a half teaspoons"}
+{"id":"s3-3881","variant":"a","input":"so for my pie I'm using, um, one cup of pecans, oh no wait, two and a half cups"}
+{"id":"s3-3881","variant":"b","input":"well the pecan halves, uh, I figured a cup, actually it's 2 1/2 cups you know"}
+{"id":"s3-3882","variant":"a","input":"um two cups whole wheat flour, so like 2 cups of whole wheat flour"}
+{"id":"s3-3882","variant":"b","input":"let's see, whisk together 2 cups whole wheat flour, uh, two cups"}
+{"id":"s3-3883","variant":"a","input":"I need about three cups of superfine sugar, put your shoes on"}
+{"id":"s3-3883","variant":"b","input":"how much is roughly 3 cups caster sugar, in a minute sweetie"}
+{"id":"s3-3884","variant":"a","input":"my recipe card calls for about 60 grams of artisan bread flour"}
+{"id":"s3-3884","variant":"b","input":"I believe aunt ruth wrote roughly sixty grams artisan bread flour here"}
+{"id":"s3-3885","variant":"a","input":"one and a half cups heavy cream"}
+{"id":"s3-3885","variant":"b","input":"cream one and a half cups"}
+{"id":"s3-3886","variant":"a","input":"about 85 gram chocolate chips"}
+{"id":"s3-3886","variant":"b","input":"chocolate chips, more or less 85 grams please"}
+{"id":"s3-3887","variant":"a","input":"one cup and three quarters of brown sugar"}
+{"id":"s3-3887","variant":"b","input":"brown sugar pressed, one and half cup plus one quarter cup"}
+{"id":"s3-3888","variant":"a","input":"um 2 tablespoons flour"}
+{"id":"s3-3888","variant":"b","input":"uh all purpose flour two tbsp"}
+{"id":"s3-3889","variant":"a","input":"I always drizzle three tablespoons of honey into my granola bars"}
+{"id":"s3-3889","variant":"b","input":"so the glaze is going to take three tablespoons honey, nice and runny"}
+{"id":"s3-3890","variant":"a","input":"I'm thickening my berry pie and wondering how much one teaspoon of instant clearjel weighs"}
+{"id":"s3-3890","variant":"b","input":"so the filling just needs one teaspoon instant clearjel according to my neighbor"}
+{"id":"s3-3891","variant":"a","input":"125 grams peanut butter"}
+{"id":"s3-3891","variant":"b","input":"peanut butter 125 g"}
+{"id":"s3-3892","variant":"a","input":"a scant tablespoon cherry concentrate"}
+{"id":"s3-3892","variant":"b","input":"about one tablespoon of cherry concentrate"}
+{"id":"s3-3893","variant":"a","input":"a pound and a half king arthur rolled oats"}
+{"id":"s3-3893","variant":"b","input":"king arthur oats one and a half pounds"}
+{"id":"s3-3894","variant":"a","input":"um quarter cup cacao nibs"}
+{"id":"s3-3894","variant":"b","input":"ok so like a quarter cup of cacao nibs I guess"}
+{"id":"s3-3895","variant":"a","input":"about two cups raisins, sorry, it says about one cup raisins"}
+{"id":"s3-3895","variant":"b","input":"fold in roughly 2 cups of raisins, wait, roughly 1 cup of raisins"}
+{"id":"s3-3896","variant":"a","input":"barley flour 250 gram, no sorry, 175 gram"}
+{"id":"s3-3896","variant":"b","input":"I need two hundred fifty, I mean one hundred seventy five grams of barley flour"}
+{"id":"s3-3897","variant":"a","input":"my pie crust recipe has me cutting in three quarters of a cup of palm shortening"}
+{"id":"s3-3897","variant":"b","input":"would you tell me what 3/4 cup palm shortening weighs, I'm baking for the church sale"}
+{"id":"s3-3898","variant":"a","input":"2 tablespoons whole grain cornmel, so two tablespoons"}
+{"id":"s3-3898","variant":"b","input":"Dust with 2 tablspoons whole cornmeal"}
+{"id":"s3-3899","variant":"a","input":"caramel bits two and a half cups, off the table please, I mean two cups"}
+{"id":"s3-3899","variant":"b","input":"2 1/2 cups chopped heath, wait, just 2 cups, who took my spatula"}
+{"id":"s3-3900","variant":"a","input":"one cup sliced scallions, no, two and a half cups"}
+{"id":"s3-3900","variant":"b","input":"scallions a cup, scratch that, 2 and a half cups"}
+{"id":"s3-3901","variant":"a","input":"please how much weigh two cups of dried apricots, the diced"}
+{"id":"s3-3901","variant":"b","input":"my recipe is asking 2 cups dried apricots in small pieces"}
+{"id":"s3-3902","variant":"a","input":"a cup and a quarter king arthur rolled oats"}
+{"id":"s3-3902","variant":"b","input":"one cup plus four tablespoons of the king arthur oats"}
+{"id":"s3-3903","variant":"a","input":"diced pecans, one and half cup"}
+{"id":"s3-3903","variant":"b","input":"the chopped pecans, I want 1 1/2 cups of it"}
+{"id":"s3-3904","variant":"a","input":"um 2 tablespoons jam"}
+{"id":"s3-3904","variant":"b","input":"uh preserves two tbsp"}
+{"id":"s3-3905","variant":"a","input":"a pound and a half cooked oatmeal"}
+{"id":"s3-3905","variant":"b","input":"prepared oats one pound eight ounces"}
+{"id":"s3-3906","variant":"a","input":"um four eggs"}
+{"id":"s3-3906","variant":"b","input":"ok so like 4 large eggs"}
+{"id":"s3-3907","variant":"a","input":"two tablespoons shortening, no, vegetable oil"}
+{"id":"s3-3907","variant":"b","input":"2 tablespoons of vegetable shortening, I mean veg oil"}
+{"id":"s3-3908","variant":"a","input":"about three teaspoons sunflower seeds, that's not a toy"}
+{"id":"s3-3908","variant":"b","input":"sunflower seeds, 3 heaping teaspoons, one minute guys"}
+{"id":"s3-3909","variant":"a","input":"a cup and a half harvest grains blend"}
+{"id":"s3-3909","variant":"b","input":"harvest grains one cup plus a half cup"}
+{"id":"s3-3910","variant":"a","input":"half a pound of graham cracker crumbs, put that down, sorry, a whole pound"}
+{"id":"s3-3910","variant":"b","input":"graham crumbs half pound, wait, one pound, we're doubling it kids"}
+{"id":"s3-3911","variant":"a","input":"one and a half tablespoons chicken stock, so a tablespoon and a half of stock"}
+{"id":"s3-3911","variant":"b","input":"it says deglaze with 1 1/2 tablespoons of chicken stock"}
+{"id":"s3-3912","variant":"a","input":"35 grams unsweetened shredded coconut, sorry, shredded zucchini, leave the dog alone"}
+{"id":"s3-3912","variant":"b","input":"thirty five grams of the unsweetened coconut, the shredded, no, I mean grated zucchini"}
+{"id":"s3-3913","variant":"a","input":"thirty milliliters water"}
+{"id":"s3-3913","variant":"b","input":"water thirty ml"}
+{"id":"s3-3914","variant":"a","input":"how much do two egg yolks weigh, careful with that bowl"}
+{"id":"s3-3914","variant":"b","input":"we need 2 yolks for the custard, hands to yourself"}
+{"id":"s3-3915","variant":"a","input":"my grandma always said every loaf needs thirty grams of sunshine in it"}
+{"id":"s3-3915","variant":"b","input":"oh and I'd like to stir in 30 grams of sunshine just for fun"}
+{"id":"s3-3916","variant":"a","input":"about 8 ounces cream cheese, no, sour cream"}
+{"id":"s3-3916","variant":"b","input":"roughly eight ounces of cream cheese, ugh, I mean sour cream"}
+{"id":"s3-3917","variant":"a","input":"three tablespoons key lime juice, wait, lemon juice, stop running in here"}
+{"id":"s3-3917","variant":"b","input":"key lime juice three tablespoons, I mean lemon juice, yes you can stir"}
+{"id":"s3-3918","variant":"a","input":"one hundred seventy five grams boiled cider, sorry, it reads three hundred fifty grams boiled cider"}
+{"id":"s3-3918","variant":"b","input":"add a hundred seventy five, wait, three hundred and fifty grams of boiled cider"}
+{"id":"s3-3919","variant":"a","input":"about half a pound sweetened condensed coconut milk, sorry, wrong line, about half a pound of milk"}
+{"id":"s3-3919","variant":"b","input":"roughly a half pound of condensed coconut milk, wait, it says fresh milk"}
+{"id":"s3-3920","variant":"a","input":"um a cup and a half of marzipan"}
+{"id":"s3-3920","variant":"b","input":"ok so marzipan, like 1 and a half cups"}
+{"id":"s3-3921","variant":"a","input":"one and a half tablespoons rye flour blend"}
+{"id":"s3-3921","variant":"b","input":"rye flour blend, 1 1/2 tablespoons"}
+{"id":"s3-3922","variant":"a","input":"I've been practicing my sourdough and today it needs a cup and a quarter of artisan bread flour"}
+{"id":"s3-3922","variant":"b","input":"could you help me figure out what 1 1/4 cups artisan bread flour weighs, pretty please"}
+{"id":"s3-3923","variant":"a","input":"My cornbread takes a cup plus two tablespoons of whole grain cornmeel, isn't that funny"}
+{"id":"s3-3923","variant":"b","input":"So I measured 1 cup and 2 tbsp of whole cornmal for the muffins"}
+{"id":"s3-3924","variant":"a","input":"thirty grams of keto wheat flour"}
+{"id":"s3-3924","variant":"b","input":"my daughter's card says keto wheat flour, thirty grams"}
+{"id":"s3-3925","variant":"a","input":"um a cup and a quarter whole grain cornmeal"}
+{"id":"s3-3925","variant":"b","input":"ok so whole cornmeal, like one cup plus a quarter cup"}
+{"id":"s3-3926","variant":"a","input":"the recipe says one and a quarter cups old fashioned oats, so how much is that"}
+{"id":"s3-3926","variant":"b","input":"it reads stir in 1 1/4 cups rolled oats, I need a cup and a quarter of oats"}
+{"id":"s3-3927","variant":"a","input":"one cup sour cream, sorry, one cup cream cheese, softened"}
+{"id":"s3-3927","variant":"b","input":"beat in 1 cup of sour cream, wait, it says cream cheese"}
+{"id":"s3-3928","variant":"a","input":"2 teaspoons, no, tablespoons easy roll dough improver"}
+{"id":"s3-3928","variant":"b","input":"dough improver two tsp, I mean tbsp"}
+{"id":"s3-3929","variant":"a","input":"two and a half tablespoons baking powder"}
+{"id":"s3-3929","variant":"b","input":"baking powder two tablespoons plus one and a half teaspoons"}
+{"id":"s3-3930","variant":"a","input":"um, 1 and half teaspoon of better chedar cheese powder"}
+{"id":"s3-3930","variant":"b","input":"so, the cheddar cheese powdr, uh, 1.5 teaspoons"}
+{"id":"s3-3931","variant":"a","input":"around two and half cups of olive oil"}
+{"id":"s3-3931","variant":"b","input":"olive oil, a little less than 2 1/2 cups"}
+{"id":"s3-3932","variant":"a","input":"three quarters of a cup powdered sugar"}
+{"id":"s3-3932","variant":"b","input":"confectioners sugar three quarter cup"}
+{"id":"s3-3933","variant":"a","input":"two ounces feta, no, grated parmesan"}
+{"id":"s3-3933","variant":"b","input":"2 oz of feta cheese, I mean parmesan"}
+{"id":"s3-3934","variant":"a","input":"how much is one teaspoon, sorry, one tablespoon of corn kernels"}
+{"id":"s3-3934","variant":"b","input":"I'm tossing in a teaspoon of frozen corn, wait, a tablespoon, what's that weigh"}
+{"id":"s3-3935","variant":"a","input":"six tablespoons of water, no, I say wrong, four tablespoons"}
+{"id":"s3-3935","variant":"b","input":"water 6 tablespoon, sorry, 4 tablespoon only"}
+{"id":"s3-3936","variant":"a","input":"what do three eggs weigh, hurry"}
+{"id":"s3-3936","variant":"b","input":"recipe wants 3 eggs and my hands are a mess"}
+{"id":"s3-3937","variant":"a","input":"how much is three quarters of a teaspoon of salt, quit splashing"}
+{"id":"s3-3937","variant":"b","input":"the cookies need 3/4 teaspoon salt, hold the bowl still"}
+{"id":"s3-3938","variant":"a","input":"we need two cups plus a half cup of oats for these cookies, sit down please"}
+{"id":"s3-3938","variant":"b","input":"how much is two and a half cups of rolled oats, leave your brother alone"}
+{"id":"s3-3939","variant":"a","input":"um one and three quarter cups water, so let's see, 1 3/4 cups of water"}
+{"id":"s3-3939","variant":"b","input":"uh it says pour in 1 and 3/4 cups warm water, so like a cup and three quarters"}
+{"id":"s3-3940","variant":"a","input":"quarter cup breadcrumbs, no, dried apricots"}
+{"id":"s3-3940","variant":"b","input":"bread crumbs, scratch that, diced dried apricots, 1/4 cup"}
+{"id":"s3-3941","variant":"a","input":"Need 2 tbsp roled oats"}
+{"id":"s3-3941","variant":"b","input":"How much is 2 tablesoons oats"}
+{"id":"s3-3942","variant":"a","input":"two cups vegetable oil, sorry, two cups vegetable shortening"}
+{"id":"s3-3942","variant":"b","input":"cream together 2 cups of oil, wait, that word is shortening"}
+{"id":"s3-3943","variant":"a","input":"how much is a cup of whole grain flour blend, don't open that yet"}
+{"id":"s3-3943","variant":"b","input":"this bread needs 1 cup whole grain flour blend, hold on honey"}
+{"id":"s3-3944","variant":"a","input":"nine grams baking powder, correction, buttermilk powder"}
+{"id":"s3-3944","variant":"b","input":"baking powder, no, buttermilk powder nine grams"}
+{"id":"s3-3945","variant":"a","input":"need half a cup turbinado for the tops, actually make it one cup"}
+{"id":"s3-3945","variant":"b","input":"what's a half cup, no, a full cup of raw turbinado sugar come to"}
+{"id":"s3-3946","variant":"a","input":"half a cup of snow white topping sugar, get off the stool, I mean brown sugar"}
+{"id":"s3-3946","variant":"b","input":"non melting sugar half cup, wait, brown sugar, you can lick the spoon later"}
+{"id":"s3-3947","variant":"a","input":"I'm experimenting with a savory scone and adding just one teaspoon of paneer"}
+{"id":"s3-3947","variant":"b","input":"tell me dear what a teaspoon of paneer weighs because I'm curious"}
+{"id":"s3-3948","variant":"a","input":"um a teaspoon of italian herb seasoning, like, hang on buddy"}
+{"id":"s3-3948","variant":"b","input":"ok so uh italian seasoning one teaspoon I guess"}
+{"id":"s3-3949","variant":"a","input":"rice krispies, how much is three tablespoons of them"}
+{"id":"s3-3949","variant":"b","input":"the rice krispies, I need 3 tablespoons for the topping"}
+{"id":"s3-3950","variant":"a","input":"two tablespoons superfine sugar, sorry, it says one tablespoon superfine sugar"}
+{"id":"s3-3950","variant":"b","input":"sprinkle 2 tablespoons of caster sugar, wait, just 1 tablespoon"}
+{"id":"s3-3951","variant":"a","input":"um one cup swedish pearl sugar"}
+{"id":"s3-3951","variant":"b","input":"uh pearl sugar 1 cup"}
+{"id":"s3-3952","variant":"a","input":"cooked quinoa three cups, no, three quarters of a cup"}
+{"id":"s3-3952","variant":"b","input":"3 cups, make that 3/4 cup cooked quinoa"}
+{"id":"s3-3953","variant":"a","input":"um half a cup coconut flour"}
+{"id":"s3-3953","variant":"b","input":"coconut flour uh one half cup"}
+{"id":"s3-3954","variant":"a","input":"um 425 grams soy flour"}
+{"id":"s3-3954","variant":"b","input":"soy flour uh 425 g"}
+{"id":"s3-3955","variant":"a","input":"about 250 gram of six grain blend"}
+{"id":"s3-3955","variant":"b","input":"the six grain blend, nearly two hundred fifty grams"}
+{"id":"s3-3956","variant":"a","input":"um three large eggs, so let's see, 3 eggs"}
+{"id":"s3-3956","variant":"b","input":"uh it says beat in eggs, three of them, so like three eggs"}
+{"id":"s3-3957","variant":"a","input":"one hundred twenty five grams whole wheat flour"}
+{"id":"s3-3957","variant":"b","input":"whole wheat flour a hundred and twenty five grams"}
+{"id":"s3-3958","variant":"a","input":"how much does a tablespoon of cornstarch weigh"}
+{"id":"s3-3958","variant":"b","input":"I gotta add 1 tablespoon cornstarch to this filling"}
+{"id":"s3-3959","variant":"a","input":"a pound and a half of chopped walnuts, crumbs go in the trash please"}
+{"id":"s3-3959","variant":"b","input":"chopped walnuts, one pound plus a half pound, in a second sweetheart"}
+{"id":"s3-3960","variant":"a","input":"um half a cup plus two tablespoons grape nuts"}
+{"id":"s3-3960","variant":"b","input":"ok so grape nuts, like a half cup and an eighth of a cup"}
+{"id":"s3-3961","variant":"a","input":"what's half a cup of chocolate chips weigh"}
+{"id":"s3-3961","variant":"b","input":"tossing 1/2 cup chocolate chips into the batter, how much is that"}
+{"id":"s3-3962","variant":"a","input":"two eggs, so that's two large eggs"}
+{"id":"s3-3962","variant":"b","input":"it says add two eggs one at a time"}
+{"id":"s3-3963","variant":"a","input":"a tablespoon and a half brown sugar, sorry, it says one tablespoon brown sugar"}
+{"id":"s3-3963","variant":"b","input":"1 1/2 tablespoons packed brown sugar, wait, just 1 tablespoon"}
+{"id":"s3-3964","variant":"a","input":"two hundred fifty grams evaporated coconut milk"}
+{"id":"s3-3964","variant":"b","input":"evaporated coconut milk two hundred and fifty grams"}
+{"id":"s3-3965","variant":"a","input":"um half ounce kosher salt, no, table salt"}
+{"id":"s3-3965","variant":"b","input":"uh diamond crystal, I mean regular table salt, half an ounce"}
+{"id":"s3-3966","variant":"a","input":"two and a half cups mashed bananas, sorry, two and a half cups mashed sweet potatoes"}
+{"id":"s3-3966","variant":"b","input":"stir in 2 1/2 cups of mashed banana, wait, it says mashed sweet potato"}
+{"id":"s3-3967","variant":"a","input":"let's see, two tablespoons of pecans, um, yes"}
+{"id":"s3-3967","variant":"b","input":"oh, um, pecan halves, I think 2 tablespoons"}
+{"id":"s3-3968","variant":"a","input":"two tablespoons pecans"}
+{"id":"s3-3968","variant":"b","input":"whole pecans two tablespoons"}
+{"id":"s3-3969","variant":"a","input":"um four grams butter"}
+{"id":"s3-3969","variant":"b","input":"ok so like 4 grams of butter I guess"}
+{"id":"s3-3970","variant":"a","input":"um two thirds cup marzipan"}
+{"id":"s3-3970","variant":"b","input":"marzipan uh 2/3 cup"}
+{"id":"s3-3971","variant":"a","input":"I'd like to use 55 grams of chocolate mousse mix for the cake filling"}
+{"id":"s3-3971","variant":"b","input":"for dessert tonight I'm whipping up 55 grams of that chocolate mousse mix"}
+{"id":"s3-3972","variant":"a","input":"half a cup coconut sugar, sorry, half a cup confectioners sugar, sifted"}
+{"id":"s3-3972","variant":"b","input":"whisk 1/2 cup of coconut sugar, wait, it says powdered sugar"}
+{"id":"s3-3973","variant":"a","input":"half a cup queso fresko, quit it you two"}
+{"id":"s3-3973","variant":"b","input":"one half cup of qeso fresco"}
+{"id":"s3-3974","variant":"a","input":"a quarter cup of raisins"}
+{"id":"s3-3974","variant":"b","input":"raisins, back away from the oven, quarter cup"}
+{"id":"s3-3975","variant":"a","input":"um three quarters of a cup slivered almonds"}
+{"id":"s3-3975","variant":"b","input":"ok so slivered almonds, like 3/4 cup"}
+{"id":"s3-3976","variant":"a","input":"cheesecake calls for 450 grams cream cheese"}
+{"id":"s3-3976","variant":"b","input":"I need four fifty grams of cream cheese for the frosting"}
+{"id":"s3-3977","variant":"a","input":"cream of coconut 275 grams"}
+{"id":"s3-3977","variant":"b","input":"cream of coconut, 275 g"}
+{"id":"s3-3978","variant":"a","input":"one and half tablespoon of malted milk powder, no sorry, baking powder"}
+{"id":"s3-3978","variant":"b","input":"I put 1 1/2 tablespoons malted milk powder, I mean the baking powder"}
+{"id":"s3-3979","variant":"a","input":"eggs, four of them, not on the floor please"}
+{"id":"s3-3979","variant":"b","input":"eggs we need, um, 4"}
+{"id":"s3-3980","variant":"a","input":"um half a cup of polenta, like, shh I'm talking"}
+{"id":"s3-3980","variant":"b","input":"ok so uh polenta, half cup I guess, yes you can pour"}
+{"id":"s3-3981","variant":"a","input":"let's see, two tablespoons and, um, one and a half teaspoons of instant yeast"}
+{"id":"s3-3981","variant":"b","input":"oh my, um, yeast, two and a half tablespoons I think"}
+{"id":"s3-3982","variant":"a","input":"three quarter cup of climate blend flour, sorry, all purpose flour"}
+{"id":"s3-3982","variant":"b","input":"I use climate blend, no, the normal flour, 3/4 cup"}
+{"id":"s3-3983","variant":"a","input":"um three quarters cup oat bran, so let's see, 3/4 cup of oat bran"}
+{"id":"s3-3983","variant":"b","input":"uh it says combine oat bran, three quarters of a cup, so like that much"}
+{"id":"s3-3984","variant":"a","input":"one cup confectioners sugar, sorry, it reads three cups confectioners sugar"}
+{"id":"s3-3984","variant":"b","input":"sift 1 cup of powdered sugar, wait, the line says 3 cups"}
+{"id":"s3-3985","variant":"a","input":"I like to drizzle about three teaspoons of olive oil over my focaccia before baking"}
+{"id":"s3-3985","variant":"b","input":"my dressing gets 3 scant teaspoons of olive oil, that's my little secret"}
+{"id":"s3-3986","variant":"a","input":"feta cheese, crumbled, one tablespoon"}
+{"id":"s3-3986","variant":"b","input":"it says feta, 1 tablespoon, so of the feta one tablespoon"}
+{"id":"s3-3987","variant":"a","input":"teaspoon and a half happiness"}
+{"id":"s3-3987","variant":"b","input":"1.5 tsp of happiness"}
+{"id":"s3-3988","variant":"a","input":"one and three quarter cups gluten free baking mix, no, just one cup"}
+{"id":"s3-3988","variant":"b","input":"gluten free all purpose baking mix 1 3/4 cups, scratch that, 1 cup"}
+{"id":"s3-3989","variant":"a","input":"my grandmother's tart shell needs a cup and three quarters of pastry flour, bless her"}
+{"id":"s3-3989","variant":"b","input":"so I'm measuring out one and a half cups plus a quarter cup of pastry flour"}
+{"id":"s3-3990","variant":"a","input":"125 grams of gochujang, that's spicy don't taste it"}
+{"id":"s3-3990","variant":"b","input":"gochujang, a hundred twenty five grams, somebody get the door"}
+{"id":"s3-3991","variant":"a","input":"I wonder what two and a half tablespoons of coconut milk powder weighs for my curry bread"}
+{"id":"s3-3991","variant":"b","input":"my recipe wants two tablespoons plus a teaspoon and a half of coconut milk powder, isn't that fussy"}
+{"id":"s3-3992","variant":"a","input":"six tablespoons barley malt syrup, no, three"}
+{"id":"s3-3992","variant":"b","input":"barley malt syrup 6 tablespoons, wait, 3 tablespoons"}
+{"id":"s3-3993","variant":"a","input":"um one garlic clove in the skin, for roasting"}
+{"id":"s3-3993","variant":"b","input":"so, uh, 1 clove of roasting garlic, not peeled"}
+{"id":"s3-3994","variant":"a","input":"I thought I'd fold in two cups of chopped cashews, oh sorry, chopped walnuts"}
+{"id":"s3-3994","variant":"b","input":"my banana bread gets 2 cups cashew pieces, I mean walnut pieces, silly me"}
+{"id":"s3-3995","variant":"a","input":"how much is 60 milliliters of water, turn that down"}
+{"id":"s3-3995","variant":"b","input":"it says sixty ml water, where did the cup go"}
+{"id":"s3-3996","variant":"a","input":"I need about 6 grams baking powder for these scones"}
+{"id":"s3-3996","variant":"b","input":"recipe says roughly six grams of baking powder"}
+{"id":"s3-3997","variant":"a","input":"1 gram of easy roll dough improvr"}
+{"id":"s3-3997","variant":"b","input":"dough imrpover 1 gram only"}
+{"id":"s3-3998","variant":"a","input":"My brownies take 1 3/4 cups of unsweetend cocoa, they're so rich"}
+{"id":"s3-3998","variant":"b","input":"I'm going to need a whole 1 and 3/4 cups cocoa powdr for this cake"}
+{"id":"s3-3999","variant":"a","input":"half teaspoon of apple juice concentrate"}
+{"id":"s3-3999","variant":"b","input":"apple juice concentrate, one half of teaspoon"}

@@ -5,6 +5,8 @@
  * Output: { quantity, unit, ingredient, grams, confidence, debug }
  */
 
+import { normalize, setUnits } from './normalize.js';
+
 // ─── Data (loaded once) ──────────────────────────────────────────────────────
 
 let _ingredients = null;
@@ -15,6 +17,7 @@ export function loadData(ingredientsJson, unitsJson, aliasesJson) {
   _ingredients = ingredientsJson;
   _units = unitsJson;
   _aliases = aliasesJson;
+  setUnits(unitsJson);
 }
 
 // ─── Tokenizer ───────────────────────────────────────────────────────────────
@@ -295,7 +298,8 @@ export function computeGrams(quantity, unitMl, unitMassG, ingredient) {
 // ─── Main parse function ──────────────────────────────────────────────────────
 
 export function parse(input) {
-  const { quantity, unit, unitMl, unitMassG, ingredientPhrase } = tokenize(input);
+  const { text: normalized, steps: normalizeSteps } = normalize(input);
+  const { quantity, unit, unitMl, unitMassG, ingredientPhrase } = tokenize(normalized);
 
   const resolution = ingredientPhrase
     ? resolveIngredient(ingredientPhrase)
@@ -319,6 +323,8 @@ export function parse(input) {
     grams,
     confidence: Math.round(confidence * 100) / 100,
     debug: {
+      normalized,
+      normalizeSteps,
       ingredientPhrase,
       method: resolution.method,
       topCandidates: resolution.topCandidates ?? [],

@@ -1,0 +1,167 @@
+{
+  "project": "weightconvert-ml",
+  "region": "us-east-1",
+  "budget_usd": 50.0,
+  "resources": {
+    "bucket": "weightconvert-ml-<account>-64741f",
+    "role": "weightconvert-ml-instance",
+    "instance_profile": "weightconvert-ml-instance",
+    "security_group": "sg-02d1888cdfc0e1ff2",
+    "vpc": "vpc-0ddd287e6f40eb961"
+  },
+  "runs": [
+    {
+      "run": "20261220-231348",
+      "instance": "i-05c5fd174037a8580",
+      "type": "g6.xlarge",
+      "job": "train/jobs/smoke.sh",
+      "market": "spot",
+      "usd_per_hour": 0.7534,
+      "az": "us-east-1b",
+      "launched": "2026-12-20T23:13:55+00:00",
+      "max_hours": 0.75,
+      "ended": "2026-12-20T23:29:24+00:00",
+      "state": "terminated",
+      "end_reason": "User initiated"
+    },
+    {
+      "run": "20261220-233346",
+      "instance": "i-0eaccbb8fcc969737",
+      "type": "g6.xlarge",
+      "job": "train/jobs/all.sh",
+      "market": "spot",
+      "usd_per_hour": 0.7534,
+      "az": "us-east-1b",
+      "launched": "2026-12-20T23:33:53+00:00",
+      "max_hours": 3.0,
+      "ended": "2026-12-21T00:20:29+00:00",
+      "state": "terminated",
+      "end_reason": "User initiated"
+    },
+    {
+      "run": "20261221-002520",
+      "instance": "i-044c6d5bc37ca208f",
+      "type": "g6.xlarge",
+      "job": "train/jobs/enc32.sh",
+      "market": "spot",
+      "usd_per_hour": 0.7502,
+      "az": "us-east-1b",
+      "launched": "2026-12-21T00:25:28+00:00",
+      "max_hours": 1.0,
+      "ended": "2026-12-21T00:38:21+00:00",
+      "state": "terminated",
+      "end_reason": "User initiated"
+    },
+    {
+      "run": "20261221-003822",
+      "instance": "i-080aaac777f6e8dca",
+      "type": "g6.xlarge",
+      "job": "train/jobs/enc32.sh",
+      "market": "spot",
+      "usd_per_hour": 0.7502,
+      "az": "us-east-1b",
+      "launched": "2026-12-21T00:38:29+00:00",
+      "max_hours": 1.0,
+      "ended": "2026-12-21T00:56:44+00:00",
+      "state": "terminated",
+      "end_reason": "User initiated (2026-12-21 00:39:27 GMT)"
+    },
+    {
+      "run": "20261221-004244",
+      "instance": "i-038959cfd87460f05",
+      "type": "g6.xlarge",
+      "job": "train/jobs/enc32.sh",
+      "market": "spot",
+      "usd_per_hour": 0.7307,
+      "az": "us-east-1c",
+      "launched": "2026-12-21T00:42:54+00:00",
+      "max_hours": 1.0,
+      "ended": "2026-12-21T01:07:45+00:00",
+      "state": "terminated",
+      "end_reason": "User initiated"
+    },
+    {
+      "run": "20261221-010745",
+      "instance": "i-0c7d019d875371bcd",
+      "type": "g6.xlarge",
+      "job": "train/jobs/enc32.sh",
+      "market": "spot",
+      "usd_per_hour": 0.7502,
+      "az": "us-east-1b",
+      "launched": "2026-12-21T01:07:52+00:00",
+      "max_hours": 1.0,
+      "ended": null,
+      "state": "shutting-down"
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-12-20T23:13:28+00:00",
+      "what": "created bucket",
+      "bucket": "weightconvert-ml-<account>-64741f"
+    },
+    {
+      "at": "2026-12-20T23:13:29+00:00",
+      "what": "created role",
+      "role": "weightconvert-ml-instance"
+    },
+    {
+      "at": "2026-12-20T23:13:30+00:00",
+      "what": "created instance profile",
+      "name": "weightconvert-ml-instance"
+    },
+    {
+      "at": "2026-12-20T23:13:41+00:00",
+      "what": "created security group (no inbound rules)",
+      "group": "sg-02d1888cdfc0e1ff2"
+    },
+    {
+      "at": "2026-12-20T23:13:41+00:00",
+      "what": "could not activate cost allocation tag",
+      "error": "An error occurred (AccessDeniedException) when calling the UpdateCostAllocationTagsStatus operation: User: arn:aws:iam::<account>:user/smokescreen-aws-cloud-agent is not authorized to perform: ce:UpdateCostAllocationTagsStatus on resource: arn:aws:ce:us-east-1:<account>:/UpdateCostAllocationTagsStatus with an explicit deny in a service control policy: arn:aws:organizations::503726127125:policy/o-bm2cwotkqa/service_control_policy/p-dgd9kxjz"
+    },
+    {
+      "at": "2026-12-20T23:13:55+00:00",
+      "what": "launched instance",
+      "run": "20261220-231348",
+      "instance": "i-05c5fd174037a8580",
+      "usd_per_hour": 0.7534
+    },
+    {
+      "at": "2026-12-20T23:33:53+00:00",
+      "what": "launched instance",
+      "run": "20261220-233346",
+      "instance": "i-0eaccbb8fcc969737",
+      "usd_per_hour": 0.7534
+    },
+    {
+      "at": "2026-12-21T00:25:28+00:00",
+      "what": "launched instance",
+      "run": "20261221-002520",
+      "instance": "i-044c6d5bc37ca208f",
+      "usd_per_hour": 0.7502
+    },
+    {
+      "at": "2026-12-21T00:38:29+00:00",
+      "what": "launched instance",
+      "run": "20261221-003822",
+      "instance": "i-080aaac777f6e8dca",
+      "usd_per_hour": 0.7502
+    },
+    {
+      "at": "2026-12-21T00:42:54+00:00",
+      "what": "launched instance",
+      "run": "20261221-004244",
+      "instance": "i-038959cfd87460f05",
+      "usd_per_hour": 0.7307
+    },
+    {
+      "at": "2026-12-21T01:07:52+00:00",
+      "what": "launched instance",
+      "run": "20261221-010745",
+      "instance": "i-0c7d019d875371bcd",
+      "usd_per_hour": 0.7502
+    }
+  ],
+  "spend_estimate_usd": 1.73
+}
