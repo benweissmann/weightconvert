@@ -88,7 +88,7 @@ convert.fuzzy.codes  CNAME  benweissmann.github.io
 | `VITE_DATA_BASE_URL` | `https://convert-assets.fuzzy.codes/dist-v1` |
 | `VITE_MODEL_BASE_URL` | `https://convert-assets.fuzzy.codes/dist-v1/model` |
 
-Note: `VITE_MODEL_BASE_URL` points at the `model/` subdirectory. The worker appends `/resolve/main/` automatically (required by web-llm's URL handling), so model files must be uploaded to `dist-v1/model/resolve/main/` on S3.
+Note: `VITE_MODEL_BASE_URL` points at the `model/` subdirectory. The encoder loads from `<VITE_MODEL_BASE_URL>/encoder/<ENCODER_VERSION>/`, which `.github/workflows/publish-model.yml` fills from the GitHub release (see `infra/MODEL-DEPLOY.md`). `VITE_MODEL_ENABLED=true` turns the model on.
 
 These are repository **variables** (not secrets) — they're not sensitive.
 

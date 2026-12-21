@@ -28,6 +28,11 @@ env:
   BUCKET: convert-assets-fuzzy-codes
   MODEL_PREFIX: dist-v1/model/encoder
   DISTRIBUTION_ID: E26C1G32GXCJKP
+  PUBLIC_URL: https://convert-assets.fuzzy.codes
+
+defaults:
+  run:
+    shell: bash   # -eo pipefail
 
 jobs:
   publish:
@@ -45,6 +50,7 @@ jobs:
       - name: Assume the publishing role (short-lived OIDC credentials)
         run: |
           token=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=sts.amazonaws.com" | jq -r .value)
+          [ -n "$token" ] && [ "$token" != null ] || { echo "no OIDC token"; exit 1; }
           # The role's trust policy matches this subject exactly; print it to check.
           payload=$(cut -d. -f2 <<<"$token" | tr '_-' '/+'); while [ $(( ${#payload} % 4 )) -ne 0 ]; do payload+="="; done
           echo "OIDC sub: $(base64 -d <<<"$payload" | jq -r .sub)"
@@ -63,7 +69,8 @@ jobs:
         run: |
           # model.onnx is uploaded last, so its presence means the version is complete.
           # Listing errors (permissions, network) fail the job rather than count as absent.
-          n=$(aws s3api list-objects-v2 --bucket "$BUCKET" --prefix "$MODEL_PREFIX/$VERSION/model.onnx" --query KeyCount --output text)
+          n=$(aws s3api list-objects-v2 --no-paginate --bucket "$BUCKET" --prefix "$MODEL_PREFIX/$VERSION/model.onnx" --query KeyCount --output text)
+          [[ "$n" =~ ^[0-9]+$ ]] || { echo "unexpected listing result: $n"; exit 1; }
           if [ "$n" != "0" ]; then echo "$VERSION is already on S3; nothing to do"; echo "PUBLISHED=1" >> "$GITHUB_ENV"; fi
 
       - name: Download and check the release asset
@@ -95,3 +102,15 @@ jobs:
           aws s3 ls "s3://$BUCKET/$MODEL_PREFIX/$VERSION/"
           # Clear any "not found" CloudFront may have cached for this new path.
           aws cloudfront create-invalidation --distribution-id "$DISTRIBUTION_ID" --paths "/$MODEL_PREFIX/$VERSION/*" --query Invalidation.Id --output text
+
+      - name: Check what browsers get
+        run: |
+          # The site loads the model cross-origin from GitHub Pages: it needs a 200 and CORS.
+          url="$PUBLIC_URL/$MODEL_PREFIX/$VERSION/model.onnx"
+          for i in 1 2 3 4 5 6; do
+            headers=$(curl -sSI -H "Origin: https://convert.fuzzy.codes" "$url" || true)
+            grep -q '^HTTP/[0-9.]* 200' <<<"$headers" && break; sleep 20
+          done
+          echo "$headers"
+          grep -q '^HTTP/[0-9.]* 200' <<<"$headers" || { echo "model.onnx is not served at $url"; exit 1; }
+          grep -qi '^access-control-allow-origin:' <<<"$headers" || { echo "no CORS header on $url: the browser will refuse it"; exit 1; }
