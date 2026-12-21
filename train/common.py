@@ -7,6 +7,7 @@ script writes predictions in the format scripts/nl/eval-nl.mjs --preds reads:
 import difflib
 import json
 import math
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -16,6 +17,16 @@ UNITS = ["cup", "tablespoon", "teaspoon", "stick", "gram", "kilogram", "ounce", 
          "milliliter", "liter", "fluid_ounce", "pint", "quart"]
 NONE = "__none__"    # nothing to show (not food, not in the database)
 COUNT = "__count__"  # whole items, no unit ("two eggs")
+
+
+_TBSP = re.compile(r"(?<![A-Za-z'\u2019])T\.?(?![A-Za-z])")
+_TSP = re.compile(r"(?<![A-Za-z'\u2019])t\.?(?![A-Za-z])")
+
+
+def prep_text(text):
+    """Spell out "T" (tablespoon) and "t" (teaspoon) before lowercasing, which
+    would otherwise merge them. Must match prepText in src/encoder.js."""
+    return _TSP.sub("tsp", _TBSP.sub("tbsp", text)).lower()
 
 
 def read_jsonl(path):

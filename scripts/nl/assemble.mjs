@@ -23,9 +23,13 @@ const rows = SOURCES.flatMap(readJsonl);
 // models also learn abbreviations like "t", "T", "tbs", "c". data/eval.jsonl stays
 // the typed test set: any training row whose input also appears there is dropped.
 const evalInputs = new Set(readJsonl('data/eval.jsonl').map(r => key(r.input)));
+// Near-duplicates too: the typed generator reuses templates, so "2 cups flour" in
+// training and "3 cups flour" in eval only differ by the number.
+const template = s => key(s).replace(/[0-9/.]+/g, '#').replace(/\s+/g, ' ').trim();
+const evalTemplates = new Set(readJsonl('data/eval.jsonl').map(r => template(r.input)));
 let typedDropped = 0;
 readJsonl('data/training.jsonl').forEach((r, i) => {
-  if (evalInputs.has(key(r.input))) { typedDropped++; return; }
+  if (evalInputs.has(key(r.input)) || evalTemplates.has(template(r.input))) { typedDropped++; return; }
   if (r.ingredient != null && !byName.has(r.ingredient)) return;  // stale names from an older database
   rows.push({ id: `t-${i}`, input: r.input, quantity: r.quantity, unit: r.unit === 'each' ? null : r.unit, ingredient: r.ingredient,  // unit null = count of whole items
               grams: r.grams, tags: ['typed'], source: 'typed-v1', split: 'train' });
@@ -42,7 +46,7 @@ for (const r of rows) {
 }
 
 const test = unique.filter(r => r.split === 'test');
-const pool = unique.filter(r => r.split !== 'test');
+const pool = unique.filter(r => r.split !== 'test' && !evalTemplates.has(template(r.input)));
 
 // Cap any one ingredient's share of the training pool (deterministic by hash).
 const limit = Math.ceil(cap * pool.length);
@@ -64,4 +68,4 @@ const write = (f, list) => writeFileSync(join(ROOT, f), list.sort((a, b) => a.id
 write('data/nl/train-synth.jsonl', train);
 write('data/nl/calib-synth.jsonl', calib);
 write('data/nl/test-synth.jsonl', test);
-console.log(JSON.stringify({ input: rows.length, typedDroppedAsEvalDuplicates: typedDropped, duplicates: dupes, cappedOut: dropped, capPerIngredient: limit, train: train.length, calib: calib.length, test: test.length, ingredientsInTrain: new Set(train.map(r => r.ingredient)).size, ingredientsInTest: new Set(test.map(r => r.ingredient)).size }));
+console.log(JSON.stringify({ input: rows.length, typedDroppedAsEvalNearDuplicates: typedDropped, synthMatchingEval: unique.filter(r => r.split !== 'test' && evalTemplates.has(template(r.input))).length, duplicates: dupes, cappedOut: dropped, capPerIngredient: limit, train: train.length, calib: calib.length, test: test.length, ingredientsInTrain: new Set(train.map(r => r.ingredient)).size, ingredientsInTest: new Set(test.map(r => r.ingredient)).size }));

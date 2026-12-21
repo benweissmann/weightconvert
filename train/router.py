@@ -123,7 +123,7 @@ def pick_threshold(X, ye, yp, cand, labels, target, max_regress, seed=13):
         pe[va] = fit(X[tr], ye[tr]).predict_proba(X[va])[:, 1]
         pp[va] = fit(X[tr], yp[tr]).predict_proba(X[va])[:, 1]
     curve = []
-    for margin in (0.0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4):
+    for margin in (0.0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8):
         for thr in np.round(np.arange(0.30, 0.996, 0.005), 3):
             s = score(labels, decide(pe, pp, cand, thr, margin), cand)
             curve.append({"threshold": float(thr), "margin": margin,

@@ -74,8 +74,16 @@ export default defineConfig({
         // Copy model files to dist/model/ unless hosting on S3
         if (!process.env.VITE_MODEL_BASE_URL && existsSync(modelDir)) {
           mkdirSync(distModel, { recursive: true })
-          cpSync(modelDir, distModel, { recursive: true })
-          console.log('Copied models/ → dist/model/')
+          // Only the encoder version the app asks for (src/config.js)
+          const version = readFileSync(path.join(__dirname, 'src', 'config.js'), 'utf8')
+            .match(/ENCODER_VERSION = '([^']+)'/)[1]
+          const src = path.join(modelDir, 'encoder', version)
+          if (existsSync(src)) {
+            cpSync(src, path.join(distModel, 'encoder', version), { recursive: true })
+            console.log(`Copied models/encoder/${version} → dist/model/`)
+          } else {
+            console.warn(`models/encoder/${version} not found: this build runs on the parser alone unless VITE_MODEL_BASE_URL serves it`)
+          }
         }
       },
     },

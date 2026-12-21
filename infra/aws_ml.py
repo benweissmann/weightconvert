@@ -163,9 +163,13 @@ def launch(args):
     r = led["resources"]
     if "bucket" not in r:
         sys.exit("run setup first")
-    spent = estimate_spend(led)
-    if spent + args.max_hours * ON_DEMAND_USD.get(args.type, 1.5) > BUDGET_USD:
-        sys.exit(f"refusing: estimated spend {spent:.2f} + worst case for this run would pass ${BUDGET_USD}")
+    if args.type not in ON_DEMAND_USD:
+        sys.exit(f"unknown instance type {args.type}: add its on-demand price to ON_DEMAND_USD first")
+    refresh_runs(led)
+    committed = worst_case_spend(led)
+    if committed + args.max_hours * ON_DEMAND_USD[args.type] > BUDGET_USD:
+        sys.exit(f"refusing: worst-case spend {committed:.2f} (open runs charged to their max hours) "
+                 f"+ this run's worst case would pass ${BUDGET_USD}")
 
     run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S")
     c("s3").put_object(Bucket=r["bucket"], Key=f"runs/{run_id}/code.tgz", Body=ship_tarball())
@@ -245,6 +249,17 @@ def estimate_spend(led):
     return round(ec2 + ebs + 0.05, 2)
 
 
+def worst_case_spend(led):
+    """Like estimate_spend, but runs still open are charged for their full max_hours
+    at the on-demand price, so several launches can't add up past the budget."""
+    total = 0.05
+    for x in led["runs"]:
+        h = hours(x) if x["ended"] else max(hours(x), x["max_hours"])
+        price = x["usd_per_hour"] if x["ended"] else max(x["usd_per_hour"], ON_DEMAND_USD.get(x["type"], 0))
+        total += h * price + h * 120 * 0.08 / 730
+    return round(total, 2)
+
+
 def status(args):
     led = load_ledger()
     refresh_runs(led)
@@ -315,13 +330,14 @@ def teardown(args):
         event(led, "cancelled spot requests", ids=rids)
 
     if r.get("security_group"):
-        for _ in range(12):  # network interfaces can take a minute to release
+        for attempt in range(12):  # network interfaces can take a minute to release
             try:
                 ec2.delete_security_group(GroupId=r["security_group"])
                 event(led, "deleted security group", group=r.pop("security_group"))
                 break
             except ClientError as e:
-                if "DependencyViolation" not in str(e):
+                if "DependencyViolation" not in str(e) or attempt == 11:
+                    event(led, "could not delete security group; re-run teardown", error=str(e))
                     raise
                 time.sleep(10)
 

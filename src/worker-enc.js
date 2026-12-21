@@ -38,7 +38,10 @@ async function cachedFetch(url, onProgress) {
     }
     body = new Response(new Blob(chunks), { headers: res.headers })
   }
-  if (cache) await cache.put(url, body.clone())
+  if (cache) {
+    // Storage can be full (Safari, low-space phones): still use what we downloaded.
+    try { await cache.put(url, body.clone()) } catch (e) { console.warn('[model] not cached:', e?.name ?? e) }
+  }
   return body
 }
 

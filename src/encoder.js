@@ -25,6 +25,14 @@ function topK(p, labels, k) {
   return [...p.keys()].sort((a, b) => p[b] - p[a]).slice(0, k).map(i => ({ label: labels[i], p: p[i] }))
 }
 
+// The model reads lowercased text, which would merge "T" (tablespoon) and "t"
+// (teaspoon). Spell those out first. Must match prep_text in train/common.py.
+export function prepText(text) {
+  return text
+    .replace(/(?<![A-Za-z'’])T\.?(?![A-Za-z])/g, 'tbsp')
+    .replace(/(?<![A-Za-z'’])t\.?(?![A-Za-z])/g, 'tsp')
+}
+
 export class Encoder {
   constructor(ort, session, tokenizer, labels) {
     this.ort = ort
@@ -35,7 +43,8 @@ export class Encoder {
 
   async predict(text, k = 4) {
     const { labels, ort } = this
-    const enc = this.tokenizer.encode(labels.lowercase ? text.toLowerCase() : text)
+    const prepped = prepText(text)
+    const enc = this.tokenizer.encode(labels.lowercase ? prepped.toLowerCase() : prepped)
     let ids = enc.ids
     if (ids.length > labels.max_len) ids = [...ids.slice(0, labels.max_len - 1), ids[ids.length - 1]]
     const n = ids.length

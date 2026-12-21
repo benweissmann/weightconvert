@@ -13,7 +13,7 @@ import torch
 from torch import nn
 from transformers import AutoModel, AutoTokenizer, get_linear_schedule_with_warmup
 
-from common import (COUNT, NONE, UNITS, geo_mean, ingredient_names, load_splits,
+from common import (COUNT, NONE, UNITS, geo_mean, ingredient_names, load_splits, prep_text,
                     qkey, quantity_vocab, unit_label, write_jsonl)
 
 MAX_LEN = 64
@@ -59,7 +59,7 @@ def predict(model, tok, rows, labels, device, bs=128):
     model.eval()
     out = []
     for b in batches(len(rows), bs, False):
-        enc = tok([rows[i]["input"].lower() for i in b], padding=True, truncation=True,
+        enc = tok([prep_text(rows[i]["input"]) for i in b], padding=True, truncation=True,
                   max_length=MAX_LEN, return_tensors="pt").to(device)
         li, lu, lq = (x.float().softmax(-1) for x in model(enc["input_ids"], enc["attention_mask"]))
         for j, i in enumerate(b):
@@ -122,7 +122,7 @@ def check_onnx(path, tok, rows, torch_preds, labels):
     agree = 0
     t0 = time.time()
     for r, p in zip(rows, torch_preds):
-        enc = tok([r["input"].lower()], truncation=True, max_length=MAX_LEN, return_tensors="np")
+        enc = tok([prep_text(r["input"])], truncation=True, max_length=MAX_LEN, return_tensors="np")
         li, lu, lq = sess.run(None, {"input_ids": enc["input_ids"].astype(np.int64),
                                      "attention_mask": enc["attention_mask"].astype(np.int64)})
         ing = labels[0][int(li[0].argmax())]
@@ -181,7 +181,7 @@ def main():
         model.train()
         tot = 0.0
         for b in batches(len(train), a.bs, True):
-            enc = tok([train[i]["input"].lower() for i in b], padding=True, truncation=True,
+            enc = tok([prep_text(train[i]["input"]) for i in b], padding=True, truncation=True,
                       max_length=MAX_LEN, return_tensors="pt").to(device)
             yb = y[b].to(device)
             with torch.autocast("cuda", dtype=torch.bfloat16, enabled=use_amp):

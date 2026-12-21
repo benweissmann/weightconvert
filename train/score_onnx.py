@@ -11,7 +11,7 @@ import numpy as np
 import onnxruntime as ort
 from transformers import AutoTokenizer
 
-from common import COUNT, DATA, NONE, geo_mean, load_splits, read_jsonl, write_jsonl
+from common import COUNT, DATA, NONE, geo_mean, load_splits, prep_text, read_jsonl, write_jsonl
 
 
 def softmax(x):
@@ -37,7 +37,7 @@ def main():
     t0 = time.time()
     for s in range(0, len(rows), a.bs):
         chunk = rows[s:s + a.bs]
-        enc = tok([r["input"].lower() for r in chunk], padding=True, truncation=True,
+        enc = tok([prep_text(r["input"]) for r in chunk], padding=True, truncation=True,
                   max_length=lab["max_len"], return_tensors="np")
         li, lu, lq = (softmax(x.astype(np.float32)) for x in sess.run(None, {
             "input_ids": enc["input_ids"].astype(np.int64), "attention_mask": enc["attention_mask"].astype(np.int64)}))
