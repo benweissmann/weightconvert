@@ -1,0 +1,876 @@
+{"input": "2 c. sifted flour", "quantity": 2.0, "unit": "cup", "ingredient": "All-Purpose Flour", "grams": 239.99, "tags": ["vintage", "abbreviation", "prep_note"], "source": "b1-vintage"}
+{"input": "1 tsp. soda", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Baking soda", "grams": 6.0, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "½ cup shortening (Crisco)", "quantity": 0.5, "unit": "cup", "ingredient": "Vegetable shortening", "grams": 92.0, "tags": ["vintage", "unicode_fraction", "brand"], "source": "b1-vintage"}
+{"input": "1 heaping tablespoon cocoa", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Cocoa (unsweetened)", "grams": 5.25, "tags": ["vintage", "hedge"], "source": "b1-vintage"}
+{"input": "3 eggs, well beaten", "quantity": 3, "unit": "each", "ingredient": "Egg (fresh)", "grams": 150, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "1 lb. butter", "quantity": 1.0, "unit": "pound", "ingredient": "Butter", "grams": 453.59, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 pt. milk", "quantity": 1.0, "unit": "pint", "ingredient": "Milk (fresh)", "grams": 454.01, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "a scant cup sugar", "quantity": 1.0, "unit": "cup", "ingredient": "Sugar (granulated white)", "grams": 198.0, "tags": ["vintage", "hedge"], "source": "b1-vintage"}
+{"input": "1 cup sweet milk", "quantity": 1.0, "unit": "cup", "ingredient": "Milk (fresh)", "grams": 227.01, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "4 T. melted butter", "quantity": 4.0, "unit": "tablespoon", "ingredient": "Butter", "grams": 56.5, "tags": ["vintage", "abbreviation", "prep_note"], "source": "b1-vintage"}
+{"input": "Sour cream, 1 cup", "quantity": 1.0, "unit": "cup", "ingredient": "Sour cream", "grams": 227.01, "tags": ["vintage", "reordered"], "source": "b1-vintage"}
+{"input": "1 1/2 c. brown sugar, firmly packed", "quantity": 1.5, "unit": "cup", "ingredient": "Brown sugar (dark or light, packed)", "grams": 319.5, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "2 level tsp. baking powder", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Baking powder", "grams": 8.0, "tags": ["vintage", "hedge", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cup Karo (white)", "quantity": 1.0, "unit": "cup", "ingredient": "Corn syrup", "grams": 311.99, "tags": ["vintage", "brand"], "source": "b1-vintage"}
+{"input": "1 c. Pet milk", "quantity": 1.0, "unit": "cup", "ingredient": "Milk (evaporated)", "grams": 225.99, "tags": ["vintage", "brand", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 can Eagle Brand milk, 14 oz.", "quantity": 14.0, "unit": "ounce", "ingredient": "Sweetened condensed milk", "grams": 396.89, "tags": ["vintage", "brand", "package"], "source": "b1-vintage"}
+{"input": "2 cups Bisquick", "quantity": 2.0, "unit": "cup", "ingredient": "All-Purpose Baking Mix", "grams": 239.99, "tags": ["vintage", "brand"], "source": "b1-vintage"}
+{"input": "1 c. Quaker oats, uncooked", "quantity": 1.0, "unit": "cup", "ingredient": "Oats (old-fashioned or quick-cooking)", "grams": 89.0, "tags": ["vintage", "brand", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cup oleo, softened", "quantity": 1.0, "unit": "cup", "ingredient": "Margarine (stick)", "grams": 223.39, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "2 sticks oleo", "quantity": 2.0, "unit": "stick", "ingredient": "Margarine (stick)", "grams": 223.39, "tags": ["vintage", "other"], "source": "b1-vintage"}
+{"input": "1 cup pecans, chopped", "quantity": 1.0, "unit": "cup", "ingredient": "Pecans (diced)", "grams": 114.01, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "1/2 cup nutmeats, walnuts", "quantity": 0.5, "unit": "cup", "ingredient": "Walnuts (chopped)", "grams": 56.5, "tags": ["vintage", "near_miss"], "source": "b1-vintage"}
+{"input": "1 c. seedless raisins", "quantity": 1.0, "unit": "cup", "ingredient": "Raisins (loose)", "grams": 149.0, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cup dates, cut fine", "quantity": 1.0, "unit": "cup", "ingredient": "Dates (chopped)", "grams": 149.0, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "¾ c. molasses", "quantity": 0.75, "unit": "cup", "ingredient": "Molasses", "grams": 255.0, "tags": ["vintage", "unicode_fraction", "abbreviation"], "source": "b1-vintage"}
+{"input": "1/3 cup lard", "quantity": 0.3333, "unit": "cup", "ingredient": "Lard", "grams": 75.32, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "2 T. cornstarch", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Cornstarch", "grams": 14.0, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cake compressed yeast", "quantity": 1, "unit": "each", "ingredient": "Fresh yeast (0.6 oz cake)", "grams": 17.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 pkg. dry yeast", "quantity": 1, "unit": "each", "ingredient": "Yeast (1 envelope/packet, active dry or instant)", "grams": 7.1, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 envelope plain gelatine", "quantity": 1, "unit": "each", "ingredient": "Gelatin (1 envelope, unflavored)", "grams": 7.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 tbsp. vinegar", "quantity": 1.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db", "near_miss", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 tsp. cream of tartar", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db", "abbreviation"], "source": "b1-vintage"}
+{"input": "½ tsp. nutmeg", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db", "unicode_fraction", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 tsp. cinnamon", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db", "near_miss", "abbreviation"], "source": "b1-vintage"}
+{"input": "1/4 tsp. cloves", "quantity": 0.25, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db"], "source": "b1-vintage"}
+{"input": "2 tsp. ginger (ground)", "quantity": 2.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db", "near_miss"], "source": "b1-vintage"}
+{"input": "1 teaspoon allspice", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db"], "source": "b1-vintage"}
+{"input": "1 cup crushed cornflakes", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db", "near_miss", "prep_note"], "source": "b1-vintage"}
+{"input": "1 cup chopped citron", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db"], "source": "b1-vintage"}
+{"input": "½ cup prune juice", "quantity": 0.5, "unit": "cup", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db", "unicode_fraction"], "source": "b1-vintage"}
+{"input": "1 tsp. lemon extract", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db", "near_miss", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 c. crushed soda crackers", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db", "abbreviation"], "source": "b1-vintage"}
+{"input": "1/2 cup suet, chopped fine", "quantity": 0.5, "unit": "cup", "ingredient": null, "grams": null, "tags": ["vintage", "out_of_db"], "source": "b1-vintage"}
+{"input": "1 c. cake flour, sifted before measuring", "quantity": 1.0, "unit": "cup", "ingredient": "Cake Flour (bleached)", "grams": 124.16, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "2 3/4 cups Swans Down cake flour", "quantity": 2.75, "unit": "cup", "ingredient": "Cake Flour (bleached)", "grams": 341.44, "tags": ["vintage", "brand"], "source": "b1-vintage"}
+{"input": "1 cup sifted confectioners sugar", "quantity": 1.0, "unit": "cup", "ingredient": "Confectioners' sugar (unsifted)", "grams": 112.99, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "1 c. powdered sugar", "quantity": 1.0, "unit": "cup", "ingredient": "Confectioners' sugar (unsifted)", "grams": 112.99, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "2 tablespoons Crisco", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Vegetable shortening", "grams": 23.0, "tags": ["vintage", "brand"], "source": "b1-vintage"}
+{"input": "1 egg yolk, beaten", "quantity": 1, "unit": "each", "ingredient": "Egg yolk (fresh)", "grams": 14, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "2 egg whites, stiffly beaten", "quantity": 2, "unit": "each", "ingredient": "Egg white (fresh)", "grams": 65.0, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "4 eggs, separated", "quantity": 4, "unit": "each", "ingredient": "Egg (fresh)", "grams": 200, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "2 c. milk, scalded", "quantity": 2.0, "unit": "cup", "ingredient": "Milk (fresh)", "grams": 454.01, "tags": ["vintage", "abbreviation", "prep_note"], "source": "b1-vintage"}
+{"input": "1 pt. cream, whipped", "quantity": 1.0, "unit": "pint", "ingredient": "Cream (heavy cream, light cream, or half & half)", "grams": 454.01, "tags": ["vintage", "abbreviation", "prep_note"], "source": "b1-vintage"}
+{"input": "½ pint thick cream", "quantity": 0.5, "unit": "pint", "ingredient": "Cream (heavy cream, light cream, or half & half)", "grams": 227.01, "tags": ["vintage", "unicode_fraction"], "source": "b1-vintage"}
+{"input": "1 cup buttermilk or sour milk", "quantity": 1.0, "unit": "cup", "ingredient": "Buttermilk", "grams": 227.01, "tags": ["vintage", "hedge"], "source": "b1-vintage"}
+{"input": "1 qt. milk", "quantity": 1.0, "unit": "quart", "ingredient": "Milk (fresh)", "grams": 908.03, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "3/4 cup melted shortening", "quantity": 0.75, "unit": "cup", "ingredient": "Vegetable shortening", "grams": 138.0, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "1 cup warm water", "quantity": 1.0, "unit": "cup", "ingredient": "Water", "grams": 227.01, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "2 cups boiling water", "quantity": 2.0, "unit": "cup", "ingredient": "Water", "grams": 454.01, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "1 c. salad oil", "quantity": 1.0, "unit": "cup", "ingredient": "Vegetable oil", "grams": 198.0, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "¼ cup Wesson oil", "quantity": 0.25, "unit": "cup", "ingredient": "Vegetable oil", "grams": 49.5, "tags": ["vintage", "unicode_fraction", "brand"], "source": "b1-vintage"}
+{"input": "2 T. Spry", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Vegetable shortening", "grams": 23.0, "tags": ["vintage", "brand", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 tsp. salt", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Salt (table)", "grams": 6.0, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "a rounded teaspoon salt", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Salt (table)", "grams": 6.0, "tags": ["vintage", "hedge"], "source": "b1-vintage"}
+{"input": "1/2 tsp. vanilla", "quantity": 0.5, "unit": "teaspoon", "ingredient": "Vanilla Extract", "grams": 2.33, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "2 tsp. vanilla extract", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Vanilla Extract", "grams": 9.33, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 1/4 c. honey", "quantity": 1.25, "unit": "cup", "ingredient": "Honey", "grams": 420.0, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cup maple syrup", "quantity": 1.0, "unit": "cup", "ingredient": "Maple syrup", "grams": 311.99, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1/2 cup peanut butter", "quantity": 0.5, "unit": "cup", "ingredient": "Peanut butter", "grams": 135.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 cup crunchy peanut butter, heaping", "quantity": 1.0, "unit": "cup", "ingredient": "Peanut butter", "grams": 269.99, "tags": ["vintage", "hedge"], "source": "b1-vintage"}
+{"input": "1 cup moist coconut", "quantity": 1.0, "unit": "cup", "ingredient": "Coconut (sweetened, shredded)", "grams": 85.01, "tags": ["vintage", "near_miss"], "source": "b1-vintage"}
+{"input": "1 cup Baker's Angel Flake coconut", "quantity": 1.0, "unit": "cup", "ingredient": "Coconut (sweetened, shredded)", "grams": 85.01, "tags": ["vintage", "brand"], "source": "b1-vintage"}
+{"input": "1 c. graham cracker crumbs", "quantity": 1.0, "unit": "cup", "ingredient": "Graham cracker crumbs (store-bought or crushed from whole)", "grams": 100.01, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cup rolled oats", "quantity": 1.0, "unit": "cup", "ingredient": "Oats (old-fashioned or quick-cooking)", "grams": 89.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 c. Grape-Nuts", "quantity": 1.0, "unit": "cup", "ingredient": "Grape Nuts", "grams": 114.01, "tags": ["vintage", "brand"], "source": "b1-vintage"}
+{"input": "2 c. Rice Krispies", "quantity": 2.0, "unit": "cup", "ingredient": "Rice Krispies", "grams": 55.98, "tags": ["vintage", "abbreviation", "brand"], "source": "b1-vintage"}
+{"input": "1 cup whole wheat flour", "quantity": 1.0, "unit": "cup", "ingredient": "Whole Wheat Flour (Premium 100%)", "grams": 112.99, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "2 cups graham flour", "quantity": 2.0, "unit": "cup", "ingredient": "Whole Wheat Pastry Flour / Graham Flour", "grams": 192.01, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 c. rye flour", "quantity": 1.0, "unit": "cup", "ingredient": "Medium Rye Flour", "grams": 105.99, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cup buckwheat flour", "quantity": 1.0, "unit": "cup", "ingredient": "Buckwheat Flour", "grams": 120.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "4 c. bread flour, sifted", "quantity": 4.0, "unit": "cup", "ingredient": "Bread Flour", "grams": 479.99, "tags": ["vintage", "abbreviation", "prep_note"], "source": "b1-vintage"}
+{"input": "1 cup soy flour", "quantity": 1.0, "unit": "cup", "ingredient": "Soy flour", "grams": 139.99, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "2 tablespoons wheat germ", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Wheat germ", "grams": 14.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 cup All-Bran", "quantity": 1.0, "unit": "cup", "ingredient": "Bran cereal", "grams": 60.0, "tags": ["vintage", "brand", "near_miss"], "source": "b1-vintage"}
+{"input": "1 c. cooked mashed potatoes", "quantity": 1.0, "unit": "cup", "ingredient": "Mashed potatoes", "grams": 213.0, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cup mashed bananas", "quantity": 1.0, "unit": "cup", "ingredient": "Bananas (mashed)", "grams": 227.01, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 cup applesauce", "quantity": 1.0, "unit": "cup", "ingredient": "Applesauce", "grams": 254.99, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "2 cups pumpkin, cooked and strained", "quantity": 2.0, "unit": "cup", "ingredient": "Pumpkin purée", "grams": 454.01, "tags": ["vintage", "prep_note", "near_miss"], "source": "b1-vintage"}
+{"input": "1 cup grated carrots", "quantity": 1.0, "unit": "cup", "ingredient": "Carrots (grated)", "grams": 98.99, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "2 c. diced celery", "quantity": 2.0, "unit": "cup", "ingredient": "Celery (diced)", "grams": 284.0, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 c. crushed pineapple, drained", "quantity": 1.0, "unit": "cup", "ingredient": "Pineapple (crushed, drained)", "grams": 255.99, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cup canned peaches, drained", "quantity": 1.0, "unit": "cup", "ingredient": "Peaches (canned, drained)", "grams": 215.56, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "2 cups fresh rhubarb, cut in 1/2 inch pieces", "quantity": 2.0, "unit": "cup", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "grams": 260.01, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "1 cup currants", "quantity": 1.0, "unit": "cup", "ingredient": "Currants", "grams": 142.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "½ lb. dried figs, chopped", "quantity": 8.0, "unit": "ounce", "ingredient": "Figs (dried, chopped)", "grams": 226.8, "tags": ["vintage", "unicode_fraction", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 lb. prunes, pitted", "quantity": 1.0, "unit": "pound", "ingredient": "Prunes (pitted)", "grams": 453.59, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cup sour cream, thick", "quantity": 1.0, "unit": "cup", "ingredient": "Sour cream", "grams": 227.01, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1/2 lb. cream cheese", "quantity": 8.0, "unit": "ounce", "ingredient": "Cream cheese", "grams": 226.8, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 cup cottage cheese", "quantity": 1.0, "unit": "cup", "ingredient": "Cottage cheese", "grams": 225.99, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 c. grated cheese (cheddar)", "quantity": 1.0, "unit": "cup", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "grams": 112.99, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "½ cup grated Parmesan", "quantity": 0.5, "unit": "cup", "ingredient": "Cheese (grated Parmesan)", "grams": 50.0, "tags": ["vintage", "unicode_fraction"], "source": "b1-vintage"}
+{"input": "1 cup mayonnaise", "quantity": 1.0, "unit": "cup", "ingredient": "Mayonnaise", "grams": 225.99, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "2 T. chocolate chips", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Chocolate Chips", "grams": 21.25, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 pkg. (6 oz.) Nestle's semi-sweet morsels", "quantity": 6.0, "unit": "ounce", "ingredient": "Chocolate Chips", "grams": 170.1, "tags": ["vintage", "brand", "package"], "source": "b1-vintage"}
+{"input": "1 c. marshmallows, miniature", "quantity": 1.0, "unit": "cup", "ingredient": "Marshmallows (mini)", "grams": 43.01, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "10 large marshmallows", "quantity": 10, "unit": "each", "ingredient": "Marshmallow (1 large/regular)", "grams": 72.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 cup tapioca, quick cooking", "quantity": 1.0, "unit": "cup", "ingredient": "Tapioca (quick cooking)", "grams": 168.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "3 T. minute tapioca", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Tapioca (quick cooking)", "grams": 31.5, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 c. uncooked rice (long grain)", "quantity": 1.0, "unit": "cup", "ingredient": "Rice (long grain, dry)", "grams": 198.0, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "½ cup pearl barley", "quantity": 0.5, "unit": "cup", "ingredient": "Barley (pearled)", "grams": 106.5, "tags": ["vintage", "unicode_fraction"], "source": "b1-vintage"}
+{"input": "1 cup poppy seed", "quantity": 1.0, "unit": "cup", "ingredient": "Poppy seeds", "grams": 143.99, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "2 tbsp. sesame seed", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Sesame seeds", "grams": 17.75, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1/2 cup coconut oil", "quantity": 0.5, "unit": "cup", "ingredient": "Coconut oil", "grams": 112.99, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "2 tablespoons hot melted butter", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Butter", "grams": 28.25, "tags": ["vintage", "prep_note"], "source": "b1-vintage"}
+{"input": "1/2 cup (1 stick) butter", "quantity": 1.0, "unit": "stick", "ingredient": "Butter", "grams": 112.99, "tags": ["vintage", "dual_units"], "source": "b1-vintage"}
+{"input": "two sticks butter, softened", "quantity": 2.0, "unit": "stick", "ingredient": "Butter", "grams": 225.99, "tags": ["vintage", "word_number", "prep_note"], "source": "b1-vintage"}
+{"input": "BUTTER 1 CUP", "quantity": 1.0, "unit": "cup", "ingredient": "Butter", "grams": 225.99, "tags": ["vintage", "reordered"], "source": "b1-vintage"}
+{"input": "SUGAR - 2 CUPS", "quantity": 2.0, "unit": "cup", "ingredient": "Sugar (granulated white)", "grams": 396.0, "tags": ["vintage", "reordered"], "source": "b1-vintage"}
+{"input": "FLOUR, 3 C. SIFTED", "quantity": 3.0, "unit": "cup", "ingredient": "All-Purpose Flour", "grams": 359.99, "tags": ["vintage", "reordered", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 c. light brown sugar", "quantity": 1.0, "unit": "cup", "ingredient": "Brown sugar (dark or light, packed)", "grams": 213.0, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1 3/4 c. white sugar", "quantity": 1.75, "unit": "cup", "ingredient": "Sugar (granulated white)", "grams": 346.5, "tags": ["vintage", "abbreviation"], "source": "b1-vintage"}
+{"input": "1/2 cup molasses (blackstrap)", "quantity": 0.5, "unit": "cup", "ingredient": "Molasses (blackstrap)", "grams": 163.78, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 cup tomato paste", "quantity": 1.0, "unit": "cup", "ingredient": "Tomato paste", "grams": 232.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 cup canned tomatoes", "quantity": 1.0, "unit": "cup", "ingredient": "Tomatoes (canned, diced)", "grams": 242.12, "tags": ["vintage", "near_miss"], "source": "b1-vintage"}
+{"input": "1 cup mushrooms, sliced", "quantity": 1.0, "unit": "cup", "ingredient": "Mushrooms (sliced)", "grams": 78.0, "tags": ["vintage"], "source": "b1-vintage"}
+{"input": "1 cup (213g) packed light brown sugar", "quantity": 213.0, "unit": "gram", "ingredient": "Brown sugar (dark or light, packed)", "grams": 213.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1 ½ cups (180 g) all purpose flour, spooned & leveled", "quantity": 180.0, "unit": "gram", "ingredient": "All-Purpose Flour", "grams": 180.0, "tags": ["blog", "dual_units", "unicode_fraction", "prep_note"], "source": "b2-blog"}
+{"input": "8 tablespoons (113g / 1 stick) unsalted butter, melted and cooled slightly", "quantity": 113.0, "unit": "gram", "ingredient": "Butter", "grams": 113.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "▢ 2 large eggs, at room temperature", "quantity": 2, "unit": "each", "ingredient": "Egg (fresh)", "grams": 100, "tags": ["blog", "prep_note", "other"], "source": "b2-blog"}
+{"input": "1 (14 oz) can sweetened condensed milk", "quantity": 14.0, "unit": "ounce", "ingredient": "Sweetened condensed milk", "grams": 396.89, "tags": ["blog", "package"], "source": "b2-blog"}
+{"input": "3/4 cup + 2 tbsp whole milk, warmed to 110°F", "quantity": 0.875, "unit": "cup", "ingredient": "Milk (fresh)", "grams": 198.63, "tags": ["blog", "compound", "abbreviation", "prep_note"], "source": "b2-blog"}
+{"input": "• 2 tsp pure vanilla extract", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Vanilla Extract", "grams": 9.33, "tags": ["blog", "abbreviation", "other"], "source": "b2-blog"}
+{"input": "1 teaspoon Diamond Crystal kosher salt (use half if using Morton)", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Salt (Kosher, Diamond Crystal)", "grams": 2.67, "tags": ["blog", "brand"], "source": "b2-blog"}
+{"input": "500g (about 4 cups) \"00\" pizza flour, plus more for dusting", "quantity": 500.0, "unit": "gram", "ingredient": "'00' Pizza Flour", "grams": 500.0, "tags": ["blog", "dual_units", "metric", "reordered", "hedge"], "source": "b2-blog"}
+{"input": "1/2 cup (100 g) granulated sugar", "quantity": 100.0, "unit": "gram", "ingredient": "Sugar (granulated white)", "grams": 100.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "Ingredients  2 sticks unsalted butter, softened to room temp", "quantity": 2.0, "unit": "stick", "ingredient": "Butter", "grams": 225.99, "tags": ["blog", "prep_note", "other"], "source": "b2-blog"}
+{"input": "▢ 1 ¾ cups (350g) granulated sugar (divided)", "quantity": 350.0, "unit": "gram", "ingredient": "Sugar (granulated white)", "grams": 350.0, "tags": ["blog", "dual_units", "unicode_fraction", "prep_note"], "source": "b2-blog"}
+{"input": "⅔ cup (57g) Dutch-process cocoa powder, sifted", "quantity": 57.0, "unit": "gram", "ingredient": "Cocoa (unsweetened)", "grams": 57.0, "tags": ["blog", "dual_units", "unicode_fraction", "prep_note"], "source": "b2-blog"}
+{"input": "1 cup (170g) semi-sweet chocolate chips, such as Ghirardelli", "quantity": 170.0, "unit": "gram", "ingredient": "Chocolate Chips", "grams": 170.0, "tags": ["blog", "dual_units", "brand"], "source": "b2-blog"}
+{"input": "2 cups mini marshmallows", "quantity": 2.0, "unit": "cup", "ingredient": "Marshmallows (mini)", "grams": 86.02, "tags": ["blog"], "source": "b2-blog"}
+{"input": "1 packet Fleischmann's RapidRise instant yeast", "quantity": 1, "unit": "each", "ingredient": "Yeast (1 envelope/packet, active dry or instant)", "grams": 7.1, "tags": ["blog", "brand", "package"], "source": "b2-blog"}
+{"input": "2 1/4 teaspoons (7g) instant yeast", "quantity": 7.0, "unit": "gram", "ingredient": "Yeast (instant)", "grams": 7.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "Buttermilk – 1 cup (240 ml), well shaken", "quantity": 240.0, "unit": "milliliter", "ingredient": "Buttermilk", "grams": 230.28, "tags": ["blog", "dual_units", "metric", "reordered"], "source": "b2-blog"}
+{"input": "1/3 cup (113g) honey", "quantity": 113.0, "unit": "gram", "ingredient": "Honey", "grams": 113.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "¼ cup (60 g) sour cream, full fat", "quantity": 60.0, "unit": "gram", "ingredient": "Sour cream", "grams": 60.0, "tags": ["blog", "dual_units", "unicode_fraction"], "source": "b2-blog"}
+{"input": "1 (8 oz) block Philadelphia cream cheese, softened", "quantity": 8.0, "unit": "ounce", "ingredient": "Cream cheese", "grams": 226.8, "tags": ["blog", "package", "brand", "prep_note"], "source": "b2-blog"}
+{"input": "2 (8-ounce) packages full-fat cream cheese,  room temperature", "quantity": 16.0, "unit": "ounce", "ingredient": "Cream cheese", "grams": 453.59, "tags": ["blog", "package", "prep_note"], "source": "b2-blog"}
+{"input": "1 (15 oz) can pumpkin purée (not pumpkin pie filling)", "quantity": 15.0, "unit": "ounce", "ingredient": "Pumpkin purée", "grams": 425.24, "tags": ["blog", "package"], "source": "b2-blog"}
+{"input": "1 (13.5 fl oz) can full-fat coconut milk, well shaken", "quantity": 13.5, "unit": "fluid_ounce", "ingredient": "Coconut milk; canned, well shaken", "grams": 406.68, "tags": ["blog", "package"], "source": "b2-blog"}
+{"input": "1 cup (120g) powdered sugar, sifted", "quantity": 120.0, "unit": "gram", "ingredient": "Confectioners' sugar (unsifted)", "grams": 120.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "3 tablespoons (45 ml) fresh lemon juice (from about 1 large lemon)", "quantity": 45.0, "unit": "milliliter", "ingredient": "Lemon juice", "grams": 42.61, "tags": ["blog", "dual_units", "metric"], "source": "b2-blog"}
+{"input": "1 ½ cups (150g) old-fashioned rolled oats", "quantity": 150.0, "unit": "gram", "ingredient": "Oats (old-fashioned or quick-cooking)", "grams": 150.0, "tags": ["blog", "dual_units", "unicode_fraction"], "source": "b2-blog"}
+{"input": "1 cup (115 g) chopped walnuts, toasted *optional", "quantity": 115.0, "unit": "gram", "ingredient": "Walnuts (chopped)", "grams": 115.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "½ cup (57g) chopped pecans", "quantity": 57.0, "unit": "gram", "ingredient": "Pecans (diced)", "grams": 57.0, "tags": ["blog", "dual_units", "unicode_fraction"], "source": "b2-blog"}
+{"input": "2 tablespoons (16 g) cornstarch", "quantity": 16.0, "unit": "gram", "ingredient": "Cornstarch", "grams": 16.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1 tsp baking soda", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Baking soda", "grams": 6.0, "tags": ["blog", "abbreviation"], "source": "b2-blog"}
+{"input": "1 ½ teaspoons baking powder (aluminum free)", "quantity": 1.5, "unit": "teaspoon", "ingredient": "Baking powder", "grams": 6.0, "tags": ["blog", "unicode_fraction"], "source": "b2-blog"}
+{"input": "2 Tbsp. (30g) extra-virgin olive oil, plus more for the pan", "quantity": 30.0, "unit": "gram", "ingredient": "Olive oil", "grams": 30.0, "tags": ["blog", "dual_units", "abbreviation"], "source": "b2-blog"}
+{"input": "1/2 cup (120 ml) canola oil", "quantity": 120.0, "unit": "milliliter", "ingredient": "Canola oil", "grams": 111.26, "tags": ["blog", "dual_units", "metric"], "source": "b2-blog"}
+{"input": "1/3 cup melted coconut oil, cooled", "quantity": 0.3333, "unit": "cup", "ingredient": "Coconut oil", "grams": 75.32, "tags": ["blog", "prep_note"], "source": "b2-blog"}
+{"input": "¾ cup (185 g) creamy peanut butter (I use Jif)", "quantity": 185.0, "unit": "gram", "ingredient": "Peanut butter", "grams": 185.0, "tags": ["blog", "dual_units", "unicode_fraction", "brand"], "source": "b2-blog"}
+{"input": "1 cup (300g) Nutella, warmed", "quantity": 300.0, "unit": "gram", "ingredient": "Nutella", "grams": 300.0, "tags": ["blog", "dual_units", "brand", "prep_note"], "source": "b2-blog"}
+{"input": "2 heaping tablespoons tahini", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Tahini paste", "grams": 32.0, "tags": ["blog", "hedge"], "source": "b2-blog"}
+{"input": "1/4 cup (85 g) pure maple syrup", "quantity": 85.0, "unit": "gram", "ingredient": "Maple syrup", "grams": 85.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "¼ cup (60ml) unsulphured molasses (not blackstrap)", "quantity": 60.0, "unit": "milliliter", "ingredient": "Molasses", "grams": 86.23, "tags": ["blog", "dual_units", "metric", "unicode_fraction"], "source": "b2-blog"}
+{"input": "1 cup (245g) plain whole milk Greek yogurt", "quantity": 245.0, "unit": "gram", "ingredient": "Yogurt", "grams": 245.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1 ¼ cups (300 ml) heavy whipping cream, cold", "quantity": 300.0, "unit": "milliliter", "ingredient": "Cream (heavy cream, light cream, or half & half)", "grams": 287.85, "tags": ["blog", "dual_units", "metric", "unicode_fraction", "prep_note"], "source": "b2-blog"}
+{"input": "1/2 cup half and half", "quantity": 0.5, "unit": "cup", "ingredient": "Half-and-half", "grams": 119.36, "tags": ["blog"], "source": "b2-blog"}
+{"input": "⅓ cup evaporated milk", "quantity": 0.3333, "unit": "cup", "ingredient": "Milk (evaporated)", "grams": 75.32, "tags": ["blog", "unicode_fraction"], "source": "b2-blog"}
+{"input": "2 cups (10 oz/284g) frozen wild blueberries, do not thaw", "quantity": 284.0, "unit": "gram", "ingredient": "Blueberries (wild, frozen)", "grams": 284.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "6 oz (170g) fresh raspberries", "quantity": 170.0, "unit": "gram", "ingredient": "Raspberries (fresh)", "grams": 170.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1 ½ cups (340g) mashed ripe banana (about 3 large)", "quantity": 340.0, "unit": "gram", "ingredient": "Bananas (mashed)", "grams": 340.0, "tags": ["blog", "dual_units", "unicode_fraction"], "source": "b2-blog"}
+{"input": "▢ 2 medium bananas, peeled and sliced", "quantity": 2, "unit": "each", "ingredient": "Banana (medium, peeled)", "grams": 236.0, "tags": ["blog", "prep_note", "other"], "source": "b2-blog"}
+{"input": "1 cup (99 g) almond flour, blanched super-fine", "quantity": 99.0, "unit": "gram", "ingredient": "Almond Flour", "grams": 99.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1/4 cup (28g) coconut flour", "quantity": 28.0, "unit": "gram", "ingredient": "Coconut Flour", "grams": 28.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "2 tablespoons ground flaxseed (flax meal)", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Flax meal", "grams": 12.5, "tags": ["blog"], "source": "b2-blog"}
+{"input": "1 Tbsp chia seeds", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Chia seeds", "grams": 9.25, "tags": ["blog", "abbreviation"], "source": "b2-blog"}
+{"input": "1 cup (90g) unsweetened shredded coconut", "quantity": 90.0, "unit": "gram", "ingredient": "Coconut (unsweetened, shredded)", "grams": 90.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1 ⅓ cups (113 g) sweetened shredded coconut, lightly packed", "quantity": 113.0, "unit": "gram", "ingredient": "Coconut (sweetened, shredded)", "grams": 113.0, "tags": ["blog", "dual_units", "unicode_fraction"], "source": "b2-blog"}
+{"input": "1 cup (140 g) graham cracker crumbs (about 9 full sheets)", "quantity": 140.0, "unit": "gram", "ingredient": "Graham cracker crumbs (store-bought or crushed from whole)", "grams": 140.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1 1/2 cups Panko breadcrumbs", "quantity": 1.5, "unit": "cup", "ingredient": "Breadcrumbs (Japanese Panko)", "grams": 74.99, "tags": ["blog"], "source": "b2-blog"}
+{"input": "½ cup (50g) freshly grated Parmesan cheese, plus more for serving", "quantity": 50.0, "unit": "gram", "ingredient": "Cheese (grated Parmesan)", "grams": 50.0, "tags": ["blog", "dual_units", "unicode_fraction"], "source": "b2-blog"}
+{"input": "2 cups (8 oz) freshly shredded sharp cheddar cheese", "quantity": 8.0, "unit": "ounce", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "grams": 226.8, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1 (15-oz) container whole milk ricotta, drained", "quantity": 15.0, "unit": "ounce", "ingredient": "Cheese (Ricotta)", "grams": 425.24, "tags": ["blog", "package", "prep_note"], "source": "b2-blog"}
+{"input": "1 cup (8 oz / 227g) mascarpone, cold", "quantity": 227.0, "unit": "gram", "ingredient": "Mascarpone cheese", "grams": 227.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "4 oz crumbled feta", "quantity": 4.0, "unit": "ounce", "ingredient": "Cheese (Feta)", "grams": 113.4, "tags": ["blog", "abbreviation"], "source": "b2-blog"}
+{"input": "3 cloves garlic, minced", "quantity": 3, "unit": "each", "ingredient": "Garlic (1 clove)", "grams": 9.0, "tags": ["blog", "prep_note"], "source": "b2-blog"}
+{"input": "1 tablespoon minced garlic (jarred is fine)", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Garlic (minced)", "grams": 14.0, "tags": ["blog"], "source": "b2-blog"}
+{"input": "1 cup diced yellow onion (about 1 medium)", "quantity": 1.0, "unit": "cup", "ingredient": "Onions (fresh, diced)", "grams": 142.0, "tags": ["blog"], "source": "b2-blog"}
+{"input": "2 Tbsp tomato paste", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Tomato paste", "grams": 29.0, "tags": ["blog", "abbreviation"], "source": "b2-blog"}
+{"input": "1 (28 oz) can diced tomatoes, undrained", "quantity": 28.0, "unit": "ounce", "ingredient": "Tomatoes (canned, diced)", "grams": 793.79, "tags": ["blog", "package"], "source": "b2-blog"}
+{"input": "1 (24 oz) jar marinara sauce (Rao's is my favorite)", "quantity": 24.0, "unit": "ounce", "ingredient": "Marinara/pasta sauce", "grams": 680.39, "tags": ["blog", "package", "brand"], "source": "b2-blog"}
+{"input": "1 ½ cups (300 g) long grain white rice, rinsed", "quantity": 300.0, "unit": "gram", "ingredient": "Rice (long grain, dry)", "grams": 300.0, "tags": ["blog", "dual_units", "unicode_fraction", "prep_note"], "source": "b2-blog"}
+{"input": "1 cup (185g) uncooked quinoa, rinsed well", "quantity": 185.0, "unit": "gram", "ingredient": "Quinoa (whole)", "grams": 185.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "2 cups cooked quinoa, cooled", "quantity": 2.0, "unit": "cup", "ingredient": "Quinoa (cooked)", "grams": 367.99, "tags": ["blog", "prep_note"], "source": "b2-blog"}
+{"input": "1/2 cup (113g) mayonnaise (Duke's or Hellmann's)", "quantity": 113.0, "unit": "gram", "ingredient": "Mayonnaise", "grams": 113.0, "tags": ["blog", "dual_units", "brand"], "source": "b2-blog"}
+{"input": "¼ cup basil pesto, homemade or store-bought", "quantity": 0.25, "unit": "cup", "ingredient": "Basil pesto", "grams": 56.0, "tags": ["blog", "unicode_fraction"], "source": "b2-blog"}
+{"input": "2 tablespoons balsamic vinegar", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Balsamic vinegar", "grams": 30.72, "tags": ["blog"], "source": "b2-blog"}
+{"input": "1 Tbsp toasted sesame oil", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Sesame oil", "grams": 13.71, "tags": ["blog", "abbreviation"], "source": "b2-blog"}
+{"input": "2 cups (250g) shredded zucchini, squeezed dry", "quantity": 250.0, "unit": "gram", "ingredient": "Zucchini (shredded)", "grams": 250.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "1 cup (110 g) grated carrots (about 2 medium)", "quantity": 110.0, "unit": "gram", "ingredient": "Carrots (grated)", "grams": 110.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "2 small Yukon gold potatoes, scrubbed", "quantity": 2, "unit": "each", "ingredient": "Potato (small, raw, with skin)", "grams": 340.0, "tags": ["blog", "prep_note"], "source": "b2-blog"}
+{"input": "1 jalapeño, seeded and finely diced", "quantity": 1, "unit": "each", "ingredient": "Jalapeño (1 pepper)", "grams": 14.5, "tags": ["blog", "prep_note"], "source": "b2-blog"}
+{"input": "½ cup sliced scallions", "quantity": 0.5, "unit": "cup", "ingredient": "Scallions (sliced)", "grams": 32.0, "tags": ["blog", "unicode_fraction"], "source": "b2-blog"}
+{"input": "2 stalks celery, diced", "quantity": 2, "unit": "each", "ingredient": "Celery (1 medium stalk)", "grams": 80.0, "tags": ["blog", "prep_note"], "source": "b2-blog"}
+{"input": "1 medium red bell pepper, diced", "quantity": 1, "unit": "each", "ingredient": "Bell pepper (medium)", "grams": 119.0, "tags": ["blog", "prep_note"], "source": "b2-blog"}
+{"input": "8 oz (227g) cremini mushrooms, sliced", "quantity": 227.0, "unit": "gram", "ingredient": "Mushrooms (sliced)", "grams": 227.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "1 cup frozen corn kernels (no need to thaw)", "quantity": 1.0, "unit": "cup", "ingredient": "Corn (fresh or frozen)", "grams": 152.01, "tags": ["blog"], "source": "b2-blog"}
+{"input": "1 cup (130g) dried cranberries", "quantity": 130.0, "unit": "gram", "ingredient": "Cranberries (dried)", "grams": 130.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "10 Medjool dates, pitted", "quantity": 10, "unit": "each", "ingredient": "Date (Medjool, pitted)", "grams": 240.0, "tags": ["blog", "prep_note"], "source": "b2-blog"}
+{"input": "1/2 cup (60g) shelled pistachios, roughly chopped", "quantity": 60.0, "unit": "gram", "ingredient": "Pistachio nuts (shelled)", "grams": 60.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "¼ cup pine nuts, toasted", "quantity": 0.25, "unit": "cup", "ingredient": "Pine nuts", "grams": 35.5, "tags": ["blog", "unicode_fraction", "prep_note"], "source": "b2-blog"}
+{"input": "1/3 cup (45 g) raw pumpkin seeds (pepitas)", "quantity": 45.0, "unit": "gram", "ingredient": "Pumpkin seeds", "grams": 45.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1 Tbsp poppy seeds", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Poppy seeds", "grams": 9.0, "tags": ["blog", "abbreviation"], "source": "b2-blog"}
+{"input": "2 teaspoons espresso powder *optional but recommended", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Espresso Powder", "grams": 4.67, "tags": ["blog"], "source": "b2-blog"}
+{"input": "1 Tbsp (6g) matcha powder, ceremonial grade", "quantity": 6.0, "unit": "gram", "ingredient": "Matcha powder", "grams": 6.0, "tags": ["blog", "dual_units", "abbreviation"], "source": "b2-blog"}
+{"input": "1 cup (227g) active sourdough starter, fed and bubbly (100% hydration)", "quantity": 227.0, "unit": "gram", "ingredient": "Sourdough starter", "grams": 227.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "3 ⅓ cups (500g) King Arthur bread flour", "quantity": 500.0, "unit": "gram", "ingredient": "Bread Flour", "grams": 500.0, "tags": ["blog", "dual_units", "unicode_fraction", "brand"], "source": "b2-blog"}
+{"input": "1 cup (113 g) whole wheat flour", "quantity": 113.0, "unit": "gram", "ingredient": "Whole Wheat Flour (Premium 100%)", "grams": 113.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1 ½ cups (360ml) warm water (about 105°F)", "quantity": 360.0, "unit": "milliliter", "ingredient": "Water", "grams": 345.42, "tags": ["blog", "dual_units", "metric", "unicode_fraction"], "source": "b2-blog"}
+{"input": "2 cups (240g) bleached cake flour (like Swans Down), sifted", "quantity": 240.0, "unit": "gram", "ingredient": "Cake Flour (bleached)", "grams": 240.0, "tags": ["blog", "dual_units", "brand", "prep_note"], "source": "b2-blog"}
+{"input": "1 cup (148 g) gluten-free 1:1 baking flour (I use King Arthur Measure for Measure)", "quantity": 148.0, "unit": "gram", "ingredient": "Gluten-Free Measure for Measure Flour", "grams": 148.0, "tags": ["blog", "dual_units", "brand"], "source": "b2-blog"}
+{"input": "¾ cup (120 g) polenta (coarse cornmeal), not instant", "quantity": 120.0, "unit": "gram", "ingredient": "Polenta (coarse ground cornmeal)", "grams": 120.0, "tags": ["blog", "dual_units", "unicode_fraction"], "source": "b2-blog"}
+{"input": "Unsalted butter: 6 tablespoons (85 g), softened", "quantity": 85.0, "unit": "gram", "ingredient": "Butter", "grams": 85.0, "tags": ["blog", "dual_units", "reordered", "prep_note"], "source": "b2-blog"}
+{"input": "¼ cup ghee or clarified butter, melted", "quantity": 0.25, "unit": "cup", "ingredient": "Ghee", "grams": 44.0, "tags": ["blog", "unicode_fraction", "prep_note"], "source": "b2-blog"}
+{"input": "1/2 cup (96 g) vegetable shortening (Crisco)", "quantity": 96.0, "unit": "gram", "ingredient": "Vegetable shortening", "grams": 96.0, "tags": ["blog", "dual_units", "brand"], "source": "b2-blog"}
+{"input": "1/2 cup (160g) seedless raspberry jam", "quantity": 160.0, "unit": "gram", "ingredient": "Jam or preserves", "grams": 160.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "1/3 cup lemon curd, store-bought or homemade (see note)", "quantity": 0.3333, "unit": "cup", "ingredient": "Lemon Curd", "grams": 75.32, "tags": ["blog"], "source": "b2-blog"}
+{"input": "1 (13.4 oz) can dulce de leche", "quantity": 13.4, "unit": "ounce", "ingredient": "Dulce de leche", "grams": 379.88, "tags": ["blog", "package"], "source": "b2-blog"}
+{"input": "2 Tbsp agave nectar", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Agave syrup", "grams": 42.0, "tags": ["blog", "abbreviation"], "source": "b2-blog"}
+{"input": "1/2 cup (80g) coconut sugar", "quantity": 80.0, "unit": "gram", "ingredient": "Coconut sugar", "grams": 80.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "2 tablespoons turbinado sugar, for sprinkling on top", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Turbinado sugar (raw)", "grams": 22.5, "tags": ["blog"], "source": "b2-blog"}
+{"input": "3 large egg yolks", "quantity": 3, "unit": "each", "ingredient": "Egg yolk (fresh)", "grams": 42, "tags": ["blog"], "source": "b2-blog"}
+{"input": "1 cup (240 g) unsweetened applesauce", "quantity": 240.0, "unit": "gram", "ingredient": "Applesauce", "grams": 240.0, "tags": ["blog", "dual_units"], "source": "b2-blog"}
+{"input": "3 medium Honeycrisp apples, peeled, cored and thinly sliced", "quantity": 3, "unit": "each", "ingredient": "Apple (medium, peeled and cored)", "grams": 483.0, "tags": ["blog", "prep_note"], "source": "b2-blog"}
+{"input": "1 (20 oz) can crushed pineapple in juice, undrained", "quantity": 20.0, "unit": "ounce", "ingredient": "Pineapple (crushed, canned in juice, undrained)", "grams": 566.99, "tags": ["blog", "package"], "source": "b2-blog"}
+{"input": "2 tsp Morton kosher salt", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Salt (Kosher, Morton's)", "grams": 10.67, "tags": ["blog", "brand", "abbreviation"], "source": "b2-blog"}
+{"input": "1 cup plus 2 tablespoons (141g) all-purpose flour", "quantity": 141.0, "unit": "gram", "ingredient": "All-Purpose Flour", "grams": 141.0, "tags": ["blog", "dual_units", "compound"], "source": "b2-blog"}
+{"input": "⅓ cup + 1 tablespoon avocado oil", "quantity": 0.3958, "unit": "cup", "ingredient": "Avocado oil", "grams": 86.82, "tags": ["blog", "compound", "unicode_fraction"], "source": "b2-blog"}
+{"input": "1 jar (7 oz) Marshmallow Fluff", "quantity": 7.0, "unit": "ounce", "ingredient": "Marshmallow Fluff®", "grams": 198.45, "tags": ["blog", "package", "brand"], "source": "b2-blog"}
+{"input": "6 oz (170 g) bittersweet chocolate (70%), finely chopped", "quantity": 170.0, "unit": "gram", "ingredient": "Chocolate (chopped)", "grams": 170.0, "tags": ["blog", "dual_units", "prep_note"], "source": "b2-blog"}
+{"input": "Light brown sugar, packed — ⅔ cup (142g)", "quantity": 142.0, "unit": "gram", "ingredient": "Brown sugar (dark or light, packed)", "grams": 142.0, "tags": ["blog", "dual_units", "unicode_fraction", "reordered"], "source": "b2-blog"}
+{"input": "2 teaspoons ground cinnamon", "quantity": 2.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "near_miss"], "source": "b2-blog"}
+{"input": "½ tsp almond extract", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "near_miss", "unicode_fraction", "abbreviation"], "source": "b2-blog"}
+{"input": "¼ cup low-sodium soy sauce (or tamari)", "quantity": 0.25, "unit": "cup", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "unicode_fraction"], "source": "b2-blog"}
+{"input": "2 cups low sodium chicken broth", "quantity": 2.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db"], "source": "b2-blog"}
+{"input": "1 Tbsp rice vinegar (unseasoned)", "quantity": 1.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "near_miss", "abbreviation"], "source": "b2-blog"}
+{"input": "▢ ¼ teaspoon freshly grated nutmeg", "quantity": 0.25, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "unicode_fraction", "other"], "source": "b2-blog"}
+{"input": "1 ½ teaspoons ground cumin", "quantity": 1.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "unicode_fraction"], "source": "b2-blog"}
+{"input": "2 tablespoons Dijon mustard (I like Grey Poupon)", "quantity": 2.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "brand"], "source": "b2-blog"}
+{"input": "1 tablespoon sriracha, plus more for serving", "quantity": 1.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db"], "source": "b2-blog"}
+{"input": "1 cup frozen peas, thawed", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "near_miss", "prep_note"], "source": "b2-blog"}
+{"input": "2 Tbsp golden syrup (Lyle's)", "quantity": 2.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "near_miss", "brand", "abbreviation"], "source": "b2-blog"}
+{"input": "1/2 tsp cream of tartar", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "near_miss", "abbreviation"], "source": "b2-blog"}
+{"input": "3 cups Corn Flakes cereal, lightly crushed", "quantity": 3.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["blog", "out_of_db", "near_miss", "brand", "prep_note"], "source": "b2-blog"}
+{"input": "1kg plain flour, plus extra for dusting", "quantity": 1.0, "unit": "kilogram", "ingredient": "All-Purpose Flour", "grams": 1000.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "2 tsp toasted sesame oil", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Sesame oil", "grams": 9.14, "tags": ["abbreviation"], "source": "b3-metric"}
+{"input": "150g bulgur wheat", "quantity": 150.0, "unit": "gram", "ingredient": "Bulgur", "grams": 150.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "1 tbsp tahini", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Tahini paste", "grams": 16.0, "tags": ["uk"], "source": "b3-metric"}
+{"input": "15 mL olive oil", "quantity": 15.0, "unit": "milliliter", "ingredient": "Olive oil", "grams": 12.68, "tags": ["metric"], "source": "b3-metric"}
+{"input": "1 x 400ml tin coconut milk", "quantity": 400.0, "unit": "milliliter", "ingredient": "Coconut milk; canned, well shaken", "grams": 407.44, "tags": ["metric", "uk", "package"], "source": "b3-metric"}
+{"input": "140g sultanas", "quantity": 140.0, "unit": "gram", "ingredient": "Raisins (loose)", "grams": 140.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "100g mature cheddar, grated", "quantity": 100.0, "unit": "gram", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "grams": 100.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "140g polenta", "quantity": 140.0, "unit": "gram", "ingredient": "Polenta (coarse ground cornmeal)", "grams": 140.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "50g flaked almonds, toasted", "quantity": 50.0, "unit": "gram", "ingredient": "Almonds (sliced)", "grams": 50.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "3 medium eggs, beaten", "quantity": 3, "unit": "each", "ingredient": "Egg, whole (medium, without shell)", "grams": 132.0, "tags": ["uk", "prep_note"], "source": "b3-metric"}
+{"input": "120 g walnuts, roughly chopped", "quantity": 120.0, "unit": "gram", "ingredient": "Walnuts (chopped)", "grams": 120.0, "tags": ["metric", "prep_note"], "source": "b3-metric"}
+{"input": "175g light muscovado sugar", "quantity": 175.0, "unit": "gram", "ingredient": "Brown sugar (dark or light, packed)", "grams": 175.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "225g/8oz self-raising flour", "quantity": 225.0, "unit": "gram", "ingredient": "Self-Rising Flour", "grams": 225.0, "tags": ["metric", "uk", "dual_units"], "source": "b3-metric"}
+{"input": "250g spelt flour", "quantity": 250.0, "unit": "gram", "ingredient": "Spelt Flour", "grams": 250.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "2 tbsp cornflour", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Cornstarch", "grams": 14.0, "tags": ["uk"], "source": "b3-metric"}
+{"input": "250g chestnut mushrooms, sliced", "quantity": 250.0, "unit": "gram", "ingredient": "Mushrooms (sliced)", "grams": 250.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "140g icing sugar, sifted", "quantity": 140.0, "unit": "gram", "ingredient": "Confectioners' sugar (unsifted)", "grams": 140.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "85g lard, chilled and diced", "quantity": 85.0, "unit": "gram", "ingredient": "Lard", "grams": 85.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "50g pumpkin seeds", "quantity": 50.0, "unit": "gram", "ingredient": "Pumpkin seeds", "grams": 50.0, "tags": ["metric"], "source": "b3-metric"}
+{"input": "4 spring onions, sliced", "quantity": 4, "unit": "each", "ingredient": "Scallion (medium)", "grams": 60.0, "tags": ["uk", "prep_note"], "source": "b3-metric"}
+{"input": "400g can chopped tomatoes", "quantity": 400.0, "unit": "gram", "ingredient": "Tomatoes (canned, diced)", "grams": 400.0, "tags": ["metric", "uk", "package"], "source": "b3-metric"}
+{"input": "400g tin caramel (dulce de leche)", "quantity": 400.0, "unit": "gram", "ingredient": "Dulce de leche", "grams": 400.0, "tags": ["metric", "uk", "package"], "source": "b3-metric"}
+{"input": "3 garlic cloves, crushed", "quantity": 3, "unit": "each", "ingredient": "Garlic (1 clove)", "grams": 9.0, "tags": ["uk", "prep_note", "reordered"], "source": "b3-metric"}
+{"input": "500g tub ricotta", "quantity": 500.0, "unit": "gram", "ingredient": "Cheese (Ricotta)", "grams": 500.0, "tags": ["metric", "uk", "package"], "source": "b3-metric"}
+{"input": "4 tbsp milled flaxseed", "quantity": 4.0, "unit": "tablespoon", "ingredient": "Flax meal", "grams": 25.0, "tags": ["uk"], "source": "b3-metric"}
+{"input": "1 tbsp rapeseed oil", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Canola oil", "grams": 13.71, "tags": ["uk"], "source": "b3-metric"}
+{"input": "1 tsp vanilla extract", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Vanilla Extract", "grams": 4.67, "tags": ["abbreviation"], "source": "b3-metric"}
+{"input": "1 x 7g sachet easy-blend yeast", "quantity": 1, "unit": "each", "ingredient": "Yeast (1 envelope/packet, active dry or instant)", "grams": 7.1, "tags": ["uk", "package"], "source": "b3-metric"}
+{"input": "300g strawberries, hulled and sliced", "quantity": 300.0, "unit": "gram", "ingredient": "Strawberries (fresh sliced)", "grams": 300.0, "tags": ["metric", "prep_note"], "source": "b3-metric"}
+{"input": "1 tsp dried Italian herbs", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Italian Herb Seasoning", "grams": 2.33, "tags": ["uk"], "source": "b3-metric"}
+{"input": "2 tsp ground cinnamon", "quantity": 2.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b3-metric"}
+{"input": "200 ml water, lukewarm", "quantity": 200.0, "unit": "milliliter", "ingredient": "Water", "grams": 191.9, "tags": ["metric", "prep_note", "reordered"], "source": "b3-metric"}
+{"input": "2 x 250g packs butter, cubed", "quantity": 500.0, "unit": "gram", "ingredient": "Butter", "grams": 500.0, "tags": ["metric", "uk", "package", "prep_note"], "source": "b3-metric"}
+{"input": "2 large free-range eggs", "quantity": 2, "unit": "each", "ingredient": "Egg (fresh)", "grams": 100, "tags": ["uk"], "source": "b3-metric"}
+{"input": "200g feta, crumbled", "quantity": 200.0, "unit": "gram", "ingredient": "Cheese (Feta)", "grams": 200.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "2 ripe medium bananas", "quantity": 2, "unit": "each", "ingredient": "Banana (medium, peeled)", "grams": 236.0, "tags": ["uk"], "source": "b3-metric"}
+{"input": "300ml/½ pint soured cream", "quantity": 300.0, "unit": "milliliter", "ingredient": "Sour cream", "grams": 287.85, "tags": ["metric", "uk", "unicode_fraction"], "source": "b3-metric"}
+{"input": "1 tsp chilli powder", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Chili powder", "grams": 2.55, "tags": ["uk"], "source": "b3-metric"}
+{"input": "100ml maple syrup", "quantity": 100.0, "unit": "milliliter", "ingredient": "Maple syrup", "grams": 131.87, "tags": ["metric"], "source": "b3-metric"}
+{"input": "7g sachet fast-action dried yeast", "quantity": 7.0, "unit": "gram", "ingredient": "Yeast (instant)", "grams": 7.0, "tags": ["metric", "uk", "package"], "source": "b3-metric"}
+{"input": "1 chicken stock cube", "quantity": 1, "unit": "each", "ingredient": null, "grams": null, "tags": ["uk", "out_of_db"], "source": "b3-metric"}
+{"input": "1 litre whole milk", "quantity": 1.0, "unit": "liter", "ingredient": "Milk (fresh)", "grams": 959.5, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "200g dark chocolate (70% cocoa solids), roughly chopped", "quantity": 200.0, "unit": "gram", "ingredient": "Chocolate (chopped)", "grams": 200.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "200g basmati rice", "quantity": 200.0, "unit": "gram", "ingredient": "Rice (long grain, dry)", "grams": 200.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "175g carrots, coarsely grated", "quantity": 175.0, "unit": "gram", "ingredient": "Carrots (grated)", "grams": 175.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "75g glacé cherries, halved", "quantity": 75.0, "unit": "gram", "ingredient": "Cherries (candied)", "grams": 75.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "240 ml buttermilk", "quantity": 240.0, "unit": "milliliter", "ingredient": "Buttermilk", "grams": 230.28, "tags": ["metric"], "source": "b3-metric"}
+{"input": "150g dried apricots, chopped", "quantity": 150.0, "unit": "gram", "ingredient": "Apricots (dried, diced)", "grams": 150.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "150g fresh raspberries", "quantity": 150.0, "unit": "gram", "ingredient": "Raspberries (fresh)", "grams": 150.0, "tags": ["metric"], "source": "b3-metric"}
+{"input": "50g caster sugar", "quantity": 50.0, "unit": "gram", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "grams": 50.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "2 tbsp coconut oil, melted", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Coconut oil", "grams": 28.25, "tags": ["prep_note"], "source": "b3-metric"}
+{"input": "1 large onion, finely chopped (about 200g)", "quantity": 200.0, "unit": "gram", "ingredient": "Onions (fresh, diced)", "grams": 200.0, "tags": ["metric", "uk", "dual_units", "prep_note"], "source": "b3-metric"}
+{"input": "4 tbsp lemon curd", "quantity": 4.0, "unit": "tablespoon", "ingredient": "Lemon Curd", "grams": 56.5, "tags": ["uk"], "source": "b3-metric"}
+{"input": "juice of ½ lemon (about 2 tbsp)", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Lemon juice", "grams": 28.0, "tags": ["uk", "unicode_fraction", "hedge"], "source": "b3-metric"}
+{"input": "30g buckwheat flour", "quantity": 30.0, "unit": "gram", "ingredient": "Buckwheat Flour", "grams": 30.0, "tags": ["metric"], "source": "b3-metric"}
+{"input": "2 celery sticks", "quantity": 2, "unit": "each", "ingredient": "Celery (1 medium stalk)", "grams": 80.0, "tags": ["uk"], "source": "b3-metric"}
+{"input": "0,5 l milk", "quantity": 0.5, "unit": "liter", "ingredient": "Milk (fresh)", "grams": 479.75, "tags": ["metric", "other"], "source": "b3-metric"}
+{"input": "200g wholemeal flour", "quantity": 200.0, "unit": "gram", "ingredient": "Whole Wheat Flour (Premium 100%)", "grams": 200.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "100g ready-to-eat dried figs, chopped", "quantity": 100.0, "unit": "gram", "ingredient": "Figs (dried, chopped)", "grams": 100.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "50g gram flour", "quantity": 50.0, "unit": "gram", "ingredient": "Chickpea flour", "grams": 50.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "2 tbsp smooth peanut butter", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Peanut butter", "grams": 33.75, "tags": ["uk"], "source": "b3-metric"}
+{"input": "200ml crème fraîche", "quantity": 200.0, "unit": "milliliter", "ingredient": "Crème fraiche", "grams": 191.04, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "3 tbsp apricot jam, warmed", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Jam or preserves", "grams": 63.75, "tags": ["uk", "prep_note"], "source": "b3-metric"}
+{"input": "80g pitted dates, chopped", "quantity": 80.0, "unit": "gram", "ingredient": "Dates (chopped)", "grams": 80.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "30g pine nuts, toasted", "quantity": 30.0, "unit": "gram", "ingredient": "Pine nuts", "grams": 30.0, "tags": ["metric", "prep_note"], "source": "b3-metric"}
+{"input": "1 large courgette", "quantity": 1, "unit": "each", "ingredient": "Zucchini (large)", "grams": 323.0, "tags": ["uk"], "source": "b3-metric"}
+{"input": "250g frozen mixed berries", "quantity": 250.0, "unit": "gram", "ingredient": "Berries (frozen)", "grams": 250.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "25g demerara sugar, for sprinkling", "quantity": 25.0, "unit": "gram", "ingredient": "Demerara sugar", "grams": 25.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "175g pearl barley", "quantity": 175.0, "unit": "gram", "ingredient": "Barley (pearled)", "grams": 175.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "200g courgette, grated", "quantity": 200.0, "unit": "gram", "ingredient": "Zucchini (shredded)", "grams": 200.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "200g thick-cut marmalade", "quantity": 200.0, "unit": "gram", "ingredient": "Orange marmalade", "grams": 200.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "1 red pepper, medium, deseeded", "quantity": 1, "unit": "each", "ingredient": "Bell pepper (medium)", "grams": 119.0, "tags": ["uk", "prep_note", "reordered"], "source": "b3-metric"}
+{"input": "400g pumpkin purée", "quantity": 400.0, "unit": "gram", "ingredient": "Pumpkin purée", "grams": 400.0, "tags": ["metric"], "source": "b3-metric"}
+{"input": "50g parmesan, finely grated", "quantity": 50.0, "unit": "gram", "ingredient": "Cheese (grated Parmesan)", "grams": 50.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "100g quinoa, rinsed", "quantity": 100.0, "unit": "gram", "ingredient": "Quinoa (whole)", "grams": 100.0, "tags": ["metric", "prep_note"], "source": "b3-metric"}
+{"input": "½ tsp freshly grated nutmeg", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["unicode_fraction", "out_of_db"], "source": "b3-metric"}
+{"input": "2 tbsp runny honey", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Honey", "grams": 42.0, "tags": ["uk"], "source": "b3-metric"}
+{"input": "500 g strong white bread flour", "quantity": 500.0, "unit": "gram", "ingredient": "Bread Flour", "grams": 500.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "400g rhubarb, cut into 2cm lengths", "quantity": 400.0, "unit": "gram", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "grams": 400.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "3 tbsp cocoa powder", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Cocoa (unsweetened)", "grams": 15.75, "tags": ["uk"], "source": "b3-metric"}
+{"input": "1 leek, trimmed", "quantity": 1, "unit": "each", "ingredient": "Leek (whole, trimmed)", "grams": 87.0, "tags": ["uk"], "source": "b3-metric"}
+{"input": "80g fresh white breadcrumbs", "quantity": 80.0, "unit": "gram", "ingredient": "Breadcrumbs (fresh)", "grams": 80.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "1 tbsp instant espresso powder", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Espresso Powder", "grams": 7.0, "tags": [], "source": "b3-metric"}
+{"input": "4 medium floury potatoes", "quantity": 4, "unit": "each", "ingredient": "Potato (medium, raw, with skin)", "grams": 852.0, "tags": ["uk"], "source": "b3-metric"}
+{"input": "50g white vegetable fat", "quantity": 50.0, "unit": "gram", "ingredient": "Vegetable shortening", "grams": 50.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "397g can condensed milk", "quantity": 397.0, "unit": "gram", "ingredient": "Sweetened condensed milk", "grams": 397.0, "tags": ["metric", "uk", "package"], "source": "b3-metric"}
+{"input": "200 g plain chocolate chips", "quantity": 200.0, "unit": "gram", "ingredient": "Chocolate Chips", "grams": 200.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "½ tsp bicarb", "quantity": 0.5, "unit": "teaspoon", "ingredient": "Baking soda", "grams": 3.0, "tags": ["uk", "unicode_fraction", "abbreviation"], "source": "b3-metric"}
+{"input": "85g pecan halves", "quantity": 85.0, "unit": "gram", "ingredient": "Pecans (whole)", "grams": 85.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "100g unsalted butter, softened, plus extra for greasing", "quantity": 100.0, "unit": "gram", "ingredient": "Butter", "grams": 100.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "200 g Nutella", "quantity": 200.0, "unit": "gram", "ingredient": "Nutella", "grams": 200.0, "tags": ["metric", "brand"], "source": "b3-metric"}
+{"input": "100g ground almonds", "quantity": 100.0, "unit": "gram", "ingredient": "Almond meal", "grams": 100.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "500ml hot vegetable stock", "quantity": 500.0, "unit": "milliliter", "ingredient": null, "grams": null, "tags": ["metric", "uk", "out_of_db"], "source": "b3-metric"}
+{"input": "180g full-fat cream cheese", "quantity": 180.0, "unit": "gram", "ingredient": "Cream cheese", "grams": 180.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "1 tsp mixed spice", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["uk", "out_of_db"], "source": "b3-metric"}
+{"input": "1 tbsp wholegrain mustard", "quantity": 1.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["uk", "out_of_db"], "source": "b3-metric"}
+{"input": "3 small eating apples, peeled and cored", "quantity": 3, "unit": "each", "ingredient": "Apple (small, peeled and cored)", "grams": 396.0, "tags": ["uk", "prep_note"], "source": "b3-metric"}
+{"input": "100g fine semolina", "quantity": 100.0, "unit": "gram", "ingredient": "Semolina Flour", "grams": 100.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "75g shelled pistachios", "quantity": 75.0, "unit": "gram", "ingredient": "Pistachio nuts (shelled)", "grams": 75.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "100g blanched hazelnuts, chopped", "quantity": 100.0, "unit": "gram", "ingredient": "Hazelnuts (chopped)", "grams": 100.0, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "2 tbsp snipped chives", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Chives (fresh)", "grams": 5.25, "tags": ["uk", "prep_note"], "source": "b3-metric"}
+{"input": "85g/3oz desiccated coconut", "quantity": 85.0, "unit": "gram", "ingredient": "Coconut (unsweetened, desiccated)", "grams": 85.0, "tags": ["metric", "uk", "dual_units"], "source": "b3-metric"}
+{"input": "100ml sunflower oil, plus a little extra", "quantity": 100.0, "unit": "milliliter", "ingredient": "Sunflower oil", "grams": 93.8, "tags": ["metric", "uk", "prep_note"], "source": "b3-metric"}
+{"input": "1 large carrot, grated", "quantity": 1, "unit": "each", "ingredient": "Carrot (large)", "grams": 72.0, "tags": ["uk", "prep_note"], "source": "b3-metric"}
+{"input": "50g agave syrup", "quantity": 50.0, "unit": "gram", "ingredient": "Agave syrup", "grams": 50.0, "tags": ["metric"], "source": "b3-metric"}
+{"input": "½ tsp Diamond Crystal kosher salt", "quantity": 0.5, "unit": "teaspoon", "ingredient": "Salt (Kosher, Diamond Crystal)", "grams": 1.33, "tags": ["unicode_fraction", "brand"], "source": "b3-metric"}
+{"input": "2 tbsp Worcestershire sauce", "quantity": 2.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["uk", "out_of_db"], "source": "b3-metric"}
+{"input": "150 g rye flour", "quantity": 150.0, "unit": "gram", "ingredient": "Medium Rye Flour", "grams": 150.0, "tags": ["metric"], "source": "b3-metric"}
+{"input": "3 tbsp golden syrup", "quantity": 3.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["uk", "out_of_db"], "source": "b3-metric"}
+{"input": "250g block marzipan", "quantity": 250.0, "unit": "gram", "ingredient": "Marzipan", "grams": 250.0, "tags": ["metric", "uk", "package"], "source": "b3-metric"}
+{"input": "250g mascarpone", "quantity": 250.0, "unit": "gram", "ingredient": "Mascarpone cheese", "grams": 250.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "1 tsp fine salt", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Salt (table)", "grams": 6.0, "tags": ["uk"], "source": "b3-metric"}
+{"input": "500g '00' pasta flour", "quantity": 500.0, "unit": "gram", "ingredient": "'00' Pizza Flour", "grams": 500.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "¼ tsp almond extract", "quantity": 0.25, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["unicode_fraction", "out_of_db", "near_miss"], "source": "b3-metric"}
+{"input": "1 tsp ground ginger", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b3-metric"}
+{"input": "3 egg yolks", "quantity": 3, "unit": "each", "ingredient": "Egg yolk (fresh)", "grams": 42, "tags": ["uk"], "source": "b3-metric"}
+{"input": "225ml apple sauce", "quantity": 225.0, "unit": "milliliter", "ingredient": "Applesauce", "grams": 242.51, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "150ml double cream", "quantity": 150.0, "unit": "milliliter", "ingredient": "Cream (heavy cream, light cream, or half & half)", "grams": 143.93, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "150ml red wine", "quantity": 150.0, "unit": "milliliter", "ingredient": null, "grams": null, "tags": ["metric", "out_of_db"], "source": "b3-metric"}
+{"input": "75g porridge oats", "quantity": 75.0, "unit": "gram", "ingredient": "Oats (old-fashioned or quick-cooking)", "grams": 75.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "50g panko breadcrumbs", "quantity": 50.0, "unit": "gram", "ingredient": "Breadcrumbs (Japanese Panko)", "grams": 50.0, "tags": ["metric"], "source": "b3-metric"}
+{"input": "50ml vegetable oil", "quantity": 50.0, "unit": "milliliter", "ingredient": "Vegetable oil", "grams": 41.84, "tags": ["metric"], "source": "b3-metric"}
+{"input": "30 ml soy sauce", "quantity": 30.0, "unit": "milliliter", "ingredient": null, "grams": null, "tags": ["metric", "out_of_db"], "source": "b3-metric"}
+{"input": "1 x 410g can evaporated milk", "quantity": 410.0, "unit": "gram", "ingredient": "Milk (evaporated)", "grams": 410.0, "tags": ["metric", "uk", "package"], "source": "b3-metric"}
+{"input": "2 tbsp black treacle", "quantity": 2.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["uk", "out_of_db"], "source": "b3-metric"}
+{"input": "1 heaped tbsp golden caster sugar", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "grams": 11.88, "tags": ["uk", "hedge"], "source": "b3-metric"}
+{"input": "2 x 400g tins chopped tomatoes", "quantity": 800.0, "unit": "gram", "ingredient": "Tomatoes (canned, diced)", "grams": 800.0, "tags": ["metric", "uk", "package"], "source": "b3-metric"}
+{"input": "300g arborio rice", "quantity": 300.0, "unit": "gram", "ingredient": "Rice (short-grain white, dry)", "grams": 300.0, "tags": ["metric", "uk"], "source": "b3-metric"}
+{"input": "um two cups all purpose flour", "quantity": 2.0, "unit": "cup", "ingredient": "All-Purpose Flour", "grams": 239.99, "tags": ["dictation", "filler", "word_number"], "source": "b4-asr"}
+{"input": "okay next is brown sugar a cup packed", "quantity": 1.0, "unit": "cup", "ingredient": "Brown sugar (dark or light, packed)", "grams": 213.0, "tags": ["dictation", "reordered", "filler"], "source": "b4-asr"}
+{"input": "one and a half tea spoons vanilla extract", "quantity": 1.5, "unit": "teaspoon", "ingredient": "Vanilla Extract", "grams": 7.0, "tags": ["dictation", "asr_error", "word_number"], "source": "b4-asr"}
+{"input": "two table spoons butter melted", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Butter", "grams": 28.25, "tags": ["dictation", "asr_error", "word_number", "prep_note"], "source": "b4-asr"}
+{"input": "a stick of butter cold", "quantity": 1.0, "unit": "stick", "ingredient": "Butter", "grams": 112.99, "tags": ["dictation", "word_number", "prep_note"], "source": "b4-asr"}
+{"input": "three quarters of a cup of whole milk", "quantity": 0.75, "unit": "cup", "ingredient": "Milk (fresh)", "grams": 170.25, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "uh three large eggs", "quantity": 3, "unit": "each", "ingredient": "Egg (fresh)", "grams": 150, "tags": ["dictation", "filler", "word_number"], "source": "b4-asr"}
+{"input": "half a cup of granulated sugar", "quantity": 0.5, "unit": "cup", "ingredient": "Sugar (granulated white)", "grams": 99.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "a quarter cup honey", "quantity": 0.25, "unit": "cup", "ingredient": "Honey", "grams": 84.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "one tea spin salt", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Salt (table)", "grams": 6.0, "tags": ["dictation", "asr_error", "word_number"], "source": "b4-asr"}
+{"input": "two Tbsp olive oil", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Olive oil", "grams": 25.0, "tags": ["dictation", "abbreviation", "word_number"], "source": "b4-asr"}
+{"input": "one cup plus two tablespoon cocoa unsweetened", "quantity": 1.125, "unit": "cup", "ingredient": "Cocoa (unsweetened)", "grams": 94.49, "tags": ["dictation", "compound", "word_number"], "source": "b4-asr"}
+{"input": "a cup in a half of rolled oats", "quantity": 1.5, "unit": "cup", "ingredient": "Oats (old-fashioned or quick-cooking)", "grams": 133.51, "tags": ["dictation", "asr_error", "word_number"], "source": "b4-asr"}
+{"input": "for cloves garlic", "quantity": 4, "unit": "each", "ingredient": "Garlic (1 clove)", "grams": 12.0, "tags": ["dictation", "asr_error", "word_number"], "source": "b4-asr"}
+{"input": "dried time one tea spoon", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "asr_error", "out_of_db", "word_number"], "source": "b4-asr"}
+{"input": "okay ground cinnamon two tea spoons", "quantity": 2.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "filler", "out_of_db", "near_miss"], "source": "b4-asr"}
+{"input": "almond extract half a tea spoon", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db", "near_miss", "word_number"], "source": "b4-asr"}
+{"input": "rice vinegar three table spoons", "quantity": 3.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db"], "source": "b4-asr"}
+{"input": "chicken broth one and a half cups", "quantity": 1.5, "unit": "cup", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db", "near_miss", "word_number"], "source": "b4-asr"}
+{"input": "soy sauce a tablespoon", "quantity": 1.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db", "word_number"], "source": "b4-asr"}
+{"input": "nutmeg quarter teaspoon", "quantity": 0.25, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db", "word_number"], "source": "b4-asr"}
+{"input": "ketchup two tablespoon", "quantity": 2.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db", "word_number"], "source": "b4-asr"}
+{"input": "sriracha one teaspoon", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db", "word_number"], "source": "b4-asr"}
+{"input": "four fluid ounce red wine", "quantity": 4.0, "unit": "fluid_ounce", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db", "word_number"], "source": "b4-asr"}
+{"input": "crushed red pepper half teaspoon", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db", "near_miss", "word_number"], "source": "b4-asr"}
+{"input": "golden syrup two table spoons", "quantity": 2.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db", "asr_error", "word_number"], "source": "b4-asr"}
+{"input": "two hundred grams of flour", "quantity": 200.0, "unit": "gram", "ingredient": "All-Purpose Flour", "grams": 200.0, "tags": ["dictation", "metric", "word_number"], "source": "b4-asr"}
+{"input": "powdered sugar one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Confectioners' sugar (unsifted)", "grams": 112.99, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "baking soda one and a quarter teaspoon", "quantity": 1.25, "unit": "teaspoon", "ingredient": "Baking soda", "grams": 7.5, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "baking powder two tea spins", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Baking powder", "grams": 8.0, "tags": ["dictation", "asr_error", "word_number"], "source": "b4-asr"}
+{"input": "cornflour two table spoons", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Cornstarch", "grams": 14.0, "tags": ["dictation", "uk", "asr_error", "word_number"], "source": "b4-asr"}
+{"input": "self-raising flour two cups", "quantity": 2.0, "unit": "cup", "ingredient": "Self-Rising Flour", "grams": 225.99, "tags": ["dictation", "uk", "word_number"], "source": "b4-asr"}
+{"input": "wholemeal flour one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Whole Wheat Flour (Premium 100%)", "grams": 112.99, "tags": ["dictation", "uk"], "source": "b4-asr"}
+{"input": "oil for table spoons vegetable", "quantity": 4.0, "unit": "tablespoon", "ingredient": "Vegetable oil", "grams": 49.5, "tags": ["dictation", "asr_error", "word_number", "reordered"], "source": "b4-asr"}
+{"input": "two percent milk like one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Milk (fresh)", "grams": 227.01, "tags": ["dictation", "filler", "word_number"], "source": "b4-asr"}
+{"input": "heavy cream one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Cream (heavy cream, light cream, or half & half)", "grams": 227.01, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "whipping cream a cup and a quarter", "quantity": 1.25, "unit": "cup", "ingredient": "Cream (heavy cream, light cream, or half & half)", "grams": 283.76, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "half-and-half three quarter cup", "quantity": 0.75, "unit": "cup", "ingredient": "Half-and-half", "grams": 179.04, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "cocoa powder three table spoons", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Cocoa (unsweetened)", "grams": 15.75, "tags": ["dictation", "asr_error", "word_number"], "source": "b4-asr"}
+{"input": "bicarb one half teaspoon", "quantity": 0.5, "unit": "teaspoon", "ingredient": "Baking soda", "grams": 3.0, "tags": ["dictation", "shorthand", "word_number"], "source": "b4-asr"}
+{"input": "corn starch one tablespoon", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Cornstarch", "grams": 7.0, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "dark brown sugar packed two cups", "quantity": 2.0, "unit": "cup", "ingredient": "Brown sugar (dark or light, packed)", "grams": 426.0, "tags": ["dictation", "reordered", "word_number"], "source": "b4-asr"}
+{"input": "caster sugar a quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "grams": 47.5, "tags": ["dictation", "uk", "word_number"], "source": "b4-asr"}
+{"input": "eight ounces of powdered sugar", "quantity": 8.0, "unit": "ounce", "ingredient": "Confectioners' sugar (unsifted)", "grams": 226.8, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "kosher salt Diamond Crystal two teaspoons", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Salt (Kosher, Diamond Crystal)", "grams": 5.33, "tags": ["dictation", "brand", "word_number"], "source": "b4-asr"}
+{"input": "Morton kosher salt one tea spoon", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Salt (Kosher, Morton's)", "grams": 5.33, "tags": ["dictation", "brand", "asr_error", "word_number"], "source": "b4-asr"}
+{"input": "all purpose flour sifted two cups plus a tablespoon", "quantity": 2.0625, "unit": "cup", "ingredient": "All-Purpose Flour", "grams": 247.49, "tags": ["dictation", "compound", "prep_note", "word_number"], "source": "b4-asr"}
+{"input": "bread flour 500 grams", "quantity": 500.0, "unit": "gram", "ingredient": "Bread Flour", "grams": 500.0, "tags": ["dictation", "metric"], "source": "b4-asr"}
+{"input": "bread flour two cups no wait one and a half cups", "quantity": 1.5, "unit": "cup", "ingredient": "Bread Flour", "grams": 180.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b4-asr"}
+{"input": "unbleached cake flour two and a quarter cups", "quantity": 2.25, "unit": "cup", "ingredient": "Unbleached Cake Flour", "grams": 269.99, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "pastry flour three cups", "quantity": 3.0, "unit": "cup", "ingredient": "Pastry Flour", "grams": 317.97, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "half a cup of whole wheat flour", "quantity": 0.5, "unit": "cup", "ingredient": "Whole Wheat Flour (Premium 100%)", "grams": 56.5, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "rice flour white one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Rice flour (white)", "grams": 142.0, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "almond flour 120 grams", "quantity": 120.0, "unit": "gram", "ingredient": "Almond Flour", "grams": 120.0, "tags": ["dictation", "metric"], "source": "b4-asr"}
+{"input": "coconut flour four tablespoon", "quantity": 4.0, "unit": "tablespoon", "ingredient": "Coconut Flour", "grams": 32.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "chickpea flour ninety grams", "quantity": 90.0, "unit": "gram", "ingredient": "Chickpea flour", "grams": 90.0, "tags": ["dictation", "metric", "word_number"], "source": "b4-asr"}
+{"input": "buckwheat flour one and three quarter cups", "quantity": 1.75, "unit": "cup", "ingredient": "Buckwheat Flour", "grams": 210.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "tapioca starch two tablespoon", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Tapioca starch or flour", "grams": 14.12, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "potato starch one teaspoon", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Potato starch", "grams": 3.17, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "arrowroot one table spoon", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Arrowroot (starch)", "grams": 7.59, "tags": ["dictation", "asr_error"], "source": "b4-asr"}
+{"input": "ground ginger quarter teaspoon", "quantity": 0.25, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "out_of_db", "near_miss", "word_number"], "source": "b4-asr"}
+{"input": "breadcrumbs panko a cup", "quantity": 1.0, "unit": "cup", "ingredient": "Breadcrumbs (Japanese Panko)", "grams": 49.99, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "fresh breadcrumbs two cups", "quantity": 2.0, "unit": "cup", "ingredient": "Breadcrumbs (fresh)", "grams": 167.98, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "dried breadcrumbs quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Breadcrumbs (dried)", "grams": 28.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "old fashioned oats 90 grams", "quantity": 90.0, "unit": "gram", "ingredient": "Oats (old-fashioned or quick-cooking)", "grams": 90.0, "tags": ["dictation", "metric"], "source": "b4-asr"}
+{"input": "steel cut oats half cup", "quantity": 0.5, "unit": "cup", "ingredient": "Steel cut oats", "grams": 69.99, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "quinoa whole one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Quinoa (whole)", "grams": 176.99, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "brown rice cooked two cups", "quantity": 2.0, "unit": "cup", "ingredient": "Brown rice (cooked)", "grams": 339.98, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "uh long grain rice one and a half cups dry", "quantity": 1.5, "unit": "cup", "ingredient": "Rice (long grain, dry)", "grams": 297.0, "tags": ["dictation", "filler", "word_number"], "source": "b4-asr"}
+{"input": "polenta eight ounces", "quantity": 8.0, "unit": "ounce", "ingredient": "Polenta (coarse ground cornmeal)", "grams": 226.8, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "masa harina three quarters cup", "quantity": 0.75, "unit": "cup", "ingredient": "Masa Harina", "grams": 69.75, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "yellow cornmeal quaker half cup", "quantity": 0.5, "unit": "cup", "ingredient": "Cornmeal (yellow, Quaker)", "grams": 78.0, "tags": ["dictation", "brand", "word_number"], "source": "b4-asr"}
+{"input": "dates chopped one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Dates (chopped)", "grams": 149.0, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "raisins loose quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Raisins (loose)", "grams": 37.25, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "dried cranberries half cup", "quantity": 0.5, "unit": "cup", "ingredient": "Cranberries (dried)", "grams": 57.01, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "walnuts chopped a cup", "quantity": 1.0, "unit": "cup", "ingredient": "Walnuts (chopped)", "grams": 112.99, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "pecans whole two cups", "quantity": 2.0, "unit": "cup", "ingredient": "Pecans (whole)", "grams": 210.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "almonds slivered one quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Almonds (slivered)", "grams": 28.5, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "peanut butter two tablespoon", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Peanut butter", "grams": 33.75, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "tahini paste three tablespoons", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Tahini paste", "grams": 48.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "maple syrup four fluid ounce", "quantity": 4.0, "unit": "fluid_ounce", "ingredient": "Maple syrup", "grams": 156.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "blackstrap molasses one tablespoon", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Molasses (blackstrap)", "grams": 20.47, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "corn syrup a quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Corn syrup", "grams": 78.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "marshmallow fluff one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Marshmallow Fluff®", "grams": 127.99, "tags": ["dictation", "brand"], "source": "b4-asr"}
+{"input": "mini marshmallows half cup", "quantity": 0.5, "unit": "cup", "ingredient": "Marshmallows (mini)", "grams": 21.51, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "sour cream one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Sour cream", "grams": 227.01, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "cream cheese eight ounce", "quantity": 8.0, "unit": "ounce", "ingredient": "Cream cheese", "grams": 226.8, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "cottage cheese two thirds cup", "quantity": 0.6667, "unit": "cup", "ingredient": "Cottage cheese", "grams": 150.67, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "ricotta 250 grams", "quantity": 250.0, "unit": "gram", "ingredient": "Cheese (Ricotta)", "grams": 250.0, "tags": ["dictation", "metric"], "source": "b4-asr"}
+{"input": "parmesan grated a cup", "quantity": 1.0, "unit": "cup", "ingredient": "Cheese (grated Parmesan)", "grams": 100.01, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "feta four ounces", "quantity": 4.0, "unit": "ounce", "ingredient": "Cheese (Feta)", "grams": 113.4, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "mascarpone 250 g", "quantity": 250.0, "unit": "gram", "ingredient": "Mascarpone cheese", "grams": 250.0, "tags": ["dictation", "abbreviation", "metric"], "source": "b4-asr"}
+{"input": "plain yogurt one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Yogurt", "grams": 227.01, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "buttermilk one and a half cups", "quantity": 1.5, "unit": "cup", "ingredient": "Buttermilk", "grams": 340.51, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "evaporated milk twelve fluid ounces", "quantity": 12.0, "unit": "fluid_ounce", "ingredient": "Milk (evaporated)", "grams": 338.99, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "coconut oil one tablespoon", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Coconut oil", "grams": 14.12, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "avocado oil quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Avocado oil", "grams": 54.84, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "sesame oil one teaspoon", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Sesame oil", "grams": 4.57, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "canola oil uh three quarters cup", "quantity": 0.75, "unit": "cup", "ingredient": "Canola oil", "grams": 164.52, "tags": ["dictation", "filler", "word_number"], "source": "b4-asr"}
+{"input": "butter 113 grams room temp", "quantity": 113.0, "unit": "gram", "ingredient": "Butter", "grams": 113.0, "tags": ["dictation", "metric", "prep_note"], "source": "b4-asr"}
+{"input": "ghee two tablespoon", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Ghee", "grams": 22.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "lard one ounce", "quantity": 1.0, "unit": "ounce", "ingredient": "Lard", "grams": 28.35, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "vegetable shortening quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Vegetable shortening", "grams": 46.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "maple sugar two tablespoons", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Maple sugar", "grams": 19.5, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "coconut sugar 100 grams", "quantity": 100.0, "unit": "gram", "ingredient": "Coconut sugar", "grams": 100.0, "tags": ["dictation", "metric"], "source": "b4-asr"}
+{"input": "turbinado sugar one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Turbinado sugar (raw)", "grams": 180.0, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "demerara a cup", "quantity": 1.0, "unit": "cup", "ingredient": "Demerara sugar", "grams": 220.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "sparkling sugar two tablespoons", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Sparkling Sugar", "grams": 28.5, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "espresso powder one teaspoon", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Espresso Powder", "grams": 2.33, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "matcha half teaspoon", "quantity": 0.5, "unit": "teaspoon", "ingredient": "Matcha powder", "grams": 1.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "chia seeds two tablespoons", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Chia seeds", "grams": 18.5, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "flax meal three tablespoons", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Flax meal", "grams": 18.75, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "sesame seeds a tablespoon", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Sesame seeds", "grams": 8.88, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "pumpkin seeds quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Pumpkin seeds", "grams": 40.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "poppy seeds one teaspoon", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Poppy seeds", "grams": 3.0, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "caraway seeds half teaspoon", "quantity": 0.5, "unit": "teaspoon", "ingredient": "Caraway seeds", "grams": 1.5, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "chives fresh two tablespoons", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Chives (fresh)", "grams": 5.25, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "basil pesto three tablespoon", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Basil pesto", "grams": 42.0, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "sundried tomatoes one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Sundried tomatoes (dry pack)", "grams": 169.99, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "tomato paste two tablespoons", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Tomato paste", "grams": 29.0, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "tomato puree half cup", "quantity": 0.5, "unit": "cup", "ingredient": "Tomato purée", "grams": 126.69, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "two 14 ounce cans diced tomatoes", "quantity": 28.0, "unit": "ounce", "ingredient": "Tomatoes (canned, diced)", "grams": 793.79, "tags": ["dictation", "package", "word_number"], "source": "b4-asr"}
+{"input": "marinara two cups", "quantity": 2.0, "unit": "cup", "ingredient": "Marinara/pasta sauce", "grams": 516.61, "tags": ["dictation", "word_number"], "source": "b4-asr"}
+{"input": "pizza sauce one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Pizza sauce", "grams": 228.0, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "mayo quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Mayonnaise", "grams": 56.5, "tags": ["dictation", "shorthand", "word_number"], "source": "b4-asr"}
+{"input": "mushrooms sliced uh two cups", "quantity": 2.0, "unit": "cup", "ingredient": "Mushrooms (sliced)", "grams": 156.01, "tags": ["dictation", "filler", "word_number", "prep_note"], "source": "b4-asr"}
+{"input": "olives sliced half cup", "quantity": 0.5, "unit": "cup", "ingredient": "Olives (sliced)", "grams": 71.0, "tags": ["dictation", "word_number", "prep_note"], "source": "b4-asr"}
+{"input": "scallions sliced three tablespoons", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Scallions (sliced)", "grams": 12.0, "tags": ["dictation", "word_number", "prep_note"], "source": "b4-asr"}
+{"input": "shallots peeled and sliced quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Shallots (peeled and sliced)", "grams": 39.0, "tags": ["dictation", "word_number", "prep_note"], "source": "b4-asr"}
+{"input": "lemon juice two tablespoons", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Lemon juice", "grams": 28.0, "tags": ["dictation"], "source": "b4-asr"}
+{"input": "two cups of flour, no, two and a half cups", "quantity": 2.5, "unit": "cup", "ingredient": "All-Purpose Flour", "grams": 299.99, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "brown sugar, no, white sugar, a cup and a half", "quantity": 1.5, "unit": "cup", "ingredient": "Sugar (granulated white)", "grams": 297.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "three tablespoons honey sorry teaspoons, three teaspoons", "quantity": 3.0, "unit": "teaspoon", "ingredient": "Honey", "grams": 21.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "how much does 3 tbsp of honey weigh", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Honey", "grams": 63.0, "tags": ["abbreviation", "other"], "source": "b5-correct"}
+{"input": "convert a cup and a third of bread flour", "quantity": 1.3333, "unit": "cup", "ingredient": "Bread Flour", "grams": 159.99, "tags": ["dictation", "word_number"], "source": "b5-correct"}
+{"input": "what's 2/3 cup of cocoa in grams", "quantity": 0.6667, "unit": "cup", "ingredient": "Cocoa (unsweetened)", "grams": 56.0, "tags": ["other"], "source": "b5-correct"}
+{"input": "grams in a stick of butter?", "quantity": 1.0, "unit": "stick", "ingredient": "Butter", "grams": 112.99, "tags": ["other"], "source": "b5-correct"}
+{"input": "the flour for the dusting is separate, I need 300 grams sugar", "quantity": 300.0, "unit": "gram", "ingredient": "Sugar (granulated white)", "grams": 300.0, "tags": ["metric", "other"], "source": "b5-correct"}
+{"input": "two cups -- no wait, yeah two cups of milk", "quantity": 2.0, "unit": "cup", "ingredient": "Milk (fresh)", "grams": 454.01, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "um, half a cup of maple syrup, actually make that a third", "quantity": 0.3333, "unit": "cup", "ingredient": "Maple syrup", "grams": 103.99, "tags": ["dictation", "self_correction", "filler", "word_number"], "source": "b5-correct"}
+{"input": "a quarter cup of rice vinegar, sorry, balsamic, quarter cup balsamic", "quantity": 0.25, "unit": "cup", "ingredient": "Balsamic vinegar", "grams": 61.45, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "a teaspoon of vanilla, no, almond extract", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "word_number", "out_of_db", "near_miss"], "source": "b5-correct"}
+{"input": "half a teaspoon of cinnamon, er, the plain ground cinnamon I mean, not cinnamon sugar", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "filler", "out_of_db", "near_miss"], "source": "b5-correct"}
+{"input": "soy sauce two tablespoons actually make that three", "quantity": 3.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "word_number", "out_of_db"], "source": "b5-correct"}
+{"input": "one cup chicken broth no make that a cup and a quarter", "quantity": 1.25, "unit": "cup", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "word_number", "out_of_db", "near_miss"], "source": "b5-correct"}
+{"input": "honey, scratch that, golden syrup, three tablespoons", "quantity": 3.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "word_number", "out_of_db", "near_miss"], "source": "b5-correct"}
+{"input": "2 tsp paprika, I mean smoked paprika, same amount, two teaspoons", "quantity": 2.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "abbreviation", "out_of_db"], "source": "b5-correct"}
+{"input": "red wine half a cup er two thirds of a cup", "quantity": 0.6667, "unit": "cup", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "filler", "word_number", "out_of_db"], "source": "b5-correct"}
+{"input": "a cup of ketchup -- no, tomato purée, still a cup", "quantity": 1.0, "unit": "cup", "ingredient": "Tomato purée", "grams": 253.39, "tags": ["self_correction", "word_number"], "source": "b5-correct"}
+{"input": "1/4 tsp nutmeg hmm let me check... it says 1/2 tsp", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["self_correction", "abbreviation", "out_of_db"], "source": "b5-correct"}
+{"input": "a tablespoon of dijon mustard, rather two teaspoons", "quantity": 2.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["self_correction", "word_number", "out_of_db"], "source": "b5-correct"}
+{"input": "cumin, one and a half teaspoons, correction: one teaspoon", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "word_number", "out_of_db"], "source": "b5-correct"}
+{"input": "frozen peas, one cup, actually do frozen corn instead, one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Corn (fresh or frozen)", "grams": 152.01, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "maple syrup, no, brown rice syrup, a quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "word_number", "out_of_db", "near_miss"], "source": "b5-correct"}
+{"input": "sriracha a tablespoon sorry a teaspoon, it's spicy", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "word_number", "out_of_db"], "source": "b5-correct"}
+{"input": "crushed red pepper, half a teaspoon, not a whole one", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["dictation", "self_correction", "word_number", "out_of_db"], "source": "b5-correct"}
+{"input": "ground ginger one teaspoon, I mean fresh ginger, sliced, a tablespoon", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Ginger (fresh, sliced)", "grams": 14.25, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "cornflakes 2 cups, scratch that, rice krispies, 2 cups", "quantity": 2.0, "unit": "cup", "ingredient": "Rice Krispies", "grams": 55.98, "tags": ["dictation", "self_correction"], "source": "b5-correct"}
+{"input": "four hundred, sorry, four hundred fifty grams of bread flour", "quantity": 450.0, "unit": "gram", "ingredient": "Bread Flour", "grams": 450.0, "tags": ["dictation", "self_correction", "word_number", "metric"], "source": "b5-correct"}
+{"input": "one and... one and three quarter cups whole wheat flour", "quantity": 1.75, "unit": "cup", "ingredient": "Whole Wheat Flour (Premium 100%)", "grams": 197.74, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "6 oz no 8 oz cream cheese", "quantity": 8.0, "unit": "ounce", "ingredient": "Cream cheese", "grams": 226.8, "tags": ["self_correction"], "source": "b5-correct"}
+{"input": "a pound of butter, no, half a pound", "quantity": 0.5, "unit": "pound", "ingredient": "Butter", "grams": 226.8, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "uh three eggs. four eggs, sorry", "quantity": 4, "unit": "each", "ingredient": "Egg (fresh)", "grams": 200, "tags": ["dictation", "self_correction", "filler", "word_number"], "source": "b5-correct"}
+{"input": "two jumbo eggs, er, extra large, two extra large eggs", "quantity": 2, "unit": "each", "ingredient": "Egg, whole (extra large, without shell)", "grams": 112.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "powdered sugar two cups -- make that one and a half", "quantity": 1.5, "unit": "cup", "ingredient": "Confectioners' sugar (unsifted)", "grams": 169.49, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "cornflour, 2 tbsp, actually 3 tbsp", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Cornstarch", "grams": 21.0, "tags": ["self_correction", "abbreviation", "uk"], "source": "b5-correct"}
+{"input": "100 grams almond meal, I mean almond flour, the finer stuff, 100 grams", "quantity": 100.0, "unit": "gram", "ingredient": "Almond Flour", "grams": 100.0, "tags": ["self_correction", "metric"], "source": "b5-correct"}
+{"input": "almond flour, wait, it's almond meal in this one, 1 cup", "quantity": 1.0, "unit": "cup", "ingredient": "Almond meal", "grams": 83.99, "tags": ["self_correction"], "source": "b5-correct"}
+{"input": "a cup of chopped walnuts, actually no, pecans, diced, same cup", "quantity": 1.0, "unit": "cup", "ingredient": "Pecans (diced)", "grams": 114.01, "tags": ["dictation", "self_correction", "word_number", "prep_note"], "source": "b5-correct"}
+{"input": "3/4 cup raisins hmm let me check... yeah, 3/4 packed", "quantity": 0.75, "unit": "cup", "ingredient": "Raisins (packed)", "grams": 127.49, "tags": ["self_correction"], "source": "b5-correct"}
+{"input": "sour cream half a cup or, sorry, yogurt, half a cup of yogurt", "quantity": 0.5, "unit": "cup", "ingredient": "Yogurt", "grams": 113.5, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "what's a quarter cup of tahini in grams", "quantity": 0.25, "unit": "cup", "ingredient": "Tahini paste", "grams": 64.0, "tags": ["dictation", "word_number", "other"], "source": "b5-correct"}
+{"input": "how many grams is a cup and two tablespoons of cake flour", "quantity": 1.125, "unit": "cup", "ingredient": "Cake Flour (bleached)", "grams": 139.68, "tags": ["dictation", "word_number", "compound", "other"], "source": "b5-correct"}
+{"input": "convert 1 1/2 cups rolled oats... no, steel cut, one and a half cups", "quantity": 1.5, "unit": "cup", "ingredient": "Steel cut oats", "grams": 209.98, "tags": ["self_correction", "word_number"], "source": "b5-correct"}
+{"input": "two point five, I mean two and a quarter teaspoons of baking powder", "quantity": 2.25, "unit": "teaspoon", "ingredient": "Baking powder", "grams": 9.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "baking powder, sorry, baking soda, one teaspoon", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Baking soda", "grams": 6.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "bicarb half a teaspoon, er, three quarters of a teaspoon", "quantity": 0.75, "unit": "teaspoon", "ingredient": "Baking soda", "grams": 4.5, "tags": ["dictation", "self_correction", "word_number", "filler", "uk"], "source": "b5-correct"}
+{"input": "one teaspoon of table salt, no, Diamond Crystal kosher, two teaspoons", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Salt (Kosher, Diamond Crystal)", "grams": 5.33, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "salt, 1 1/4 tsp. Make that 1 tsp", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Salt (table)", "grams": 6.0, "tags": ["self_correction", "abbreviation"], "source": "b5-correct"}
+{"input": "vegetable oil, a third of a cup. no, olive oil. a third of a cup olive oil", "quantity": 0.3333, "unit": "cup", "ingredient": "Olive oil", "grams": 66.66, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "um, avocado oil, two tablespoons, yeah, two", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Avocado oil", "grams": 27.42, "tags": ["dictation", "self_correction", "filler", "word_number"], "source": "b5-correct"}
+{"input": "sesame oil two teaspoons not tablespoons", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Sesame oil", "grams": 9.14, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "I need 2 cups of the shredded cheddar, the bagged stuff, sorry, one and a half cups", "quantity": 1.5, "unit": "cup", "ingredient": "Cheese (pre-shredded cheddar, bagged)", "grams": 155.19, "tags": ["self_correction", "word_number"], "source": "b5-correct"}
+{"input": "parmesan, grated, half a cup -- three quarters actually", "quantity": 0.75, "unit": "cup", "ingredient": "Cheese (grated Parmesan)", "grams": 75.0, "tags": ["self_correction", "word_number"], "source": "b5-correct"}
+{"input": "ricotta fifteen ounces, er, sixteen, a whole pound", "quantity": 1.0, "unit": "pound", "ingredient": "Cheese (Ricotta)", "grams": 453.59, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "heavy cream one cup... no, a cup and a half", "quantity": 1.5, "unit": "cup", "ingredient": "Cream (heavy cream, light cream, or half & half)", "grams": 340.51, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "half and half -- wait, buttermilk, I mean buttermilk, 3/4 cup", "quantity": 0.75, "unit": "cup", "ingredient": "Buttermilk", "grams": 170.25, "tags": ["dictation", "self_correction"], "source": "b5-correct"}
+{"input": "evaporated milk 2/3 cup, scratch that, sweetened condensed milk, the whole 2/3 cup", "quantity": 0.6667, "unit": "cup", "ingredient": "Sweetened condensed milk", "grams": 208.0, "tags": ["self_correction"], "source": "b5-correct"}
+{"input": "one can, sorry, one cup of evaporated milk", "quantity": 1.0, "unit": "cup", "ingredient": "Milk (evaporated)", "grams": 225.99, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "desiccated coconut 1 cup no 3/4 cup", "quantity": 0.75, "unit": "cup", "ingredient": "Coconut (unsweetened, desiccated)", "grams": 63.75, "tags": ["self_correction"], "source": "b5-correct"}
+{"input": "chocolate chips, 12 ounces, make that 10", "quantity": 10.0, "unit": "ounce", "ingredient": "Chocolate Chips", "grams": 283.5, "tags": ["self_correction"], "source": "b5-correct"}
+{"input": "mini chocolate chips, not the regular ones, half a cup", "quantity": 0.5, "unit": "cup", "ingredient": "Mini chocolate chips", "grams": 88.5, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "cacao nibs a quarter cup, er, two tablespoons", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Cacao nibs", "grams": 15.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "matcha, I mean matcha powder, one tablespoon, sorry, two teaspoons", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Matcha powder", "grams": 4.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "cocoa, half a cup, no, a third of a cup", "quantity": 0.3333, "unit": "cup", "ingredient": "Cocoa (unsweetened)", "grams": 27.99, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "2 sticks butter. Sorry, 1 and a half sticks", "quantity": 1.5, "unit": "stick", "ingredient": "Butter", "grams": 169.49, "tags": ["self_correction", "word_number"], "source": "b5-correct"}
+{"input": "butter 115 g ... I mean 125 g", "quantity": 125.0, "unit": "gram", "ingredient": "Butter", "grams": 125.0, "tags": ["self_correction", "metric"], "source": "b5-correct"}
+{"input": "lard, a half cup, wait, vegetable shortening, half a cup", "quantity": 0.5, "unit": "cup", "ingredient": "Vegetable shortening", "grams": 92.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "agave, two tablespoons, sorry, agave syrup, two and a half tablespoons", "quantity": 2.5, "unit": "tablespoon", "ingredient": "Agave syrup", "grams": 52.5, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "barley malt syrup, one tablespoon, scratch that, a tablespoon and a half", "quantity": 1.5, "unit": "tablespoon", "ingredient": "Barley malt syrup", "grams": 31.5, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "caster sugar, 150g, no, 175g", "quantity": 175.0, "unit": "gram", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "grams": 175.0, "tags": ["self_correction", "metric", "uk"], "source": "b5-correct"}
+{"input": "demerara, sorry, turbinado, two tablespoons for the top", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Turbinado sugar (raw)", "grams": 22.5, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "coconut sugar, I mean maple sugar, half a cup", "quantity": 0.5, "unit": "cup", "ingredient": "Maple sugar", "grams": 78.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "icing sugar 200 grams, sorry, 250 grams, sifted", "quantity": 250.0, "unit": "gram", "ingredient": "Confectioners' sugar (unsifted)", "grams": 250.0, "tags": ["self_correction", "metric", "prep_note", "uk"], "source": "b5-correct"}
+{"input": "splenda, um, a cup, wait no, three quarters of a cup", "quantity": 0.75, "unit": "cup", "ingredient": "Sugar substitute (Splenda)", "grams": 18.76, "tags": ["dictation", "self_correction", "filler", "word_number", "brand"], "source": "b5-correct"}
+{"input": "granulated sugar, one cup -- no wait -- yeah, one cup, that's right", "quantity": 1.0, "unit": "cup", "ingredient": "Sugar (granulated white)", "grams": 198.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "brown sugar packed, 3/4 cup, sorry I mean 2/3", "quantity": 0.6667, "unit": "cup", "ingredient": "Brown sugar (dark or light, packed)", "grams": 142.01, "tags": ["self_correction"], "source": "b5-correct"}
+{"input": "two pounds of potatoes, no, three medium potatoes", "quantity": 3, "unit": "each", "ingredient": "Potato (medium, raw, with skin)", "grams": 639.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "one large banana, sorry, two medium bananas", "quantity": 2, "unit": "each", "ingredient": "Banana (medium, peeled)", "grams": 236.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "two small apples, I mean two large apples, peeled and cored", "quantity": 2, "unit": "each", "ingredient": "Apple (large, peeled and cored)", "grams": 432.0, "tags": ["dictation", "self_correction", "word_number", "prep_note"], "source": "b5-correct"}
+{"input": "a medium carrot, no, two small carrots", "quantity": 2, "unit": "each", "ingredient": "Carrot (small)", "grams": 100.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "zucchini, shredded, two cups -- correction: one and a half cups, squeezed dry", "quantity": 1.5, "unit": "cup", "ingredient": "Zucchini (shredded)", "grams": 203.24, "tags": ["dictation", "self_correction", "word_number", "prep_note"], "source": "b5-correct"}
+{"input": "garlic, three cloves -- four cloves", "quantity": 4, "unit": "each", "ingredient": "Garlic (1 clove)", "grams": 12.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "minced garlic a tablespoon not a teaspoon", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Garlic (minced)", "grams": 14.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "a can of diced tomatoes, the 14.5 ounce, sorry, two of those cans", "quantity": 29.0, "unit": "ounce", "ingredient": "Tomatoes (canned, diced)", "grams": 822.14, "tags": ["dictation", "self_correction", "word_number", "package"], "source": "b5-correct"}
+{"input": "tomato paste, two tablespoons -- I mean three", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Tomato paste", "grams": 43.5, "tags": ["self_correction", "word_number"], "source": "b5-correct"}
+{"input": "pumpkin purée, one can is fifteen ounces, er, I only need a cup", "quantity": 1.0, "unit": "cup", "ingredient": "Pumpkin purée", "grams": 227.01, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "a medium bell pepper, actually a small one", "quantity": 1, "unit": "each", "ingredient": "Bell pepper (small)", "grams": 74.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "one jalapeño -- two jalapeños", "quantity": 2, "unit": "each", "ingredient": "Jalapeño (1 pepper)", "grams": 29.0, "tags": ["self_correction", "word_number"], "source": "b5-correct"}
+{"input": "mushrooms, sliced, eight ounces, um, make that ten", "quantity": 10.0, "unit": "ounce", "ingredient": "Mushrooms (sliced)", "grams": 283.5, "tags": ["dictation", "self_correction", "filler", "word_number"], "source": "b5-correct"}
+{"input": "fresh blueberries one pint -- I mean one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Blueberries (fresh or frozen)", "grams": 154.99, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "dried cranberries a half cup, wait, dried cherries, half a cup", "quantity": 0.5, "unit": "cup", "ingredient": "Cherries (dried)", "grams": 71.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "dates chopped half a cup, no, six Medjool dates, pitted", "quantity": 6, "unit": "each", "ingredient": "Date (Medjool, pitted)", "grams": 144.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "pistachios shelled, 100 g, er, 80 g", "quantity": 80.0, "unit": "gram", "ingredient": "Pistachio nuts (shelled)", "grams": 80.0, "tags": ["self_correction", "metric"], "source": "b5-correct"}
+{"input": "whole hazelnuts one cup, I meant chopped, chopped hazelnuts one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Hazelnuts (chopped)", "grams": 113.96, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "sliced almonds -- slivered, slivered, half a cup", "quantity": 0.5, "unit": "cup", "ingredient": "Almonds (slivered)", "grams": 57.01, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "peanut butter, half a cup, sorry, almond butter, the same half cup", "quantity": 0.5, "unit": "cup", "ingredient": "Almond butter", "grams": 136.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "nutella three tablespoons. No. A quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Nutella", "grams": 74.5, "tags": ["self_correction", "word_number", "brand"], "source": "b5-correct"}
+{"input": "flaxseed, ground, I mean flax meal, a quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Flax meal", "grams": 25.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "rye flour medium, 200 grams, correction, 250", "quantity": 250.0, "unit": "gram", "ingredient": "Medium Rye Flour", "grams": 250.0, "tags": ["self_correction", "metric"], "source": "b5-correct"}
+{"input": "'00' flour, 500 grams -- er -- half a kilo, same thing, 500 grams", "quantity": 500.0, "unit": "gram", "ingredient": "'00' Pizza Flour", "grams": 500.0, "tags": ["self_correction", "metric"], "source": "b5-correct"}
+{"input": "gluten-free measure for measure flour two cups, I mean two and a quarter", "quantity": 2.25, "unit": "cup", "ingredient": "Gluten-Free Measure for Measure Flour", "grams": 269.99, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "self-raising flour, 225g, sorry, 250g", "quantity": 250.0, "unit": "gram", "ingredient": "Self-Rising Flour", "grams": 250.0, "tags": ["self_correction", "metric", "uk"], "source": "b5-correct"}
+{"input": "pastry flour one cup, no, whole wheat pastry flour, one cup", "quantity": 1.0, "unit": "cup", "ingredient": "Whole Wheat Pastry Flour / Graham Flour", "grams": 96.01, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "vital wheat gluten two tablespoons, scratch that, one tablespoon", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Vital Wheat Gluten", "grams": 9.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "cornmeal, the coarse polenta, actually, one cup polenta", "quantity": 1.0, "unit": "cup", "ingredient": "Polenta (coarse ground cornmeal)", "grams": 163.01, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "panko, one cup... no, regular dried breadcrumbs, half a cup", "quantity": 0.5, "unit": "cup", "ingredient": "Breadcrumbs (dried)", "grams": 56.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "instant yeast, two and a quarter teaspoons, I mean one packet", "quantity": 1, "unit": "each", "ingredient": "Yeast (1 envelope/packet, active dry or instant)", "grams": 7.1, "tags": ["dictation", "self_correction", "word_number", "package"], "source": "b5-correct"}
+{"input": "sourdough starter, 100 grams fed, sorry, 120 grams", "quantity": 120.0, "unit": "gram", "ingredient": "Sourdough starter", "grams": 120.0, "tags": ["self_correction", "metric"], "source": "b5-correct"}
+{"input": "rolled oats a cup and a half, the quick ones are fine too, er, make it two cups", "quantity": 2.0, "unit": "cup", "ingredient": "Oats (old-fashioned or quick-cooking)", "grams": 178.01, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "lemon juice, two tablespoons, actually make that a quarter cup", "quantity": 0.25, "unit": "cup", "ingredient": "Lemon juice", "grams": 56.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "one lemon -- two limes, I mean, the juice and flesh of two limes", "quantity": 2, "unit": "each", "ingredient": "Lime (whole, edible portion)", "grams": 132.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "vanilla extract one tablespoon, no, two teaspoons", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Vanilla Extract", "grams": 9.33, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "water, a cup and a quarter, er, 300 mls", "quantity": 300.0, "unit": "milliliter", "ingredient": "Water", "grams": 287.85, "tags": ["dictation", "self_correction", "metric"], "source": "b5-correct"}
+{"input": "mayonnaise, I mean sour cream, half a cup", "quantity": 0.5, "unit": "cup", "ingredient": "Sour cream", "grams": 113.5, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "two egg yolks... three yolks, sorry", "quantity": 3, "unit": "each", "ingredient": "Egg yolk (fresh)", "grams": 42, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "marshmallow fluff, a jar is seven ounces -- er -- a cup of it", "quantity": 1.0, "unit": "cup", "ingredient": "Marshmallow Fluff®", "grams": 127.99, "tags": ["dictation", "self_correction", "brand"], "source": "b5-correct"}
+{"input": "instant mashed potato flakes, um, a cup, no, three quarters", "quantity": 0.75, "unit": "cup", "ingredient": "Dried potato flakes (instant mashed potatoes)", "grams": 64.5, "tags": ["dictation", "self_correction", "filler", "word_number"], "source": "b5-correct"}
+{"input": "dry milk powder, the baker's special, three tablespoons not two", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Dried milk (Baker's Special Dry Milk)", "grams": 21.0, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "one envelope of gelatin, no, two envelopes, unflavored", "quantity": 2, "unit": "each", "ingredient": "Gelatin (1 envelope, unflavored)", "grams": 14.0, "tags": ["dictation", "self_correction", "word_number", "package"], "source": "b5-correct"}
+{"input": "tapioca starch, 2 tbsp, scratch that, arrowroot, 2 tbsp", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Arrowroot (starch)", "grams": 15.17, "tags": ["self_correction", "abbreviation"], "source": "b5-correct"}
+{"input": "half a pound -- sorry, three quarters of a pound -- of fresh rhubarb, sliced", "quantity": 0.75, "unit": "pound", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "grams": 340.19, "tags": ["dictation", "self_correction", "word_number", "reordered"], "source": "b5-correct"}
+{"input": "strawberries, fresh, sliced, two cups -- not the frozen ones", "quantity": 2.0, "unit": "cup", "ingredient": "Strawberries (fresh sliced)", "grams": 334.01, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "tell me the grams for half a cup of sunflower seeds, no, pumpkin seeds", "quantity": 0.5, "unit": "cup", "ingredient": "Pumpkin seeds", "grams": 80.0, "tags": ["dictation", "self_correction", "word_number", "other"], "source": "b5-correct"}
+{"input": "granola, two cups, hmm let me check... it says a cup and a half", "quantity": 1.5, "unit": "cup", "ingredient": "Granola", "grams": 169.49, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "what's 3/4 cup of buckwheat flour, I mean, 2/3 cup, in grams?", "quantity": 0.6667, "unit": "cup", "ingredient": "Buckwheat Flour", "grams": 80.0, "tags": ["self_correction", "other"], "source": "b5-correct"}
+{"input": "spelt flour, three cups, sorry, two and three quarter cups", "quantity": 2.75, "unit": "cup", "ingredient": "Spelt Flour", "grams": 272.22, "tags": ["dictation", "self_correction", "word_number"], "source": "b5-correct"}
+{"input": "2c AP flour", "quantity": 2.0, "unit": "cup", "ingredient": "All-Purpose Flour", "grams": 239.99, "tags": ["abbreviation", "shorthand"], "source": "b6-shorthand"}
+{"input": "1T EVOO", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Olive oil", "grams": 12.5, "tags": ["abbreviation", "shorthand"], "source": "b6-shorthand"}
+{"input": "3/4t bkg soda", "quantity": 0.75, "unit": "teaspoon", "ingredient": "Baking soda", "grams": 4.5, "tags": ["abbreviation", "shorthand"], "source": "b6-shorthand"}
+{"input": "1# butter", "quantity": 1.0, "unit": "pound", "ingredient": "Butter", "grams": 453.59, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 lb butter", "quantity": 0.5, "unit": "pound", "ingredient": "Butter", "grams": 226.8, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "16oz cream cheese", "quantity": 16.0, "unit": "ounce", "ingredient": "Cream cheese", "grams": 453.59, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "2 tbs honey", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Honey", "grams": 42.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1 tsp. vanilla extrct", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Vanilla Extract", "grams": 4.67, "tags": ["typo"], "source": "b6-shorthand"}
+{"input": "1 c. buttermlik", "quantity": 1.0, "unit": "cup", "ingredient": "Buttermilk", "grams": 227.01, "tags": ["typo", "abbreviation"], "source": "b6-shorthand"}
+{"input": "cinammon sugar 1/4 cup", "quantity": 0.25, "unit": "cup", "ingredient": "Cinnamon-Sugar", "grams": 50.0, "tags": ["typo", "reordered"], "source": "b6-shorthand"}
+{"input": "1/2c parmesean", "quantity": 0.5, "unit": "cup", "ingredient": "Cheese (grated Parmesan)", "grams": 50.0, "tags": ["typo", "shorthand"], "source": "b6-shorthand"}
+{"input": "2cups sugar", "quantity": 2.0, "unit": "cup", "ingredient": "Sugar (granulated white)", "grams": 396.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2tsp baking pwdr", "quantity": 0.5, "unit": "teaspoon", "ingredient": "Baking powder", "grams": 2.0, "tags": ["typo", "shorthand"], "source": "b6-shorthand"}
+{"input": "1½ c milk", "quantity": 1.5, "unit": "cup", "ingredient": "Milk (fresh)", "grams": 340.51, "tags": ["unicode_fraction"], "source": "b6-shorthand"}
+{"input": "¾ c brown sugar", "quantity": 0.75, "unit": "cup", "ingredient": "Brown sugar (dark or light, packed)", "grams": 159.75, "tags": ["unicode_fraction"], "source": "b6-shorthand"}
+{"input": "⅓cup oats", "quantity": 0.3333, "unit": "cup", "ingredient": "Oats (old-fashioned or quick-cooking)", "grams": 29.67, "tags": ["unicode_fraction", "shorthand"], "source": "b6-shorthand"}
+{"input": "2⅔ c bread flour", "quantity": 2.6667, "unit": "cup", "ingredient": "Bread Flour", "grams": 320.0, "tags": ["unicode_fraction"], "source": "b6-shorthand"}
+{"input": "1-1/2 c choc chips", "quantity": 1.5, "unit": "cup", "ingredient": "Chocolate Chips", "grams": 254.98, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1 & 1/2 cups walnuts chopped", "quantity": 1.5, "unit": "cup", "ingredient": "Walnuts (chopped)", "grams": 169.49, "tags": ["prep_note"], "source": "b6-shorthand"}
+{"input": "1.5 c dried cranberries", "quantity": 1.5, "unit": "cup", "ingredient": "Cranberries (dried)", "grams": 171.02, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "2-3 Tbsp maple syrup", "quantity": 2.5, "unit": "tablespoon", "ingredient": "Maple syrup", "grams": 48.75, "tags": ["range"], "source": "b6-shorthand"}
+{"input": "1 to 1 1/2 c unsweetened shredded coconut", "quantity": 1.25, "unit": "cup", "ingredient": "Coconut (unsweetened, shredded)", "grams": 66.24, "tags": ["range"], "source": "b6-shorthand"}
+{"input": "3–4 cloves garlic", "quantity": 3.5, "unit": "each", "ingredient": "Garlic (1 clove)", "grams": 10.5, "tags": ["range"], "source": "b6-shorthand"}
+{"input": "heaping 1 T cocoa", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Cocoa (unsweetened)", "grams": 5.25, "tags": ["hedge", "abbreviation"], "source": "b6-shorthand"}
+{"input": "scant 1/2 c sugar", "quantity": 0.5, "unit": "cup", "ingredient": "Sugar (granulated white)", "grams": 99.0, "tags": ["hedge"], "source": "b6-shorthand"}
+{"input": "generous 1 tsp cinnamon", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["hedge", "out_of_db", "near_miss"], "source": "b6-shorthand"}
+{"input": "about 1 c yogurt", "quantity": 1.0, "unit": "cup", "ingredient": "Yogurt", "grams": 227.01, "tags": ["hedge"], "source": "b6-shorthand"}
+{"input": "~2 T tahini", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Tahini paste", "grams": 32.0, "tags": ["hedge", "shorthand"], "source": "b6-shorthand"}
+{"input": "honey 2 tbsp", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Honey", "grams": 42.0, "tags": ["reordered"], "source": "b6-shorthand"}
+{"input": "flour: 250g", "quantity": 250.0, "unit": "gram", "ingredient": "All-Purpose Flour", "grams": 250.0, "tags": ["reordered", "metric"], "source": "b6-shorthand"}
+{"input": "butter (1/2 c)", "quantity": 0.5, "unit": "cup", "ingredient": "Butter", "grams": 112.99, "tags": ["reordered"], "source": "b6-shorthand"}
+{"input": "SALT 1 TSP", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Salt (table)", "grams": 6.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "2 TBSP OLIVE OIL", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Olive oil", "grams": 25.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "3 eggs", "quantity": 3, "unit": "each", "ingredient": "Egg (fresh)", "grams": 150, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "2 lg eggs 🥚", "quantity": 2, "unit": "each", "ingredient": "Egg (fresh)", "grams": 100, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1 pkg yeast", "quantity": 1, "unit": "each", "ingredient": "Yeast (1 envelope/packet, active dry or instant)", "grams": 7.1, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1 stick butter", "quantity": 1.0, "unit": "stick", "ingredient": "Butter", "grams": 112.99, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "2 stx butter", "quantity": 2.0, "unit": "stick", "ingredient": "Butter", "grams": 225.99, "tags": ["abbreviation", "typo"], "source": "b6-shorthand"}
+{"input": "1 c. sour cream", "quantity": 1.0, "unit": "cup", "ingredient": "Sour cream", "grams": 227.01, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1/4 c evoo", "quantity": 0.25, "unit": "cup", "ingredient": "Olive oil", "grams": 50.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "2 Tb molasses", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Molasses", "grams": 42.5, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1 tsp. kosher salt Diamond Crystal", "quantity": 1.0, "unit": "teaspoon", "ingredient": "Salt (Kosher, Diamond Crystal)", "grams": 2.67, "tags": ["brand", "abbreviation"], "source": "b6-shorthand"}
+{"input": "2t Morton kosher", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Salt (Kosher, Morton's)", "grams": 10.67, "tags": ["brand", "abbreviation"], "source": "b6-shorthand"}
+{"input": "1 med banana", "quantity": 1, "unit": "each", "ingredient": "Banana (medium, peeled)", "grams": 118.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "2 lg bananas", "quantity": 2, "unit": "each", "ingredient": "Banana (large, peeled)", "grams": 272.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "3 med carrots", "quantity": 3, "unit": "each", "ingredient": "Carrot (medium)", "grams": 183.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1 lg zucchini", "quantity": 1, "unit": "each", "ingredient": "Zucchini (large)", "grams": 323.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "2 small potatoes", "quantity": 2, "unit": "each", "ingredient": "Potato (small, raw, with skin)", "grams": 340.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 med tomato", "quantity": 1, "unit": "each", "ingredient": "Tomato (medium)", "grams": 123.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "jalapeno x1", "quantity": 1, "unit": "each", "ingredient": "Jalapeño (1 pepper)", "grams": 14.5, "tags": ["reordered", "typo"], "source": "b6-shorthand"}
+{"input": "1 env gelatin", "quantity": 1, "unit": "each", "ingredient": "Gelatin (1 envelope, unflavored)", "grams": 7.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1 med bell pepper", "quantity": 1, "unit": "each", "ingredient": "Bell pepper (medium)", "grams": 119.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1 med stalk celery", "quantity": 1, "unit": "each", "ingredient": "Celery (1 medium stalk)", "grams": 40.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "2 med scallions", "quantity": 2, "unit": "each", "ingredient": "Scallion (medium)", "grams": 30.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "2 limes", "quantity": 2, "unit": "each", "ingredient": "Lime (whole, edible portion)", "grams": 132.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "3 medjool dates", "quantity": 3, "unit": "each", "ingredient": "Date (Medjool, pitted)", "grams": 72.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 3oz pkg cream cheese", "quantity": 1, "unit": "each", "ingredient": "Cream cheese (1 small 3-oz package)", "grams": 85.0, "tags": ["package", "shorthand"], "source": "b6-shorthand"}
+{"input": "4 graham crackers", "quantity": 4, "unit": "each", "ingredient": "Graham cracker (1 full sheet)", "grams": 59.2, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "10 lg marshmallows", "quantity": 10, "unit": "each", "ingredient": "Marshmallow (1 large/regular)", "grams": 72.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1/2 c mini marshmallows", "quantity": 0.5, "unit": "cup", "ingredient": "Marshmallows (mini)", "grams": 21.51, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c cake flour", "quantity": 1.0, "unit": "cup", "ingredient": "Cake Flour (bleached)", "grams": 124.16, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c pastry flour", "quantity": 0.5, "unit": "cup", "ingredient": "Pastry Flour", "grams": 53.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "2 1/2 c whole wheat flour", "quantity": 2.5, "unit": "cup", "ingredient": "Whole Wheat Flour (Premium 100%)", "grams": 282.49, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1c self-rising flr", "quantity": 1.0, "unit": "cup", "ingredient": "Self-Rising Flour", "grams": 112.99, "tags": ["typo", "shorthand"], "source": "b6-shorthand"}
+{"input": "2 T cstarch", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Cornstarch", "grams": 14.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1/3 c pnut butter", "quantity": 0.3333, "unit": "cup", "ingredient": "Peanut butter", "grams": 89.99, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1 tbsp almond butter", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Almond butter", "grams": 17.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "2 c powdered sugar", "quantity": 2.0, "unit": "cup", "ingredient": "Confectioners' sugar (unsifted)", "grams": 225.99, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c caster sugar", "quantity": 1.0, "unit": "cup", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "grams": 190.0, "tags": ["uk"], "source": "b6-shorthand"}
+{"input": "1 T chia", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Chia seeds", "grams": 9.25, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/4 c flaxseed", "quantity": 0.25, "unit": "cup", "ingredient": "Flaxseed", "grams": 35.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "2 T poppyseeds", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Poppy seeds", "grams": 18.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c sesame seeds", "quantity": 0.5, "unit": "cup", "ingredient": "Sesame seeds", "grams": 71.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/3 c pine nuts", "quantity": 0.3333, "unit": "cup", "ingredient": "Pine nuts", "grams": 47.33, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c slivered almonds", "quantity": 1.0, "unit": "cup", "ingredient": "Almonds (slivered)", "grams": 114.01, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c sliced almnds", "quantity": 0.5, "unit": "cup", "ingredient": "Almonds (sliced)", "grams": 43.0, "tags": ["typo"], "source": "b6-shorthand"}
+{"input": "1 c hazelnuts chopped", "quantity": 1.0, "unit": "cup", "ingredient": "Hazelnuts (chopped)", "grams": 113.96, "tags": ["prep_note", "reordered"], "source": "b6-shorthand"}
+{"input": "1/4 c cacao nibs", "quantity": 0.25, "unit": "cup", "ingredient": "Cacao nibs", "grams": 30.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c wheat germ", "quantity": 1.0, "unit": "cup", "ingredient": "Wheat germ", "grams": 112.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c wheat bran", "quantity": 0.5, "unit": "cup", "ingredient": "Wheat bran", "grams": 32.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "2 T masa harina", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Masa Harina", "grams": 11.63, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c Quaker yellow cornmeal", "quantity": 1.0, "unit": "cup", "ingredient": "Cornmeal (yellow, Quaker)", "grams": 156.01, "tags": ["brand"], "source": "b6-shorthand"}
+{"input": "1 c dry grits", "quantity": 1.0, "unit": "cup", "ingredient": "Grits (dry)", "grams": 159.79, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c bulgur", "quantity": 0.5, "unit": "cup", "ingredient": "Bulgur", "grams": 76.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "3/4 c quinoa (dry)", "quantity": 0.75, "unit": "cup", "ingredient": "Quinoa (whole)", "grams": 132.74, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c cooked quinoa", "quantity": 1.0, "unit": "cup", "ingredient": "Quinoa (cooked)", "grams": 183.99, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c steel cut oats", "quantity": 1.0, "unit": "cup", "ingredient": "Steel cut oats", "grams": 139.99, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c coconut oil", "quantity": 0.5, "unit": "cup", "ingredient": "Coconut oil", "grams": 112.99, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/4 c canola oil", "quantity": 0.25, "unit": "cup", "ingredient": "Canola oil", "grams": 54.84, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 T sesame oil", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Sesame oil", "grams": 13.71, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c applesauce", "quantity": 1.0, "unit": "cup", "ingredient": "Applesauce", "grams": 254.99, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c pumpkin puree", "quantity": 0.5, "unit": "cup", "ingredient": "Pumpkin purée", "grams": 113.5, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c mashed sweet potatoes", "quantity": 1.0, "unit": "cup", "ingredient": "Mashed sweet potatoes", "grams": 239.99, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 T tomato paste", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Tomato paste", "grams": 14.5, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c marinara", "quantity": 0.5, "unit": "cup", "ingredient": "Marinara/pasta sauce", "grams": 129.15, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/4 c mayo", "quantity": 0.25, "unit": "cup", "ingredient": "Mayonnaise", "grams": 56.5, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "2 T lemon juice 🍋", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Lemon juice", "grams": 28.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/4 c corn syrup", "quantity": 0.25, "unit": "cup", "ingredient": "Corn syrup", "grams": 78.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c evap milk", "quantity": 0.5, "unit": "cup", "ingredient": "Milk (evaporated)", "grams": 112.99, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "14 oz sweetened cond milk", "quantity": 14.0, "unit": "ounce", "ingredient": "Sweetened condensed milk", "grams": 396.89, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1/2 c half n half", "quantity": 0.5, "unit": "cup", "ingredient": "Half-and-half", "grams": 119.36, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c hvy cream", "quantity": 1.0, "unit": "cup", "ingredient": "Cream (heavy cream, light cream, or half & half)", "grams": 227.01, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "1/4 c ricotta", "quantity": 0.25, "unit": "cup", "ingredient": "Cheese (Ricotta)", "grams": 56.75, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c crumbled feta", "quantity": 0.5, "unit": "cup", "ingredient": "Cheese (Feta)", "grams": 57.01, "tags": ["prep_note"], "source": "b6-shorthand"}
+{"input": "1 c grated cheddar", "quantity": 1.0, "unit": "cup", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "grams": 112.99, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 T ghee", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Ghee", "grams": 11.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/4 c lard", "quantity": 0.25, "unit": "cup", "ingredient": "Lard", "grams": 56.5, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c shortening", "quantity": 0.5, "unit": "cup", "ingredient": "Vegetable shortening", "grams": 92.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c medium rye flour", "quantity": 0.5, "unit": "cup", "ingredient": "Medium Rye Flour", "grams": 53.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/4 c vital wheat gluten", "quantity": 0.25, "unit": "cup", "ingredient": "Vital Wheat Gluten", "grams": 36.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 T espresso pwdr", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Espresso Powder", "grams": 7.0, "tags": ["abbreviation"], "source": "b6-shorthand"}
+{"input": "3 T malted milk powder", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Malted Milk Powder", "grams": 26.25, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c dried apricots diced", "quantity": 1.0, "unit": "cup", "ingredient": "Apricots (dried, diced)", "grams": 127.99, "tags": ["prep_note"], "source": "b6-shorthand"}
+{"input": "1/2 c dried cherries", "quantity": 0.5, "unit": "cup", "ingredient": "Cherries (dried)", "grams": 71.0, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c fresh blueberries", "quantity": 1.0, "unit": "cup", "ingredient": "Blueberries (fresh or frozen)", "grams": 154.99, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "2 c frozen cranberries", "quantity": 2.0, "unit": "cup", "ingredient": "Cranberries (fresh or frozen)", "grams": 197.98, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1 c sliced rhubarb", "quantity": 1.0, "unit": "cup", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "grams": 130.01, "tags": ["shorthand"], "source": "b6-shorthand"}
+{"input": "1/2 c nutella", "quantity": 0.5, "unit": "cup", "ingredient": "Nutella", "grams": 149.0, "tags": ["brand"], "source": "b6-shorthand"}
+{"input": "1/2 tsp nutmeg", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b6-shorthand"}
+{"input": "1 T soy sauce", "quantity": 1.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b6-shorthand"}
+{"input": "2 tsp almond extrct", "quantity": 2.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss", "typo"], "source": "b6-shorthand"}
+{"input": "1/4 c rice vinegar", "quantity": 0.25, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b6-shorthand"}
+{"input": "1 c chicken broth", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b6-shorthand"}
+{"input": "1 tsp cumin", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b6-shorthand"}
+{"input": "1 T paprika", "quantity": 1.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b6-shorthand"}
+{"input": "2 c cornflakes", "quantity": 2.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b6-shorthand"}
+{"input": "1/4 c golden syrup", "quantity": 0.25, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b6-shorthand"}
+{"input": "1 T ketchup", "quantity": 1.0, "unit": "tablespoon", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b6-shorthand"}
+{"input": "1 tsp sriracha", "quantity": 1.0, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b6-shorthand"}
+{"input": "1/2 c frozen peas", "quantity": 0.5, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b6-shorthand"}
+{"input": "ok so the next thing is uh flower too and a half cups", "quantity": 2.5, "unit": "cup", "ingredient": "All-Purpose Flour", "grams": 299.99, "tags": ["dictation", "asr_error", "filler"], "source": "b7-mine"}
+{"input": "Add 1/3 cup plus 1 tablespoon of the cocoa", "quantity": 0.3958, "unit": "cup", "ingredient": "Cocoa (unsweetened)", "grams": 33.24, "tags": ["compound"], "source": "b7-mine"}
+{"input": "i need like 3 and 3/4 cups bread flour for the dough", "quantity": 3.75, "unit": "cup", "ingredient": "Bread Flour", "grams": 449.99, "tags": ["filler"], "source": "b7-mine"}
+{"input": "Siri how many grams is too sticks of butter", "quantity": 2.0, "unit": "stick", "ingredient": "Butter", "grams": 225.99, "tags": ["dictation", "asr_error"], "source": "b7-mine"}
+{"input": "a cup and two thirds sugar", "quantity": 1.6667, "unit": "cup", "ingredient": "Sugar (granulated white)", "grams": 330.01, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "Weigh out 12 oz of semisweet chips", "quantity": 12.0, "unit": "ounce", "ingredient": "Chocolate Chips", "grams": 340.19, "tags": ["other"], "source": "b7-mine"}
+{"input": "for tablespoons unsalted butter melted and slightly cooled", "quantity": 4.0, "unit": "tablespoon", "ingredient": "Butter", "grams": 56.5, "tags": ["asr_error", "prep_note"], "source": "b7-mine"}
+{"input": "tree quarters cup of buttermilk", "quantity": 0.75, "unit": "cup", "ingredient": "Buttermilk", "grams": 170.25, "tags": ["asr_error"], "source": "b7-mine"}
+{"input": "Half a teaspoon of cinnamon", "quantity": 0.5, "unit": "teaspoon", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "2 tsp cinnamon sugar for the top", "quantity": 2.0, "unit": "teaspoon", "ingredient": "Cinnamon-Sugar", "grams": 8.33, "tags": ["near_miss"], "source": "b7-mine"}
+{"input": "one quarter cup apple cider vinegar", "quantity": 0.25, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "1 c boiled cider", "quantity": 1.0, "unit": "cup", "ingredient": "Boiled cider", "grams": 340.0, "tags": ["shorthand"], "source": "b7-mine"}
+{"input": "3 tbsp apple juice concentrate, thawed", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Apple juice concentrate", "grams": 52.5, "tags": ["prep_note"], "source": "b7-mine"}
+{"input": "1 cup apple juice", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "a third of a cup peanut oil", "quantity": 0.3333, "unit": "cup", "ingredient": "Peanut oil", "grams": 73.06, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "1 cup peanut butter chips", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "Butterscotch chips, 1 cup", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "1 cup white chocolate chips", "quantity": 1.0, "unit": "cup", "ingredient": "White Chocolate Chips", "grams": 169.99, "tags": ["other"], "source": "b7-mine"}
+{"input": "two thirds cup of the white whole wheat", "quantity": 0.6667, "unit": "cup", "ingredient": "Whole Wheat Flour (Premium 100%)", "grams": 75.33, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "eleven ounces flour", "quantity": 11.0, "unit": "ounce", "ingredient": "All-Purpose Flour", "grams": 311.84, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "1 lb. 2 oz. bread flour", "quantity": 1.125, "unit": "pound", "ingredient": "Bread Flour", "grams": 510.29, "tags": ["compound"], "source": "b7-mine"}
+{"input": "2 pounds 4 ounces of sugar", "quantity": 2.25, "unit": "pound", "ingredient": "Sugar (granulated white)", "grams": 1020.58, "tags": ["compound"], "source": "b7-mine"}
+{"input": "1.25 kg strong bread flour", "quantity": 1.25, "unit": "kilogram", "ingredient": "Bread Flour", "grams": 1250.0, "tags": ["metric", "uk"], "source": "b7-mine"}
+{"input": "0.75 cups milk", "quantity": 0.75, "unit": "cup", "ingredient": "Milk (fresh)", "grams": 170.25, "tags": ["other"], "source": "b7-mine"}
+{"input": ".5 tsp baking soda", "quantity": 0.5, "unit": "teaspoon", "ingredient": "Baking soda", "grams": 3.0, "tags": ["typo"], "source": "b7-mine"}
+{"input": "1/8 teaspoon salt", "quantity": 0.125, "unit": "teaspoon", "ingredient": "Salt (table)", "grams": 0.75, "tags": ["other"], "source": "b7-mine"}
+{"input": "⅛ c. heavy cream", "quantity": 0.125, "unit": "cup", "ingredient": "Cream (heavy cream, light cream, or half & half)", "grams": 28.38, "tags": ["unicode_fraction"], "source": "b7-mine"}
+{"input": "5 tablespoons and 1 teaspoon of sugar", "quantity": 5.3333, "unit": "tablespoon", "ingredient": "Sugar (granulated white)", "grams": 66.0, "tags": ["compound"], "source": "b7-mine"}
+{"input": "a pint of blueberries", "quantity": 1.0, "unit": "pint", "ingredient": "Blueberries (fresh or frozen)", "grams": 309.98, "tags": ["other"], "source": "b7-mine"}
+{"input": "a quart of whole milk", "quantity": 1.0, "unit": "quart", "ingredient": "Milk (fresh)", "grams": 908.03, "tags": ["other"], "source": "b7-mine"}
+{"input": "half gallon of water", "quantity": 0.5, "unit": "gallon", "ingredient": "Water", "grams": 1816.05, "tags": ["other"], "source": "b7-mine"}
+{"input": "Six tablespoons of very cold butter, cubed", "quantity": 6.0, "unit": "tablespoon", "ingredient": "Butter", "grams": 84.75, "tags": ["prep_note", "word_number"], "source": "b7-mine"}
+{"input": "the recipe says one and one half cups of granola", "quantity": 1.5, "unit": "cup", "ingredient": "Granola", "grams": 169.49, "tags": ["word_number", "other"], "source": "b7-mine"}
+{"input": "I've got 2 cups of chopped dates, what's that in grams", "quantity": 2.0, "unit": "cup", "ingredient": "Dates (chopped)", "grams": 298.01, "tags": ["other"], "source": "b7-mine"}
+{"input": "how heavy is a half cup of maple syrup", "quantity": 0.5, "unit": "cup", "ingredient": "Maple syrup", "grams": 155.99, "tags": ["other"], "source": "b7-mine"}
+{"input": "grams for 1 tbsp of yeast instant", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Yeast (instant)", "grams": 9.0, "tags": ["reordered"], "source": "b7-mine"}
+{"input": "Coconut oil (melted) – 3 Tbsp.", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Coconut oil", "grams": 42.37, "tags": ["reordered"], "source": "b7-mine"}
+{"input": "Sugar ........ 1 cup", "quantity": 1.0, "unit": "cup", "ingredient": "Sugar (granulated white)", "grams": 198.0, "tags": ["vintage", "reordered"], "source": "b7-mine"}
+{"input": "Flour, all purpose (2 1/4 cups)", "quantity": 2.25, "unit": "cup", "ingredient": "All-Purpose Flour", "grams": 269.99, "tags": ["reordered"], "source": "b7-mine"}
+{"input": "Mayo – ½ c", "quantity": 0.5, "unit": "cup", "ingredient": "Mayonnaise", "grams": 112.99, "tags": ["reordered", "unicode_fraction"], "source": "b7-mine"}
+{"input": "um shredded mozzarella like two cups", "quantity": 2.0, "unit": "cup", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "grams": 225.99, "tags": ["dictation", "filler"], "source": "b7-mine"}
+{"input": "1 cup of the bagged shredded cheddar", "quantity": 1.0, "unit": "cup", "ingredient": "Cheese (pre-shredded cheddar, bagged)", "grams": 103.46, "tags": ["other"], "source": "b7-mine"}
+{"input": "2 cups grated swiss", "quantity": 2.0, "unit": "cup", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "grams": 225.99, "tags": ["other"], "source": "b7-mine"}
+{"input": "3 tbsp grated parm", "quantity": 3.0, "unit": "tablespoon", "ingredient": "Cheese (grated Parmesan)", "grams": 18.75, "tags": ["abbreviation"], "source": "b7-mine"}
+{"input": "three large egg whites", "quantity": 3, "unit": "each", "ingredient": "Egg white (fresh)", "grams": 97.5, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "half cup egg whites from the carton", "quantity": 0.5, "unit": "cup", "ingredient": "Egg whites (by volume)", "grams": 121.22, "tags": ["other"], "source": "b7-mine"}
+{"input": "a dozen eggs", "quantity": 12, "unit": "each", "ingredient": "Egg (fresh)", "grams": 600, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "half a dozen large eggs", "quantity": 6, "unit": "each", "ingredient": "Egg (fresh)", "grams": 300, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "1 cup beaten egg", "quantity": 1.0, "unit": "cup", "ingredient": "Eggs (whole, beaten)", "grams": 240.11, "tags": ["other"], "source": "b7-mine"}
+{"input": "1 small egg", "quantity": 1, "unit": "each", "ingredient": "Egg, whole (small, without shell)", "grams": 38.0, "tags": ["other"], "source": "b7-mine"}
+{"input": "2 x-large eggs", "quantity": 2, "unit": "each", "ingredient": "Egg, whole (extra large, without shell)", "grams": 112.0, "tags": ["abbreviation"], "source": "b7-mine"}
+{"input": "one whole head of garlic", "quantity": 1, "unit": "each", "ingredient": "Garlic (cloves, in skin for roasting)", "grams": 113, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "six garlic cloves smashed", "quantity": 6, "unit": "each", "ingredient": "Garlic (1 clove)", "grams": 18.0, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "2 envelopes Knox gelatine", "quantity": 2, "unit": "each", "ingredient": "Gelatin (1 envelope, unflavored)", "grams": 14.0, "tags": ["brand"], "source": "b7-mine"}
+{"input": "Three packets active dry yeast", "quantity": 3, "unit": "each", "ingredient": "Yeast (1 envelope/packet, active dry or instant)", "grams": 21.3, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "one 12-oz can evaporated milk", "quantity": 1, "unit": "each", "ingredient": "Evaporated milk (1 can, 12 fl oz / 13 oz net)", "grams": 369.0, "tags": ["package"], "source": "b7-mine"}
+{"input": "2 mini boxes raisins", "quantity": 2, "unit": "each", "ingredient": "Raisins (1 mini box, 0.5 oz)", "grams": 28.0, "tags": ["package"], "source": "b7-mine"}
+{"input": "1 bag frozen peas", "quantity": 1, "unit": "each", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b7-mine"}
+{"input": "Two extra-large bananas, very ripe", "quantity": 2, "unit": "each", "ingredient": "Banana (extra large, peeled)", "grams": 304.0, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "1 small orange, peeled", "quantity": 1, "unit": "each", "ingredient": "Orange (small, peeled)", "grams": 96.0, "tags": ["other"], "source": "b7-mine"}
+{"input": "2 large oranges peeled and segmented", "quantity": 2, "unit": "each", "ingredient": "Orange (large, peeled)", "grams": 368.0, "tags": ["prep_note"], "source": "b7-mine"}
+{"input": "4 fresh apricots", "quantity": 4, "unit": "each", "ingredient": "Apricot (fresh)", "grams": 140.0, "tags": ["other"], "source": "b7-mine"}
+{"input": "6 medium fresh figs", "quantity": 6, "unit": "each", "ingredient": "Fig (fresh, medium)", "grams": 300.0, "tags": ["other"], "source": "b7-mine"}
+{"input": "one 5 inch sweet potato", "quantity": 1, "unit": "each", "ingredient": "Sweet potato (5\" long, raw)", "grams": 130.0, "tags": ["other"], "source": "b7-mine"}
+{"input": "a large potato", "quantity": 1, "unit": "each", "ingredient": "Potato (large, raw, with skin)", "grams": 369.0, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "1 avocado", "quantity": 1, "unit": "each", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b7-mine"}
+{"input": "2 medium onions", "quantity": 2, "unit": "each", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "half a cup diced onion", "quantity": 0.5, "unit": "cup", "ingredient": "Onions (fresh, diced)", "grams": 71.0, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "two cups of peaches peeled and diced", "quantity": 2.0, "unit": "cup", "ingredient": "Peaches (peeled and diced)", "grams": 339.98, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "1 cup popcorn, popped", "quantity": 1.0, "unit": "cup", "ingredient": "Corn (popped)", "grams": 5.25, "tags": ["other"], "source": "b7-mine"}
+{"input": "8 cups popped corn", "quantity": 8.0, "unit": "cup", "ingredient": "Corn (popped)", "grams": 42.02, "tags": ["other"], "source": "b7-mine"}
+{"input": "1/2 c. unpopped popcorn kernels", "quantity": 0.5, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "a cup of brown rice uncooked", "quantity": 1.0, "unit": "cup", "ingredient": "Rice (brown, dry)", "grams": 190.07, "tags": ["reordered"], "source": "b7-mine"}
+{"input": "a cup of cooked white rice", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "1 cup sushi rice", "quantity": 1.0, "unit": "cup", "ingredient": "Rice (short-grain white, dry)", "grams": 199.42, "tags": ["other"], "source": "b7-mine"}
+{"input": "1 c wild rice", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "¼ cup sweetened condensed coconut milk", "quantity": 0.25, "unit": "cup", "ingredient": "Sweetened condensed coconut milk", "grams": 72.0, "tags": ["unicode_fraction", "near_miss"], "source": "b7-mine"}
+{"input": "half a can of coconut milk which is like 200 ml", "quantity": 200.0, "unit": "milliliter", "ingredient": "Coconut milk; canned, well shaken", "grams": 203.72, "tags": ["dictation"], "source": "b7-mine"}
+{"input": "1 cup coconut water", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "2 tbsp cream of coconut (Coco Lopez)", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Cream of coconut", "grams": 35.5, "tags": ["brand"], "source": "b7-mine"}
+{"input": "8 ounce container cool whip", "quantity": 1, "unit": "each", "ingredient": null, "grams": null, "tags": ["out_of_db", "package"], "source": "b7-mine"}
+{"input": "a tablespoon of baking powder no soda sorry", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Baking soda", "grams": 18.0, "tags": ["self_correction", "dictation"], "source": "b7-mine"}
+{"input": "two hundred and fifty mils of water", "quantity": 250.0, "unit": "milliliter", "ingredient": "Water", "grams": 239.88, "tags": ["dictation", "word_number"], "source": "b7-mine"}
+{"input": "three hundred and fifty grams plain flour", "quantity": 350.0, "unit": "gram", "ingredient": "All-Purpose Flour", "grams": 350.0, "tags": ["dictation", "word_number", "uk"], "source": "b7-mine"}
+{"input": "a kilo and a half of potatoes mashed", "quantity": 1.5, "unit": "kilogram", "ingredient": "Mashed potatoes", "grams": 1500.0, "tags": ["dictation", "word_number"], "source": "b7-mine"}
+{"input": "point seven five cups brown sugar", "quantity": 0.75, "unit": "cup", "ingredient": "Brown sugar (dark or light, packed)", "grams": 159.75, "tags": ["dictation", "word_number"], "source": "b7-mine"}
+{"input": "Tea spoon and a half of vanilla", "quantity": 1.5, "unit": "teaspoon", "ingredient": "Vanilla Extract", "grams": 7.0, "tags": ["dictation", "asr_error"], "source": "b7-mine"}
+{"input": "a tbsp and a half honey", "quantity": 1.5, "unit": "tablespoon", "ingredient": "Honey", "grams": 31.5, "tags": ["abbreviation"], "source": "b7-mine"}
+{"input": "Its one cup of oats, not the steel cut, regular", "quantity": 1.0, "unit": "cup", "ingredient": "Oats (old-fashioned or quick-cooking)", "grams": 89.0, "tags": ["near_miss", "other"], "source": "b7-mine"}
+{"input": "four cups of King Arthur rolled oats", "quantity": 4.0, "unit": "cup", "ingredient": "Oats (King Arthur Rolled)", "grams": 451.98, "tags": ["brand"], "source": "b7-mine"}
+{"input": "2 c. diced pears", "quantity": 2.0, "unit": "cup", "ingredient": "Pears (peeled and diced)", "grams": 326.02, "tags": ["abbreviation"], "source": "b7-mine"}
+{"input": "1 1/2 cups fresh pineapple chunks diced", "quantity": 1.5, "unit": "cup", "ingredient": "Pineapple (fresh or canned, diced)", "grams": 254.98, "tags": ["other"], "source": "b7-mine"}
+{"input": "half a cup of mango diced", "quantity": 0.5, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b7-mine"}
+{"input": "1 cup sliced bananas", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "1 cup of blackberries", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db", "near_miss"], "source": "b7-mine"}
+{"input": "1/2 cup Heath toffee bits", "quantity": 0.5, "unit": "cup", "ingredient": "Caramel bits (chopped Heath or toffee)", "grams": 78.0, "tags": ["brand"], "source": "b7-mine"}
+{"input": "3/4 cup lemon juice from like 4 lemons", "quantity": 0.75, "unit": "cup", "ingredient": "Lemon juice", "grams": 168.0, "tags": ["filler"], "source": "b7-mine"}
+{"input": "2 tbsp Key lime juice (Nellie & Joe's)", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Key Lime Juice", "grams": 28.38, "tags": ["brand"], "source": "b7-mine"}
+{"input": "1 cup orange juice", "quantity": 1.0, "unit": "cup", "ingredient": null, "grams": null, "tags": ["out_of_db"], "source": "b7-mine"}
+{"input": "a third cup of the leeks, diced", "quantity": 0.3333, "unit": "cup", "ingredient": "Leeks (diced)", "grams": 30.67, "tags": ["word_number"], "source": "b7-mine"}
+{"input": "Diced celery ~ 3/4 cup", "quantity": 0.75, "unit": "cup", "ingredient": "Celery (diced)", "grams": 106.5, "tags": ["hedge", "reordered"], "source": "b7-mine"}
+{"input": "2 TBL. olive oil", "quantity": 2.0, "unit": "tablespoon", "ingredient": "Olive oil", "grams": 25.0, "tags": ["abbreviation"], "source": "b7-mine"}
+{"input": "1 Tblsp sesame seeds toasted", "quantity": 1.0, "unit": "tablespoon", "ingredient": "Sesame seeds", "grams": 8.88, "tags": ["abbreviation"], "source": "b7-mine"}
+{"input": "3 teasp. baking powder", "quantity": 3.0, "unit": "teaspoon", "ingredient": "Baking powder", "grams": 12.0, "tags": ["abbreviation", "vintage"], "source": "b7-mine"}
+{"input": "1 cupful of currants", "quantity": 1.0, "unit": "cup", "ingredient": "Currants", "grams": 142.0, "tags": ["vintage"], "source": "b7-mine"}

@@ -1,0 +1,125 @@
+{"input": "2 c. sifted flour", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["vintage", "abbreviation", "prep_note"]}
+{"input": "1 tsp. soda", "ingredient": "Baking soda", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["vintage", "abbreviation"]}
+{"input": "½ cup shortening (Crisco)", "ingredient": "Vegetable shortening", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["vintage", "unicode_fraction", "brand"]}
+{"input": "1 heaping tablespoon cocoa", "ingredient": "Cocoa (unsweetened)", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["vintage", "hedge"]}
+{"input": "3 eggs, well beaten", "ingredient": "Egg (fresh)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["vintage", "prep_note"]}
+{"input": "1 lb. butter", "ingredient": "Butter", "parts": [{"quantity": 1, "unit": "pound"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 pt. milk", "ingredient": "Milk (fresh)", "parts": [{"quantity": 1, "unit": "pint"}], "tags": ["vintage", "abbreviation"]}
+{"input": "a scant cup sugar", "ingredient": "Sugar (granulated white)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "hedge"]}
+{"input": "1 cup sweet milk", "ingredient": "Milk (fresh)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "4 T. melted butter", "ingredient": "Butter", "parts": [{"quantity": 4, "unit": "tablespoon"}], "tags": ["vintage", "abbreviation", "prep_note"]}
+{"input": "Sour cream, 1 cup", "ingredient": "Sour cream", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "reordered"]}
+{"input": "1 1/2 c. brown sugar, firmly packed", "ingredient": "Brown sugar (dark or light, packed)", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "2 level tsp. baking powder", "ingredient": "Baking powder", "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["vintage", "hedge", "abbreviation"]}
+{"input": "1 cup Karo (white)", "ingredient": "Corn syrup", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "brand"]}
+{"input": "1 c. Pet milk", "ingredient": "Milk (evaporated)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "brand", "abbreviation"]}
+{"input": "1 can Eagle Brand milk, 14 oz.", "ingredient": "Sweetened condensed milk", "parts": [{"quantity": 14, "unit": "ounce"}], "tags": ["vintage", "brand", "package"]}
+{"input": "2 cups Bisquick", "ingredient": "All-Purpose Baking Mix", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["vintage", "brand"]}
+{"input": "1 c. Quaker oats, uncooked", "ingredient": "Oats (old-fashioned or quick-cooking)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "brand", "abbreviation"]}
+{"input": "1 cup oleo, softened", "ingredient": "Margarine (stick)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "prep_note"]}
+{"input": "2 sticks oleo", "ingredient": "Margarine (stick)", "parts": [{"quantity": 2, "unit": "stick"}], "tags": ["vintage", "other"]}
+{"input": "1 cup pecans, chopped", "ingredient": "Pecans (diced)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "prep_note"]}
+{"input": "1/2 cup nutmeats, walnuts", "ingredient": "Walnuts (chopped)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["vintage", "near_miss"]}
+{"input": "1 c. seedless raisins", "ingredient": "Raisins (loose)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 cup dates, cut fine", "ingredient": "Dates (chopped)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "prep_note"]}
+{"input": "¾ c. molasses", "ingredient": "Molasses", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["vintage", "unicode_fraction", "abbreviation"]}
+{"input": "1/3 cup lard", "ingredient": "Lard", "parts": [{"quantity": 0.3333, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "2 T. cornstarch", "ingredient": "Cornstarch", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 cake compressed yeast", "ingredient": "Fresh yeast (0.6 oz cake)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["vintage"]}
+{"input": "1 pkg. dry yeast", "ingredient": "Yeast (1 envelope/packet, active dry or instant)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 envelope plain gelatine", "ingredient": "Gelatin (1 envelope, unflavored)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["vintage"]}
+{"input": "1 tbsp. vinegar", "ingredient": null, "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["vintage", "out_of_db", "near_miss", "abbreviation"]}
+{"input": "1 tsp. cream of tartar", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["vintage", "out_of_db", "abbreviation"]}
+{"input": "½ tsp. nutmeg", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["vintage", "out_of_db", "unicode_fraction", "abbreviation"]}
+{"input": "1 tsp. cinnamon", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["vintage", "out_of_db", "near_miss", "abbreviation"]}
+{"input": "1/4 tsp. cloves", "ingredient": null, "parts": [{"quantity": 0.25, "unit": "teaspoon"}], "tags": ["vintage", "out_of_db"]}
+{"input": "2 tsp. ginger (ground)", "ingredient": null, "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["vintage", "out_of_db", "near_miss"]}
+{"input": "1 teaspoon allspice", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["vintage", "out_of_db"]}
+{"input": "1 cup crushed cornflakes", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "out_of_db", "near_miss", "prep_note"]}
+{"input": "1 cup chopped citron", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "out_of_db"]}
+{"input": "½ cup prune juice", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["vintage", "out_of_db", "unicode_fraction"]}
+{"input": "1 tsp. lemon extract", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["vintage", "out_of_db", "near_miss", "abbreviation"]}
+{"input": "1 c. crushed soda crackers", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "out_of_db", "abbreviation"]}
+{"input": "1/2 cup suet, chopped fine", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["vintage", "out_of_db"]}
+{"input": "1 c. cake flour, sifted before measuring", "ingredient": "Cake Flour (bleached)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "2 3/4 cups Swans Down cake flour", "ingredient": "Cake Flour (bleached)", "parts": [{"quantity": 2.75, "unit": "cup"}], "tags": ["vintage", "brand"]}
+{"input": "1 cup sifted confectioners sugar", "ingredient": "Confectioners' sugar (unsifted)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "prep_note"]}
+{"input": "1 c. powdered sugar", "ingredient": "Confectioners' sugar (unsifted)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "2 tablespoons Crisco", "ingredient": "Vegetable shortening", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["vintage", "brand"]}
+{"input": "1 egg yolk, beaten", "ingredient": "Egg yolk (fresh)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["vintage", "prep_note"]}
+{"input": "2 egg whites, stiffly beaten", "ingredient": "Egg white (fresh)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["vintage", "prep_note"]}
+{"input": "4 eggs, separated", "ingredient": "Egg (fresh)", "parts": [{"quantity": 4, "unit": "each"}], "tags": ["vintage", "prep_note"]}
+{"input": "2 c. milk, scalded", "ingredient": "Milk (fresh)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["vintage", "abbreviation", "prep_note"]}
+{"input": "1 pt. cream, whipped", "ingredient": "Cream (heavy cream, light cream, or half & half)", "parts": [{"quantity": 1, "unit": "pint"}], "tags": ["vintage", "abbreviation", "prep_note"]}
+{"input": "½ pint thick cream", "ingredient": "Cream (heavy cream, light cream, or half & half)", "parts": [{"quantity": 0.5, "unit": "pint"}], "tags": ["vintage", "unicode_fraction"]}
+{"input": "1 cup buttermilk or sour milk", "ingredient": "Buttermilk", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "hedge"]}
+{"input": "1 qt. milk", "ingredient": "Milk (fresh)", "parts": [{"quantity": 1, "unit": "quart"}], "tags": ["vintage", "abbreviation"]}
+{"input": "3/4 cup melted shortening", "ingredient": "Vegetable shortening", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["vintage", "prep_note"]}
+{"input": "1 cup warm water", "ingredient": "Water", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "2 cups boiling water", "ingredient": "Water", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["vintage", "prep_note"]}
+{"input": "1 c. salad oil", "ingredient": "Vegetable oil", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "¼ cup Wesson oil", "ingredient": "Vegetable oil", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["vintage", "unicode_fraction", "brand"]}
+{"input": "2 T. Spry", "ingredient": "Vegetable shortening", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["vintage", "brand", "abbreviation"]}
+{"input": "1 tsp. salt", "ingredient": "Salt (table)", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["vintage", "abbreviation"]}
+{"input": "a rounded teaspoon salt", "ingredient": "Salt (table)", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["vintage", "hedge"]}
+{"input": "1/2 tsp. vanilla", "ingredient": "Vanilla Extract", "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["vintage", "abbreviation"]}
+{"input": "2 tsp. vanilla extract", "ingredient": "Vanilla Extract", "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["vintage"]}
+{"input": "1 1/4 c. honey", "ingredient": "Honey", "parts": [{"quantity": 1.25, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 cup maple syrup", "ingredient": "Maple syrup", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "1/2 cup peanut butter", "ingredient": "Peanut butter", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "1 cup crunchy peanut butter, heaping", "ingredient": "Peanut butter", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "hedge"]}
+{"input": "1 cup moist coconut", "ingredient": "Coconut (sweetened, shredded)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "near_miss"]}
+{"input": "1 cup Baker's Angel Flake coconut", "ingredient": "Coconut (sweetened, shredded)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "brand"]}
+{"input": "1 c. graham cracker crumbs", "ingredient": "Graham cracker crumbs (store-bought or crushed from whole)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 cup rolled oats", "ingredient": "Oats (old-fashioned or quick-cooking)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "1 c. Grape-Nuts", "ingredient": "Grape Nuts", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "brand"]}
+{"input": "2 c. Rice Krispies", "ingredient": "Rice Krispies", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["vintage", "abbreviation", "brand"]}
+{"input": "1 cup whole wheat flour", "ingredient": "Whole Wheat Flour (Premium 100%)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "2 cups graham flour", "ingredient": "Whole Wheat Pastry Flour / Graham Flour", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "1 c. rye flour", "ingredient": "Medium Rye Flour", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 cup buckwheat flour", "ingredient": "Buckwheat Flour", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "4 c. bread flour, sifted", "ingredient": "Bread Flour", "parts": [{"quantity": 4, "unit": "cup"}], "tags": ["vintage", "abbreviation", "prep_note"]}
+{"input": "1 cup soy flour", "ingredient": "Soy flour", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "2 tablespoons wheat germ", "ingredient": "Wheat germ", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["vintage"]}
+{"input": "1 cup All-Bran", "ingredient": "Bran cereal", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "brand", "near_miss"]}
+{"input": "1 c. cooked mashed potatoes", "ingredient": "Mashed potatoes", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 cup mashed bananas", "ingredient": "Bananas (mashed)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "1 cup applesauce", "ingredient": "Applesauce", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "2 cups pumpkin, cooked and strained", "ingredient": "Pumpkin purée", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["vintage", "prep_note", "near_miss"]}
+{"input": "1 cup grated carrots", "ingredient": "Carrots (grated)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "2 c. diced celery", "ingredient": "Celery (diced)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 c. crushed pineapple, drained", "ingredient": "Pineapple (crushed, drained)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 cup canned peaches, drained", "ingredient": "Peaches (canned, drained)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "2 cups fresh rhubarb, cut in 1/2 inch pieces", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["vintage", "prep_note"]}
+{"input": "1 cup currants", "ingredient": "Currants", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "½ lb. dried figs, chopped", "ingredient": "Figs (dried, chopped)", "parts": [{"quantity": 8, "unit": "ounce"}], "tags": ["vintage", "unicode_fraction", "abbreviation"]}
+{"input": "1 lb. prunes, pitted", "ingredient": "Prunes (pitted)", "parts": [{"quantity": 1, "unit": "pound"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 cup sour cream, thick", "ingredient": "Sour cream", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "1/2 lb. cream cheese", "ingredient": "Cream cheese", "parts": [{"quantity": 8, "unit": "ounce"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 cup cottage cheese", "ingredient": "Cottage cheese", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "1 c. grated cheese (cheddar)", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "½ cup grated Parmesan", "ingredient": "Cheese (grated Parmesan)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["vintage", "unicode_fraction"]}
+{"input": "1 cup mayonnaise", "ingredient": "Mayonnaise", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "2 T. chocolate chips", "ingredient": "Chocolate Chips", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 pkg. (6 oz.) Nestle's semi-sweet morsels", "ingredient": "Chocolate Chips", "parts": [{"quantity": 6, "unit": "ounce"}], "tags": ["vintage", "brand", "package"]}
+{"input": "1 c. marshmallows, miniature", "ingredient": "Marshmallows (mini)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "10 large marshmallows", "ingredient": "Marshmallow (1 large/regular)", "parts": [{"quantity": 10, "unit": "each"}], "tags": ["vintage"]}
+{"input": "1 cup tapioca, quick cooking", "ingredient": "Tapioca (quick cooking)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "3 T. minute tapioca", "ingredient": "Tapioca (quick cooking)", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 c. uncooked rice (long grain)", "ingredient": "Rice (long grain, dry)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "½ cup pearl barley", "ingredient": "Barley (pearled)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["vintage", "unicode_fraction"]}
+{"input": "1 cup poppy seed", "ingredient": "Poppy seeds", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "2 tbsp. sesame seed", "ingredient": "Sesame seeds", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1/2 cup coconut oil", "ingredient": "Coconut oil", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "2 tablespoons hot melted butter", "ingredient": "Butter", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["vintage", "prep_note"]}
+{"input": "1/2 cup (1 stick) butter", "ingredient": "Butter", "parts": [{"quantity": 1, "unit": "stick"}], "tags": ["vintage", "dual_units"]}
+{"input": "two sticks butter, softened", "ingredient": "Butter", "parts": [{"quantity": 2, "unit": "stick"}], "tags": ["vintage", "word_number", "prep_note"]}
+{"input": "BUTTER 1 CUP", "ingredient": "Butter", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "reordered"]}
+{"input": "SUGAR - 2 CUPS", "ingredient": "Sugar (granulated white)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["vintage", "reordered"]}
+{"input": "FLOUR, 3 C. SIFTED", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 3, "unit": "cup"}], "tags": ["vintage", "reordered", "abbreviation"]}
+{"input": "1 c. light brown sugar", "ingredient": "Brown sugar (dark or light, packed)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1 3/4 c. white sugar", "ingredient": "Sugar (granulated white)", "parts": [{"quantity": 1.75, "unit": "cup"}], "tags": ["vintage", "abbreviation"]}
+{"input": "1/2 cup molasses (blackstrap)", "ingredient": "Molasses (blackstrap)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "1 cup tomato paste", "ingredient": "Tomato paste", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}
+{"input": "1 cup canned tomatoes", "ingredient": "Tomatoes (canned, diced)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "near_miss"]}
+{"input": "1 cup mushrooms, sliced", "ingredient": "Mushrooms (sliced)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}

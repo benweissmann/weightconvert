@@ -1,0 +1,129 @@
+{"input": "1kg plain flour, plus extra for dusting", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 1, "unit": "kilogram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "2 tsp toasted sesame oil", "ingredient": "Sesame oil", "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["abbreviation"]}
+{"input": "150g bulgur wheat", "ingredient": "Bulgur", "parts": [{"quantity": 150, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "1 tbsp tahini", "ingredient": "Tahini paste", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["uk"]}
+{"input": "15 mL olive oil", "ingredient": "Olive oil", "parts": [{"quantity": 15, "unit": "milliliter"}], "tags": ["metric"]}
+{"input": "1 x 400ml tin coconut milk", "ingredient": "Coconut milk; canned, well shaken", "parts": [{"quantity": 400, "unit": "milliliter"}], "tags": ["metric", "uk", "package"]}
+{"input": "140g sultanas", "ingredient": "Raisins (loose)", "parts": [{"quantity": 140, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "100g mature cheddar, grated", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "parts": [{"quantity": 100, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "140g polenta", "ingredient": "Polenta (coarse ground cornmeal)", "parts": [{"quantity": 140, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "50g flaked almonds, toasted", "ingredient": "Almonds (sliced)", "parts": [{"quantity": 50, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "3 medium eggs, beaten", "ingredient": "Egg, whole (medium, without shell)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["uk", "prep_note"]}
+{"input": "120 g walnuts, roughly chopped", "ingredient": "Walnuts (chopped)", "parts": [{"quantity": 120, "unit": "gram"}], "tags": ["metric", "prep_note"]}
+{"input": "175g light muscovado sugar", "ingredient": "Brown sugar (dark or light, packed)", "parts": [{"quantity": 175, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "225g/8oz self-raising flour", "ingredient": "Self-Rising Flour", "parts": [{"quantity": 225, "unit": "gram"}], "tags": ["metric", "uk", "dual_units"]}
+{"input": "250g spelt flour", "ingredient": "Spelt Flour", "parts": [{"quantity": 250, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "2 tbsp cornflour", "ingredient": "Cornstarch", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["uk"]}
+{"input": "250g chestnut mushrooms, sliced", "ingredient": "Mushrooms (sliced)", "parts": [{"quantity": 250, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "140g icing sugar, sifted", "ingredient": "Confectioners' sugar (unsifted)", "parts": [{"quantity": 140, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "85g lard, chilled and diced", "ingredient": "Lard", "parts": [{"quantity": 85, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "50g pumpkin seeds", "ingredient": "Pumpkin seeds", "parts": [{"quantity": 50, "unit": "gram"}], "tags": ["metric"]}
+{"input": "4 spring onions, sliced", "ingredient": "Scallion (medium)", "parts": [{"quantity": 4, "unit": "each"}], "tags": ["uk", "prep_note"]}
+{"input": "400g can chopped tomatoes", "ingredient": "Tomatoes (canned, diced)", "parts": [{"quantity": 400, "unit": "gram"}], "tags": ["metric", "uk", "package"]}
+{"input": "400g tin caramel (dulce de leche)", "ingredient": "Dulce de leche", "parts": [{"quantity": 400, "unit": "gram"}], "tags": ["metric", "uk", "package"]}
+{"input": "3 garlic cloves, crushed", "ingredient": "Garlic (1 clove)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["uk", "prep_note", "reordered"]}
+{"input": "500g tub ricotta", "ingredient": "Cheese (Ricotta)", "parts": [{"quantity": 500, "unit": "gram"}], "tags": ["metric", "uk", "package"]}
+{"input": "4 tbsp milled flaxseed", "ingredient": "Flax meal", "parts": [{"quantity": 4, "unit": "tablespoon"}], "tags": ["uk"]}
+{"input": "1 tbsp rapeseed oil", "ingredient": "Canola oil", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["uk"]}
+{"input": "1 tsp vanilla extract", "ingredient": "Vanilla Extract", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["abbreviation"]}
+{"input": "1 x 7g sachet easy-blend yeast", "ingredient": "Yeast (1 envelope/packet, active dry or instant)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["uk", "package"]}
+{"input": "300g strawberries, hulled and sliced", "ingredient": "Strawberries (fresh sliced)", "parts": [{"quantity": 300, "unit": "gram"}], "tags": ["metric", "prep_note"]}
+{"input": "1 tsp dried Italian herbs", "ingredient": "Italian Herb Seasoning", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["uk"]}
+{"input": "2 tsp ground cinnamon", "ingredient": null, "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "200 ml water, lukewarm", "ingredient": "Water", "parts": [{"quantity": 200, "unit": "milliliter"}], "tags": ["metric", "prep_note", "reordered"]}
+{"input": "2 x 250g packs butter, cubed", "ingredient": "Butter", "parts": [{"quantity": 500, "unit": "gram"}], "tags": ["metric", "uk", "package", "prep_note"]}
+{"input": "2 large free-range eggs", "ingredient": "Egg (fresh)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["uk"]}
+{"input": "200g feta, crumbled", "ingredient": "Cheese (Feta)", "parts": [{"quantity": 200, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "2 ripe medium bananas", "ingredient": "Banana (medium, peeled)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["uk"]}
+{"input": "300ml/½ pint soured cream", "ingredient": "Sour cream", "parts": [{"quantity": 300, "unit": "milliliter"}], "tags": ["metric", "uk", "unicode_fraction"]}
+{"input": "1 tsp chilli powder", "ingredient": "Chili powder", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["uk"]}
+{"input": "100ml maple syrup", "ingredient": "Maple syrup", "parts": [{"quantity": 100, "unit": "milliliter"}], "tags": ["metric"]}
+{"input": "7g sachet fast-action dried yeast", "ingredient": "Yeast (instant)", "parts": [{"quantity": 7, "unit": "gram"}], "tags": ["metric", "uk", "package"]}
+{"input": "1 chicken stock cube", "ingredient": null, "parts": [{"quantity": 1, "unit": "each"}], "tags": ["uk", "out_of_db"]}
+{"input": "1 litre whole milk", "ingredient": "Milk (fresh)", "parts": [{"quantity": 1, "unit": "liter"}], "tags": ["metric", "uk"]}
+{"input": "200g dark chocolate (70% cocoa solids), roughly chopped", "ingredient": "Chocolate (chopped)", "parts": [{"quantity": 200, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "200g basmati rice", "ingredient": "Rice (long grain, dry)", "parts": [{"quantity": 200, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "175g carrots, coarsely grated", "ingredient": "Carrots (grated)", "parts": [{"quantity": 175, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "75g glacé cherries, halved", "ingredient": "Cherries (candied)", "parts": [{"quantity": 75, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "240 ml buttermilk", "ingredient": "Buttermilk", "parts": [{"quantity": 240, "unit": "milliliter"}], "tags": ["metric"]}
+{"input": "150g dried apricots, chopped", "ingredient": "Apricots (dried, diced)", "parts": [{"quantity": 150, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "150g fresh raspberries", "ingredient": "Raspberries (fresh)", "parts": [{"quantity": 150, "unit": "gram"}], "tags": ["metric"]}
+{"input": "50g caster sugar", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "parts": [{"quantity": 50, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "2 tbsp coconut oil, melted", "ingredient": "Coconut oil", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["prep_note"]}
+{"input": "1 large onion, finely chopped (about 200g)", "ingredient": "Onions (fresh, diced)", "parts": [{"quantity": 200, "unit": "gram"}], "tags": ["metric", "uk", "dual_units", "prep_note"]}
+{"input": "4 tbsp lemon curd", "ingredient": "Lemon Curd", "parts": [{"quantity": 4, "unit": "tablespoon"}], "tags": ["uk"]}
+{"input": "juice of ½ lemon (about 2 tbsp)", "ingredient": "Lemon juice", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["uk", "unicode_fraction", "hedge"]}
+{"input": "30g buckwheat flour", "ingredient": "Buckwheat Flour", "parts": [{"quantity": 30, "unit": "gram"}], "tags": ["metric"]}
+{"input": "2 celery sticks", "ingredient": "Celery (1 medium stalk)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["uk"]}
+{"input": "0,5 l milk", "ingredient": "Milk (fresh)", "parts": [{"quantity": 0.5, "unit": "liter"}], "tags": ["metric", "other"]}
+{"input": "200g wholemeal flour", "ingredient": "Whole Wheat Flour (Premium 100%)", "parts": [{"quantity": 200, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "100g ready-to-eat dried figs, chopped", "ingredient": "Figs (dried, chopped)", "parts": [{"quantity": 100, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "50g gram flour", "ingredient": "Chickpea flour", "parts": [{"quantity": 50, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "2 tbsp smooth peanut butter", "ingredient": "Peanut butter", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["uk"]}
+{"input": "200ml crème fraîche", "ingredient": "Crème fraiche", "parts": [{"quantity": 200, "unit": "milliliter"}], "tags": ["metric", "uk"]}
+{"input": "3 tbsp apricot jam, warmed", "ingredient": "Jam or preserves", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["uk", "prep_note"]}
+{"input": "80g pitted dates, chopped", "ingredient": "Dates (chopped)", "parts": [{"quantity": 80, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "30g pine nuts, toasted", "ingredient": "Pine nuts", "parts": [{"quantity": 30, "unit": "gram"}], "tags": ["metric", "prep_note"]}
+{"input": "1 large courgette", "ingredient": "Zucchini (large)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["uk"]}
+{"input": "250g frozen mixed berries", "ingredient": "Berries (frozen)", "parts": [{"quantity": 250, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "25g demerara sugar, for sprinkling", "ingredient": "Demerara sugar", "parts": [{"quantity": 25, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "175g pearl barley", "ingredient": "Barley (pearled)", "parts": [{"quantity": 175, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "200g courgette, grated", "ingredient": "Zucchini (shredded)", "parts": [{"quantity": 200, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "200g thick-cut marmalade", "ingredient": "Orange marmalade", "parts": [{"quantity": 200, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "1 red pepper, medium, deseeded", "ingredient": "Bell pepper (medium)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["uk", "prep_note", "reordered"]}
+{"input": "400g pumpkin purée", "ingredient": "Pumpkin purée", "parts": [{"quantity": 400, "unit": "gram"}], "tags": ["metric"]}
+{"input": "50g parmesan, finely grated", "ingredient": "Cheese (grated Parmesan)", "parts": [{"quantity": 50, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "100g quinoa, rinsed", "ingredient": "Quinoa (whole)", "parts": [{"quantity": 100, "unit": "gram"}], "tags": ["metric", "prep_note"]}
+{"input": "½ tsp freshly grated nutmeg", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["unicode_fraction", "out_of_db"]}
+{"input": "2 tbsp runny honey", "ingredient": "Honey", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["uk"]}
+{"input": "500 g strong white bread flour", "ingredient": "Bread Flour", "parts": [{"quantity": 500, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "400g rhubarb, cut into 2cm lengths", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "parts": [{"quantity": 400, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "3 tbsp cocoa powder", "ingredient": "Cocoa (unsweetened)", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["uk"]}
+{"input": "1 leek, trimmed", "ingredient": "Leek (whole, trimmed)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["uk"]}
+{"input": "80g fresh white breadcrumbs", "ingredient": "Breadcrumbs (fresh)", "parts": [{"quantity": 80, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "1 tbsp instant espresso powder", "ingredient": "Espresso Powder", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": []}
+{"input": "4 medium floury potatoes", "ingredient": "Potato (medium, raw, with skin)", "parts": [{"quantity": 4, "unit": "each"}], "tags": ["uk"]}
+{"input": "50g white vegetable fat", "ingredient": "Vegetable shortening", "parts": [{"quantity": 50, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "397g can condensed milk", "ingredient": "Sweetened condensed milk", "parts": [{"quantity": 397, "unit": "gram"}], "tags": ["metric", "uk", "package"]}
+{"input": "200 g plain chocolate chips", "ingredient": "Chocolate Chips", "parts": [{"quantity": 200, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "½ tsp bicarb", "ingredient": "Baking soda", "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["uk", "unicode_fraction", "abbreviation"]}
+{"input": "85g pecan halves", "ingredient": "Pecans (whole)", "parts": [{"quantity": 85, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "100g unsalted butter, softened, plus extra for greasing", "ingredient": "Butter", "parts": [{"quantity": 100, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "200 g Nutella", "ingredient": "Nutella", "parts": [{"quantity": 200, "unit": "gram"}], "tags": ["metric", "brand"]}
+{"input": "100g ground almonds", "ingredient": "Almond meal", "parts": [{"quantity": 100, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "500ml hot vegetable stock", "ingredient": null, "parts": [{"quantity": 500, "unit": "milliliter"}], "tags": ["metric", "uk", "out_of_db"]}
+{"input": "180g full-fat cream cheese", "ingredient": "Cream cheese", "parts": [{"quantity": 180, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "1 tsp mixed spice", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["uk", "out_of_db"]}
+{"input": "1 tbsp wholegrain mustard", "ingredient": null, "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["uk", "out_of_db"]}
+{"input": "3 small eating apples, peeled and cored", "ingredient": "Apple (small, peeled and cored)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["uk", "prep_note"]}
+{"input": "100g fine semolina", "ingredient": "Semolina Flour", "parts": [{"quantity": 100, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "75g shelled pistachios", "ingredient": "Pistachio nuts (shelled)", "parts": [{"quantity": 75, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "100g blanched hazelnuts, chopped", "ingredient": "Hazelnuts (chopped)", "parts": [{"quantity": 100, "unit": "gram"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "2 tbsp snipped chives", "ingredient": "Chives (fresh)", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["uk", "prep_note"]}
+{"input": "85g/3oz desiccated coconut", "ingredient": "Coconut (unsweetened, desiccated)", "parts": [{"quantity": 85, "unit": "gram"}], "tags": ["metric", "uk", "dual_units"]}
+{"input": "100ml sunflower oil, plus a little extra", "ingredient": "Sunflower oil", "parts": [{"quantity": 100, "unit": "milliliter"}], "tags": ["metric", "uk", "prep_note"]}
+{"input": "1 large carrot, grated", "ingredient": "Carrot (large)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["uk", "prep_note"]}
+{"input": "50g agave syrup", "ingredient": "Agave syrup", "parts": [{"quantity": 50, "unit": "gram"}], "tags": ["metric"]}
+{"input": "½ tsp Diamond Crystal kosher salt", "ingredient": "Salt (Kosher, Diamond Crystal)", "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["unicode_fraction", "brand"]}
+{"input": "2 tbsp Worcestershire sauce", "ingredient": null, "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["uk", "out_of_db"]}
+{"input": "150 g rye flour", "ingredient": "Medium Rye Flour", "parts": [{"quantity": 150, "unit": "gram"}], "tags": ["metric"]}
+{"input": "3 tbsp golden syrup", "ingredient": null, "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["uk", "out_of_db"]}
+{"input": "250g block marzipan", "ingredient": "Marzipan", "parts": [{"quantity": 250, "unit": "gram"}], "tags": ["metric", "uk", "package"]}
+{"input": "250g mascarpone", "ingredient": "Mascarpone cheese", "parts": [{"quantity": 250, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "1 tsp fine salt", "ingredient": "Salt (table)", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["uk"]}
+{"input": "500g '00' pasta flour", "ingredient": "'00' Pizza Flour", "parts": [{"quantity": 500, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "¼ tsp almond extract", "ingredient": null, "parts": [{"quantity": 0.25, "unit": "teaspoon"}], "tags": ["unicode_fraction", "out_of_db", "near_miss"]}
+{"input": "1 tsp ground ginger", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "3 egg yolks", "ingredient": "Egg yolk (fresh)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["uk"]}
+{"input": "225ml apple sauce", "ingredient": "Applesauce", "parts": [{"quantity": 225, "unit": "milliliter"}], "tags": ["metric", "uk"]}
+{"input": "150ml double cream", "ingredient": "Cream (heavy cream, light cream, or half & half)", "parts": [{"quantity": 150, "unit": "milliliter"}], "tags": ["metric", "uk"]}
+{"input": "150ml red wine", "ingredient": null, "parts": [{"quantity": 150, "unit": "milliliter"}], "tags": ["metric", "out_of_db"]}
+{"input": "75g porridge oats", "ingredient": "Oats (old-fashioned or quick-cooking)", "parts": [{"quantity": 75, "unit": "gram"}], "tags": ["metric", "uk"]}
+{"input": "50g panko breadcrumbs", "ingredient": "Breadcrumbs (Japanese Panko)", "parts": [{"quantity": 50, "unit": "gram"}], "tags": ["metric"]}
+{"input": "50ml vegetable oil", "ingredient": "Vegetable oil", "parts": [{"quantity": 50, "unit": "milliliter"}], "tags": ["metric"]}
+{"input": "30 ml soy sauce", "ingredient": null, "parts": [{"quantity": 30, "unit": "milliliter"}], "tags": ["metric", "out_of_db"]}
+{"input": "1 x 410g can evaporated milk", "ingredient": "Milk (evaporated)", "parts": [{"quantity": 410, "unit": "gram"}], "tags": ["metric", "uk", "package"]}
+{"input": "2 tbsp black treacle", "ingredient": null, "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["uk", "out_of_db"]}
+{"input": "1 heaped tbsp golden caster sugar", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["uk", "hedge"]}
+{"input": "2 x 400g tins chopped tomatoes", "ingredient": "Tomatoes (canned, diced)", "parts": [{"quantity": 800, "unit": "gram"}], "tags": ["metric", "uk", "package"]}
+{"input": "300g arborio rice", "ingredient": "Rice (short-grain white, dry)", "parts": [{"quantity": 300, "unit": "gram"}], "tags": ["metric", "uk"]}

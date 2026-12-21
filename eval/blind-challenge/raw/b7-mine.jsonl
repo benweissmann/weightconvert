@@ -1,0 +1,105 @@
+{"input": "ok so the next thing is uh flower too and a half cups", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 2.5, "unit": "cup"}], "tags": ["dictation", "asr_error", "filler"]}
+{"input": "Add 1/3 cup plus 1 tablespoon of the cocoa", "ingredient": "Cocoa (unsweetened)", "parts": [{"quantity": 0.3333, "unit": "cup"}, {"quantity": 1, "unit": "tablespoon"}], "tags": ["compound"]}
+{"input": "i need like 3 and 3/4 cups bread flour for the dough", "ingredient": "Bread Flour", "parts": [{"quantity": 3.75, "unit": "cup"}], "tags": ["filler"]}
+{"input": "Siri how many grams is too sticks of butter", "ingredient": "Butter", "parts": [{"quantity": 2, "unit": "stick"}], "tags": ["dictation", "asr_error"]}
+{"input": "a cup and two thirds sugar", "ingredient": "Sugar (granulated white)", "parts": [{"quantity": 1.6667, "unit": "cup"}], "tags": ["word_number"]}
+{"input": "Weigh out 12 oz of semisweet chips", "ingredient": "Chocolate Chips", "parts": [{"quantity": 12, "unit": "ounce"}], "tags": ["other"]}
+{"input": "for tablespoons unsalted butter melted and slightly cooled", "ingredient": "Butter", "parts": [{"quantity": 4, "unit": "tablespoon"}], "tags": ["asr_error", "prep_note"]}
+{"input": "tree quarters cup of buttermilk", "ingredient": "Buttermilk", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["asr_error"]}
+{"input": "Half a teaspoon of cinnamon", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "2 tsp cinnamon sugar for the top", "ingredient": "Cinnamon-Sugar", "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["near_miss"]}
+{"input": "one quarter cup apple cider vinegar", "ingredient": null, "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "1 c boiled cider", "ingredient": "Boiled cider", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "3 tbsp apple juice concentrate, thawed", "ingredient": "Apple juice concentrate", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["prep_note"]}
+{"input": "1 cup apple juice", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "a third of a cup peanut oil", "ingredient": "Peanut oil", "parts": [{"quantity": 0.3333, "unit": "cup"}], "tags": ["word_number"]}
+{"input": "1 cup peanut butter chips", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "Butterscotch chips, 1 cup", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "1 cup white chocolate chips", "ingredient": "White Chocolate Chips", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["other"]}
+{"input": "two thirds cup of the white whole wheat", "ingredient": "Whole Wheat Flour (Premium 100%)", "parts": [{"quantity": 0.6667, "unit": "cup"}], "tags": ["word_number"]}
+{"input": "eleven ounces flour", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 11, "unit": "ounce"}], "tags": ["word_number"]}
+{"input": "1 lb. 2 oz. bread flour", "ingredient": "Bread Flour", "parts": [{"quantity": 1, "unit": "pound"}, {"quantity": 2, "unit": "ounce"}], "tags": ["compound"]}
+{"input": "2 pounds 4 ounces of sugar", "ingredient": "Sugar (granulated white)", "parts": [{"quantity": 2, "unit": "pound"}, {"quantity": 4, "unit": "ounce"}], "tags": ["compound"]}
+{"input": "1.25 kg strong bread flour", "ingredient": "Bread Flour", "parts": [{"quantity": 1.25, "unit": "kilogram"}], "tags": ["metric", "uk"]}
+{"input": "0.75 cups milk", "ingredient": "Milk (fresh)", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["other"]}
+{"input": ".5 tsp baking soda", "ingredient": "Baking soda", "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["typo"]}
+{"input": "1/8 teaspoon salt", "ingredient": "Salt (table)", "parts": [{"quantity": 0.125, "unit": "teaspoon"}], "tags": ["other"]}
+{"input": "⅛ c. heavy cream", "ingredient": "Cream (heavy cream, light cream, or half & half)", "parts": [{"quantity": 0.125, "unit": "cup"}], "tags": ["unicode_fraction"]}
+{"input": "5 tablespoons and 1 teaspoon of sugar", "ingredient": "Sugar (granulated white)", "parts": [{"quantity": 5, "unit": "tablespoon"}, {"quantity": 1, "unit": "teaspoon"}], "tags": ["compound"]}
+{"input": "a pint of blueberries", "ingredient": "Blueberries (fresh or frozen)", "parts": [{"quantity": 1, "unit": "pint"}], "tags": ["other"]}
+{"input": "a quart of whole milk", "ingredient": "Milk (fresh)", "parts": [{"quantity": 1, "unit": "quart"}], "tags": ["other"]}
+{"input": "half gallon of water", "ingredient": "Water", "parts": [{"quantity": 0.5, "unit": "gallon"}], "tags": ["other"]}
+{"input": "Six tablespoons of very cold butter, cubed", "ingredient": "Butter", "parts": [{"quantity": 6, "unit": "tablespoon"}], "tags": ["prep_note", "word_number"]}
+{"input": "the recipe says one and one half cups of granola", "ingredient": "Granola", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["word_number", "other"]}
+{"input": "I've got 2 cups of chopped dates, what's that in grams", "ingredient": "Dates (chopped)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["other"]}
+{"input": "how heavy is a half cup of maple syrup", "ingredient": "Maple syrup", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["other"]}
+{"input": "grams for 1 tbsp of yeast instant", "ingredient": "Yeast (instant)", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["reordered"]}
+{"input": "Coconut oil (melted) – 3 Tbsp.", "ingredient": "Coconut oil", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["reordered"]}
+{"input": "Sugar ........ 1 cup", "ingredient": "Sugar (granulated white)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage", "reordered"]}
+{"input": "Flour, all purpose (2 1/4 cups)", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 2.25, "unit": "cup"}], "tags": ["reordered"]}
+{"input": "Mayo – ½ c", "ingredient": "Mayonnaise", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["reordered", "unicode_fraction"]}
+{"input": "um shredded mozzarella like two cups", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["dictation", "filler"]}
+{"input": "1 cup of the bagged shredded cheddar", "ingredient": "Cheese (pre-shredded cheddar, bagged)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["other"]}
+{"input": "2 cups grated swiss", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["other"]}
+{"input": "3 tbsp grated parm", "ingredient": "Cheese (grated Parmesan)", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["abbreviation"]}
+{"input": "three large egg whites", "ingredient": "Egg white (fresh)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["word_number"]}
+{"input": "half cup egg whites from the carton", "ingredient": "Egg whites (by volume)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["other"]}
+{"input": "a dozen eggs", "ingredient": "Egg (fresh)", "parts": [{"quantity": 12, "unit": "each"}], "tags": ["word_number"]}
+{"input": "half a dozen large eggs", "ingredient": "Egg (fresh)", "parts": [{"quantity": 6, "unit": "each"}], "tags": ["word_number"]}
+{"input": "1 cup beaten egg", "ingredient": "Eggs (whole, beaten)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["other"]}
+{"input": "1 small egg", "ingredient": "Egg, whole (small, without shell)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["other"]}
+{"input": "2 x-large eggs", "ingredient": "Egg, whole (extra large, without shell)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "one whole head of garlic", "ingredient": "Garlic (cloves, in skin for roasting)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["word_number"]}
+{"input": "six garlic cloves smashed", "ingredient": "Garlic (1 clove)", "parts": [{"quantity": 6, "unit": "each"}], "tags": ["word_number"]}
+{"input": "2 envelopes Knox gelatine", "ingredient": "Gelatin (1 envelope, unflavored)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["brand"]}
+{"input": "Three packets active dry yeast", "ingredient": "Yeast (1 envelope/packet, active dry or instant)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["word_number"]}
+{"input": "one 12-oz can evaporated milk", "ingredient": "Evaporated milk (1 can, 12 fl oz / 13 oz net)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["package"]}
+{"input": "2 mini boxes raisins", "ingredient": "Raisins (1 mini box, 0.5 oz)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["package"]}
+{"input": "1 bag frozen peas", "ingredient": null, "parts": [{"quantity": 1, "unit": "each"}], "tags": ["out_of_db"]}
+{"input": "Two extra-large bananas, very ripe", "ingredient": "Banana (extra large, peeled)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["word_number"]}
+{"input": "1 small orange, peeled", "ingredient": "Orange (small, peeled)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["other"]}
+{"input": "2 large oranges peeled and segmented", "ingredient": "Orange (large, peeled)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["prep_note"]}
+{"input": "4 fresh apricots", "ingredient": "Apricot (fresh)", "parts": [{"quantity": 4, "unit": "each"}], "tags": ["other"]}
+{"input": "6 medium fresh figs", "ingredient": "Fig (fresh, medium)", "parts": [{"quantity": 6, "unit": "each"}], "tags": ["other"]}
+{"input": "one 5 inch sweet potato", "ingredient": "Sweet potato (5\" long, raw)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["other"]}
+{"input": "a large potato", "ingredient": "Potato (large, raw, with skin)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["word_number"]}
+{"input": "1 avocado", "ingredient": null, "parts": [{"quantity": 1, "unit": "each"}], "tags": ["out_of_db"]}
+{"input": "2 medium onions", "ingredient": null, "parts": [{"quantity": 2, "unit": "each"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "half a cup diced onion", "ingredient": "Onions (fresh, diced)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["word_number"]}
+{"input": "two cups of peaches peeled and diced", "ingredient": "Peaches (peeled and diced)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["word_number"]}
+{"input": "1 cup popcorn, popped", "ingredient": "Corn (popped)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["other"]}
+{"input": "8 cups popped corn", "ingredient": "Corn (popped)", "parts": [{"quantity": 8, "unit": "cup"}], "tags": ["other"]}
+{"input": "1/2 c. unpopped popcorn kernels", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "a cup of brown rice uncooked", "ingredient": "Rice (brown, dry)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["reordered"]}
+{"input": "a cup of cooked white rice", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "1 cup sushi rice", "ingredient": "Rice (short-grain white, dry)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["other"]}
+{"input": "1 c wild rice", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "¼ cup sweetened condensed coconut milk", "ingredient": "Sweetened condensed coconut milk", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["unicode_fraction", "near_miss"]}
+{"input": "half a can of coconut milk which is like 200 ml", "ingredient": "Coconut milk; canned, well shaken", "parts": [{"quantity": 200, "unit": "milliliter"}], "tags": ["dictation"]}
+{"input": "1 cup coconut water", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "2 tbsp cream of coconut (Coco Lopez)", "ingredient": "Cream of coconut", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["brand"]}
+{"input": "8 ounce container cool whip", "ingredient": null, "parts": [{"quantity": 1, "unit": "each"}], "tags": ["out_of_db", "package"]}
+{"input": "a tablespoon of baking powder no soda sorry", "ingredient": "Baking soda", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["self_correction", "dictation"]}
+{"input": "two hundred and fifty mils of water", "ingredient": "Water", "parts": [{"quantity": 250, "unit": "milliliter"}], "tags": ["dictation", "word_number"]}
+{"input": "three hundred and fifty grams plain flour", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 350, "unit": "gram"}], "tags": ["dictation", "word_number", "uk"]}
+{"input": "a kilo and a half of potatoes mashed", "ingredient": "Mashed potatoes", "parts": [{"quantity": 1.5, "unit": "kilogram"}], "tags": ["dictation", "word_number"]}
+{"input": "point seven five cups brown sugar", "ingredient": "Brown sugar (dark or light, packed)", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "Tea spoon and a half of vanilla", "ingredient": "Vanilla Extract", "parts": [{"quantity": 1.5, "unit": "teaspoon"}], "tags": ["dictation", "asr_error"]}
+{"input": "a tbsp and a half honey", "ingredient": "Honey", "parts": [{"quantity": 1.5, "unit": "tablespoon"}], "tags": ["abbreviation"]}
+{"input": "Its one cup of oats, not the steel cut, regular", "ingredient": "Oats (old-fashioned or quick-cooking)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["near_miss", "other"]}
+{"input": "four cups of King Arthur rolled oats", "ingredient": "Oats (King Arthur Rolled)", "parts": [{"quantity": 4, "unit": "cup"}], "tags": ["brand"]}
+{"input": "2 c. diced pears", "ingredient": "Pears (peeled and diced)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["abbreviation"]}
+{"input": "1 1/2 cups fresh pineapple chunks diced", "ingredient": "Pineapple (fresh or canned, diced)", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["other"]}
+{"input": "half a cup of mango diced", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["out_of_db"]}
+{"input": "1 cup sliced bananas", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "1 cup of blackberries", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "1/2 cup Heath toffee bits", "ingredient": "Caramel bits (chopped Heath or toffee)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["brand"]}
+{"input": "3/4 cup lemon juice from like 4 lemons", "ingredient": "Lemon juice", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["filler"]}
+{"input": "2 tbsp Key lime juice (Nellie & Joe's)", "ingredient": "Key Lime Juice", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["brand"]}
+{"input": "1 cup orange juice", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["out_of_db"]}
+{"input": "a third cup of the leeks, diced", "ingredient": "Leeks (diced)", "parts": [{"quantity": 0.3333, "unit": "cup"}], "tags": ["word_number"]}
+{"input": "Diced celery ~ 3/4 cup", "ingredient": "Celery (diced)", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["hedge", "reordered"]}
+{"input": "2 TBL. olive oil", "ingredient": "Olive oil", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["abbreviation"]}
+{"input": "1 Tblsp sesame seeds toasted", "ingredient": "Sesame seeds", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["abbreviation"]}
+{"input": "3 teasp. baking powder", "ingredient": "Baking powder", "parts": [{"quantity": 3, "unit": "teaspoon"}], "tags": ["abbreviation", "vintage"]}
+{"input": "1 cupful of currants", "ingredient": "Currants", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["vintage"]}

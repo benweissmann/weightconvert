@@ -1,0 +1,130 @@
+{"input": "um two cups all purpose flour", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["dictation", "filler", "word_number"]}
+{"input": "okay next is brown sugar a cup packed", "ingredient": "Brown sugar (dark or light, packed)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation", "reordered", "filler"]}
+{"input": "one and a half tea spoons vanilla extract", "ingredient": "Vanilla Extract", "parts": [{"quantity": 1.5, "unit": "teaspoon"}], "tags": ["dictation", "asr_error", "word_number"]}
+{"input": "two table spoons butter melted", "ingredient": "Butter", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation", "asr_error", "word_number", "prep_note"]}
+{"input": "a stick of butter cold", "ingredient": "Butter", "parts": [{"quantity": 1, "unit": "stick"}], "tags": ["dictation", "word_number", "prep_note"]}
+{"input": "three quarters of a cup of whole milk", "ingredient": "Milk (fresh)", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "uh three large eggs", "ingredient": "Egg (fresh)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["dictation", "filler", "word_number"]}
+{"input": "half a cup of granulated sugar", "ingredient": "Sugar (granulated white)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "a quarter cup honey", "ingredient": "Honey", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "one tea spin salt", "ingredient": "Salt (table)", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["dictation", "asr_error", "word_number"]}
+{"input": "two Tbsp olive oil", "ingredient": "Olive oil", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation", "abbreviation", "word_number"]}
+{"input": "one cup plus two tablespoon cocoa unsweetened", "ingredient": "Cocoa (unsweetened)", "parts": [{"quantity": 1, "unit": "cup"}, {"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation", "compound", "word_number"]}
+{"input": "a cup in a half of rolled oats", "ingredient": "Oats (old-fashioned or quick-cooking)", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["dictation", "asr_error", "word_number"]}
+{"input": "for cloves garlic", "ingredient": "Garlic (1 clove)", "parts": [{"quantity": 4, "unit": "each"}], "tags": ["dictation", "asr_error", "word_number"]}
+{"input": "dried time one tea spoon", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["dictation", "asr_error", "out_of_db", "word_number"]}
+{"input": "okay ground cinnamon two tea spoons", "ingredient": null, "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["dictation", "filler", "out_of_db", "near_miss"]}
+{"input": "almond extract half a tea spoon", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["dictation", "out_of_db", "near_miss", "word_number"]}
+{"input": "rice vinegar three table spoons", "ingredient": null, "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["dictation", "out_of_db"]}
+{"input": "chicken broth one and a half cups", "ingredient": null, "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["dictation", "out_of_db", "near_miss", "word_number"]}
+{"input": "soy sauce a tablespoon", "ingredient": null, "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["dictation", "out_of_db", "word_number"]}
+{"input": "nutmeg quarter teaspoon", "ingredient": null, "parts": [{"quantity": 0.25, "unit": "teaspoon"}], "tags": ["dictation", "out_of_db", "word_number"]}
+{"input": "ketchup two tablespoon", "ingredient": null, "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation", "out_of_db", "word_number"]}
+{"input": "sriracha one teaspoon", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["dictation", "out_of_db", "word_number"]}
+{"input": "four fluid ounce red wine", "ingredient": null, "parts": [{"quantity": 4, "unit": "fluid_ounce"}], "tags": ["dictation", "out_of_db", "word_number"]}
+{"input": "crushed red pepper half teaspoon", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["dictation", "out_of_db", "near_miss", "word_number"]}
+{"input": "golden syrup two table spoons", "ingredient": null, "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation", "out_of_db", "asr_error", "word_number"]}
+{"input": "two hundred grams of flour", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 200, "unit": "gram"}], "tags": ["dictation", "metric", "word_number"]}
+{"input": "powdered sugar one cup", "ingredient": "Confectioners' sugar (unsifted)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation"]}
+{"input": "baking soda one and a quarter teaspoon", "ingredient": "Baking soda", "parts": [{"quantity": 1.25, "unit": "teaspoon"}], "tags": ["dictation", "word_number"]}
+{"input": "baking powder two tea spins", "ingredient": "Baking powder", "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["dictation", "asr_error", "word_number"]}
+{"input": "cornflour two table spoons", "ingredient": "Cornstarch", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation", "uk", "asr_error", "word_number"]}
+{"input": "self-raising flour two cups", "ingredient": "Self-Rising Flour", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["dictation", "uk", "word_number"]}
+{"input": "wholemeal flour one cup", "ingredient": "Whole Wheat Flour (Premium 100%)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation", "uk"]}
+{"input": "oil for table spoons vegetable", "ingredient": "Vegetable oil", "parts": [{"quantity": 4, "unit": "tablespoon"}], "tags": ["dictation", "asr_error", "word_number", "reordered"]}
+{"input": "two percent milk like one cup", "ingredient": "Milk (fresh)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation", "filler", "word_number"]}
+{"input": "heavy cream one cup", "ingredient": "Cream (heavy cream, light cream, or half & half)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation"]}
+{"input": "whipping cream a cup and a quarter", "ingredient": "Cream (heavy cream, light cream, or half & half)", "parts": [{"quantity": 1.25, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "half-and-half three quarter cup", "ingredient": "Half-and-half", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "cocoa powder three table spoons", "ingredient": "Cocoa (unsweetened)", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["dictation", "asr_error", "word_number"]}
+{"input": "bicarb one half teaspoon", "ingredient": "Baking soda", "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["dictation", "shorthand", "word_number"]}
+{"input": "corn starch one tablespoon", "ingredient": "Cornstarch", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["dictation"]}
+{"input": "dark brown sugar packed two cups", "ingredient": "Brown sugar (dark or light, packed)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["dictation", "reordered", "word_number"]}
+{"input": "caster sugar a quarter cup", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "uk", "word_number"]}
+{"input": "eight ounces of powdered sugar", "ingredient": "Confectioners' sugar (unsifted)", "parts": [{"quantity": 8, "unit": "ounce"}], "tags": ["dictation", "word_number"]}
+{"input": "kosher salt Diamond Crystal two teaspoons", "ingredient": "Salt (Kosher, Diamond Crystal)", "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["dictation", "brand", "word_number"]}
+{"input": "Morton kosher salt one tea spoon", "ingredient": "Salt (Kosher, Morton's)", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["dictation", "brand", "asr_error", "word_number"]}
+{"input": "all purpose flour sifted two cups plus a tablespoon", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 2, "unit": "cup"}, {"quantity": 1, "unit": "tablespoon"}], "tags": ["dictation", "compound", "prep_note", "word_number"]}
+{"input": "bread flour 500 grams", "ingredient": "Bread Flour", "parts": [{"quantity": 500, "unit": "gram"}], "tags": ["dictation", "metric"]}
+{"input": "bread flour two cups no wait one and a half cups", "ingredient": "Bread Flour", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["dictation", "self_correction", "word_number"]}
+{"input": "unbleached cake flour two and a quarter cups", "ingredient": "Unbleached Cake Flour", "parts": [{"quantity": 2.25, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "pastry flour three cups", "ingredient": "Pastry Flour", "parts": [{"quantity": 3, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "half a cup of whole wheat flour", "ingredient": "Whole Wheat Flour (Premium 100%)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "rice flour white one cup", "ingredient": "Rice flour (white)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation"]}
+{"input": "almond flour 120 grams", "ingredient": "Almond Flour", "parts": [{"quantity": 120, "unit": "gram"}], "tags": ["dictation", "metric"]}
+{"input": "coconut flour four tablespoon", "ingredient": "Coconut Flour", "parts": [{"quantity": 4, "unit": "tablespoon"}], "tags": ["dictation", "word_number"]}
+{"input": "chickpea flour ninety grams", "ingredient": "Chickpea flour", "parts": [{"quantity": 90, "unit": "gram"}], "tags": ["dictation", "metric", "word_number"]}
+{"input": "buckwheat flour one and three quarter cups", "ingredient": "Buckwheat Flour", "parts": [{"quantity": 1.75, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "tapioca starch two tablespoon", "ingredient": "Tapioca starch or flour", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation", "word_number"]}
+{"input": "potato starch one teaspoon", "ingredient": "Potato starch", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["dictation"]}
+{"input": "arrowroot one table spoon", "ingredient": "Arrowroot (starch)", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["dictation", "asr_error"]}
+{"input": "ground ginger quarter teaspoon", "ingredient": null, "parts": [{"quantity": 0.25, "unit": "teaspoon"}], "tags": ["dictation", "out_of_db", "near_miss", "word_number"]}
+{"input": "breadcrumbs panko a cup", "ingredient": "Breadcrumbs (Japanese Panko)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "fresh breadcrumbs two cups", "ingredient": "Breadcrumbs (fresh)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "dried breadcrumbs quarter cup", "ingredient": "Breadcrumbs (dried)", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "old fashioned oats 90 grams", "ingredient": "Oats (old-fashioned or quick-cooking)", "parts": [{"quantity": 90, "unit": "gram"}], "tags": ["dictation", "metric"]}
+{"input": "steel cut oats half cup", "ingredient": "Steel cut oats", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "quinoa whole one cup", "ingredient": "Quinoa (whole)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation"]}
+{"input": "brown rice cooked two cups", "ingredient": "Brown rice (cooked)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "uh long grain rice one and a half cups dry", "ingredient": "Rice (long grain, dry)", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["dictation", "filler", "word_number"]}
+{"input": "polenta eight ounces", "ingredient": "Polenta (coarse ground cornmeal)", "parts": [{"quantity": 8, "unit": "ounce"}], "tags": ["dictation", "word_number"]}
+{"input": "masa harina three quarters cup", "ingredient": "Masa Harina", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "yellow cornmeal quaker half cup", "ingredient": "Cornmeal (yellow, Quaker)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["dictation", "brand", "word_number"]}
+{"input": "dates chopped one cup", "ingredient": "Dates (chopped)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation"]}
+{"input": "raisins loose quarter cup", "ingredient": "Raisins (loose)", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "dried cranberries half cup", "ingredient": "Cranberries (dried)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "walnuts chopped a cup", "ingredient": "Walnuts (chopped)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "pecans whole two cups", "ingredient": "Pecans (whole)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "almonds slivered one quarter cup", "ingredient": "Almonds (slivered)", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "peanut butter two tablespoon", "ingredient": "Peanut butter", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation", "word_number"]}
+{"input": "tahini paste three tablespoons", "ingredient": "Tahini paste", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["dictation", "word_number"]}
+{"input": "maple syrup four fluid ounce", "ingredient": "Maple syrup", "parts": [{"quantity": 4, "unit": "fluid_ounce"}], "tags": ["dictation", "word_number"]}
+{"input": "blackstrap molasses one tablespoon", "ingredient": "Molasses (blackstrap)", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["dictation"]}
+{"input": "corn syrup a quarter cup", "ingredient": "Corn syrup", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "marshmallow fluff one cup", "ingredient": "Marshmallow Fluff®", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation", "brand"]}
+{"input": "mini marshmallows half cup", "ingredient": "Marshmallows (mini)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "sour cream one cup", "ingredient": "Sour cream", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation"]}
+{"input": "cream cheese eight ounce", "ingredient": "Cream cheese", "parts": [{"quantity": 8, "unit": "ounce"}], "tags": ["dictation", "word_number"]}
+{"input": "cottage cheese two thirds cup", "ingredient": "Cottage cheese", "parts": [{"quantity": 0.6667, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "ricotta 250 grams", "ingredient": "Cheese (Ricotta)", "parts": [{"quantity": 250, "unit": "gram"}], "tags": ["dictation", "metric"]}
+{"input": "parmesan grated a cup", "ingredient": "Cheese (grated Parmesan)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "feta four ounces", "ingredient": "Cheese (Feta)", "parts": [{"quantity": 4, "unit": "ounce"}], "tags": ["dictation", "word_number"]}
+{"input": "mascarpone 250 g", "ingredient": "Mascarpone cheese", "parts": [{"quantity": 250, "unit": "gram"}], "tags": ["dictation", "abbreviation", "metric"]}
+{"input": "plain yogurt one cup", "ingredient": "Yogurt", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation"]}
+{"input": "buttermilk one and a half cups", "ingredient": "Buttermilk", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "evaporated milk twelve fluid ounces", "ingredient": "Milk (evaporated)", "parts": [{"quantity": 12, "unit": "fluid_ounce"}], "tags": ["dictation", "word_number"]}
+{"input": "coconut oil one tablespoon", "ingredient": "Coconut oil", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["dictation"]}
+{"input": "avocado oil quarter cup", "ingredient": "Avocado oil", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "sesame oil one teaspoon", "ingredient": "Sesame oil", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["dictation"]}
+{"input": "canola oil uh three quarters cup", "ingredient": "Canola oil", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["dictation", "filler", "word_number"]}
+{"input": "butter 113 grams room temp", "ingredient": "Butter", "parts": [{"quantity": 113, "unit": "gram"}], "tags": ["dictation", "metric", "prep_note"]}
+{"input": "ghee two tablespoon", "ingredient": "Ghee", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation", "word_number"]}
+{"input": "lard one ounce", "ingredient": "Lard", "parts": [{"quantity": 1, "unit": "ounce"}], "tags": ["dictation"]}
+{"input": "vegetable shortening quarter cup", "ingredient": "Vegetable shortening", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "maple sugar two tablespoons", "ingredient": "Maple sugar", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation"]}
+{"input": "coconut sugar 100 grams", "ingredient": "Coconut sugar", "parts": [{"quantity": 100, "unit": "gram"}], "tags": ["dictation", "metric"]}
+{"input": "turbinado sugar one cup", "ingredient": "Turbinado sugar (raw)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation"]}
+{"input": "demerara a cup", "ingredient": "Demerara sugar", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "sparkling sugar two tablespoons", "ingredient": "Sparkling Sugar", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation"]}
+{"input": "espresso powder one teaspoon", "ingredient": "Espresso Powder", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["dictation"]}
+{"input": "matcha half teaspoon", "ingredient": "Matcha powder", "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["dictation", "word_number"]}
+{"input": "chia seeds two tablespoons", "ingredient": "Chia seeds", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation"]}
+{"input": "flax meal three tablespoons", "ingredient": "Flax meal", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["dictation", "word_number"]}
+{"input": "sesame seeds a tablespoon", "ingredient": "Sesame seeds", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["dictation", "word_number"]}
+{"input": "pumpkin seeds quarter cup", "ingredient": "Pumpkin seeds", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "poppy seeds one teaspoon", "ingredient": "Poppy seeds", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["dictation"]}
+{"input": "caraway seeds half teaspoon", "ingredient": "Caraway seeds", "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["dictation", "word_number"]}
+{"input": "chives fresh two tablespoons", "ingredient": "Chives (fresh)", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation"]}
+{"input": "basil pesto three tablespoon", "ingredient": "Basil pesto", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["dictation", "word_number"]}
+{"input": "sundried tomatoes one cup", "ingredient": "Sundried tomatoes (dry pack)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation"]}
+{"input": "tomato paste two tablespoons", "ingredient": "Tomato paste", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation"]}
+{"input": "tomato puree half cup", "ingredient": "Tomato purée", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "two 14 ounce cans diced tomatoes", "ingredient": "Tomatoes (canned, diced)", "parts": [{"quantity": 28, "unit": "ounce"}], "tags": ["dictation", "package", "word_number"]}
+{"input": "marinara two cups", "ingredient": "Marinara/pasta sauce", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["dictation", "word_number"]}
+{"input": "pizza sauce one cup", "ingredient": "Pizza sauce", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["dictation"]}
+{"input": "mayo quarter cup", "ingredient": "Mayonnaise", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "shorthand", "word_number"]}
+{"input": "mushrooms sliced uh two cups", "ingredient": "Mushrooms (sliced)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["dictation", "filler", "word_number", "prep_note"]}
+{"input": "olives sliced half cup", "ingredient": "Olives (sliced)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["dictation", "word_number", "prep_note"]}
+{"input": "scallions sliced three tablespoons", "ingredient": "Scallions (sliced)", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["dictation", "word_number", "prep_note"]}
+{"input": "shallots peeled and sliced quarter cup", "ingredient": "Shallots (peeled and sliced)", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["dictation", "word_number", "prep_note"]}
+{"input": "lemon juice two tablespoons", "ingredient": "Lemon juice", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["dictation"]}

@@ -1,0 +1,130 @@
+{"input": "2c AP flour", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["abbreviation", "shorthand"]}
+{"input": "1T EVOO", "ingredient": "Olive oil", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["abbreviation", "shorthand"]}
+{"input": "3/4t bkg soda", "ingredient": "Baking soda", "parts": [{"quantity": 0.75, "unit": "teaspoon"}], "tags": ["abbreviation", "shorthand"]}
+{"input": "1# butter", "ingredient": "Butter", "parts": [{"quantity": 1, "unit": "pound"}], "tags": ["shorthand"]}
+{"input": "1/2 lb butter", "ingredient": "Butter", "parts": [{"quantity": 0.5, "unit": "pound"}], "tags": ["shorthand"]}
+{"input": "16oz cream cheese", "ingredient": "Cream cheese", "parts": [{"quantity": 16, "unit": "ounce"}], "tags": ["shorthand"]}
+{"input": "2 tbs honey", "ingredient": "Honey", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["abbreviation"]}
+{"input": "1 tsp. vanilla extrct", "ingredient": "Vanilla Extract", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["typo"]}
+{"input": "1 c. buttermlik", "ingredient": "Buttermilk", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["typo", "abbreviation"]}
+{"input": "cinammon sugar 1/4 cup", "ingredient": "Cinnamon-Sugar", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["typo", "reordered"]}
+{"input": "1/2c parmesean", "ingredient": "Cheese (grated Parmesan)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["typo", "shorthand"]}
+{"input": "2cups sugar", "ingredient": "Sugar (granulated white)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2tsp baking pwdr", "ingredient": "Baking powder", "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["typo", "shorthand"]}
+{"input": "1½ c milk", "ingredient": "Milk (fresh)", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["unicode_fraction"]}
+{"input": "¾ c brown sugar", "ingredient": "Brown sugar (dark or light, packed)", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["unicode_fraction"]}
+{"input": "⅓cup oats", "ingredient": "Oats (old-fashioned or quick-cooking)", "parts": [{"quantity": 0.3333, "unit": "cup"}], "tags": ["unicode_fraction", "shorthand"]}
+{"input": "2⅔ c bread flour", "ingredient": "Bread Flour", "parts": [{"quantity": 2.6667, "unit": "cup"}], "tags": ["unicode_fraction"]}
+{"input": "1-1/2 c choc chips", "ingredient": "Chocolate Chips", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["abbreviation"]}
+{"input": "1 & 1/2 cups walnuts chopped", "ingredient": "Walnuts (chopped)", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["prep_note"]}
+{"input": "1.5 c dried cranberries", "ingredient": "Cranberries (dried)", "parts": [{"quantity": 1.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "2-3 Tbsp maple syrup", "ingredient": "Maple syrup", "parts": [{"quantity": 2.5, "unit": "tablespoon"}], "tags": ["range"]}
+{"input": "1 to 1 1/2 c unsweetened shredded coconut", "ingredient": "Coconut (unsweetened, shredded)", "parts": [{"quantity": 1.25, "unit": "cup"}], "tags": ["range"]}
+{"input": "3–4 cloves garlic", "ingredient": "Garlic (1 clove)", "parts": [{"quantity": 3.5, "unit": "each"}], "tags": ["range"]}
+{"input": "heaping 1 T cocoa", "ingredient": "Cocoa (unsweetened)", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["hedge", "abbreviation"]}
+{"input": "scant 1/2 c sugar", "ingredient": "Sugar (granulated white)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["hedge"]}
+{"input": "generous 1 tsp cinnamon", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["hedge", "out_of_db", "near_miss"]}
+{"input": "about 1 c yogurt", "ingredient": "Yogurt", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["hedge"]}
+{"input": "~2 T tahini", "ingredient": "Tahini paste", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["hedge", "shorthand"]}
+{"input": "honey 2 tbsp", "ingredient": "Honey", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["reordered"]}
+{"input": "flour: 250g", "ingredient": "All-Purpose Flour", "parts": [{"quantity": 250, "unit": "gram"}], "tags": ["reordered", "metric"]}
+{"input": "butter (1/2 c)", "ingredient": "Butter", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["reordered"]}
+{"input": "SALT 1 TSP", "ingredient": "Salt (table)", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["shorthand"]}
+{"input": "2 TBSP OLIVE OIL", "ingredient": "Olive oil", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["shorthand"]}
+{"input": "3 eggs", "ingredient": "Egg (fresh)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["shorthand"]}
+{"input": "2 lg eggs 🥚", "ingredient": "Egg (fresh)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "1 pkg yeast", "ingredient": "Yeast (1 envelope/packet, active dry or instant)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "1 stick butter", "ingredient": "Butter", "parts": [{"quantity": 1, "unit": "stick"}], "tags": ["shorthand"]}
+{"input": "2 stx butter", "ingredient": "Butter", "parts": [{"quantity": 2, "unit": "stick"}], "tags": ["abbreviation", "typo"]}
+{"input": "1 c. sour cream", "ingredient": "Sour cream", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["abbreviation"]}
+{"input": "1/4 c evoo", "ingredient": "Olive oil", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["abbreviation"]}
+{"input": "2 Tb molasses", "ingredient": "Molasses", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["abbreviation"]}
+{"input": "1 tsp. kosher salt Diamond Crystal", "ingredient": "Salt (Kosher, Diamond Crystal)", "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["brand", "abbreviation"]}
+{"input": "2t Morton kosher", "ingredient": "Salt (Kosher, Morton's)", "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["brand", "abbreviation"]}
+{"input": "1 med banana", "ingredient": "Banana (medium, peeled)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "2 lg bananas", "ingredient": "Banana (large, peeled)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "3 med carrots", "ingredient": "Carrot (medium)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "1 lg zucchini", "ingredient": "Zucchini (large)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "2 small potatoes", "ingredient": "Potato (small, raw, with skin)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["shorthand"]}
+{"input": "1 med tomato", "ingredient": "Tomato (medium)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "jalapeno x1", "ingredient": "Jalapeño (1 pepper)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["reordered", "typo"]}
+{"input": "1 env gelatin", "ingredient": "Gelatin (1 envelope, unflavored)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "1 med bell pepper", "ingredient": "Bell pepper (medium)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "1 med stalk celery", "ingredient": "Celery (1 medium stalk)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "2 med scallions", "ingredient": "Scallion (medium)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "2 limes", "ingredient": "Lime (whole, edible portion)", "parts": [{"quantity": 2, "unit": "each"}], "tags": ["shorthand"]}
+{"input": "3 medjool dates", "ingredient": "Date (Medjool, pitted)", "parts": [{"quantity": 3, "unit": "each"}], "tags": ["shorthand"]}
+{"input": "1 3oz pkg cream cheese", "ingredient": "Cream cheese (1 small 3-oz package)", "parts": [{"quantity": 1, "unit": "each"}], "tags": ["package", "shorthand"]}
+{"input": "4 graham crackers", "ingredient": "Graham cracker (1 full sheet)", "parts": [{"quantity": 4, "unit": "each"}], "tags": ["shorthand"]}
+{"input": "10 lg marshmallows", "ingredient": "Marshmallow (1 large/regular)", "parts": [{"quantity": 10, "unit": "each"}], "tags": ["abbreviation"]}
+{"input": "1/2 c mini marshmallows", "ingredient": "Marshmallows (mini)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 c cake flour", "ingredient": "Cake Flour (bleached)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c pastry flour", "ingredient": "Pastry Flour", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "2 1/2 c whole wheat flour", "ingredient": "Whole Wheat Flour (Premium 100%)", "parts": [{"quantity": 2.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1c self-rising flr", "ingredient": "Self-Rising Flour", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["typo", "shorthand"]}
+{"input": "2 T cstarch", "ingredient": "Cornstarch", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["abbreviation"]}
+{"input": "1/3 c pnut butter", "ingredient": "Peanut butter", "parts": [{"quantity": 0.3333, "unit": "cup"}], "tags": ["abbreviation"]}
+{"input": "1 tbsp almond butter", "ingredient": "Almond butter", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["shorthand"]}
+{"input": "2 c powdered sugar", "ingredient": "Confectioners' sugar (unsifted)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 c caster sugar", "ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["uk"]}
+{"input": "1 T chia", "ingredient": "Chia seeds", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["shorthand"]}
+{"input": "1/4 c flaxseed", "ingredient": "Flaxseed", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "2 T poppyseeds", "ingredient": "Poppy seeds", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["shorthand"]}
+{"input": "1/2 c sesame seeds", "ingredient": "Sesame seeds", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/3 c pine nuts", "ingredient": "Pine nuts", "parts": [{"quantity": 0.3333, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 c slivered almonds", "ingredient": "Almonds (slivered)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c sliced almnds", "ingredient": "Almonds (sliced)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["typo"]}
+{"input": "1 c hazelnuts chopped", "ingredient": "Hazelnuts (chopped)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["prep_note", "reordered"]}
+{"input": "1/4 c cacao nibs", "ingredient": "Cacao nibs", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 c wheat germ", "ingredient": "Wheat germ", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c wheat bran", "ingredient": "Wheat bran", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "2 T masa harina", "ingredient": "Masa Harina", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["shorthand"]}
+{"input": "1 c Quaker yellow cornmeal", "ingredient": "Cornmeal (yellow, Quaker)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["brand"]}
+{"input": "1 c dry grits", "ingredient": "Grits (dry)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c bulgur", "ingredient": "Bulgur", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "3/4 c quinoa (dry)", "ingredient": "Quinoa (whole)", "parts": [{"quantity": 0.75, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 c cooked quinoa", "ingredient": "Quinoa (cooked)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 c steel cut oats", "ingredient": "Steel cut oats", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c coconut oil", "ingredient": "Coconut oil", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/4 c canola oil", "ingredient": "Canola oil", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 T sesame oil", "ingredient": "Sesame oil", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["shorthand"]}
+{"input": "1 c applesauce", "ingredient": "Applesauce", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c pumpkin puree", "ingredient": "Pumpkin purée", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 c mashed sweet potatoes", "ingredient": "Mashed sweet potatoes", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 T tomato paste", "ingredient": "Tomato paste", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["shorthand"]}
+{"input": "1/2 c marinara", "ingredient": "Marinara/pasta sauce", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/4 c mayo", "ingredient": "Mayonnaise", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["abbreviation"]}
+{"input": "2 T lemon juice 🍋", "ingredient": "Lemon juice", "parts": [{"quantity": 2, "unit": "tablespoon"}], "tags": ["shorthand"]}
+{"input": "1/4 c corn syrup", "ingredient": "Corn syrup", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c evap milk", "ingredient": "Milk (evaporated)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["abbreviation"]}
+{"input": "14 oz sweetened cond milk", "ingredient": "Sweetened condensed milk", "parts": [{"quantity": 14, "unit": "ounce"}], "tags": ["abbreviation"]}
+{"input": "1/2 c half n half", "ingredient": "Half-and-half", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 c hvy cream", "ingredient": "Cream (heavy cream, light cream, or half & half)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["abbreviation"]}
+{"input": "1/4 c ricotta", "ingredient": "Cheese (Ricotta)", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c crumbled feta", "ingredient": "Cheese (Feta)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["prep_note"]}
+{"input": "1 c grated cheddar", "ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 T ghee", "ingredient": "Ghee", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["shorthand"]}
+{"input": "1/4 c lard", "ingredient": "Lard", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c shortening", "ingredient": "Vegetable shortening", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c medium rye flour", "ingredient": "Medium Rye Flour", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/4 c vital wheat gluten", "ingredient": "Vital Wheat Gluten", "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 T espresso pwdr", "ingredient": "Espresso Powder", "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["abbreviation"]}
+{"input": "3 T malted milk powder", "ingredient": "Malted Milk Powder", "parts": [{"quantity": 3, "unit": "tablespoon"}], "tags": ["shorthand"]}
+{"input": "1 c dried apricots diced", "ingredient": "Apricots (dried, diced)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["prep_note"]}
+{"input": "1/2 c dried cherries", "ingredient": "Cherries (dried)", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 c fresh blueberries", "ingredient": "Blueberries (fresh or frozen)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "2 c frozen cranberries", "ingredient": "Cranberries (fresh or frozen)", "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1 c sliced rhubarb", "ingredient": "Rhubarb (sliced, 1/2\" slices)", "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["shorthand"]}
+{"input": "1/2 c nutella", "ingredient": "Nutella", "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["brand"]}
+{"input": "1/2 tsp nutmeg", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "teaspoon"}], "tags": ["out_of_db"]}
+{"input": "1 T soy sauce", "ingredient": null, "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["out_of_db"]}
+{"input": "2 tsp almond extrct", "ingredient": null, "parts": [{"quantity": 2, "unit": "teaspoon"}], "tags": ["out_of_db", "near_miss", "typo"]}
+{"input": "1/4 c rice vinegar", "ingredient": null, "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "1 c chicken broth", "ingredient": null, "parts": [{"quantity": 1, "unit": "cup"}], "tags": ["out_of_db"]}
+{"input": "1 tsp cumin", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["out_of_db"]}
+{"input": "1 T paprika", "ingredient": null, "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["out_of_db"]}
+{"input": "2 c cornflakes", "ingredient": null, "parts": [{"quantity": 2, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "1/4 c golden syrup", "ingredient": null, "parts": [{"quantity": 0.25, "unit": "cup"}], "tags": ["out_of_db", "near_miss"]}
+{"input": "1 T ketchup", "ingredient": null, "parts": [{"quantity": 1, "unit": "tablespoon"}], "tags": ["out_of_db"]}
+{"input": "1 tsp sriracha", "ingredient": null, "parts": [{"quantity": 1, "unit": "teaspoon"}], "tags": ["out_of_db"]}
+{"input": "1/2 c frozen peas", "ingredient": null, "parts": [{"quantity": 0.5, "unit": "cup"}], "tags": ["out_of_db"]}
