@@ -1615,7 +1615,7 @@
 {"id":"f13-8","input":"1 pint blueberries","ingredient":"Blueberries (fresh or frozen)","quantity":1,"unit":"pint","grams":309.98,"tags":["counts"],"source":"free-fable","split":"train","persona":"counts"}
 {"id":"f13-80","input":"whites of 4 eggs","ingredient":"Egg white (fresh)","quantity":4,"unit":null,"grams":130,"tags":["counts"],"source":"free-fable","split":"train","persona":"counts"}
 {"id":"f13-81","input":"eggs x3","ingredient":"Egg (fresh)","quantity":3,"unit":null,"grams":150,"tags":["counts"],"source":"free-fable","split":"train","persona":"counts"}
-{"id":"f13-82","input":"3 XL eggs","ingredient":"Egg (fresh)","quantity":3,"unit":null,"grams":150,"tags":["counts"],"source":"free-fable","split":"train","persona":"counts"}
+{"id":"f13-82","input":"3 XL eggs","ingredient":"Egg (fresh)","quantity":3,"unit":null,"grams":168,"tags":["counts"],"source":"free-fable","split":"train","persona":"counts"}
 {"id":"f13-83","input":"2 or 3 eggs","ingredient":"Egg (fresh)","quantity":2.5,"unit":null,"grams":125,"tags":["counts"],"source":"free-fable","split":"train","persona":"counts"}
 {"id":"f13-84","input":"6 egg whites (from large eggs)","ingredient":"Egg white (fresh)","quantity":6,"unit":null,"grams":195,"tags":["counts"],"source":"free-fable","split":"train","persona":"counts"}
 {"id":"f13-85","input":"two egg yolks","ingredient":"Egg yolk (fresh)","quantity":2,"unit":null,"grams":28,"tags":["counts"],"source":"free-fable","split":"train","persona":"counts"}
@@ -3551,7 +3551,7 @@
 {"id":"f37-70","input":"4 egg yolks","ingredient":"Egg yolk (fresh)","quantity":4,"unit":null,"grams":56,"tags":["counts"],"source":"free-opus","split":"train","persona":"counts"}
 {"id":"f37-71","input":"yolks from 2 eggs","ingredient":"Egg yolk (fresh)","quantity":2,"unit":null,"grams":28,"tags":["counts"],"source":"free-opus","split":"train","persona":"counts"}
 {"id":"f37-72","input":"1 egg white, whisked to soft peaks","ingredient":"Egg white (fresh)","quantity":1,"unit":null,"grams":32.5,"tags":["counts"],"source":"free-opus","split":"train","persona":"counts"}
-{"id":"f37-73","input":"two XL eggs","ingredient":"Egg (fresh)","quantity":2,"unit":null,"grams":100,"tags":["counts"],"source":"free-opus","split":"train","persona":"counts"}
+{"id":"f37-73","input":"two XL eggs","ingredient":"Egg (fresh)","quantity":2,"unit":null,"grams":112,"tags":["counts"],"source":"free-opus","split":"train","persona":"counts"}
 {"id":"f37-75","input":"5 egg whites (save the yolks for curd)","ingredient":"Egg white (fresh)","quantity":5,"unit":null,"grams":162.5,"tags":["counts"],"source":"free-opus","split":"train","persona":"counts"}
 {"id":"f37-76","input":"an egg yolk for brushing","ingredient":"Egg yolk (fresh)","quantity":1,"unit":null,"grams":14,"tags":["counts"],"source":"free-opus","split":"train","persona":"counts"}
 {"id":"f37-78","input":"eggs: four, room temp","ingredient":"Egg (fresh)","quantity":4,"unit":null,"grams":200,"tags":["counts"],"source":"free-opus","split":"train","persona":"counts"}
