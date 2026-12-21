@@ -90,8 +90,21 @@
       "az": "us-east-1b",
       "launched": "2026-12-21T01:07:52+00:00",
       "max_hours": 1.0,
-      "ended": null,
-      "state": "shutting-down"
+      "ended": "2026-12-21T01:40:50+00:00",
+      "state": "terminated",
+      "end_reason": "User initiated"
+    },
+    {
+      "run": "20261221-014050",
+      "instance": "i-07b12dd848dba73f5",
+      "type": "g6.xlarge",
+      "job": "train/jobs/enc32-free.sh",
+      "market": "spot",
+      "usd_per_hour": 0.7307,
+      "az": "us-east-1c",
+      "launched": "2026-12-21T01:41:02+00:00",
+      "max_hours": 1.0,
+      "ended": null
     }
   ],
   "events": [
@@ -161,6 +174,13 @@
       "run": "20261221-010745",
       "instance": "i-0c7d019d875371bcd",
       "usd_per_hour": 0.7502
+    },
+    {
+      "at": "2026-12-21T01:41:02+00:00",
+      "what": "launched instance",
+      "run": "20261221-014050",
+      "instance": "i-07b12dd848dba73f5",
+      "usd_per_hour": 0.7307
     }
   ],
   "spend_estimate_usd": 1.73
