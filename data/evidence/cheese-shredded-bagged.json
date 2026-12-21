@@ -1,0 +1,578 @@
+{
+ "id": "cheese-shredded-bagged",
+ "name": "Cheese (pre-shredded cheddar, bagged)",
+ "gPerMl": 0.4373,
+ "scale": "king-arthur",
+ "cluster_values_raw": {
+  "label": 0.4667,
+  "usda": 0.4311
+ },
+ "cluster_values_corrected": {
+  "label": 0.4518,
+  "usda": 0.4255
+ },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 6.2,
+ "agreement_pct": 3.3,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "USDA Foundation pre-shredded bagged cheddar (Kraft and store brands), 1 cup.",
+ "observations": [
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, store brand, GREAT VALUE (CA1) NFY120WOU",
+   "measure": "1.0 cup",
+   "grams": 97.7,
+   "gPerMl": 0.413,
+   "snippet": "\"119577\",\"328211\",\"\",\"1.0\",\"1000\",\"\",\"\",\"97.7\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, store brand, GREAT VALUE (NE1) NFY120WOY",
+   "measure": "1.0 cup",
+   "grams": 96.3,
+   "gPerMl": 0.407,
+   "snippet": "\"119578\",\"328213\",\"\",\"1.0\",\"1000\",\"\",\"\",\"96.3\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, KRAFT (NE1) NFY120WEI",
+   "measure": "1.0 cup",
+   "grams": 114.0,
+   "gPerMl": 0.4819,
+   "snippet": "\"119579\",\"328228\",\"\",\"1.0\",\"1000\",\"\",\"\",\"114.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, KRAFT (NC1) NFY120WEW",
+   "measure": "1.0 cup",
+   "grams": 96.7,
+   "gPerMl": 0.4087,
+   "snippet": "\"119580\",\"328230\",\"\",\"1.0\",\"1000\",\"\",\"\",\"96.7\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, KRAFT (KY1) NFY120WEK",
+   "measure": "1.0 cup",
+   "grams": 108.0,
+   "gPerMl": 0.4565,
+   "snippet": "\"119581\",\"328232\",\"\",\"1.0\",\"1000\",\"\",\"\",\"108.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, KRAFT (GA1) NFY120WMW",
+   "measure": "1.0 cup",
+   "grams": 99.6,
+   "gPerMl": 0.421,
+   "snippet": "\"119582\",\"328249\",\"\",\"1.0\",\"1000\",\"\",\"\",\"99.6\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, KRAFT (IN1) NFY120WN0",
+   "measure": "1.0 cup",
+   "grams": 112.0,
+   "gPerMl": 0.4734,
+   "snippet": "\"119583\",\"328251\",\"\",\"1.0\",\"1000\",\"\",\"\",\"112.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, KRAFT (AZ1) NFY120WN4",
+   "measure": "1.0 cup",
+   "grams": 111.0,
+   "gPerMl": 0.4692,
+   "snippet": "\"119584\",\"328254\",\"\",\"1.0\",\"1000\",\"\",\"\",\"111.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, store brand, MY ESSENTIALS (NC1) NFY120WO3",
+   "measure": "1.0 cup",
+   "grams": 112.0,
+   "gPerMl": 0.4734,
+   "snippet": "\"119585\",\"328268\",\"\",\"1.0\",\"1000\",\"\",\"\",\"112.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, store brand, ESSENTIAL EVERYDAY (PA1) NFY120WOP",
+   "measure": "1.0 cup",
+   "grams": 110.0,
+   "gPerMl": 0.4649,
+   "snippet": "\"119586\",\"328270\",\"\",\"1.0\",\"1000\",\"\",\"\",\"110.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, store brand, FOOD CLUB (AZ1) NFY120WOT",
+   "measure": "1.0 cup",
+   "grams": 115.0,
+   "gPerMl": 0.4861,
+   "snippet": "\"119587\",\"328271\",\"\",\"1.0\",\"1000\",\"\",\"\",\"115.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, store brand, KROGER (CA2) NFY120WNZ",
+   "measure": "1.0 cup",
+   "grams": 109.0,
+   "gPerMl": 0.4607,
+   "snippet": "\"119589\",\"328287\",\"\",\"1.0\",\"1000\",\"\",\"\",\"109.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, store brand, KROGER (KY1) NFY120WP2",
+   "measure": "1.0 cup",
+   "grams": 115.0,
+   "gPerMl": 0.4861,
+   "snippet": "\"119590\",\"328288\",\"\",\"1.0\",\"1000\",\"\",\"\",\"115.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, store brand, KROGER (TX1) NFY120WO8",
+   "measure": "1.0 cup",
+   "grams": 103.0,
+   "gPerMl": 0.4354,
+   "snippet": "\"119591\",\"328289\",\"\",\"1.0\",\"1000\",\"\",\"\",\"103.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, KRAFT (NC1) NFY120WNC",
+   "measure": "1.0 cup",
+   "grams": 97.3,
+   "gPerMl": 0.4113,
+   "snippet": "\"119592\",\"328306\",\"\",\"1.0\",\"1000\",\"\",\"\",\"97.3\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, KRAFT (KY1) NFY120WNN",
+   "measure": "1.0 cup",
+   "grams": 98.1,
+   "gPerMl": 0.4146,
+   "snippet": "\"119593\",\"328309\",\"\",\"1.0\",\"1000\",\"\",\"\",\"98.1\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, KRAFT (NE1) NFY120WNV",
+   "measure": "1.0 cup",
+   "grams": 103.0,
+   "gPerMl": 0.4354,
+   "snippet": "\"119594\",\"328310\",\"\",\"1.0\",\"1000\",\"\",\"\",\"103.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, KRAFT (PA1) NFY120WEO",
+   "measure": "1.0 cup",
+   "grams": 95.8,
+   "gPerMl": 0.4049,
+   "snippet": "\"119596\",\"328332\",\"\",\"1.0\",\"1000\",\"\",\"\",\"95.8\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, ESSENTIAL EVERYDAY  (PA1) NFY120WFF",
+   "measure": "1.0 cup",
+   "grams": 96.4,
+   "gPerMl": 0.4075,
+   "snippet": "\"119597\",\"328336\",\"\",\"1.0\",\"1000\",\"\",\"\",\"96.4\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, LAURA LYNN (GA1) NFY120WGN",
+   "measure": "1.0 cup",
+   "grams": 91.0,
+   "gPerMl": 0.3846,
+   "snippet": "\"119598\",\"328337\",\"\",\"1.0\",\"1000\",\"\",\"\",\"91.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, FAREWAY  (IA) NFY120WFJ",
+   "measure": "1.0 cup",
+   "grams": 94.5,
+   "gPerMl": 0.3994,
+   "snippet": "\"119599\",\"328341\",\"\",\"1.0\",\"1000\",\"\",\"\",\"94.5\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, KRAFT (TX1) NFY120WMS",
+   "measure": "1.0 cup",
+   "grams": 105.0,
+   "gPerMl": 0.4438,
+   "snippet": "\"119600\",\"328345\",\"\",\"1.0\",\"1000\",\"\",\"\",\"105.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, KRAFT (PA1) NFY120WNR",
+   "measure": "1.0 cup",
+   "grams": 102.0,
+   "gPerMl": 0.4311,
+   "snippet": "\"119601\",\"328346\",\"\",\"1.0\",\"1000\",\"\",\"\",\"102.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, KRAFT (CA1) NFY120WN8",
+   "measure": "1.0 cup",
+   "grams": 102.0,
+   "gPerMl": 0.4311,
+   "snippet": "\"119602\",\"328347\",\"\",\"1.0\",\"1000\",\"\",\"\",\"102.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, KRAFT (IA) NFY120WNJ",
+   "measure": "1.0 cup",
+   "grams": 116.0,
+   "gPerMl": 0.4903,
+   "snippet": "\"119603\",\"328348\",\"\",\"1.0\",\"1000\",\"\",\"\",\"116.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded sharp, store brand, SCHNUCKS (IN1) NFY120WOL",
+   "measure": "1.0 cup",
+   "grams": 103.0,
+   "gPerMl": 0.4354,
+   "snippet": "\"119606\",\"328355\",\"\",\"1.0\",\"1000\",\"\",\"\",\"103.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, KRAFT (GA1) NFY120WES",
+   "measure": "1.0 cup",
+   "grams": 97.6,
+   "gPerMl": 0.4125,
+   "snippet": "\"119607\",\"328359\",\"\",\"1.0\",\"1000\",\"\",\"\",\"97.6\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, KRAFT (IN1) NFY120WEA",
+   "measure": "1.0 cup",
+   "grams": 99.3,
+   "gPerMl": 0.4197,
+   "snippet": "\"119608\",\"328360\",\"\",\"1.0\",\"1000\",\"\",\"\",\"99.3\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, GREAT VALUE (NE1) NFY120WFE",
+   "measure": "1.0 cup",
+   "grams": 105.0,
+   "gPerMl": 0.4438,
+   "snippet": "\"119609\",\"328377\",\"\",\"1.0\",\"1000\",\"\",\"\",\"105.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, GREAT VALUE (CA1) NFY120WGB",
+   "measure": "1.0 cup",
+   "grams": 104.0,
+   "gPerMl": 0.4396,
+   "snippet": "\"119610\",\"328379\",\"\",\"1.0\",\"1000\",\"\",\"\",\"104.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, GREAT VALUE (KY1) NFY120WG7",
+   "measure": "1.0 cup",
+   "grams": 99.2,
+   "gPerMl": 0.4193,
+   "snippet": "\"119611\",\"328381\",\"\",\"1.0\",\"1000\",\"\",\"\",\"99.2\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, WEGMANS (NJ1) NFY120WF0",
+   "measure": "1.0 cup",
+   "grams": 104.0,
+   "gPerMl": 0.4396,
+   "snippet": "\"119612\",\"328395\",\"\",\"1.0\",\"1000\",\"\",\"\",\"104.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, SCHNUCKS (IN1) NFY120WF6",
+   "measure": "1.0 cup",
+   "grams": 98.2,
+   "gPerMl": 0.4151,
+   "snippet": "\"119613\",\"328399\",\"\",\"1.0\",\"1000\",\"\",\"\",\"98.2\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, MY ESSENTIALS (NC1) NFY120WGJ",
+   "measure": "1.0 cup",
+   "grams": 98.8,
+   "gPerMl": 0.4176,
+   "snippet": "\"119614\",\"328400\",\"\",\"1.0\",\"1000\",\"\",\"\",\"98.8\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, FOOD CLUB (AZ1) NFY120WF4",
+   "measure": "1.0 cup",
+   "grams": 106.0,
+   "gPerMl": 0.448,
+   "snippet": "\"119615\",\"328401\",\"\",\"1.0\",\"1000\",\"\",\"\",\"106.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, KROGER (CA2) NFY120WFA",
+   "measure": "1.0 cup",
+   "grams": 94.6,
+   "gPerMl": 0.3999,
+   "snippet": "\"119616\",\"328414\",\"\",\"1.0\",\"1000\",\"\",\"\",\"94.6\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Cheese, cheddar, natural shredded mild, store brand, KROGER (TX1) NFY120WGF",
+   "measure": "1.0 cup",
+   "grams": 97.5,
+   "gPerMl": 0.4121,
+   "snippet": "\"119617\",\"328416\",\"\",\"1.0\",\"1000\",\"\",\"\",\"97.5\",\"1\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 276,
+  "median_gPerMl": 0.4667,
+  "iqr": [
+   0.4667,
+   0.4667
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Sharp Cheddar Shredded Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0011110501585 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Shredded Sharp Cheddar",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0011110588814 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tropical, Fancy Shredded Mild Cheddar Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0027568038504 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Shredded Sharp Cheddar Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0030034004392 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Shredded Mild Cheddar Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0030034007553 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Giant eagle, shredded cheddar cheese, mild",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0030034007577 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Cooper Brand, Sharp Shredded Cheddar Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0030900013053 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Shredded Mild Cheddar Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0035826089939 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Shredded Cheddar Cheese, Mild",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0035826090041 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Fancy Shredded Sharp Cheddar Cheese",
+    "serving": "1 tbsp (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0035826090096 serving_size=1 tbsp (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Fancy Shredded Sharp Cheddar Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0035826090195 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Shredded Sharp Cheddar Natural Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0036800299351 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Mild Cheddar Cheese Shredded",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0041250950677 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Shredded Double Cheddar Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0041268195107 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Traditional Cut Shredded Natural Mild Cheddar Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0046100400067 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Shredded Natural Cheddar Cheese",
+    "serving": "1/4 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0046100400234 serving_size=1/4 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sharp Cheddar Shredded Cheddar Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0046100400296 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Mild Cheddar Shredded Cheddar Cheese",
+    "serving": "1/4 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0046100400517 serving_size=1/4 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "SHARP CHEDDAR SHREDDED CHEDDAR CHEESE",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0046100400661 serving_size=0.25 cup (28 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Extra Sharp Cheddar Shredded Cheddar Cheese",
+    "serving": "0.25 cup (28 g)",
+    "grams": 28.0,
+    "snippet": "code=0046100411032 serving_size=0.25 cup (28 g)"
+   }
+  ]
+ }
+}

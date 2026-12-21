@@ -1,0 +1,974 @@
+{
+ "id": "tomatoes-canned-diced",
+ "name": "Tomatoes (canned, diced)",
+ "gPerMl": 1.0234,
+ "scale": "king-arthur",
+ "cluster_values_raw": {
+  "label": 1.0083,
+  "usda": 1.0059
+ },
+ "cluster_values_corrected": {
+  "label": 1.0314,
+  "usda": 1.0176
+ },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 1.4,
+ "agreement_pct": 0.8,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "Canned diced tomatoes with juice.",
+ "observations": [
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (IN) - NFY120ABI",
+   "measure": "1.0 cup",
+   "grams": 238.0,
+   "gPerMl": 1.006,
+   "snippet": "\"121514\",\"333010\",\"\",\"1.0\",\"1000\",\"\",\"\",\"238.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (NY) - NFY120AB0",
+   "measure": "1.0 cup",
+   "grams": 217.0,
+   "gPerMl": 0.9172,
+   "snippet": "\"121515\",\"333011\",\"\",\"1.0\",\"1000\",\"\",\"\",\"217.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (AL) - NFY120ABC",
+   "measure": "1.0 cup",
+   "grams": 224.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"121516\",\"333018\",\"\",\"1.0\",\"1000\",\"\",\"\",\"224.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (CA) - NFY120AB9",
+   "measure": "1.0 cup",
+   "grams": 218.0,
+   "gPerMl": 0.9214,
+   "snippet": "\"121517\",\"333019\",\"\",\"1.0\",\"1000\",\"\",\"\",\"218.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (CO) - NFY120ABF",
+   "measure": "1.0 cup",
+   "grams": 226.0,
+   "gPerMl": 0.9552,
+   "snippet": "\"121518\",\"333024\",\"\",\"1.0\",\"1000\",\"\",\"\",\"226.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (CT) - NFY120ABL",
+   "measure": "1.0 cup",
+   "grams": 219.0,
+   "gPerMl": 0.9257,
+   "snippet": "\"121519\",\"333025\",\"\",\"1.0\",\"1000\",\"\",\"\",\"219.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (NC) - NFY120AB3",
+   "measure": "1.0 cup",
+   "grams": 224.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"121520\",\"333031\",\"\",\"1.0\",\"1000\",\"\",\"\",\"224.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (CA) - NFY120ABO",
+   "measure": "1.0 cup",
+   "grams": 225.0,
+   "gPerMl": 0.951,
+   "snippet": "\"121521\",\"333033\",\"\",\"1.0\",\"1000\",\"\",\"\",\"225.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (FL) - NFY120ABU",
+   "measure": "1.0 cup",
+   "grams": 218.0,
+   "gPerMl": 0.9214,
+   "snippet": "\"121522\",\"333039\",\"\",\"1.0\",\"1000\",\"\",\"\",\"218.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (MO) - NFY120ABX",
+   "measure": "1.0 cup",
+   "grams": 224.0,
+   "gPerMl": 0.9468,
+   "snippet": "\"121523\",\"333040\",\"\",\"1.0\",\"1000\",\"\",\"\",\"224.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (MI) - NFY120AB6",
+   "measure": "1.0 cup",
+   "grams": 220.0,
+   "gPerMl": 0.9299,
+   "snippet": "\"121524\",\"333048\",\"\",\"1.0\",\"1000\",\"\",\"\",\"220.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, HUNTS (OK) - NFY120ABR",
+   "measure": "1.0 cup",
+   "grams": 228.0,
+   "gPerMl": 0.9637,
+   "snippet": "\"121525\",\"333049\",\"\",\"1.0\",\"1000\",\"\",\"\",\"228.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, GREAT VALUE (AL) - NFY120ACO",
+   "measure": "1.0 cup",
+   "grams": 222.0,
+   "gPerMl": 0.9383,
+   "snippet": "\"121526\",\"333054\",\"\",\"1.0\",\"1000\",\"\",\"\",\"222.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, S&W PREMIUM (CA) - NFY120BM8",
+   "measure": "1.0 cup",
+   "grams": 220.0,
+   "gPerMl": 0.9299,
+   "snippet": "\"121527\",\"333056\",\"\",\"1.0\",\"1000\",\"\",\"\",\"220.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, DEL MONTE (NC) - NFY120ACI",
+   "measure": "1.0 cup",
+   "grams": 214.0,
+   "gPerMl": 0.9045,
+   "snippet": "\"121528\",\"333062\",\"\",\"1.0\",\"1000\",\"\",\"\",\"214.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, DEL MONTE (NY) - NFY120ACL",
+   "measure": "1.0 cup",
+   "grams": 225.0,
+   "gPerMl": 0.951,
+   "snippet": "\"121529\",\"333064\",\"\",\"1.0\",\"1000\",\"\",\"\",\"225.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, VALUE TIME (CA) - NFY120AD6",
+   "measure": "1.0 cup",
+   "grams": 226.0,
+   "gPerMl": 0.9552,
+   "snippet": "\"121530\",\"333071\",\"\",\"1.0\",\"1000\",\"\",\"\",\"226.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, DEL MONTE (CT) - NFY120AC6",
+   "measure": "1.0 cup",
+   "grams": 222.0,
+   "gPerMl": 0.9383,
+   "snippet": "\"121531\",\"333076\",\"\",\"1.0\",\"1000\",\"\",\"\",\"222.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, DEL MONTE (CO) - NFY120AC3",
+   "measure": "1.0 cup",
+   "grams": 227.0,
+   "gPerMl": 0.9595,
+   "snippet": "\"121532\",\"333079\",\"\",\"1.0\",\"1000\",\"\",\"\",\"227.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, DEL MONTE (FL) - NFY120ACC",
+   "measure": "1.0 cup",
+   "grams": 212.0,
+   "gPerMl": 0.8961,
+   "snippet": "\"121533\",\"333084\",\"\",\"1.0\",\"1000\",\"\",\"\",\"212.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, DEL MONTE (MO) - NFY120AC9",
+   "measure": "1.0 cup",
+   "grams": 219.0,
+   "gPerMl": 0.9257,
+   "snippet": "\"121534\",\"333086\",\"\",\"1.0\",\"1000\",\"\",\"\",\"219.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, DEL MONTE (MI) - NFY120AC0",
+   "measure": "1.0 cup",
+   "grams": 221.0,
+   "gPerMl": 0.9341,
+   "snippet": "\"121535\",\"333092\",\"\",\"1.0\",\"1000\",\"\",\"\",\"221.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, DEL MONTE (OK) - NFY120ACF",
+   "measure": "1.0 cup",
+   "grams": 236.0,
+   "gPerMl": 0.9975,
+   "snippet": "\"121536\",\"333094\",\"\",\"1.0\",\"1000\",\"\",\"\",\"236.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, KROGER BRAND (IN) - NFY120AAP",
+   "measure": "1.0 cup",
+   "grams": 210.0,
+   "gPerMl": 0.8876,
+   "snippet": "\"121537\",\"333098\",\"\",\"1.0\",\"1000\",\"\",\"\",\"210.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, KROGER BRAND (MI) - NFY120A9S",
+   "measure": "1.0 cup",
+   "grams": 215.0,
+   "gPerMl": 0.9088,
+   "snippet": "\"121538\",\"333099\",\"\",\"1.0\",\"1000\",\"\",\"\",\"215.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, GREAT VALUE (OK) - NFY120ACW",
+   "measure": "1.0 cup",
+   "grams": 210.0,
+   "gPerMl": 0.8876,
+   "snippet": "\"121539\",\"333106\",\"\",\"1.0\",\"1000\",\"\",\"\",\"210.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, GREAT VALUE (AL) - NFY120A9X",
+   "measure": "1.0 cup",
+   "grams": 225.0,
+   "gPerMl": 0.951,
+   "snippet": "\"121540\",\"333107\",\"\",\"1.0\",\"1000\",\"\",\"\",\"225.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, BIG DAISY (CT) - NFY120AAA",
+   "measure": "1.0 cup",
+   "grams": 221.0,
+   "gPerMl": 0.9341,
+   "snippet": "\"121541\",\"333112\",\"\",\"1.0\",\"1000\",\"\",\"\",\"221.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, SAFEWAY KITCHENS, 100% natural tomatoes (CO) - NFY120AA5",
+   "measure": "1.0 cup",
+   "grams": 227.0,
+   "gPerMl": 0.9595,
+   "snippet": "\"121542\",\"333113\",\"\",\"1.0\",\"1000\",\"\",\"\",\"227.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, VINE RIPE (NC) - NFY120AAU",
+   "measure": "1.0 cup",
+   "grams": 228.0,
+   "gPerMl": 0.9637,
+   "snippet": "\"121543\",\"333119\",\"\",\"1.0\",\"1000\",\"\",\"\",\"228.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, AMERICAS CHOICE (NY) - NFY120AAK",
+   "measure": "1.0 cup",
+   "grams": 227.0,
+   "gPerMl": 0.9595,
+   "snippet": "\"121545\",\"333129\",\"\",\"1.0\",\"1000\",\"\",\"\",\"227.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, HYTOP PREMIUM QUALITY (CA) - NFY120ACR",
+   "measure": "1.0 cup",
+   "grams": 223.0,
+   "gPerMl": 0.9426,
+   "snippet": "\"121546\",\"333130\",\"\",\"1.0\",\"1000\",\"\",\"\",\"223.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 252.0,
+   "gPerMl": 1.0651,
+   "snippet": "\"121547\",\"333134\",\"\",\"1.0\",\"1000\",\"\",\"\",\"252.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 256.0,
+   "gPerMl": 1.082,
+   "snippet": "\"121548\",\"333136\",\"\",\"1.0\",\"1000\",\"\",\"\",\"256.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 244.0,
+   "gPerMl": 1.0313,
+   "snippet": "\"121549\",\"333142\",\"\",\"1.0\",\"1000\",\"\",\"\",\"244.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 256.0,
+   "gPerMl": 1.082,
+   "snippet": "\"121550\",\"333144\",\"\",\"1.0\",\"1000\",\"\",\"\",\"256.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 246.0,
+   "gPerMl": 1.0398,
+   "snippet": "\"121551\",\"333150\",\"\",\"1.0\",\"1000\",\"\",\"\",\"246.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 251.0,
+   "gPerMl": 1.0609,
+   "snippet": "\"121552\",\"333152\",\"\",\"1.0\",\"1000\",\"\",\"\",\"251.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 249.0,
+   "gPerMl": 1.0525,
+   "snippet": "\"121553\",\"333158\",\"\",\"1.0\",\"1000\",\"\",\"\",\"249.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 243.0,
+   "gPerMl": 1.0271,
+   "snippet": "\"121554\",\"333160\",\"\",\"1.0\",\"1000\",\"\",\"\",\"243.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 252.0,
+   "gPerMl": 1.0651,
+   "snippet": "\"121555\",\"333166\",\"\",\"1.0\",\"1000\",\"\",\"\",\"252.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 246.0,
+   "gPerMl": 1.0398,
+   "snippet": "\"121556\",\"333169\",\"\",\"1.0\",\"1000\",\"\",\"\",\"246.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, PUBLIX (FL) - NFY120AAF",
+   "measure": "1.0 cup",
+   "grams": 218.0,
+   "gPerMl": 0.9214,
+   "snippet": "\"121557\",\"333175\",\"\",\"1.0\",\"1000\",\"\",\"\",\"218.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, diced, canned, STORE BRAND, HY VEE DICED TOMATOES (MO) - NFY120AA0",
+   "measure": "1.0 cup",
+   "grams": 213.0,
+   "gPerMl": 0.9003,
+   "snippet": "\"121558\",\"333177\",\"\",\"1.0\",\"1000\",\"\",\"\",\"213.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, DEL MONTE",
+   "measure": "1.0 cup",
+   "grams": 243.0,
+   "gPerMl": 1.0271,
+   "snippet": "\"121559\",\"333182\",\"\",\"1.0\",\"1000\",\"\",\"\",\"243.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, DEL MONTE",
+   "measure": "1.0 cup",
+   "grams": 249.0,
+   "gPerMl": 1.0525,
+   "snippet": "\"121560\",\"333184\",\"\",\"1.0\",\"1000\",\"\",\"\",\"249.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, DEL MONTE",
+   "measure": "1.0 cup",
+   "grams": 241.0,
+   "gPerMl": 1.0186,
+   "snippet": "\"121561\",\"333189\",\"\",\"1.0\",\"1000\",\"\",\"\",\"241.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 246.0,
+   "gPerMl": 1.0398,
+   "snippet": "\"121562\",\"333196\",\"\",\"1.0\",\"1000\",\"\",\"\",\"246.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, HUNTS",
+   "measure": "1.0 cup",
+   "grams": 248.0,
+   "gPerMl": 1.0482,
+   "snippet": "\"121563\",\"333198\",\"\",\"1.0\",\"1000\",\"\",\"\",\"248.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, DEL MONTE",
+   "measure": "1.0 cup",
+   "grams": 247.0,
+   "gPerMl": 1.044,
+   "snippet": "\"121564\",\"333204\",\"\",\"1.0\",\"1000\",\"\",\"\",\"247.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, DEL MONTE",
+   "measure": "1.0 cup",
+   "grams": 241.0,
+   "gPerMl": 1.0186,
+   "snippet": "\"121565\",\"333206\",\"\",\"1.0\",\"1000\",\"\",\"\",\"241.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, DEL MONTE",
+   "measure": "1.0 cup",
+   "grams": 246.0,
+   "gPerMl": 1.0398,
+   "snippet": "\"121566\",\"333212\",\"\",\"1.0\",\"1000\",\"\",\"\",\"246.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, DEL MONTE",
+   "measure": "1.0 cup",
+   "grams": 244.0,
+   "gPerMl": 1.0313,
+   "snippet": "\"121567\",\"333214\",\"\",\"1.0\",\"1000\",\"\",\"\",\"244.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, DEL MONTE",
+   "measure": "1.0 cup",
+   "grams": 241.0,
+   "gPerMl": 1.0186,
+   "snippet": "\"121568\",\"333220\",\"\",\"1.0\",\"1000\",\"\",\"\",\"241.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, STORE BRAND",
+   "measure": "1.0 cup",
+   "grams": 234.0,
+   "gPerMl": 0.9891,
+   "snippet": "\"121569\",\"333227\",\"\",\"1.0\",\"1000\",\"\",\"\",\"234.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, STORE BRAND",
+   "measure": "1.0 cup",
+   "grams": 236.0,
+   "gPerMl": 0.9975,
+   "snippet": "\"121570\",\"333230\",\"\",\"1.0\",\"1000\",\"\",\"\",\"236.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, DEL MONTE",
+   "measure": "1.0 cup",
+   "grams": 252.0,
+   "gPerMl": 1.0651,
+   "snippet": "\"121571\",\"333235\",\"\",\"1.0\",\"1000\",\"\",\"\",\"252.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, GREAT VALUE",
+   "measure": "1.0 cup",
+   "grams": 237.0,
+   "gPerMl": 1.0017,
+   "snippet": "\"121572\",\"333242\",\"\",\"1.0\",\"1000\",\"\",\"\",\"237.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, GREAT VALUE",
+   "measure": "1.0 cup",
+   "grams": 248.0,
+   "gPerMl": 1.0482,
+   "snippet": "\"121573\",\"333244\",\"\",\"1.0\",\"1000\",\"\",\"\",\"248.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, STORE BRAND",
+   "measure": "1.0 cup",
+   "grams": 240.0,
+   "gPerMl": 1.0144,
+   "snippet": "\"121574\",\"333250\",\"\",\"1.0\",\"1000\",\"\",\"\",\"240.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, STORE BRAND",
+   "measure": "1.0 cup",
+   "grams": 239.0,
+   "gPerMl": 1.0102,
+   "snippet": "\"121575\",\"333252\",\"\",\"1.0\",\"1000\",\"\",\"\",\"239.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, STORE BRAND",
+   "measure": "1.0 cup",
+   "grams": 245.0,
+   "gPerMl": 1.0356,
+   "snippet": "\"121576\",\"333258\",\"\",\"1.0\",\"1000\",\"\",\"\",\"245.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, STORE BRAND",
+   "measure": "1.0 cup",
+   "grams": 239.0,
+   "gPerMl": 1.0102,
+   "snippet": "\"121577\",\"333260\",\"\",\"1.0\",\"1000\",\"\",\"\",\"239.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, STORE BRAND",
+   "measure": "1.0 cup",
+   "grams": 243.0,
+   "gPerMl": 1.0271,
+   "snippet": "\"121578\",\"333266\",\"\",\"1.0\",\"1000\",\"\",\"\",\"243.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, STORE BRAND",
+   "measure": "1.0 cup",
+   "grams": 241.0,
+   "gPerMl": 1.0186,
+   "snippet": "\"121579\",\"333268\",\"\",\"1.0\",\"1000\",\"\",\"\",\"241.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, STORE BRAND",
+   "measure": "1.0 cup",
+   "grams": 247.0,
+   "gPerMl": 1.044,
+   "snippet": "\"121580\",\"333274\",\"\",\"1.0\",\"1000\",\"\",\"\",\"247.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "TOMATOES, CANNED, DICED, STORE BRAND",
+   "measure": "1.0 cup",
+   "grams": 245.0,
+   "gPerMl": 1.0356,
+   "snippet": "\"121581\",\"333276\",\"\",\"1.0\",\"1000\",\"\",\"\",\"245.0\",\"1\",\"\",\"\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Tomatoes, canned, red, ripe, diced",
+   "measure": "1.0 cup",
+   "grams": 245.0,
+   "gPerMl": 1.0356,
+   "snippet": "\"121582\",\"333281\",\"1\",\"1.0\",\"1000\",\"\",\"\",\"245.0\",\"33\",\"\",\"2016\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Tomatoes, red, ripe, canned, packed in tomato juice",
+   "measure": "1 cup",
+   "grams": 240.0,
+   "gPerMl": 1.0144,
+   "snippet": "\"85963\",\"170051\",\"1\",\"1\",\"9999\",\"\",\"cup\",\"240\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Tomatoes, red, ripe, canned, packed in tomato juice",
+   "measure": "1 tbsp",
+   "grams": 15.0,
+   "gPerMl": 1.0144,
+   "snippet": "\"85964\",\"170051\",\"2\",\"1\",\"9999\",\"\",\"tbsp\",\"15\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+   "measure": "1 cup",
+   "grams": 240.0,
+   "gPerMl": 1.0144,
+   "snippet": "\"86112\",\"170138\",\"1\",\"1\",\"9999\",\"\",\"cup\",\"240\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+   "measure": "1 tbsp",
+   "grams": 15.0,
+   "gPerMl": 1.0144,
+   "snippet": "\"86113\",\"170138\",\"2\",\"1\",\"9999\",\"\",\"tbsp\",\"15\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+   "measure": "0.5 cup",
+   "grams": 120.0,
+   "gPerMl": 1.0144,
+   "snippet": "\"86118\",\"170138\",\"7\",\"0.5\",\"9999\",\"\",\"cup\",\"120\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 507,
+  "median_gPerMl": 1.0083,
+  "iqr": [
+   1.0083,
+   1.0083
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Diced Tomatoes",
+    "serving": "1/2 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0011110815095 serving_size=1/2 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Premium diced tomatoes",
+    "serving": "1.75 cup (441 g)",
+    "grams": 441.0,
+    "snippet": "code=0011194370510 serving_size=1.75 cup (441 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Ready-cut diced tomatoes",
+    "serving": "0.5 cup (126 g)",
+    "grams": 126.0,
+    "snippet": "code=0011194370695 serving_size=0.5 cup (126 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "S&w, premium petite-cut tomatoes diced in rich juice",
+    "serving": "0.25 cup (126 g)",
+    "grams": 126.0,
+    "snippet": "code=0011194554019 serving_size=0.25 cup (126 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Diced Tomatoes",
+    "serving": "0.5 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0021130338221 serving_size=0.5 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Petite diced tomatoes",
+    "serving": "0.5 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0021130338290 serving_size=0.5 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Diced Tomatoes",
+    "serving": "0.5 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0021130338351 serving_size=0.5 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Petite Cut Diced Tomatoes",
+    "serving": "0.5 cup (126 g)",
+    "grams": 126.0,
+    "snippet": "code=0024000011071 serving_size=0.5 cup (126 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Diced Tomatoes",
+    "serving": "0.5 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0024000017387 serving_size=0.5 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Petite cut diced tomatoes",
+    "serving": "0.5 cup (126 g)",
+    "grams": 126.0,
+    "snippet": "code=0024000575061 serving_size=0.5 cup (126 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Diced Tomatoes",
+    "serving": "1/2 cup (130 g) (130 g)",
+    "grams": 130.0,
+    "snippet": "code=0027000388402 serving_size=1/2 cup (130 g) (130 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Diced Tomatoes",
+    "serving": "0.5 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0035826077349 serving_size=0.5 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Diced tomatoes",
+    "serving": "1/2 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0041318021196 serving_size=1/2 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Diced tomatoes made with sea salt",
+    "serving": "1/2 cup (116 g)",
+    "grams": 116.0,
+    "snippet": "code=0041497182923 serving_size=1/2 cup (116 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomatoes Petite Diced In Juice",
+    "serving": "0.5 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0046567026145 serving_size=0.5 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Diced tomatoes in tomato juice",
+    "serving": "1/2 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0051933048102 serving_size=1/2 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Petite Diced Tomatoes",
+    "serving": "0.5 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0051933049406 serving_size=0.5 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic diced tomatoes",
+    "serving": "0.5 cup (120 g)",
+    "grams": 120.0,
+    "snippet": "code=0070038640172 serving_size=0.5 cup (120 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Diced Tomatoes",
+    "serving": "1/2 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0070552602113 serving_size=1/2 cup (121 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Petite Diced Tomatoes",
+    "serving": "1/2 cup (121 g)",
+    "grams": 121.0,
+    "snippet": "code=0070552602175 serving_size=1/2 cup (121 g)"
+   }
+  ]
+ }
+}

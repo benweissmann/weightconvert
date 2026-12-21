@@ -96,7 +96,7 @@ const HOMOPHONE_WORDS = [
   [/\bthyme\b/gi, 'thyme'],
   [/\bdoe\b/gi, 'dough'],
   [/\bbutter milk\b/gi, 'buttermilk'],
-  [/\bcorn starch\b/gi, 'cornstarch'],
+  [/(?<!resistant )\bcorn starch\b/gi, 'cornstarch'],  // "resistant corn starch" is its own alias
   [/\bcorn meal\b/gi, 'cornmeal'],
   [/\bpea nut\b/gi, 'peanut'],
 ];
@@ -125,13 +125,16 @@ export function normalize(input) {
   const original = s;
 
   // Dictation artefacts
-  s = s.replace(/\s*\b(?:period|full stop)\s*$/i, '').replace(/[?!]+$/, '').replace(/\.$/, '').trim();
+  // (a final "." after a one-letter abbreviation like "p.b." or "b.p." is kept)
+  s = s.replace(/\s*\b(?:period|full stop)\s*$/i, '').replace(/[?!]+$/, '').replace(/(?<!\b[a-z])\.$/i, '').trim();
 
   // Homophones (word level, then quantity level)
   for (const [re, rep] of HOMOPHONE_WORDS) {
     const before = s; s = s.replace(re, rep); if (s !== before) steps.push('homophone');
   }
-  for (const [re, rep] of HOMOPHONE_QTY) {
+  // Quantity homophones only in spoken-style text: with a digit present the
+  // amount is already written ("1 cup gf cup for cup").
+  if (!/\d/.test(s)) for (const [re, rep] of HOMOPHONE_QTY) {
     const before = s; s = s.replace(re, rep); if (s !== before) steps.push('homophone-qty');
   }
 
@@ -233,6 +236,8 @@ function parseNum(raw) {
   return numberValue(t);
 }
 
+const PREP_RE = /^(?:melted|softened|packed|lightly packed|firmly packed|loosely packed|sifted|unsifted|chopped|finely chopped|diced|minced|divided|cubed|grated|shredded|toasted|drained|beaten|lightly beaten|cold|chilled|warm|warmed|room temperature|at room temperature|optional|to taste|or more|plus more)\b[\w\s,()-]*$/i;
+
 // Split at the last correction marker and merge the repaired slot back in.
 function applyCorrection(s) {
   const markers = [...s.matchAll(CORRECTION_RE)];
@@ -242,6 +247,9 @@ function applyCorrection(s) {
   let after = s.slice(last.index + last[0].length).replace(/^[,\s]+/, '').trim();
   after = after.replace(/^(?:make (?:that|it)|it'?s|it is|i want|i need|use)\s+/i, '').trim();
   if (!after) return before;            // "two cups flour, wait" → keep the draft
+  // A prep note after a dash is not a correction: "2 tbsp butter -- melted",
+  // "1 cup brown sugar -- packed", "butter, softened i mean melted".
+  if (PREP_RE.test(after) && !slots(after).qty) return before;
   if (!before) return after;            // "actually two cups of flour"
 
   const d = slots(before);

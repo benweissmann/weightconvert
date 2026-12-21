@@ -54,6 +54,25 @@ def load_ledger():
     return {"project": TAG["Value"], "region": REGION, "budget_usd": BUDGET_USD, "resources": {}, "runs": [], "events": []}
 
 
+def bucket_of(led):
+    """The project bucket. Older ledgers have the account ID redacted from its name
+    ("<account>"); then find the bucket by its name pattern and Project tag."""
+    name = led["resources"].get("bucket")
+    if not name or "<account>" not in name:
+        return name
+    prefix, suffix = name.split("<account>")
+    s3 = c("s3")
+    for b in s3.list_buckets()["Buckets"]:
+        if b["Name"].startswith(prefix) and b["Name"].endswith(suffix):
+            try:
+                tags = s3.get_bucket_tagging(Bucket=b["Name"])["TagSet"]
+            except ClientError:
+                continue
+            if TAG in tags:
+                return b["Name"]
+    sys.exit(f"bucket {name} not found")
+
+
 def save_ledger(led):
     LEDGER.write_text(json.dumps(led, indent=2) + "\n")
 
@@ -69,11 +88,10 @@ def event(led, what, **kw):
 def setup(args):
     led = load_ledger()
     r = led["resources"]
-    acct = c("sts").get_caller_identity()["Account"]
-    led["account"] = acct
+    c("sts").get_caller_identity()  # fail early on bad credentials; the account ID is not recorded
 
     if "bucket" not in r:
-        bucket = f"{NAME}-{acct}-{secrets.token_hex(3)}"
+        bucket = f"{NAME}-{secrets.token_hex(6)}"  # no account ID: the ledger is committed to a public repo
         s3 = c("s3")
         kw = {} if REGION == "us-east-1" else {"CreateBucketConfiguration": {"LocationConstraint": REGION}}
         s3.create_bucket(Bucket=bucket, **kw)
@@ -98,8 +116,8 @@ def setup(args):
         r["role"] = role
         event(led, "created role", role=role)
     policy = {"Version": "2012-10-17", "Statement": [
-        {"Effect": "Allow", "Action": ["s3:GetObject", "s3:PutObject"], "Resource": f"arn:aws:s3:::{r['bucket']}/*"},
-        {"Effect": "Allow", "Action": ["s3:ListBucket"], "Resource": f"arn:aws:s3:::{r['bucket']}"}]}
+        {"Effect": "Allow", "Action": ["s3:GetObject", "s3:PutObject"], "Resource": f"arn:aws:s3:::{bucket_of(led)}/*"},
+        {"Effect": "Allow", "Action": ["s3:ListBucket"], "Resource": f"arn:aws:s3:::{bucket_of(led)}"}]}
     iam.put_role_policy(RoleName=role, PolicyName="bucket-only", PolicyDocument=json.dumps(policy))
     if "instance_profile" not in r:
         iam.create_instance_profile(InstanceProfileName=role, Tags=[TAG])
@@ -163,12 +181,16 @@ def launch(args):
     r = led["resources"]
     if "bucket" not in r:
         sys.exit("run setup first")
-    spent = estimate_spend(led)
-    if spent + args.max_hours * ON_DEMAND_USD.get(args.type, 1.5) > BUDGET_USD:
-        sys.exit(f"refusing: estimated spend {spent:.2f} + worst case for this run would pass ${BUDGET_USD}")
+    if args.type not in ON_DEMAND_USD:
+        sys.exit(f"unknown instance type {args.type}: add its on-demand price to ON_DEMAND_USD first")
+    refresh_runs(led)
+    committed = worst_case_spend(led)
+    if committed + args.max_hours * ON_DEMAND_USD[args.type] > BUDGET_USD:
+        sys.exit(f"refusing: worst-case spend {committed:.2f} (open runs charged to their max hours) "
+                 f"+ this run's worst case would pass ${BUDGET_USD}")
 
     run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S")
-    c("s3").put_object(Bucket=r["bucket"], Key=f"runs/{run_id}/code.tgz", Body=ship_tarball())
+    c("s3").put_object(Bucket=bucket_of(led), Key=f"runs/{run_id}/code.tgz", Body=ship_tarball())
     ami = c("ssm").get_parameter(Name=AMI_PARAM)["Parameter"]["Value"]
     ec2 = c("ec2")
     subnet = ec2.describe_subnets(Filters=[{"Name": "vpc-id", "Values": [r["vpc"]]},
@@ -176,7 +198,7 @@ def launch(args):
     tags = [TAG, {"Key": "Name", "Value": f"{NAME}-{run_id}"}, {"Key": "Run", "Value": run_id}]
     base = dict(ImageId=ami, InstanceType=args.type, MinCount=1, MaxCount=1,
                 IamInstanceProfile={"Name": r["instance_profile"]},
-                UserData=user_data(r["bucket"], run_id, args.job, args.max_hours),
+                UserData=user_data(bucket_of(led), run_id, args.job, args.max_hours),
                 InstanceInitiatedShutdownBehavior="terminate",
                 MetadataOptions={"HttpTokens": "required", "HttpEndpoint": "enabled"},
                 BlockDeviceMappings=[{"DeviceName": "/dev/sda1", "Ebs": {
@@ -245,6 +267,17 @@ def estimate_spend(led):
     return round(ec2 + ebs + 0.05, 2)
 
 
+def worst_case_spend(led):
+    """Like estimate_spend, but runs still open are charged for their full max_hours
+    at the on-demand price, so several launches can't add up past the budget."""
+    total = 0.05
+    for x in led["runs"]:
+        h = hours(x) if x["ended"] else max(hours(x), x["max_hours"])
+        price = x["usd_per_hour"] if x["ended"] else max(x["usd_per_hour"], ON_DEMAND_USD.get(x["type"], 0))
+        total += h * price + h * 120 * 0.08 / 730
+    return round(total, 2)
+
+
 def status(args):
     led = load_ledger()
     refresh_runs(led)
@@ -254,7 +287,7 @@ def status(args):
     if led["resources"].get("bucket"):
         s3 = c("s3")
         for x in led["runs"]:
-            keys = s3.list_objects_v2(Bucket=led["resources"]["bucket"], Prefix=f"runs/{x['run']}/out/").get("KeyCount", 0)
+            keys = s3.list_objects_v2(Bucket=bucket_of(led), Prefix=f"runs/{x['run']}/out/").get("KeyCount", 0)
             print(f"  {x['run']}: {keys} result files uploaded")
     led["spend_estimate_usd"] = estimate_spend(led)
     save_ledger(led)
@@ -273,7 +306,7 @@ def status(args):
 def fetch(args):
     led = load_ledger()
     s3 = c("s3")
-    bucket = led["resources"]["bucket"]
+    bucket = bucket_of(led)
     dest = ROOT / "train" / "runs" / args.run
     paginator = s3.get_paginator("list_objects_v2")
     n = 0
@@ -315,13 +348,14 @@ def teardown(args):
         event(led, "cancelled spot requests", ids=rids)
 
     if r.get("security_group"):
-        for _ in range(12):  # network interfaces can take a minute to release
+        for attempt in range(12):  # network interfaces can take a minute to release
             try:
                 ec2.delete_security_group(GroupId=r["security_group"])
                 event(led, "deleted security group", group=r.pop("security_group"))
                 break
             except ClientError as e:
-                if "DependencyViolation" not in str(e):
+                if "DependencyViolation" not in str(e) or attempt == 11:
+                    event(led, "could not delete security group; re-run teardown", error=str(e))
                     raise
                 time.sleep(10)
 
@@ -339,7 +373,7 @@ def teardown(args):
         event(led, "deleted role", role=r.pop("role"))
 
     if r.get("bucket"):
-        b = r["bucket"]
+        b = bucket_of(led)
         paginator = s3.get_paginator("list_object_versions")
         for page in paginator.paginate(Bucket=b):
             objs = [{"Key": o["Key"], "VersionId": o["VersionId"]}

@@ -1,0 +1,169 @@
+{
+ "id": "figs-dried-whole",
+ "name": "Figs (dried, whole)",
+ "gPerMl": 0.6323,
+ "scale": "king-arthur",
+ "cluster_values_raw": {
+  "label": 0.6667,
+  "usda": 0.6298
+ },
+ "cluster_values_corrected": {
+  "label": 0.6453,
+  "usda": 0.6215
+ },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 3.8,
+ "agreement_pct": 2.1,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "Whole dried figs by the cup.",
+ "observations": [
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Figs, dried, uncooked",
+   "measure": "1.0 cup",
+   "grams": 149.0,
+   "gPerMl": 0.6298,
+   "snippet": "\"119504\",\"326905\",\"1\",\"1.0\",\"1000\",\"\",\"\",\"149.0\",\"1\",\"\",\"2001\""
+  },
+  {
+   "source": "usda-foundation",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2025-12-18.zip",
+   "ingredient": "Figs, dried, uncooked",
+   "measure": "1.0 cup",
+   "grams": 149.0,
+   "gPerMl": 0.6298,
+   "snippet": "\"187500\",\"746768\",\"1\",\"1.0\",\"1000\",\"\",\"\",\"149.0\",\"1\",\"\",\"2001\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Figs, dried, uncooked",
+   "measure": "1 cup",
+   "grams": 149.0,
+   "gPerMl": 0.6298,
+   "snippet": "\"94719\",\"174665\",\"1\",\"1\",\"9999\",\"\",\"cup\",\"149\",\"24\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 15,
+  "median_gPerMl": 0.6667,
+  "iqr": [
+   0.5028,
+   0.6667
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Champion dried fruit, figs dried mission",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0070044008553 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Nutra-Fig, Golden California Figs",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0097209001525 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Made in nature, dried & unsulfured black mission figs",
+    "serving": "0.333 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0720379501297 serving_size=0.333 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Dried Figs",
+    "serving": "1/2 cup (100 g)",
+    "grams": 100.0,
+    "snippet": "code=8690535080763 serving_size=1/2 cup (100 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Golden california figs",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0097209071726 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Figs",
+    "serving": "0.25 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0049022951730 serving_size=0.25 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic mission figs",
+    "serving": "1/4 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0041126305662 serving_size=1/4 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "California mission figs",
+    "serving": "1/4 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0041498227128 serving_size=1/4 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic sun-dried figs",
+    "serving": "1/3 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0810016360292 serving_size=1/3 cup (40 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Sun-Dried Figs",
+    "serving": "0.333 cup (40 g)",
+    "grams": 40.0,
+    "snippet": "code=0889896931687 serving_size=0.333 cup (40 g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "BIG WIN, DRIED FIGS",
+    "serving": "0.25 cup",
+    "grams": 40.0,
+    "snippet": "fdc_id=439448 serving_size=40.0g household=0.25 cup"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "ORGANIC DRIED CALIMYRNA FIGS FRUIT",
+    "serving": "0.33 cup",
+    "grams": 40.0,
+    "snippet": "fdc_id=444879 serving_size=40.0g household=0.33 cup"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "DRIED MISSION FIGS",
+    "serving": "1/4 cup",
+    "grams": 40.0,
+    "snippet": "fdc_id=1081507 serving_size=40.0g household=1/4 cup"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "DRIED BLACK FIGS",
+    "serving": "1/4 cup",
+    "grams": 30.0,
+    "snippet": "fdc_id=1144386 serving_size=30.0g household=1/4 cup"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "BLACK MISSION FIGS",
+    "serving": "1/4 Cup",
+    "grams": 40.0,
+    "snippet": "fdc_id=2194770 serving_size=40.0g household=1/4 Cup"
+   }
+  ]
+ }
+}

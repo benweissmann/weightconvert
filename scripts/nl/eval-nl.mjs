@@ -15,6 +15,7 @@
 import { readFileSync } from 'fs';
 import { loadData, parse } from '../../src/pipeline-a.js';
 import { ingredients, units, aliases, gramsFor } from './label.mjs';
+const normUnit = u => (u == null || u === 'each' ? null : u);  // 'each' = count of whole items
 
 const args = process.argv.slice(2);
 const file = args.find(a => !a.startsWith('--'));
@@ -59,7 +60,7 @@ function score(row, p) {
     gramsOk,
     ingOk: p.ingredient === row.ingredient,
     qtyOk: row.quantity == null ? p.quantity == null : near(p.quantity, row.quantity),
-    unitOk: (p.unit ?? null) === (row.unit ?? null),
+    unitOk: normUnit(p.unit) === normUnit(row.unit),
     confWrong: p.shown && !gramsOk,
     shouldAbstain,
     abstained: !p.shown,

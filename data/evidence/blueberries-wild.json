@@ -1,0 +1,215 @@
+{
+ "id": "blueberries-wild",
+ "name": "Blueberries (wild, frozen)",
+ "gPerMl": 0.5977,
+ "scale": "king-arthur",
+ "cluster_values_raw": {
+  "label": 0.5833,
+  "usda": 0.5917
+ },
+ "cluster_values_corrected": {
+  "label": 0.5967,
+  "usda": 0.5986
+ },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 0.3,
+ "agreement_pct": 0.2,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "Wild (lowbush) blueberries, smaller berries; separate from cultivated.",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Blueberry, wild, raw",
+   "measure": "125 ml",
+   "grams": 76.076,
+   "gPerMl": 0.6086,
+   "snippet": "6381,6,383,76.076,2009-11-26"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Blueberry, wild, frozen",
+   "measure": "125 ml",
+   "grams": 73.964,
+   "gPerMl": 0.5917,
+   "snippet": "6659,6,383,73.964,2009-05-22"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Blueberry, wild, frozen",
+   "measure": "250 ml",
+   "grams": 147.929,
+   "gPerMl": 0.5917,
+   "snippet": "6659,6,415,147.929,2009-05-22"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Blueberries, wild, frozen (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 cup, frozen",
+   "grams": 140.0,
+   "gPerMl": 0.5917,
+   "snippet": "\"93524\",\"173949\",\"1\",\"1\",\"9999\",\"\",\"cup, frozen\",\"140\",\"1\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 49,
+  "median_gPerMl": 0.5833,
+  "iqr": [
+   0.5833,
+   0.5833
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Wild blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0071202117124 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Wild Blueberries",
+    "serving": "1 cup (151 g)",
+    "grams": 151.0,
+    "snippet": "code=0079893401706 serving_size=1 cup (151 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wild Blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0079900001578 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wild Blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0085239430613 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wild Blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0492701400843 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wild Blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0708820849303 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wild Blueberries",
+    "serving": "1 cup (127 g)",
+    "grams": 127.0,
+    "snippet": "code=0728607814621 serving_size=1 cup (127 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Wild Blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0848737004072 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Wild Blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0873668001128 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wild Blueberries - Tested for Pesticide Residue",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0873668001876 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic wild blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0873668002262 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wild Blueberries",
+    "serving": "0.667 cup (80 g)",
+    "grams": 80.0,
+    "snippet": "code=0059749966887 serving_size=0.667 cup (80 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wild blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0092825096184 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic wild blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0011535501535 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic wild blueberries",
+    "serving": "1 1/4 cup (146 g)",
+    "grams": 146.0,
+    "snippet": "code=0079893406541 serving_size=1 1/4 cup (146 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Wild Blueberries",
+    "serving": "1.25 cup (154 g)",
+    "grams": 154.0,
+    "snippet": "code=0021908491660 serving_size=1.25 cup (154 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic wild blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0085239270844 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic wild blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0070625100010 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wild blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0071202117131 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Wild blueberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0078742126265 serving_size=1 cup (140 g)"
+   }
+  ]
+ }
+}

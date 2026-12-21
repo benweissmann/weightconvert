@@ -1,0 +1,70 @@
+{
+ "id": "apple-peeled-small",
+ "name": "Apple (small, peeled and cored)",
+ "gramsEach": 134.0,
+ "cluster_values": {
+  "ausnut": 136.0,
+  "usda": 132.0
+ },
+ "agreement_pct": 1.5,
+ "rule": ">=2 independent origins, every pair within 10%",
+ "note": "Edible flesh only of one apple (USDA/CNF \"without skin\", AUSNUT peeled).",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Apple, green skin, peeled, raw",
+   "measure": "apple, small",
+   "grams": 136.0,
+   "gPerMl": null,
+   "snippet": "16101006 | F000096 | Apple, green skin, peeled, raw | 44118 | 1 | apple | small |  |  | 136 | 0"
+  },
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Apple, red skin, peeled, raw",
+   "measure": "apple, small",
+   "grams": 136.0,
+   "gPerMl": null,
+   "snippet": "16101010 | F000108 | Apple, red skin, peeled, raw | 44131 | 1 | apple | small |  |  | 136 | 0"
+  },
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Apple, peeled, raw, not further defined",
+   "measure": "apple, small",
+   "grams": 136.0,
+   "gPerMl": null,
+   "snippet": "16101013 | F000101 | Apple, peeled, raw, not further defined | 44138 | 1 | apple | small |  |  | 136 | 0"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Apple, raw, without skin",
+   "measure": "1 small fruit (6.9cm dia)",
+   "grams": 132.0,
+   "gPerMl": null,
+   "snippet": "1697,6,502600,132,2014-07-31"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Apples, raw, without skin",
+   "measure": "1 small (2-3/4\" dia)",
+   "grams": 132.0,
+   "gPerMl": null,
+   "snippet": "\"89200\",\"171689\",\"4\",\"1\",\"9999\",\"\",\"small (2-3/4\"\" dia)\",\"132\",\"19\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}

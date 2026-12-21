@@ -1,0 +1,239 @@
+{
+ "id": "pineapple-crushed-undrained",
+ "name": "Pineapple (crushed, canned in juice, undrained)",
+ "gPerMl": 1.0317,
+ "scale": "physical",
+ "cluster_values_raw": {
+  "ausnut": 1.02,
+  "label": 1.0167,
+  "usda": 1.0524
+ },
+ "cluster_values_corrected": {
+  "ausnut": 1.02,
+  "label": 1.0166,
+  "usda": 1.0524
+ },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 3.5,
+ "agreement_pct": 2.0,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "Canned in juice, solids and liquid (crushed/chunks/diced share one value).",
+ "observations": [
+  {
+   "source": "ausnut",
+   "cluster": "ausnut",
+   "tier": 1,
+   "url": "https://www.foodstandards.gov.au/sites/default/files/2025-08/AUSNUT%202023%20-%20Food%20measures.xlsx?v=20250903",
+   "ingredient": "Pineapple, canned in pineapple juice",
+   "measure": "density",
+   "grams": 1.02,
+   "gPerMl": 1.02,
+   "snippet": "16503004 | F006707 | Pineapple, canned in pineapple juice | 44506 | 1 | density |  |  |  | 1.02 | 0"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Pineapple, canned, juice pack, solids and liquid",
+   "measure": "100 ml crushed, diced or chunks",
+   "grams": 105.24,
+   "gPerMl": 1.0524,
+   "snippet": "1736,6,944,105.24,2004-02-10"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Pineapple, canned, juice pack, solids and liquid",
+   "measure": "250 ml crushed, diced or chunks",
+   "grams": 263.102,
+   "gPerMl": 1.0524,
+   "snippet": "1736,6,1136,263.102,2004-02-10"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Pineapple, canned, juice pack, solids and liquid",
+   "measure": "150 ml",
+   "grams": 157.861,
+   "gPerMl": 1.0524,
+   "snippet": "1736,6,388,157.861,2004-02-23"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Pineapple, canned, juice pack, solids and liquid",
+   "measure": "125 ml crushed, diced or chunks",
+   "grams": 131.551,
+   "gPerMl": 1.0524,
+   "snippet": "1736,6,1135,131.551,2004-02-10"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Pineapple, canned, juice pack, solids and liquids",
+   "measure": "1 cup, crushed, sliced, or chunks",
+   "grams": 249.0,
+   "gPerMl": 1.0525,
+   "snippet": "\"84294\",\"169126\",\"1\",\"1\",\"9999\",\"\",\"cup, crushed, sliced, or chunks\",\"249\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 66,
+  "median_gPerMl": 1.0167,
+  "iqr": [
+   1.0167,
+   1.075
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Crushed Pineapple In 100% Pineapple Juice",
+    "serving": "0.5 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0011153099681 serving_size=0.5 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed pineapple",
+    "serving": "0.5 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0011213041568 serving_size=0.5 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed Pineapple In Its Own Juice",
+    "serving": "0.5 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0024000001652 serving_size=0.5 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed Pineapple In 100% Pineapple Juice",
+    "serving": "0.5 cup (129 g)",
+    "grams": 129.0,
+    "snippet": "code=0032251057113 serving_size=0.5 cup (129 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Festival, pineapple crushed in natural juice",
+    "serving": "0.5 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0073723000411 serving_size=0.5 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "White rose, crushed pineapple",
+    "serving": "0.5 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0074807193821 serving_size=0.5 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed Pineapple In Pineapple Juice",
+    "serving": "0.50 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0075450005684 serving_size=0.50 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed Pineapple",
+    "serving": "0.5 Cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0078742369709 serving_size=0.5 Cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed pineapple in 100% pineapple juice",
+    "serving": "1/2 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0085239404003 serving_size=1/2 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "365 everyday value, crushed pineapple",
+    "serving": "0.5 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0099482441715 serving_size=0.5 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed Pineapple In Natural Juice",
+    "serving": "0.5 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0717434513395 serving_size=0.5 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Lowes foods, crushed pineapple in juice",
+    "serving": "0.5 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0741643021570 serving_size=0.5 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Meijer, crushed pineapple in pineapple juice",
+    "serving": "0.5 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0760236114796 serving_size=0.5 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed Pineapple In Pineapple Juice",
+    "serving": "0.67 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0760236751366 serving_size=0.67 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed pineapple in pineapple juice",
+    "serving": "1/2 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0011225415777 serving_size=1/2 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed pineapple in 100% pineapple juice",
+    "serving": "1/2 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0018894615316 serving_size=1/2 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pineapple crushed in juice",
+    "serving": "0.5 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0041268177646 serving_size=0.5 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Pineapple crushed in juice",
+    "serving": "0.5 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0041268176007 serving_size=0.5 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed pineapple",
+    "serving": "1/2 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0041303010679 serving_size=1/2 cup (122 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Crushed pineapple in natural juice",
+    "serving": "1/2 cup (122 g)",
+    "grams": 122.0,
+    "snippet": "code=0075450173161 serving_size=1/2 cup (122 g)"
+   }
+  ]
+ }
+}

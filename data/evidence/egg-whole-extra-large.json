@@ -1,0 +1,37 @@
+{
+ "id": "egg-whole-extra-large",
+ "name": "Egg, whole (extra large, without shell)",
+ "gramsEach": 57.0,
+ "cluster_values": {
+  "cnf": 58.1,
+  "usda": 56.0
+ },
+ "agreement_pct": 1.9,
+ "rule": ">=2 independent origins, every pair within 10%",
+ "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large).",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "cnf",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Egg, chicken, whole, fresh or frozen, raw",
+   "measure": "1 extra large egg",
+   "grams": 58.09,
+   "gPerMl": null,
+   "snippet": "125,6,941,58.09,2019-11-27"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Egg, whole, raw, fresh",
+   "measure": "1 extra large",
+   "grams": 56.0,
+   "gPerMl": null,
+   "snippet": "\"88375\",\"171287\",\"2\",\"1\",\"9999\",\"\",\"extra large\",\"56\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": null
+}

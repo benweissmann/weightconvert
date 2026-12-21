@@ -12,6 +12,7 @@ __pycache__/
 finetune/output/
 finetune/merged/
 finetune/mlc-model/
+models/
 data/training-raw.jsonl
 
 .pnpm-store

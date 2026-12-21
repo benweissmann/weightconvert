@@ -1,7 +1,8 @@
 import { parse, loadData, resolveIngredient } from './pipeline-a.js'
 // Note: resolveIngredient is used in showState(error) to give helpful messages
-import PipelineBWorker from './worker-b.js?worker'
+import EncoderWorker from './worker-enc.js?worker'
 import { fetchData } from './config.js'
+import { route, gramsFor, unitTable } from './router.js'
 
 let ingredients = [], units = { lookup: {} }, aliases = {}
 try {
@@ -10,6 +11,9 @@ try {
 } catch (e) {
   console.error('Failed to load data files:', e)
 }
+const byName = new Map(ingredients.map(i => [i.name, i]))
+const unitsByCanonical = unitTable(units)
+const canonicalUnit = u => u == null ? null : (units.lookup[u]?.canonical ?? u)
 
 // ─── Elements ─────────────────────────────────────────────────────────────────
 const input          = document.getElementById('ingredientInput')
@@ -17,6 +21,8 @@ const micBtn         = document.getElementById('micBtn')
 const stateEmpty     = document.getElementById('stateEmpty')
 const stateResult    = document.getElementById('stateResult')
 const stateError     = document.getElementById('stateError')
+const stateAsk       = document.getElementById('stateAsk')
+const askOptions     = document.getElementById('askOptions')
 const gramNumber     = document.getElementById('gramNumber')
 const ingredientEl   = document.getElementById('ingredientResolved')
 const parseTokens    = document.getElementById('parseTokens')
@@ -39,137 +45,159 @@ const ICON_SLM = `<svg width="13" height="13" viewBox="0 0 12 12" fill="none" ti
   <path d="M6 .5l1.2 3.8L11 6l-3.8 1.2L6 11l-1.2-3.8L1 6l3.8-1.2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
 </svg>`
 
-// ─── Pipeline B state ─────────────────────────────────────────────────────────
-// 'loading' | 'ready' | 'failed'
-let pipelineBState  = 'loading'
-let pipelineBWorker = null
-let pendingBId      = null
-let lastInput       = ''
+// ─── Encoder model ────────────────────────────────────────────────────────────
+// 'loading' | 'ready' | 'failed'. Until it is ready, the parser answers alone.
+let modelState  = 'loading'
+let worker      = null
+let pendingId   = null
+let pendingTurn = null   // { text, result, par, speak } for the request in flight
 
-const PIPELINE_B_THRESHOLD = 0.5
+const PARSER_MIN_CONFIDENCE = 0.15   // parser-only fallback, as before
 
-function setSlmStatus(state) {
-  pipelineBState = state
+function setModelStatus(state, title) {
+  modelState = state
   slmStatus.dataset.state = state
+  if (title) slmStatus.title = title
 }
 
-function startPipelineB() {
-  pipelineBWorker = new PipelineBWorker()
-  pipelineBWorker.onerror = (e) => {
+function startModel() {
+  setModelStatus('loading', 'Model: loading…')
+  worker = new EncoderWorker({ type: 'module' })
+  worker.onerror = (e) => {
     console.error('[main] worker error:', e.message)
-    setSlmStatus('failed')
+    setModelStatus('failed', 'Model unavailable')
   }
-  pipelineBWorker.onmessage = (e) => {
-    const msg = e.data
+  worker.onmessage = ({ data: msg }) => {
     if (msg.type === 'load:progress') {
-      slmStatus.title = `Language model: ${msg.text || 'downloading…'}`
+      slmStatus.title = `Model: downloading ${Math.round(msg.progress * 100)}%`
     } else if (msg.type === 'load:done') {
-      setSlmStatus('ready')
-      // Re-run for current input if needed
-      if (input.value.trim()) maybeRunPipelineB(input.value)
+      setModelStatus('ready', 'Model ready')
+      if (input.value.trim()) runParse(input.value)
     } else if (msg.type === 'load:error') {
-      setSlmStatus('failed')
-      slmStatus.title = `Language model unavailable: ${msg.error}`
-      console.warn('[slm] load error:', msg.error)
-    } else if (msg.type === 'parse:result') {
-      if (msg.id !== pendingBId) return
-      handlePipelineBResult(msg)
-    } else if (msg.type === 'parse:error') {
-      if (msg.id !== pendingBId) return
-      renderSlmSection(null, msg.error)
+      setModelStatus('failed', `Model unavailable: ${msg.error}`)
+      console.warn('[model] load error:', msg.error)
+    } else if (msg.type === 'parse:result' && msg.id === pendingId) {
+      decide(pendingTurn, msg.result)
+    } else if (msg.type === 'parse:error' && msg.id === pendingId) {
+      console.warn('[model] parse error:', msg.error)
+      parserOnly(pendingTurn)
     }
   }
-  pipelineBWorker.postMessage({ type: 'load', ingredients, aliases })
+  worker.postMessage({ type: 'load' })
 }
 
-function maybeRunPipelineB(text) {
-  if (pipelineBState !== 'ready' || !pipelineBWorker || !text.trim()) return
-  const id = `${Date.now()}-${Math.random()}`
-  pendingBId = id
-  pipelineBWorker.postMessage({ type: 'parse', id, input: text })
-  renderSlmSection('loading')
-}
-
-function handlePipelineBResult(msg) {
-  const ingRow   = ingredients.find(i => i.name === msg.ingredient)
-  const unitEntry = units.lookup[msg.unit]
-  const qty = parseFloat(msg.quantity)
-  let grams = null
-  if (ingRow && unitEntry && !isNaN(qty)) {
-    if (unitEntry.ml && ingRow.gPerMl) grams = Math.round(qty * unitEntry.ml * ingRow.gPerMl * 10) / 10
-    else if (unitEntry.massG)           grams = Math.round(qty * unitEntry.massG * 10) / 10
-  } else if (ingRow?.perItem && !isNaN(qty)) {
-    grams = Math.round(qty * ingRow.gramsEach * 10) / 10
-  }
-
-  renderSlmSection(null, null, { ingredient: msg.ingredient, quantity: qty, unit: msg.unit, grams })
-
-  // Promote SLM result to main display if deterministic was low-confidence
-  const currentResult = _lastDeterministicResult
-  if (currentResult && currentResult.confidence < PIPELINE_B_THRESHOLD && grams) {
-    const synthetic = {
-      input: input.value,
-      quantity: qty, unit: msg.unit, ingredient: msg.ingredient, grams,
-      confidence: 0.9,
-      debug: {
-        ingredientPhrase: msg.ingredient?.toLowerCase(),
-        method: 'language-model',
-        topCandidates: [],
-        unitMl: unitEntry?.ml ?? null,
-        unitMassG: unitEntry?.massG ?? null,
-        sourceRow: ingRow ? { name: ingRow.name, grams: ingRow.grams, volume: ingRow.volume } : null,
-      },
-    }
-    renderResult(synthetic, 'slm')
-  }
-}
-
-// ─── Parse & render ───────────────────────────────────────────────────────────
+// ─── Parse, route & render ────────────────────────────────────────────────────
 let lastGrams = null
-let _lastDeterministicResult = null
+
+function parserView(result) {
+  return {
+    ingredient: result.ingredient ?? null, grams: result.grams ?? null,
+    quantity: result.quantity ?? null, unit: canonicalUnit(result.unit),
+    shown: result.grams != null && result.confidence >= PARSER_MIN_CONFIDENCE,
+    conf: result.confidence ?? 0, steps: (result.debug?.normalizeSteps ?? []).length,
+  }
+}
 
 function runParse(text, speakResult = false) {
-  lastInput = text
   if (!text.trim()) {
     showState('empty')
-    pendingBId = null
+    pendingId = null
     return
   }
-
   const result = parse(text)
-  _lastDeterministicResult = result
+  const turn = { text, result, par: parserView(result), speak: speakResult }
 
-  const hasResult = result.grams && result.confidence >= 0.15
-
-  if (hasResult) {
-    renderResult(result, 'det')
-  } else {
-    showState('error', result)
-  }
-
-  // Always update the deterministic debug section
   renderDebugDeterministic(result)
   debugPanel.hidden = false
 
-  // Run SLM if: (a) low confidence fallback, OR (b) detail panel is already open
-  if (pipelineBState === 'ready' && (result.confidence < PIPELINE_B_THRESHOLD || debugPanel.open)) {
-    maybeRunPipelineB(text)
-  } else if (pipelineBState !== 'ready') {
-    renderSlmSection('pending')
+  if (modelState === 'ready') {
+    pendingId = `${Date.now()}-${Math.random()}`
+    pendingTurn = turn
+    worker.postMessage({ type: 'parse', id: pendingId, input: text })
   } else {
-    renderSlmSection('idle')
+    renderModelSection(modelState === 'loading' ? 'pending' : 'failed')
+    parserOnly(turn)
   }
+}
 
-  if (speakResult && hasResult) speakGrams(result.grams, result.ingredient)
+function parserOnly({ result, par, speak }) {
+  if (par.shown) {
+    renderResult(result, 'det')
+    if (speak) speakGrams(result.grams, result.ingredient)
+  } else {
+    showState('error', result)
+  }
+}
+
+function decide(turn, enc) {
+  const { text, result, par, speak } = turn
+  enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsByCanonical)
+  const d = route(text, enc, par)
+  renderModelSection(null, enc, d)
+
+  if (d.choice === 'par') {
+    renderResult(result, 'det')
+    if (speak) speakGrams(result.grams, result.ingredient)
+  } else if (d.choice === 'enc') {
+    renderResult(modelResult(enc), 'enc')
+    if (speak) speakGrams(enc.grams, enc.ingredient)
+  } else {
+    const options = suggestions(enc, par, d)
+    if (options.length) showAsk(options)
+    else showState('error', notFood(enc) ? null : result)
+  }
+}
+
+function modelResult(enc, ingredient = enc.ingredient, grams = enc.grams) {
+  return { quantity: enc.quantity, unit: enc.unit, ingredient, grams, debug: {} }
+}
+
+// "Did you mean": the parser's answer if it had one, then the model's likely
+// ingredients at its amount. Unlikely options are left out, so nonsense input
+// ("a pinch of love") gets "couldn't parse" instead of random suggestions.
+const MIN_SUGGESTION_P = 0.15
+// The model is sure there is no known ingredient here (its top label is "none").
+const notFood = enc => !enc.shown && enc.topIngredients.every(x => x.p < 0.05) && enc.p[0] >= 0.9
+function suggestions(enc, par, d) {
+  const out = []
+  const add = (o) => { if (o.grams != null && !out.some(x => x.ingredient === o.ingredient)) out.push(o) }
+  if (par.shown && par.ingredient && d.pPar >= MIN_SUGGESTION_P && !notFood(enc)) add({ ...par })
+  if (enc.quantity != null) {
+    const unit = enc.unit
+    for (const { label, p } of enc.topIngredients) {
+      if (p < MIN_SUGGESTION_P) continue
+      add({ ingredient: label, quantity: enc.quantity, unit,
+            grams: gramsFor(byName.get(label), enc.quantity, unit, unitsByCanonical) })
+    }
+  }
+  return out.slice(0, 3)
+}
+
+function showAsk(options) {
+  askOptions.replaceChildren(...options.map(o => {
+    const btn = document.createElement('button')
+    btn.className = 'ask-option'
+    btn.type = 'button'
+    const g = Math.round(o.grams * 10) / 10
+    const amount = [o.quantity, o.unit?.replace('_', ' ')].filter(x => x != null).join(' ')
+    btn.innerHTML = `<span class="ask-grams">${escHtml(String(g))} g</span>` +
+      `<span class="ask-what">${escHtml(amount)} ${escHtml(o.ingredient)}</span>`
+    btn.addEventListener('click', () => renderResult(o, 'ask'))
+    return btn
+  }))
+  showState('ask')
 }
 
 function showState(name, failedResult) {
   stateEmpty.hidden  = name !== 'empty'
   stateResult.hidden = name !== 'result'
   stateError.hidden  = name !== 'error'
+  stateAsk.hidden    = name !== 'ask'
 
   // On error, show what we did find in the error state
-  if (name === 'error' && failedResult) {
+  if (name === 'error' && !failedResult) {
+    stateError.querySelector('.error-message').innerHTML = `Couldn't parse that —<br/>try <em>1 cup flour</em>`
+  } else if (name === 'error') {
     const el = stateError.querySelector('.error-message')
     const phrase = failedResult.debug?.ingredientPhrase
     const det = phrase ? resolveIngredient(phrase) : null
@@ -199,20 +227,19 @@ function renderResult(result, source = 'det') {
   ingredientEl.textContent = result.ingredient ?? ''
 
   parseTokens.innerHTML = ''
-  if (result.quantity !== null) appendChip(parseTokens, result.quantity, 'qty')
-  if (result.unit)               appendChip(parseTokens, result.unit, 'unit')
+  if (result.quantity != null)        appendChip(parseTokens, result.quantity, 'qty')
+  if (result.unit)                    appendChip(parseTokens, result.unit, 'unit')
   if (result.debug?.ingredientPhrase) appendChip(parseTokens, result.debug.ingredientPhrase, 'phrase')
 
-  // Source icon
-  if (source === 'slm') {
+  if (source === 'enc') {
     sourceBadge.innerHTML = `<span class="source-slm">${ICON_SLM}</span>`
-    sourceBadge.title = 'Result from Language Model'
-  } else if (result.confidence < PIPELINE_B_THRESHOLD) {
-    sourceBadge.innerHTML = `<span class="source-det source-low">${ICON_DET}</span>`
-    sourceBadge.title = 'Deterministic — low confidence'
+    sourceBadge.title = 'Read by the model'
+  } else if (source === 'ask') {
+    sourceBadge.innerHTML = `<span class="source-slm">${ICON_SLM}</span>`
+    sourceBadge.title = 'You picked this'
   } else {
     sourceBadge.innerHTML = `<span class="source-det">${ICON_DET}</span>`
-    sourceBadge.title = 'Deterministic'
+    sourceBadge.title = 'Read by the rule-based parser'
   }
 
   showState('result')
@@ -229,9 +256,10 @@ function appendChip(container, value, label) {
 function renderDebugDeterministic(result) {
   const d = result.debug ?? {}
   const rows = [
-    ['confidence', (result.confidence * 100).toFixed(0) + '%'],
+    ['confidence', ((result.confidence ?? 0) * 100).toFixed(0) + '%'],
     ['method',     d.method ?? '—'],
   ]
+  if (d.normalized && d.normalized !== result.input) rows.push(['read as', d.normalized])
   if (d.unitMl)                  rows.push(['volume', d.unitMl.toFixed(2) + ' mL'])
   if (d.unitMassG && !d.unitMl)  rows.push(['mass unit', d.unitMassG + ' g/unit'])
 
@@ -272,33 +300,25 @@ function renderDebugDeterministic(result) {
   }
 }
 
-function renderSlmSection(loadingState, error, parsed) {
-  if (loadingState === 'loading') {
-    debugSlm.innerHTML = '<span class="debug-slm-loading">Asking language model…</span>'
-  } else if (loadingState === 'pending') {
+function renderModelSection(state, enc, d) {
+  if (state === 'pending') {
     debugSlm.innerHTML = '<span class="debug-slm-idle">Model downloading…</span>'
-  } else if (loadingState === 'idle') {
-    debugSlm.innerHTML = '<span class="debug-slm-idle">Open panel to run</span>'
-  } else if (error) {
-    debugSlm.innerHTML = `<span class="debug-slm-error">${escHtml(error)}</span>`
-  } else if (parsed) {
-    const gramsStr = parsed.grams != null ? `${parsed.grams}g` : 'no weight'
+  } else if (state === 'failed') {
+    debugSlm.innerHTML = '<span class="debug-slm-error">Model unavailable</span>'
+  } else if (enc) {
+    const pct = x => `${Math.round(x * 100)}%`
+    const gramsStr = enc.grams != null ? `${enc.grams}g` : 'no weight'
+    const pick = { enc: 'model', par: 'parser', ask: 'ask the user' }[d.choice]
     debugSlm.innerHTML = `
       <div class="slm-result">
-        <span class="slm-ingredient">${escHtml(parsed.ingredient ?? '—')}</span>
-        <span class="slm-detail">${parsed.quantity ?? '?'} ${parsed.unit ?? '?'} → ${gramsStr}</span>
+        <span class="slm-ingredient">${escHtml(enc.ingredient ?? '—')}</span>
+        <span class="slm-detail">${enc.quantity ?? '?'} ${escHtml(enc.unit ?? '')} → ${gramsStr}</span>
+        <span class="slm-detail">router: ${pick} (model ${pct(d.pEnc)}, parser ${pct(d.pPar)})</span>
       </div>`
   } else {
     debugSlm.innerHTML = '<span class="debug-slm-idle">—</span>'
   }
 }
-
-// Run SLM when panel is opened
-debugPanel.addEventListener('toggle', () => {
-  if (debugPanel.open && input.value.trim() && pipelineBState === 'ready') {
-    maybeRunPipelineB(input.value)
-  }
-})
 
 // ─── Debounced input ──────────────────────────────────────────────────────────
 let debounceTimer
@@ -384,8 +404,9 @@ if (window.visualViewport) {
 }
 updateViewport()
 
+
 // ─── Init ─────────────────────────────────────────────────────────────────────
 showState('empty')
 debugPanel.hidden = true
 input.focus()
-startPipelineB()   // always start in background
+startModel()   // always start in background
