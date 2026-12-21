@@ -90,16 +90,6 @@
     "note": "USDA: Bananas, raw | 1 small (6\" to 6-7/8\" long)"
   },
   {
-    "id": "apple-extra-large",
-    "name": "Apple (extra large, with skin, cored)",
-    "size": "extra large",
-    "gramsEach": 295.0,
-    "origin": "usda",
-    "evidence": "evidence/apple-extra-large.json",
-    "sources": 1,
-    "note": "USDA: Apple, raw | 1 extra large"
-  },
-  {
     "id": "apple-peeled-large",
     "name": "Apple (large, peeled and cored)",
     "size": "large",
@@ -120,16 +110,6 @@
     "note": "USDA: Apples, raw, without skin | 1 medium (3\" dia)"
   },
   {
-    "id": "apple-small",
-    "name": "Apple (small, with skin, cored)",
-    "size": "small",
-    "gramsEach": 161.0,
-    "origin": "usda",
-    "evidence": "evidence/apple-small.json",
-    "sources": 1,
-    "note": "USDA: Apple, raw | 1 small; Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program) | 1 small; Apples, raw, gala, with skin (Includes foods for USDA's Food Distribution Program) | 1 small; Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program) | 1 small"
-  },
-  {
     "id": "apple-peeled-small",
     "name": "Apple (small, peeled and cored)",
     "size": "small",
@@ -140,38 +120,8 @@
     "note": "USDA: Apples, raw, without skin | 1 small (2-3/4\" dia)"
   },
   {
-    "id": "pear-large",
-    "name": "Pear (large)",
-    "size": "large",
-    "gramsEach": 228.5,
-    "origin": "usda",
-    "evidence": "evidence/pear-large.json",
-    "sources": 1,
-    "note": "USDA: Pears, bartlett, Pass 2, Region 4, ShopriteSupermarket (store #33) , NY/NJ1 - NFY0107EU | 1.0 each large; Pears, raw | 1 large; Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1 large; Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1.0 each large"
-  },
-  {
-    "id": "pear-medium",
-    "name": "Pear (medium)",
-    "size": "medium",
-    "gramsEach": 178.0,
-    "origin": "usda",
-    "evidence": "evidence/pear-medium.json",
-    "sources": 1,
-    "note": "USDA: Pears, bartlett, Pass 2, Region 4, ShopriteSupermarket (store #33) , NY/NJ1 - NFY0107EU | 1.0 each medium; Pears, raw | 1 medium; Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1 medium; Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1.0 each medium"
-  },
-  {
-    "id": "pear-small",
-    "name": "Pear (small)",
-    "size": "small",
-    "gramsEach": 151.8,
-    "origin": "usda",
-    "evidence": "evidence/pear-small.json",
-    "sources": 1,
-    "note": "USDA: Pears, bartlett, Pass 2, Region 4, ShopriteSupermarket (store #33) , NY/NJ1 - NFY0107EU | 1.0 each small; Pears, raw | 1 small; Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1 small; Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1.0 each small"
-  },
-  {
     "id": "peach-extra-large",
-    "name": "Peach (extra large)",
+    "name": "Peach (extra large, 3\" dia, pitted)",
     "size": "extra large",
     "gramsEach": 224.5,
     "origin": "usda",
@@ -181,7 +131,7 @@
   },
   {
     "id": "peach-large",
-    "name": "Peach (large)",
+    "name": "Peach (large, 2-3/4\" dia, pitted)",
     "size": "large",
     "gramsEach": 174.0,
     "origin": "usda",
@@ -191,7 +141,7 @@
   },
   {
     "id": "peach-medium",
-    "name": "Peach (medium)",
+    "name": "Peach (medium, 2-2/3\" dia, pitted)",
     "size": "medium",
     "gramsEach": 155.5,
     "origin": "usda",
@@ -217,7 +167,7 @@
     "origin": "usda",
     "evidence": "evidence/lime.json",
     "sources": 1,
-    "note": "USDA: Lime, raw | 1 fruit; Limes, raw | 1 fruit (2\" dia); also us-labels"
+    "note": "USDA: Lime, raw | 1 fruit; Limes, raw | 1 fruit (2\" dia)"
   },
   {
     "id": "orange-large",
@@ -378,16 +328,6 @@
     "evidence": "evidence/garlic-clove.json",
     "sources": 1,
     "note": "USDA: Garlic, raw | 1 clove"
-  },
-  {
-    "id": "bell-pepper-large",
-    "name": "Bell pepper (large)",
-    "size": "large",
-    "gramsEach": 186.0,
-    "origin": "usda",
-    "evidence": "evidence/bell-pepper-large.json",
-    "sources": 1,
-    "note": "USDA: Peppers, sweet, yellow, raw | 1 pepper, large (3-3/4\" long, 3\" dia)"
   },
   {
     "id": "bell-pepper-medium",

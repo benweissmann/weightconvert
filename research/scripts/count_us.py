@@ -48,7 +48,9 @@ for i, e in E.items():
             vals['us-labels'] = float(x.grams.median())
     if not vals: continue
     usda_rows = d[d.origin == 'usda'].groupby('source_id').grams.median()
-    usda_internal = float(np.log(usda_rows.max() / usda_rows.min())) if len(usda_rows) else 0.0
+    # Agreement is checked across every individual USDA row (all datasets and varieties), not dataset medians.
+    ur = d[d.origin == 'usda'].grams
+    usda_internal = float(np.log(ur.max() / ur.min())) if len(ur) else 0.0
     usda = vals.get('usda')
     others = {k: v for k, v in vals.items() if k != 'usda'}
     agree = {k: v for k, v in others.items() if usda and abs(np.log(v / usda)) <= np.log(1.10) and k not in US_CHECK_ONLY}
@@ -71,8 +73,11 @@ PRODUCE_LABELS_REGULATORY = {'banana-medium', 'apple-medium', 'pear-medium', 'or
 REPO = '/home/user/weightconvert'
 RULE = ('US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source '
         '(manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.')
-REJECT_UNSIZED = {'onion-sweet': 'USDA "1 onion" has no size, and onion sizes are defined inconsistently across US sources'}
-NAME_FIX = {'lemon-large': 'Lemon (2-3/8" dia, peeled flesh)', 'can-evaporated-milk': 'Evaporated milk (1 can, 12 fl oz / 13 oz net)'}
+REJECT_UNSIZED = {'onion-sweet': 'USDA "1 onion" has no size, and onion sizes are defined inconsistently across US sources',
+                  'bell-pepper-large': 'matched only SR yellow (186 g); SR green and red "1 large" rows are 164 g (13% apart)',
+                  'apple-extra-large': 'single FNDDS row; FNDDS runs 12-16% above SR for the apple sizes both define, and SR has no extra large'}
+NAME_FIX = {'peach-extra-large': 'Peach (extra large, 3" dia, pitted)', 'peach-large': 'Peach (large, 2-3/4" dia, pitted)',
+            'peach-medium': 'Peach (medium, 2-2/3" dia, pitted)', 'lemon-large': 'Lemon (2-3/8" dia, peeled flesh)', 'can-evaporated-milk': 'Evaporated milk (1 can, 12 fl oz / 13 oz net)'}
 pub, old = [], json.load(open(f'{REPO}/data/count-units.json'))
 for o in out:
     i = o['id']
@@ -86,7 +91,8 @@ for o in out:
     xs = [v for k, v in o['values'].items() if not (k == 'us-labels' and i in PRODUCE_LABELS_REGULATORY) and k not in US_CHECK_ONLY]
     g = round(float(np.median(xs)), 1)
     name = NAME_FIX.get(i, o['name'])
-    note = 'USDA: ' + '; '.join(o['usda_desc'][:4]) + (f"; also {', '.join(k for k in o['agree'])}" if o['agree'] else '')
+    conf = [k for k in o['agree'] if not (k == 'us-labels' and i in PRODUCE_LABELS_REGULATORY)]
+    note = 'USDA: ' + '; '.join(o['usda_desc'][:4]) + (f"; also {', '.join(conf)}" if conf else '')
     pub.append(dict(id=i, name=name, size=o['size'] or None, gramsEach=g, origin='usda' if len(xs) == 1 else 'consensus',
                     evidence=f'evidence/{i}.json', sources=len(xs), note=note))
     d = m[m.entry == i]

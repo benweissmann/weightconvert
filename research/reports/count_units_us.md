@@ -8,14 +8,14 @@ Fuzzy asked for US-centric data, so count units were rebuilt from US sources onl
 
 ## Rule
 - USDA gives the size, by its own size word or a dimension.
-- USDA's own datasets (SR, FNDDS, Foundation) agree within 10%.
+- Every individual USDA row for that item (all datasets and varieties) agrees within 10%.
 - No other US source is more than 10% away.
 - Per-item label servings for fresh produce are FDA reference amounts (148 g for any "1 medium" potato or onion, 154 g apple); they are kept in evidence but neither confirm nor veto.
 - Left out: size-not-stated duplicates and in-shell egg minimums (a legal floor). The large egg is King Arthur's "Egg (fresh)" row in ingredients.json.
 - Most items rest on USDA alone: no second independent US measurement of produce sizes exists in the collected sources. Items with a confirming second US source: butter stick, yeast envelope, fresh yeast cake, gelatin envelope.
 - Single-source packages without a USDA row (14 oz condensed milk can, 12 oz chip bag, 2 oz yeast cake, 1 oz raisin box) are left out for the same reason produce needs USDA.
 
-## Published (54)
+## Published (48)
 
 | Item | grams each | sources |
 |---|---|---|
@@ -28,17 +28,12 @@ Fuzzy asked for US-centric data, so count units were rebuilt from US sources onl
 | Banana (large, peeled) | 136.0 | usda (1) |
 | Banana (medium, peeled) | 118.0 | usda (1) |
 | Banana (small, peeled) | 101.0 | usda (1) |
-| Apple (extra large, with skin, cored) | 295.0 | usda (1) |
 | Apple (large, peeled and cored) | 216.0 | usda (1) |
 | Apple (medium, peeled and cored) | 161.0 | usda (1) |
-| Apple (small, with skin, cored) | 161.0 | usda (1) |
 | Apple (small, peeled and cored) | 132.0 | usda (1) |
-| Pear (large) | 228.5 | usda (1) |
-| Pear (medium) | 178.0 | usda (1) |
-| Pear (small) | 151.8 | usda (1) |
-| Peach (extra large) | 224.5 | usda (1) |
-| Peach (large) | 174.0 | usda (1) |
-| Peach (medium) | 155.5 | usda (1) |
+| Peach (extra large, 3" dia, pitted) | 224.5 | usda (1) |
+| Peach (large, 2-3/4" dia, pitted) | 174.0 | usda (1) |
+| Peach (medium, 2-2/3" dia, pitted) | 155.5 | usda (1) |
 | Lemon (2-3/8" dia, peeled flesh) | 84.0 | usda (1) |
 | Lime (whole, edible portion) | 66.0 | usda (1) |
 | Orange (large, peeled) | 184.0 | usda (1) |
@@ -57,7 +52,6 @@ Fuzzy asked for US-centric data, so count units were rebuilt from US sources onl
 | Potato (small, raw, with skin) | 170.0 | usda (1) |
 | Scallion (medium) | 15.0 | usda (1) |
 | Garlic (1 clove) | 3.0 | usda (1) |
-| Bell pepper (large) | 186.0 | usda (1) |
 | Bell pepper (medium) | 119.0 | usda (1) |
 | Bell pepper (small) | 74.0 | usda (1) |
 | Celery (1 medium stalk) | 40.0 | usda (1) |
@@ -76,19 +70,25 @@ Fuzzy asked for US-centric data, so count units were rebuilt from US sources onl
 
 ## Rejected
 
-- Butter (1 pat): {'usda-internal': {'usda-fndds': 7.0, 'usda-sr': 5.0}}
-- Apple (large, with skin, cored): {'usda-internal': {'usda-fndds': 242.0, 'usda-sr': 215.0}}
-- Apple (medium, with skin, cored): {'usda-internal': {'usda-fndds': 200.0, 'usda-sr': 172.0}}
-- Peach (small): {'usda-internal': {'usda-foundation': 147.0, 'usda-sr': 130.0}}
-- Lemon (whole, medium): {'usda-internal': {'usda-fndds': 65.0, 'usda-sr': 58.0}}
-- Date (Deglet Noor, pitted): {'usda-internal': {'usda-fndds': 8.0, 'usda-sr': 7.1}}
-- Mango (whole, edible flesh): {'usda-internal': {'usda-fndds': 210.0, 'usda-sr': 336.0}}
-- Plum (fresh): {'usda-internal': {'usda-fndds': 75.0, 'usda-sr': 66.0}}
+- Butter (1 pat): {'usda-internal': 'USDA rows span 40.0%'}
+- Apple (extra large, with skin, cored): {'unsized': 'single FNDDS row; FNDDS runs 12-16% above SR for the apple sizes both define, and SR has no extra large'}
+- Apple (large, with skin, cored): {'usda-internal': 'USDA rows span 21.0%'}
+- Apple (medium, with skin, cored): {'usda-internal': 'USDA rows span 19.8%'}
+- Apple (small, with skin, cored): {'usda-internal': 'USDA rows span 14.6%'}
+- Pear (large): {'usda-internal': 'USDA rows span 10.5%'}
+- Pear (medium): {'usda-internal': 'USDA rows span 28.7%'}
+- Pear (small): {'usda-internal': 'USDA rows span 16.2%'}
+- Peach (small): {'usda-internal': 'USDA rows span 13.1%'}
+- Lemon (whole, medium): {'usda-internal': 'USDA rows span 12.1%'}
+- Date (Deglet Noor, pitted): {'usda-internal': 'USDA rows span 12.7%'}
+- Mango (whole, edible flesh): {'usda-internal': 'USDA rows span 60.0%'}
+- Plum (fresh): {'usda-internal': 'USDA rows span 13.6%'}
 - Zucchini (medium): {'nmsu-extension': 170.1}
 - Onion (large): {'atk': 453.59, 'reluctantgourmet': 225.0}
 - Onion (medium): {'atk': 226.8, 'reluctantgourmet': 140.0}
 - Onion (small): {'atk': 170.1, 'reluctantgourmet': 85.0}
 - Onion (sweet, e.g. Vidalia): {'unsized': 'USDA "1 onion" has no size, and onion sizes are defined inconsistently across US sources'}
+- Bell pepper (large): {'unsized': 'matched only SR yellow (186 g); SR green and red "1 large" rows are 164 g (13% apart)'}
 - Baking chocolate (1 square, 1 oz): {'us-labels': 14.0}
 
 Onion: USDA 70 / 110 / 150 g (medium = 2-1/2 in dia); America's Test Kitchen 170 / 227 / 454 g; Reluctant Gourmet 85 / 140 / 225 g; FDA label reference 148 g. US sources define onion sizes differently, so none is verifiable to 10%.
