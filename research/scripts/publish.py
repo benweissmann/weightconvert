@@ -6,7 +6,7 @@ from common import entries, KA_COPY_SOURCES
 from new_aliases import ALIASES
 REPO = '/home/user/weightconvert'
 REPOINT = {'tomato puree', 'passata', 'marinara', 'marinara sauce', 'blackstrap molasses', 'blackstrap', 'dutch process cocoa',
-           'dutch-process cocoa', 'dutch cocoa', 'marmalade', 'sunflower oil', 'corn oil', 'grits', 'corn grits', 'instant nonfat dry milk'}
+           'dutch-process cocoa', 'dutch cocoa', 'marmalade', 'grits', 'corn grits', 'instant nonfat dry milk'}
 E = entries()
 sel = json.load(open('/home/user/research/reports/selection.json'))
 ing = json.load(open(f'{REPO}/data/ingredients.json'))

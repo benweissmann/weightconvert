@@ -77,7 +77,7 @@ Fuzzy's rule (2026-12-20): keep the King Arthur dataset, add anything independen
 | Pear (large) | 219.5 | ausnut 212.0, usda 227.0 |
 | Peach (large) | 182.0 | ausnut 190.0, usda 174.0 |
 | Peach (small) | 128.2 | ausnut 126.5, usda 130.0 |
-| Lime (whole) | 69.0 | ausnut 71.0, usda 67.0 |
+| Lime (whole, edible portion) | 69.0 | ausnut 71.0, usda 67.0 |
 | Plum (fresh) | 68.2 | ausnut 70.5, usda 66.0 |
 | Zucchini (large) | 316.5 | ausnut 310.0, usda 323.0 |
 | Onion (large) | 157.0 | ausnut 164.0, usda 150.0 |

@@ -498,7 +498,7 @@ A(C('lemon', 'Lemon (whole, medium)', 'fruit-fresh', [r'^lemons?, (raw|peeled)|^
     note='One medium lemon (~2-1/8" dia). USDA/CNF "without peel" = flesh only; FNDDS "1 fruit" whole.'))
 A(C('lemon-large', 'Lemon (whole, large)', 'fruit-fresh', [r'^lemons?, raw'], m_any=[r'2-3/8|large'], m_none=[r'wedge|slice'],
     note='Large lemon (2-3/8" dia), flesh without peel.'))
-A(C('lime', 'Lime (whole)', 'fruit-fresh', [r'^limes?, (raw|peeled)'], m_none=PART_M, note='One lime (~2" dia).'))
+A(C('lime', 'Lime (whole, edible portion)', 'fruit-fresh', [r'^limes?, (raw|peeled)'], m_none=PART_M, note='One lime (~2" dia).'))
 ORANGE = [r'^oranges?, (raw|all commercial|california|florida|peeled|navel|valencia)|^oranges?, raw']
 for sz in ['large', 'medium', 'small']:
     A(C(f'orange-{sz}', f'Orange ({sz}, peeled)', 'fruit-fresh', ORANGE, sizes=[sz], none=[r'with peel'],

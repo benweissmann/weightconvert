@@ -48,7 +48,8 @@ m.loc[m.copies_usda & gov, 'cluster'] = 'usda'
 # If most of a government source's rows for an entry reproduce USDA, the rest are variants of the same copied record.
 share = m[gov].groupby(['entry', 'source_id']).copies_usda.transform('mean')
 m.loc[share[share >= 0.5].index, 'cluster'] = 'usda'
-# Within one source and entry, drop rows more than 15% from that source's own median (typos, e.g. CNF 30 ml sunflower oil = 1.048 g/mL).
+# Within one source and entry, drop rows more than 15% from that source's own median (typos). Rows just under the
+# threshold, e.g. CNF 30 ml sunflower oil = 1.048 g/mL (13.8% off), stay but cannot move a cluster median.
 med = m.groupby(['entry', 'source_id']).val.transform('median')
 cnt = m.groupby(['entry', 'source_id']).val.transform('size')
 bad = (m.cluster != 'label') & (cnt >= 3) & (np.abs(np.log(m.val / med)) > np.log(1.15))
