@@ -9,7 +9,7 @@
  * scripts/legacy/parse-legacy.mjs, for comparison only.)
  */
 
-import { extract, extractAmount, setExtractData, editDistance, MAX_INPUT_CHARS, DESCRIPTORS } from './extract.js';
+import { extract, extractAmount, setExtractData, editDistance, MAX_INPUT_CHARS, DESCRIPTORS, UNIT_MODS } from './extract.js';
 
 // ─── Data (loaded once) ──────────────────────────────────────────────────────
 
@@ -24,6 +24,7 @@ export function loadData(ingredientsJson, unitsJson, aliasesJson) {
   _ingredientIndex = null;
   _byName = null;
   _literal = null;
+  _families = null;
 }
 
 // ─── Ingredient resolver ─────────────────────────────────────────────────────
@@ -185,43 +186,76 @@ const FUZZY_GOOD = 0.75;
 const SHORT_GUESS = 7;
 
 const nameWordsOf = name => name.split(/[^a-z0-9]+/).filter(Boolean);
+// The head of a database name: the last word outside brackets and before any comma ("Grape Nuts" → "nuts",
+// "Almonds, whole (unblanched)" → "almonds").
+const headOf = nameLower => nameWordsOf(nameLower.split(/[(,;]/)[0]).pop() ?? '';
 function headAgrees(phrase, nameLower) {
-  const words = phrase.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
-  const head = words[words.length - 1];
-  if (!head) return false;
+  const head = headOf(phrase.toLowerCase());
+  const w = headOf(nameLower);
+  if (!head || !w) return false;
   const slack = head.length >= SHORT_GUESS ? 2 : head.length >= 4 ? 1 : 0;
-  return nameWordsOf(nameLower).some(w => w === head || (slack && Math.abs(w.length - head.length) <= slack && editDistance(head, w, slack) <= slack));
+  return w === head || (slack > 0 && Math.abs(w.length - head.length) <= slack && editDistance(head, w, slack) <= slack);
 }
 
-// Form words: the descriptors that the database itself uses, in brackets, to tell one form of a food from another.
+// State words: the descriptors the database itself uses, in brackets, to tell one form of a food from another
+// ("(chopped)", "(fresh, sliced)", "(cooked)"). A word counts when it stands alone as a form somewhere, or is not
+// a size word. Size words are the ones that can also modify a measure ("a large cup", "2 large eggs"): "large"
+// occurs only inside "large flakes", so it describes the pieces, not the state.
 let FORM_WORDS = new Set();
+const UNPROCESSED = new Set(['fresh', 'raw', 'whole']);
+const unprocessed = w => UNPROCESSED.has(w) || (w.startsWith('un') && DESCRIPTORS.has(w.slice(2)));
 function buildFormWords(ingredients) {
   FORM_WORDS = new Set();
   for (const ing of ingredients) {
     for (const m of ing.name.toLowerCase().matchAll(/\(([^)]*)\)/g)) {
-      for (const w of nameWordsOf(m[1])) if (DESCRIPTORS.has(w)) FORM_WORDS.add(w);
+      for (const item of m[1].split(/,| or | and /)) {
+        const ws = nameWordsOf(item);
+        for (const w of ws) if (DESCRIPTORS.has(w) && (ws.length === 1 || !UNIT_MODS.has(w))) FORM_WORDS.add(w);
+      }
     }
   }
+  // "(unsifted)" makes "sifted" a state too, and the other way round
+  for (const w of [...FORM_WORDS]) {
+    const other = w.startsWith('un') ? w.slice(2) : `un${w}`;
+    if (DESCRIPTORS.has(other)) FORM_WORDS.add(other);
+  }
 }
-// The words said with the ingredient: up to three before its last mention and the rest of that clause.
-function nearMention(input, mentionText) {
-  const text = String(input).toLowerCase().slice(0, MAX_INPUT_CHARS);
-  const at = mentionText ? text.lastIndexOf(mentionText) : -1;
-  if (at < 0) return text;
-  const before = text.slice(0, at).split(/[,;.!?]/).pop().trim().split(/\s+/).slice(-3).join(' ');
-  const after = text.slice(at).split(/[,;.!?]/)[0];
-  return before + ' ' + after;
+// A state word said with the name that neither the database name nor the matched text contains: the weight we
+// have is for another form. A listed alias that covers the combination ("whole milk" → "Milk (fresh)") explains it.
+//   in front of the name ("cooked grits", "ground chia seeds", "chopped almonds") it is the state the food
+//     was measured in, so it conflicts whether or not the row declares a state of its own;
+//   behind it ("ginger, ground", "carrots sliced") it conflicts with a row that declares another state
+//     ("Ginger (fresh, sliced)"); for a row that declares none it is what happens after measuring ("cocoa butter,
+//     chopped", "butter, melted").
+//   "fresh", "raw", "whole" and the "un-" words ("uncooked") say that nothing was done to the food, so they too
+//     only disagree with a row that declares some other state ("fresh lemon juice" is fine).
+function formConflict(descriptors, setOff, ingredient, mentionText) {
+  const name = new Set([...nameWordsOf(ingredient.nameLower), ...nameWordsOf(mentionText ?? '')]);
+  const alias = k => Object.hasOwn(_aliases, k) && _aliases[k] === ingredient.name;
+  const covered = w => !!mentionText && (alias(`${w} ${mentionText}`) || alias(`${mentionText} ${w}`));
+  const declared = nameWordsOf(ingredient.nameLower).some(w => FORM_WORDS.has(w));
+  const odd = w => FORM_WORDS.has(w) && !name.has(w) && !covered(w);
+  // ("powdered sugar, sifted" against "(unsifted)": sifting after measuring is exactly what the row describes)
+  return descriptors.some(w => odd(w) && (declared || !unprocessed(w))) || (declared && setOff.some(w => odd(w) && !name.has(`un${w}`)));
 }
-function formConflict(near, ingredient, mentionText) {
-  const nameLower = ingredient.nameLower;
-  const bracket = /\(([^)]*)\)/.exec(nameLower)?.[1];
-  if (!bracket) return false;
-  if (!nameWordsOf(bracket).some(w => FORM_WORDS.has(w))) return false;
-  // words of the name, and of the matched text itself (it matched a name or alias as it stands)
-  const name = new Set([...nameWordsOf(nameLower), ...nameWordsOf(mentionText ?? '')]);
-  // "whole milk" is a listed alias of "Milk (fresh)": a form word that an alias covers is explained.
-  const covered = w => mentionText && Object.hasOwn(_aliases, `${w} ${mentionText}`) && _aliases[`${w} ${mentionText}`] === ingredient.name;
-  return nameWordsOf(near).some(w => FORM_WORDS.has(w) && !name.has(w) && !covered(w));
+
+// Rows for the same food in another basis: the name outside the brackets is the same, give or take a plural
+// ("Egg (fresh)" by the piece and "Eggs (whole, beaten)" by volume).
+let _families = null;
+const familyKey = nameLower => nameWordsOf(nameLower.split(/[(,;]/)[0]).map(w => (w.length > 3 ? w.replace(/s$/, '') : w)).join(' ');
+function siblingFor(row, basis, said) {
+  if (!_families) {
+    _families = new Map();
+    for (const i of getIngredientIndex()) { const k = familyKey(i.nameLower); if (!_families.has(k)) _families.set(k, []); _families.get(k).push(i); }
+  }
+  const has = r => (basis === 'volume' ? !!r.gPerMl : !!(r.perItem && r.gramsEach));
+  if (has(row)) return null;
+  const cands = (_families.get(familyKey(row.nameLower)) ?? []).filter(r => r !== row && has(r));
+  // a sibling whose own form was not asked for ("(dried)") is passed over while another one is left
+  const stated = r => nameWordsOf(/\(([^)]*)\)/.exec(r.nameLower)?.[1] ?? '').filter(w => FORM_WORDS.has(w)).every(w => said.has(w));
+  const fits = cands.filter(stated);
+  const pick = fits.length ? fits : cands;
+  return pick.length === 1 ? pick[0] : null;
 }
 const FUZZY_OK = 0.6;
 const LEGACY_BASE = { alias: 0.95, exact: 0.95, prefix: 0.9, contains: 0.8, 'prefix-ambiguous': 0.6 };
@@ -243,6 +277,9 @@ const HAZARD_CAP = {
   'odd-number': 0,             // number syntax we do not read: "-2", "1e3", "1/3/4"
   multiplier: 0,               // "double", "twice", "x 2": scaling we do not do
   'unit-swap': 0,              // "1 cup, no, grams": a correction to a unit of another kind, or the unit to convert to?
+  'unit-restart': 0,           // "a teaspoon, tablespoon of vanilla": another unit after the amount, with no repair cue
+  'second-amount': 0,          // a second amount, or a bare number after the amount, with no joiner and no repair cue
+  'stray-count': 0,            // a count of something unknown in the amount's own clause, or of the food itself: "2 packages cream cheese, 8 oz"
   'leftover-number': UNSURE,   // a number elsewhere in the input that nothing accounts for
   'inconsistent-restatement': UNSURE, // "2 cups (500 g) flour": the two amounts do not agree
   'other-ingredient': UNSURE,  // a second, different ingredient is named and nothing says which one is meant
@@ -255,6 +292,8 @@ const HAZARD_CAP = {
   'decimal-comma': SOFT,       // "2,5 cups" read as 2.5
   'container-count': SOFT,     // "two 8 ounce packages" read as 16 ounces
   'homophone-name': SOFT,      // "flower" read as "flour"
+  'loose-restatement': SOFT,   // "250 grams flour, about two cups": a second amount in the other kind of unit, read as the same amount again
+  'spaced-fraction': SOFT,     // "1 /2 cup" read as 1/2
 };
 
 // How does `phrase` sit inside the database name it is a substring of?
@@ -269,8 +308,11 @@ function partOfName(phrase, nameLower) {
   if (at < 0) return 'none';
   const pre = nameLower.slice(0, at);
   if (/[a-z0-9]$/.test(pre)) return 'none';
-  // a word cut short at the end is someone still typing ("olive oi"): judge by what follows that word
-  const post = nameLower.slice(at + phrase.length).replace(/^[a-z0-9]+/, '');
+  // a word cut short at the end is someone still typing the name ("olive oi"): judge by what follows that word.
+  // Anywhere but at the start of the name a cut-short word is just another word ("mince" in "Garlic (minced)").
+  const rest = nameLower.slice(at + phrase.length);
+  if (pre.trim() !== '' && /^[a-z0-9]/.test(rest)) return 'none';
+  const post = rest.replace(/^[a-z0-9]+/, '');
   if (!/^\s*([(),]|$)/.test(post)) return 'stem';
   return pre.trim() === '' ? 'head' : 'tail';
 }
@@ -286,16 +328,21 @@ function partOfName(phrase, nameLower) {
  * evidence, it is not a similarity score, and it is a ceiling logic: every soft spot lowers it.
  *   ≥ 0.85     a known name or alias (exact, plural, reordered) next to one amount, and nothing in the input
  *              left unexplained; an explicit, marked correction ("no wait, three cups") is still in this band
- *   0.5–0.85   one soft spot: a spelling that had to be corrected, an implied "one", a misspelt unit, a range
- *              read as its midpoint, a decimal comma, a unit-only or ingredient-switching correction, a stray
- *              unit, a name matched only as the leading part of a database name
- *   0.15–0.5   a reading that leaves evidence unexplained or picks one of two readings: leftover numbers, a
- *              second ingredient, a speech-recognition homophone read as a number, a one-word name that is a
- *              spelling guess from end to end, unknown words after the name, a phrase that is only part of
- *              a longer database name ("apple juice" → "Apple juice concentrate"). Expect a real share of
- *              these to be wrong; they are offered for a second opinion.
- *   < 0.15     abstain. `abstain` names the reason and nothing should be shown; ingredient / quantity /
- *              unit / grams still carry the best guess for debugging and for downstream models.
+ *   0.5–0.85   one soft spot: a long word whose spelling had to be corrected, an implied "one", a misspelt
+ *              unit, a range read as its midpoint, a decimal comma, a fraction typed with a space, a unit-only
+ *              or ingredient-switching correction, a stray unit, a count of containers multiplied out, the same
+ *              amount said again in the other kind of unit, a sibling row chosen for the unit that was said
+ *   0.15–0.5   a reading that leaves evidence unexplained or picks one of two readings: a number in another
+ *              clause that counts something unknown, a second ingredient, a speech-recognition homophone read
+ *              as a number, a long one-word name that is a spelling guess from end to end, a short word
+ *              respelt inside a longer name, unknown words set off behind the name ("butter, cubed"), a name
+ *              completed by a bare word behind a comma ("sugar, cinnamon"). Expect a real share of these to
+ *              be wrong; they are offered for a second opinion.
+ *   ≤ 0.1      abstain. `abstain` names the reason and nothing should be shown; ingredient / quantity /
+ *              unit / grams still carry the best guess for debugging and for downstream models. Anything that
+ *              could change the quantity (a stray count, a second amount with no joiner or repair cue) or
+ *              the food (an unknown word in front of or behind the name, a state the row does not have,
+ *              a list of ingredients) ends here, and every abstention is pinned at or below 0.1.
  *
  * abstain: null when an answer is offered, otherwise one of
  *   'no-ingredient' | 'weak-match' | 'unexplained-modifier' | 'compound-ingredient' | 'unexplained-head' |
@@ -320,6 +367,22 @@ export function parse(input) {
     x = extract(input);
     M = x.mention;
   }
+
+  // "1 cup egg whites" resolved to the per-piece row, "4 eggs, beaten" to the by-volume one: among rows of the
+  // same food take the one that can answer in the unit that was said.
+  const switchBasis = row => {
+    if (!row || x.unknownUnit || x.unit?.massG != null) return row;
+    const basis = x.unit?.ml != null ? 'volume' : x.quantity != null && x.unit == null ? 'count' : null;
+    const said = [...(x.descriptors ?? []), ...(x.setOff ?? []), ...nameWordsOf(shownPhrase || x.mentionText || '')];
+    const other = basis ? siblingFor(row, basis, new Set(said)) : null;
+    if (!other) return row;
+    // what was said must still fit: a word that is neither a descriptor nor in the sibling's name ("powdered
+    // egg whites" against "Egg white (fresh)") names something the sibling is not
+    const fam = new Set(nameWordsOf(other.nameLower).map(w => w.replace(/s$/, '')));
+    if (said.some(w => !DESCRIPTORS.has(w) && !fam.has(w.replace(/s$/, '')))) return row;
+    evidence += ':sibling'; conf = Math.min(conf, SOFT);
+    return other;
+  };
 
   // ── Ingredient ──
   const phrase = lit ? lit.phrase : (x.typedShape && x.typedPhrase != null ? x.typedPhrase : x.phrase);
@@ -380,15 +443,27 @@ export function parse(input) {
           evidence += ':fuzzy'; conf = UNSURE; reasons.length = 0;
         }
       } else {
-        evidence += ':trail'; conf = Math.min(conf, UNSURE);
+        // The same holds behind a name of any length ("peanut butter chips", "cream cheese frosting"): the last
+        // word is the head, and we do not know it. By weight the grams would be right whatever the food is, but
+        // the food shown would not be, so this abstains for every kind of unit.
+        evidence += ':trail'; conf = ABSTAIN_CONFIDENCE; reasons.push('unexplained-head');
       }
     }
+    // "cookie batter" read as "cookie butter": a short word respelt inside a longer name may be a word of its own
+    if (M.tier === 'typo' && !M.allTypo && M.shortFix) { evidence += ':shortfix'; conf = Math.min(conf, UNSURE); }
+    // "milk, soy" / "chickpeas, drained": words set off behind the name that we do not know
+    if (x.postMod.length) { evidence += ':postmod'; conf = Math.min(conf, UNSURE); }
+    if (M.inverted) { evidence += ':inverted'; conf = Math.min(conf, UNSURE); }
+    if (x.unitHead) { evidence += ':unithead'; conf = ABSTAIN_CONFIDENCE; reasons.push('unexplained-head'); }
+    if (x.postName.length) { evidence += ':postname'; conf = ABSTAIN_CONFIDENCE; reasons.push('unexplained-modifier'); }
     if (x.qualifier.length) { evidence += ':qualifier'; conf = ABSTAIN_CONFIDENCE; reasons.push('unexplained-modifier'); }
     if (x.orphan.length && !M.afterMeasure) { evidence += ':orphan'; conf = Math.min(conf, 0.6); }
     if (M.ambiguous) { evidence += ':ambiguous'; conf = ABSTAIN_CONFIDENCE; reasons.push('ambiguous-ingredient'); }
-    // "ground ginger" against "Ginger (fresh, sliced)": the form asked for is not the form we have a weight for.
-    // By weight the form does not matter, so this only applies to volumes and counts.
-    if (ingredient && conf > ABSTAIN_CONFIDENCE && !x.unit?.massG && formConflict(nearMention(input, x.mentionText), ingredient, x.mentionText)) {
+    // "ground ginger" against "Ginger (fresh, sliced)", "cooked grits" against "Grits (dry)": the form asked for
+    // is not the form we have a weight for. By weight the form does not matter, and a count of whole items
+    // ("2 large egg yolks", "4 eggs, beaten") weighs the same in any state, so this only applies to volumes.
+    ingredient = switchBasis(ingredient);
+    if (ingredient && conf > ABSTAIN_CONFIDENCE && x.unit?.ml != null && formConflict(x.descriptors, x.setOff, ingredient, x.mentionText)) {
       evidence += ':form'; conf = ABSTAIN_CONFIDENCE; reasons.push('unexplained-modifier');
     }
   } else if (phrase) {
@@ -421,6 +496,8 @@ export function parse(input) {
     reasons.push('no-ingredient');
   }
 
+  if (!M) ingredient = switchBasis(ingredient);
+
   // ── Amount ──
   // "an egg": the article is the count for per-item ingredients
   const quantity = x.quantity ?? (x.articleCount && ingredient?.perItem ? 1 : null);
@@ -452,6 +529,8 @@ export function parse(input) {
     const again = ingredient && grams ? computeGrams(r.qty, r.unit.ml ?? null, r.unit.massG ?? null, ingredient) : null;
     if (again != null && (again / grams < 0.75 || again / grams > 1.33) && !hazards.includes('inconsistent-restatement')) hazards.push('inconsistent-restatement');
   }
+  // two amounts side by side that do not come to the same weight are two amounts, not one said twice
+  if (hazards.includes('loose-restatement') && hazards.includes('inconsistent-restatement')) hazards.push('second-amount');
   let hardHazard = false;
   for (const h of hazards) {
     const cap = HAZARD_CAP[h] ?? UNSURE;
@@ -466,7 +545,7 @@ export function parse(input) {
   else if (unit === null && ingredient && !ingredient.perItem) reasons.push('no-unit');
   else if (grams === null && ingredient) reasons.push('no-density');
   // nothing, a negative amount, or more than anyone weighs out
-  if (quantity !== null && (!(quantity > 0) || (grams !== null && grams > MAX_GRAMS))) {
+  if (quantity !== null && (!(quantity > 0) || (grams !== null && (grams > MAX_GRAMS || !(grams > 0))))) {
     confidence = Math.min(confidence, ABSTAIN_CONFIDENCE); reasons.unshift('out-of-range');
   }
   if (quantity === null) confidence *= 0.5;
@@ -476,6 +555,8 @@ export function parse(input) {
   confidence = Math.round(confidence * 100) / 100;
 
   const abstain = grams === null || confidence < SHOW_CONFIDENCE ? (reasons[0] ?? 'low-confidence') : null;
+  // every abstention sits at or below ABSTAIN_CONFIDENCE, whatever led to it
+  if (abstain) confidence = Math.min(confidence, ABSTAIN_CONFIDENCE);
 
   return {
     input,

@@ -7,7 +7,9 @@
 //   { in, abstain: true }           nothing may be shown
 //   { in, …, maxConf }              the confidence must not exceed maxConf (for readings that are a guess)
 //   { in, …, minConf }              the confidence must reach minConf
+//   { in, …, gramsExact }           the grams must be exactly this value (rounding)
 //   { in, either: [a, b] }          any one of the alternatives is acceptable (each in the forms above)
+// An abstention must also sit at confidence 0.1 or below.
 // Cases come from the adversarial review of PR 4 (inputs written by hand, not taken from any dataset) and
 // from what that review found to work. The last section runs every alias and every canonical name through
 // "100 g <name>" and compares with the original parser.
@@ -237,6 +239,216 @@ const CASES = [
   { in: 'two 14 ounce cans of pumpkin', grams: 793.8, maxConf: 0.85 },
   { in: '0,5 l milk', ing: 'Milk (fresh)', qty: 0.5, unit: 'liter' },
   { in: 'point seven five cups sugar', qty: 0.75, unit: 'cup', grams: 148.5 },
+
+  // ═══ Second review (inputs written by hand by the reviewer, plus variants) ═══
+  // ── R2-1. A list joined by "and" / "or" / a bare comma is not one compound ingredient ──
+  { in: '1 cup milk or butter', abstain: true },
+  { in: '1 cup butter or oil', abstain: true },
+  { in: '1 cup flour or rice', abstain: true },
+  { in: '1 cup olives and oil', abstain: true },
+  { in: '1 cup rice, flour', abstain: true },
+  { in: '2 tbsp sugar or honey', abstain: true },
+  { in: '1 cup cream and cheese', abstain: true },
+  { in: '1 cup oil, olives', abstain: true },
+  { in: 'eggs, milk, 2 cups flour', abstain: true },
+  { in: '1 cup walnuts or pecans', abstain: true },
+  // …a literal alias may contain a conjunction, and a restatement or a descriptor after a comma is one name
+  { in: '1 cup half and half', ing: 'Half-and-half', grams: 238.7 },
+  { in: '1 cup sugar, brown sugar', ing: 'Brown sugar (dark or light, packed)', grams: 213 },
+  { in: '1 cup pecans, diced', ing: 'Pecans (diced)', grams: 114 },
+  { in: 'about 1 1/4 cups carrots, cooked and pureed', ing: 'Carrots (cooked and puréed)', grams: 320 },
+  { in: 'sourdough starter, the gluten free bread flour one, 3/4 cup', ing: 'Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)' },
+  // a bare unknown word behind the comma completes the name or starts a list: never confident
+  { in: '1 cup sugar, cinnamon', either: [{ abstain: true }, { maxConf: UNSURE }] },
+
+  // ── R2-2. A number that counts something else is not the quantity of a later bare unit ──
+  { in: '350 degrees, cup of flour', either: [{ abstain: true }, { ing: FLOUR, qty: 1, grams: 120, maxConf: 0.85 }] },
+  { in: 'for 12 people, cup of milk', either: [{ abstain: true }, { ing: MILK, qty: 1, grams: 227, maxConf: 0.85 }] },
+  { in: 'serves 6: cup of sugar', either: [{ abstain: true }, { ing: SUGAR, qty: 1, grams: 198, maxConf: 0.85 }] },
+  { in: '1 imperial pint of milk', abstain: true },
+  { in: 'bake at 400 degrees, tablespoon of butter', either: [{ abstain: true }, { qty: 1, grams: 14.1, maxConf: 0.85 }] },
+  { in: '20 minutes, cup of rice', either: [{ abstain: true }, { qty: 1, grams: 198, maxConf: 0.85 }] },
+  { in: '1 scant metric cup of milk', abstain: true },
+  { in: '2 british tablespoons of sugar', abstain: true },
+  { in: 'bake at 375 degrees for 25 minutes, 1 cup sugar', ing: SUGAR, qty: 1, grams: 198 },
+  { in: '1 cup whole milk, warmed to 110°F', ing: MILK, grams: 227 },
+  { in: 'a generous cup of milk', ing: MILK, qty: 1, grams: 227 },
+
+  // ── R2-3. A container count or a leading fraction is never dropped ──
+  { in: '2 packages cream cheese, 8 oz each', either: [{ abstain: true }, { ing: CREAM_CHEESE, grams: 453.6, maxConf: 0.85 }] },
+  { in: '2 small 5 oz cans evaporated milk', either: [{ abstain: true }, { grams: 283.5, maxConf: 0.85 }] },
+  { in: 'quarter of a 1 lb block of butter', either: [{ abstain: true }, { grams: 113.4 }] },
+  { in: 'third of 3 cups sugar', either: [{ abstain: true }, { grams: 198 }] },
+  { in: 'half of a half cup of sugar', either: [{ abstain: true }, { grams: 49.5 }] },
+  { in: '4 4 oz sticks butter', either: [{ abstain: true }, { grams: 453.6, maxConf: 0.85 }] },
+  { in: 'a third of 3 cups sugar', either: [{ abstain: true }, { grams: 198 }] },
+  { in: '3 jars honey, 12 ounces apiece', either: [{ abstain: true }, { grams: 1020.6, maxConf: 0.85 }] },
+  { in: '2 bags chocolate chips, 12 oz', either: [{ abstain: true }, { grams: 680.4 }] },
+  { in: '3 3 oz cream cheese', abstain: true },
+  { in: 'two thirds of 3 cups flour', either: [{ abstain: true }, { grams: 240 }] },
+  { in: '6 oz each of butter', abstain: true },
+  { in: '1 bag chocolate chips, 12 oz', ing: 'Chocolate Chips', grams: 340.2 },
+  { in: '2 cups flour for 2 loaves', ing: FLOUR, qty: 2, grams: 240 },
+  { in: 'one heaping half cup of the mashed bananas', ing: 'Bananas (mashed)', qty: 0.5, grams: 113.5 },
+
+  // ── R2-4. An unexplained word behind a name of any length is its head: abstain, whatever the unit ──
+  { in: '1 cup peanut butter chips', abstain: true },
+  { in: '1 cup cream cheese frosting', abstain: true },
+  { in: '1 cup brown rice syrup', abstain: true },
+  { in: '1 cup sweet potato fries', abstain: true },
+  { in: '1 cup maple syrup candy', abstain: true },
+  { in: '1 cup almond flour cookies', abstain: true },
+  { in: '1 cup tomato paste soup', abstain: true },
+  { in: '1 cup sea salt flakes', abstain: true },
+  { in: '2 tbsp olive oil spray', abstain: true },
+  { in: '1 cup whole wheat flour tortillas', abstain: true },
+  { in: '200 g cream cheese frosting', abstain: true },
+  { in: '100 g peanut butter cups', abstain: true },
+  { in: '3 large egg white omelets', abstain: true },
+  // …a known descriptor, a function word or a word of the matched name itself is explained
+  { in: '1 cup peanut butter softened', ing: 'Peanut butter', grams: 270, minConf: 0.85 },
+  { in: '2 cups chocolate chips for cookies', ing: 'Chocolate Chips', grams: 340, minConf: 0.85 },
+  { in: 'um cup of big coconut flakes unsweetened', ing: 'Coconut (unsweetened, large flakes)', grams: 60 },
+  { in: '1/3 cup of dried nonfat milk powder', ing: 'Dried nonfat milk (powdered)', grams: 37.3 },
+
+  // ── R2-5. A state word the row does not have, in front of the name or set off behind it (volumes only) ──
+  { in: '1 tsp ginger, ground', abstain: true },
+  { in: '1 cup bananas, sliced', abstain: true },
+  { in: '1 cup carrots, sliced', abstain: true },
+  { in: '1 cup strawberries, whole', abstain: true },
+  { in: '1 tsp ginger (ground)', abstain: true },
+  { in: '1 tsp ginger - ground', abstain: true },
+  { in: '1 cup cooked grits', abstain: true },
+  { in: '1 cup cooked white rice', abstain: true },
+  { in: '1 cup cooked bulgur', abstain: true },
+  { in: '1 cup cooked steel cut oats', abstain: true },
+  { in: '1 cup ground chia seeds', abstain: true },
+  { in: '1 cup ground pistachios', abstain: true },
+  { in: '1 cup chopped almonds', abstain: true },
+  { in: '1 cup celery, sliced', abstain: true },
+  { in: '1 cup zucchini, sliced', abstain: true },
+  { in: '1 cup dried walnuts', abstain: true },
+  // …by weight the state does not matter; a listed alias, the unmarked state and preparation after measuring are fine
+  { in: '100 g chopped almonds', ing: 'Almonds, whole (unblanched)', grams: 100 },
+  { in: '1 cup butter, melted', ing: 'Butter', grams: 226 },
+  { in: '2 tbsp cocoa butter, chopped', ing: 'Cocoa butter', grams: 27 },
+  { in: '1 cup whole milk', ing: MILK, grams: 227, minConf: 0.85 },
+  { in: 'three tablespoons of fresh passion fruit puree', ing: 'Passion fruit purée', grams: 33.75 },
+  { in: '1 cup walnuts, chopped', ing: 'Walnuts (chopped)', grams: 113 },
+  { in: '1 cup pecans, finely chopped', ing: 'Pecans (diced)', grams: 114 },
+  // unknown words set off behind the name: preparation is shown unsure, a word of another name abstains
+  { in: '1 cup butter, cubed', ing: 'Butter', grams: 226, maxConf: UNSURE },
+  { in: '1 cup milk, soy', abstain: true },
+
+  // ── R2-6. A suffix is not evidence that a word is a participle or an adverb ──
+  { in: '1 tsp celery seed', abstain: true },
+  { in: '1 cup onion seed', abstain: true },
+  { in: '1 cup corn seed', abstain: true },
+  { in: '1 cup rice feed', abstain: true },
+  { in: '1 cup oat seed', abstain: true },
+  { in: '1 cup grape jelly', abstain: true },
+  { in: '1 cup butter weed', abstain: true },
+  { in: '1 cup flour sifted', ing: FLOUR, grams: 120 },
+  { in: '1 cup butter softend', ing: 'Butter', grams: 226 },
+
+  // ── R2-7. Size words are not state words; the descriptor window stops at a preposition; counts are not volumes ──
+  { in: '2 large egg yolks', ing: 'Egg yolk (fresh)', qty: 2, grams: 28, minConf: 0.85 },
+  { in: '3 large egg whites', ing: 'Egg white (fresh)', qty: 3, grams: 97.5, minConf: 0.85 },
+  { in: '2 cups walnuts in a large bowl', ing: 'Walnuts (whole)', grams: 256 },
+  { in: '1 cup blueberries in a large bowl', grams: 155 },
+  { in: '1 large egg white', ing: 'Egg white (fresh)', grams: 32.5 },
+  { in: '2 cups walnuts for the chopped salad', ing: 'Walnuts (whole)', grams: 256 },
+
+  // ── R2-9. A slash between two numbers is a fraction, with or without spaces; never "or" ──
+  { in: '1 /2 cup flour', ing: FLOUR, qty: 0.5, grams: 60, maxConf: 0.85 },
+  { in: '1/ 2 cup flour', ing: FLOUR, qty: 0.5, grams: 60, maxConf: 0.85 },
+  { in: '2 / 3 cup sugar', ing: SUGAR, grams: 132, maxConf: 0.85 },
+  { in: '1 1 /2 cups flour', ing: FLOUR, qty: 1.5, grams: 180, maxConf: 0.85 },
+  { in: '1.5/2 cups flour', abstain: true },
+  { in: '175 g / 6 oz flour', ing: FLOUR, qty: 175, unit: 'gram', grams: 175 },
+
+  // ── R2-10. A bare unit directly in front of a conversion target is a question with no amount ──
+  { in: 'tsp to grams salt', abstain: true },
+  { in: 'cup to grams flour', abstain: true },
+  { in: 'cup in grams sugar', abstain: true },
+  { in: 'tablespoon into ounces butter', abstain: true },
+  { in: 'cup of sugar in grams', ing: SUGAR, qty: 1, grams: 198, maxConf: 0.85 },
+
+  // ── R2-11. A second amount, or a bare number after the amount, needs a joiner or a repair cue ──
+  { in: '1 cup - 2 tbsp flour', abstain: true },
+  { in: '1 cup flour, remove 2 tablespoons', abstain: true },
+  { in: '1 cup flour + 1/2 cup flour', either: [{ abstain: true }, { ing: FLOUR, grams: 180 }] },
+  { in: 'flour, two cups — well, two and a half', either: [{ abstain: true }, { grams: 300 }] },
+  { in: 'it was two cups of milk last time, this time three', either: [{ abstain: true }, { grams: 681 }] },
+  { in: 'ten ounces flour, or was it twelve, yeah twelve', either: [{ abstain: true }, { grams: 340.2 }] },
+  { in: 'a cup or two of flour', either: [{ abstain: true }, { grams: 180, maxConf: 0.85 }] },
+  { in: '3 tbsp butter, 2', abstain: true },
+  { in: '2 cups sugar... 3', abstain: true },
+  { in: 'a cup of flour and then two', abstain: true },
+  { in: '2 cups flour (3 if humid)', abstain: true },
+  { in: '2 cups flour... 3 cups flour', abstain: true },
+  { in: 'flour 200 grams 250 grams', abstain: true },
+  { in: 'a teaspoon, tablespoon of vanilla', either: [{ abstain: true }, { grams: 14 }] },
+  { in: '250 g flour, 1/2 cup', abstain: true },
+  // …a repair cue, a joiner, the same amount again, or the same amount in the other kind of unit still work
+  { in: '2 cups flour, actually 3', ing: FLOUR, qty: 3, grams: 360 },
+  { in: '1 cup milk, then another half cup', ing: MILK, qty: 1.5, grams: 340.5 },
+  { in: 'ricotta, one fourth cup, so a quarter cup of ricotta', ing: 'Cheese (Ricotta)', qty: 0.25 },
+  { in: 'two tablespoons of rye chops, no, three, three tablespoons, hold on bud', ing: 'Rye Chops', qty: 3, unit: 'tablespoon' },
+  { in: 'two hundred fifty grams flour about two cups', ing: FLOUR, qty: 250, unit: 'gram', grams: 250, maxConf: 0.85 },
+  { in: '10 tbsp unsalted butter (1 stick plus 2 tbsp)', ing: 'Butter', qty: 10, grams: 141.3 },
+
+  // ── R2-12. Among rows of the same food, the one that can answer in the unit that was said ──
+  { in: '4 eggs, beaten', ing: EGG, qty: 4, grams: 200 },
+  { in: '1 cup egg whites', ing: 'Egg whites (by volume)', qty: 1, unit: 'cup', grams: 242.4 },
+  { in: '4 beaten eggs', ing: EGG, qty: 4, grams: 200 },
+  { in: '2 tbsp egg white', ing: 'Egg whites (by volume)', grams: 30.3 },
+  { in: '1/2 cup egg yolks', abstain: true },
+  { in: '2 powdered egg whittes', either: [{ abstain: true }, { ing: 'Egg whites (dried)' }] },
+
+  // ── R2-13. A short word respelt inside a longer name may be a word of its own ──
+  { in: '1 cup cookie batter', either: [{ abstain: true }, { maxConf: UNSURE }] },
+  { in: '1 rice cooker cup of rice', either: [{ abstain: true }, { maxConf: UNSURE }] },
+  { in: '1 cup peanut batter', either: [{ abstain: true }, { maxConf: UNSURE }] },
+  { in: '1 cup bread floor', either: [{ abstain: true }, { maxConf: UNSURE }] },
+  { in: '1 cup penut butter', ing: 'Peanut butter', grams: 270 },
+  { in: '2 cups confectoiners sugar', ing: "Confectioners' sugar (unsifted)", grams: 226, minConf: 0.5 },
+
+  // ── R2 nits ──
+  // 14: the plural of a one-letter unit keeps its capital
+  { in: '2 Ts butter', ing: 'Butter', qty: 2, unit: 'tablespoon', grams: 28.25 },
+  { in: '3 Ts sugar', ing: SUGAR, qty: 3, unit: 'tablespoon' },
+  { in: '2 ts butter', ing: 'Butter', qty: 2, unit: 'teaspoon' },
+  // 15: a fuzzy or partial reading must agree with the head of the name, not with any word of it
+  { in: '1 cup grapes', abstain: true },
+  { in: '1 cup coconuts', abstain: true },
+  { in: '1 cup mince', abstain: true },
+  { in: '1 cup nuts', abstain: true },
+  // 16 (every abstention is pinned at or below 0.1) is checked by the runner for all `abstain: true` cases
+  { in: '1 cup egg yolks', abstain: true },
+  { in: '3 cloves garlic', abstain: true },
+  // 17: an amount that rounds to nothing
+  { in: '0.0000001 g flour', abstain: true },
+  { in: '0.001 g salt', abstain: true },
+  // 18: mutants that survived — a bare-number correction, "¾", rounding
+  { in: '2 cups flour, make that 3', ing: FLOUR, qty: 3, unit: 'cup', grams: 360 },
+  { in: '2 tbsp sugar, make it 4', ing: SUGAR, qty: 4, unit: 'tablespoon', grams: 49.5 },
+  { in: '¾ cup flour', ing: FLOUR, qty: 0.75, grams: 90 },
+  { in: '¼ cup flour', ing: FLOUR, qty: 0.25, grams: 30 },
+  { in: '⅔ cup sugar', ing: SUGAR, qty: 2 / 3, grams: 132 },
+  { in: '1 ¾ cups flour', ing: FLOUR, qty: 1.75, grams: 210 },
+  { in: '1 tbsp butter', ing: 'Butter', gramsExact: 14.1 },          // 14.125: one decimal from 10 g up
+  { in: '1 tsp butter', ing: 'Butter', gramsExact: 4.71 },           // 4.708: two decimals below 10 g
+  { in: '1/8 tsp salt', ing: 'Salt (table)', gramsExact: 0.75 },
+  { in: '1 lb 1 oz butter', ing: 'Butter', gramsExact: 481.9 },      // 481.94
+  // 19: containers with the size in brackets or hyphenated; a hesitation between number and unit
+  { in: '2 (8 oz) packages cream cheese', ing: CREAM_CHEESE, grams: 453.6, maxConf: 0.85 },
+  { in: 'one 8-oz block of cream cheese', ing: CREAM_CHEESE, grams: 226.8 },
+  { in: '3 (8 ounce) packages cream cheese, softened', ing: CREAM_CHEESE, grams: 680.4, maxConf: 0.85 },
+  { in: "three, erm, tablespoons of, what's it called, cornstarch", ing: 'Cornstarch', qty: 3, unit: 'tablespoon', grams: 21 },
+  { in: '1 pkg (8 oz) cream cheese', ing: CREAM_CHEESE, grams: 226.8 },
+  { in: '2 cans (15 oz) pumpkin puree', ing: 'Pumpkin purée', grams: 850.5, maxConf: 0.85 },
+  { in: 'two, um, cups of flour', ing: FLOUR, qty: 2, grams: 240 },
 ];
 
 // ─── Runner ──────────────────────────────────────────────────────────────────
@@ -249,15 +461,17 @@ function check(r, want) {
   if (want.abstain) {
     if (shown) problems.push(`expected no answer, got ${r.grams} g of ${r.ingredient} at ${r.confidence}`);
     if (!shown && !r.abstain) problems.push('hidden but abstain is not set');
+    if (!shown && r.confidence > 0.1) problems.push(`abstained at confidence ${r.confidence}, expected at most 0.1`);
     return problems;
   }
-  const slots = 'ing' in want || 'qty' in want || 'unit' in want || 'grams' in want;
+  const slots = 'ing' in want || 'qty' in want || 'unit' in want || 'grams' in want || 'gramsExact' in want;
   if (slots && !shown) problems.push(`expected an answer, got none (${r.abstain}, confidence ${r.confidence})`);
   if (shown && r.abstain) problems.push('shown but abstain is set');
   if (shown && !Number.isFinite(r.grams)) problems.push(`grams is ${r.grams}`);
   if ('ing' in want && r.ingredient !== want.ing) problems.push(`ingredient ${r.ingredient}, expected ${want.ing}`);
   if ('qty' in want && !near(r.quantity, want.qty)) problems.push(`quantity ${r.quantity}, expected ${want.qty}`);
   if ('unit' in want && r.unit !== want.unit) problems.push(`unit ${r.unit}, expected ${want.unit}`);
+  if ('gramsExact' in want && r.grams !== want.gramsExact) problems.push(`grams ${r.grams}, expected exactly ${want.gramsExact}`);
   if ('grams' in want && !near(r.grams, want.grams)) problems.push(`grams ${r.grams}, expected ${want.grams}`);
   if ('maxConf' in want && shown && r.confidence >= want.maxConf) problems.push(`confidence ${r.confidence}, expected below ${want.maxConf}`);
   if ('minConf' in want && r.confidence < want.minConf) problems.push(`confidence ${r.confidence}, expected at least ${want.minConf}`);

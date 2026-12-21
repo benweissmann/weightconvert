@@ -21,11 +21,22 @@
  * The rule the whole module follows: evidence that the chosen reading does not account for is never
  * ignored. It is reported in `hazards`, and pipeline-a.js lowers the confidence or abstains.
  *
+ * "Accounted for" is positive: within the clause that carries the amount and the ingredient, every number,
+ * fraction, unit and content word has to be part of the amount, part of the matched name (or a known
+ * descriptor of it), or recognised as something else (a temperature, a time, a purpose after "for"). A word
+ * or number we merely do not know is unexplained:
+ *   - a number that could be the quantity or scale it (a count next to the amount or of the food itself, a
+ *     second amount or a later bare number with no joiner and no repair cue, a fraction "of" the amount) is a
+ *     hazard that abstains;
+ *   - a number that counts something unknown in another clause caps the confidence;
+ *   - an unknown word behind the name is reported in `after` (it is probably the head noun), in front of it
+ *     in `before`; a suffix ("-ed", "-ly") is not evidence that a word is a descriptor.
+ *
  * It returns slots plus that evidence; pipeline-a.js turns it into grams and a confidence.
  * Browser-safe: no Node APIs, no dependencies.
  *
- * Word lists here are closed classes (number words, units, function words, repair cues, measure
- * modifiers, preparation descriptors). There is deliberately no list of "kitchen talk" to skip over:
+ * Word lists here are closed classes (number words, units, units of other things such as time and
+ * temperature, function words, repair cues, measure modifiers, preparation descriptors). There is deliberately no list of "kitchen talk" to skip over:
  * an unknown content word next to the ingredient or the amount stays unexplained.
  */
 
@@ -82,6 +93,13 @@ const UNKNOWN_UNITS = set(`pinch pinches dash dashes handful handfuls splash spl
   sachets shot shots glass glasses mug mugs bowl bowls spoon spoons spoonful spoonfuls block blocks loaf loaves
   batch batches lot lots bit bits touch hint tub tubs carton cartons serving servings portion portions part parts`);
 
+// Units of things that are not an amount of food: time, temperature, length, and who it is for. A number in
+// front of one of these is positively something else ("350 degrees", "20 minutes", "9 inch", "12 people").
+const OTHER_MEASURES = set(`degree degrees fahrenheit celsius centigrade second seconds sec secs minute minutes min mins
+  hour hours hr hrs day days week weeks inch inches cm mm people person persons`);
+// Prepositions that introduce a purpose or a setting ("for 2 loaves", "at 350", "in 3 batches").
+const PURPOSE_PREP = set(`for at in into per`);
+
 // Spoken unit forms missing from units.json.
 const EXTRA_UNITS = dict({
   tablespoonful: 'tablespoon', tablespoonfuls: 'tablespoon', teaspoonful: 'teaspoon', teaspoonfuls: 'teaspoon',
@@ -104,7 +122,7 @@ const FUNCTION_WORDS = set(`a an the of some any my our your this that these tho
   id wed youd i we you he she they me us them and or but if then than so because since while when where which who whom
   what whats how hows much many does do did will would can could should shall may might must need needs needed want
   wants wanted have has had got get gets give gimme add adds added adding use uses used using put puts putting take
-  takes taking measure measuring measured weigh
+  takes taking left measure measuring measured weigh
   weighs weighing convert converting says say said reads read calls call called tell tells show for in into to on at
   from with without by as up down out off over under here there now today tonight tomorrow please pls thanks thank
   total altogether all only going gonna gotta wanna making make doing done go goes comes come
@@ -165,7 +183,12 @@ export function setExtractData(ingredients, units, aliases) {
   };
   // Canonical names first (they win ties in the looser indexes), then aliases
   // (which win the exact index, as they always have).
-  for (const i of ingredients) { add(i.name, i.name, false); for (const t of keyTokens(i.name)) { solid.add(t); solid.add(stem(t)); } }
+  const nameVocab = new Set();          // words that name a food: the canonical names up to their first bracket or comma
+  for (const i of ingredients) {
+    add(i.name, i.name, false);
+    for (const t of keyTokens(i.name)) { solid.add(t); solid.add(stem(t)); }
+    for (const t of keyTokens(i.name.split(/[(,;]/)[0])) nameVocab.add(stem(t));
+  }
   for (const [alias, name] of Object.entries(aliases)) if (byName.has(name)) add(alias, name, true);
   // …except that a canonical name always resolves to itself (accent folding can make an alias collide with one).
   for (const i of ingredients) exact.set(keyTokens(i.name).join(' '), i.name);
@@ -179,7 +202,7 @@ export function setExtractData(ingredients, units, aliases) {
   }
   const literal = new Map();
   FLOWER_IS_FLOUR = false;
-  IDX = { literal, exact, stemmed, bag, bagSet, squash, vocab, solid, numberish, prepTrigrams, canonWord, typoCache: new Map() };
+  IDX = { literal, exact, stemmed, bag, bagSet, squash, vocab, solid, nameVocab, numberish, prepTrigrams, canonWord, typoCache: new Map() };
 
   // Names and aliases exactly as written (after the same string rewrites the input gets). A stretch of input
   // that is literally one of them resolves to it, whatever the looser indexes say. Aliases win over names;
@@ -205,7 +228,7 @@ function isNumberish(t) {
 // ─── Small utilities ─────────────────────────────────────────────────────────
 
 // Optimal-string-alignment distance with an early exit above `max`.
-export { osa as editDistance, DESCRIPTORS };
+export { osa as editDistance, DESCRIPTORS, UNIT_MODS };
 function osa(a, b, max) {
   const n = a.length; const m = b.length;
   if (Math.abs(n - m) > max) return max + 1;
@@ -264,6 +287,8 @@ function rewriteInput(input) {
   if (plain !== s) { if (/\d/.test(plain) && plain.replace(/\D/g, '') !== s.replace(/[^0-9]/g, '')) notes.push('unicode-digits'); s = plain; }
   s = s.replace(/[’‘`]/g, "'").replace(/[“”]/g, '"');
   s = s.replace(/\b(?:fl\.?|fluid)\s*(?:oz\b\.?|ounces?\b)/gi, 'floz');
+  // punctuation spoken to a dictation engine that wrote it out: "… flour period", "flour comma sifted"
+  step(s.replace(/\s+(?:period|full stop)\s*$/i, '.').replace(/\s+comma\s+/gi, ', '), 'spoken-punctuation');
   // dictation splits "tablespoon" in two
   step(s.replace(/\b(tea|table)s?\s+spoon(s?)\b/gi, '$1spoon$2'), 'joined-unit');
   s = s.replace(/\b(?:double|zero)[\s-]+(?:zero|oh?)\b/gi, '00');
@@ -273,7 +298,13 @@ function rewriteInput(input) {
   // Number syntax we do not read is marked "§" so that the amount next to it is not trusted:
   // a sign ("-2"), a second slash ("1/3/4"), letters between digits that are not a unit ("1e3").
   s = s.replace(/(^|[\s(,;:])[-−](?=\d)/g, '$1 § ');
+  // "350°F", "180 °C", "350°", "350F", "180C": a temperature
+  s = s.replace(/\s*°\s*(?:[fFcC]\b)?/g, ' degrees ').replace(/\b(\d{3})(?:[FC]|\s?[fF])\b/g, '$1 degrees ');
+  // "1 /2 cup", "1/ 2 cup": a slash between two whole numbers is a fraction typed with a space, never "or"
+  step(s.replace(/(\d)(?:[ \t]+\/[ \t]*|\/[ \t]+)(?=\d)/g, '$1/'), 'spaced-fraction');
   s = s.replace(/(\d\/\d+)\/(?=\d)/g, '$1 § ');
+  // "1.5/2", "1/2.5": a slash next to a decimal is not a fraction we read
+  s = s.replace(/(\.\d+)\/(?=\d)|(\d)\/(?=\d*\.\d)/g, '$1$2 § ');
   s = s.replace(/(\d)([a-zA-Z]+)(?=\d)/g, (m, d, w) => (unitEntry(w) ? m : `${d} § `));
   s = s.replace(/[×*]/g, ' x ');
   // a slash that is not inside a fraction separates alternatives: "175 g/6 oz", "salt/pepper"
@@ -330,6 +361,8 @@ function readOhAsZero(T) {
 
 function dropFillers(T, notes) {
   const out = [];
+  let dropped = false;            // a filler was dropped since the last token that was kept
+  let any = false;
   for (let i = 0; i < T.length; i++) {
     let skipped = false;
     for (const ph of FILLER_PHRASES) {
@@ -337,13 +370,20 @@ function dropFillers(T, notes) {
         i += ph.length - 1; skipped = true; break;
       }
     }
-    if (skipped) continue;
-    if (T[i].type === 'word' && !T[i].hy && FILLERS.has(T[i].w)) { skipped = true; continue; }
+    if (!skipped && T[i].type === 'word' && !T[i].hy && FILLERS.has(T[i].w)) skipped = true;
+    if (skipped) { dropped = true; any = true; continue; }
+    // ", erm,": the second comma of a pair that only set off a filler collapses into the first
+    if (T[i].w === ',' && out.length && out[out.length - 1].w === ',') { if (dropped) out[out.length - 1].hes = true; continue; }
+    if (T[i].w === ',' && !out.length) continue;
+    dropped = false;
     out.push(T[i]);
   }
-  if (out.length !== T.length) notes.push('filler');
-  // Commas that only separated fillers collapse into one.
-  return out.filter((t, i) => !(t.w === ',' && (i === 0 || out[i - 1].w === ',')));
+  if (any) notes.push('filler');
+  // A comma pair that only set off a hesitation between a number and its unit ("three, erm, tablespoons")
+  // does not separate them.
+  const numberTok = t => t && (t.type === 'num' || (t.type === 'word' && (t.w in ONES || t.w in TENS || t.w in DENOM || t.w === 'hundred')));
+  const unitTok = t => t && t.type === 'word' && t.w.length > 1 && !!(unitEntry(t.w) ?? (t.w.endsWith('s') ? unitEntry(t.w.slice(0, -1)) : null) ?? EXTRA_UNITS[t.w]);
+  return out.filter((t, i) => !(t.hes && numberTok(out[i - 1]) && unitTok(out[i + 1])));
 }
 
 // "hlaf a cup", "one eigth teaspoon": a misspelt number word, only when a unit follows the number.
@@ -574,7 +614,9 @@ function unitAt(T, i, afterQty) {
     const nx = T[j] && T[j].w !== 'fl' && T[j].w !== 'fluid' ? unitAt(T, j, true) : null;
     if (nx && nx.entry?.canonical === 'ounce') return { entry: canonicalUnit('fluid_ounce'), end: nx.end, typo: nx.typo };
   }
-  let e = unitEntry(w) ?? unitEntry(t.raw) ?? (w.endsWith('s') ? unitEntry(w.slice(0, -1)) : null);
+  // "Ts", "Cs": the plural of a one-letter unit keeps its capital ("T" is a tablespoon, "t" a teaspoon)
+  let e = (/^[A-Za-z]s$/.test(t.raw) ? unitEntry(t.raw[0]) : null)
+    ?? unitEntry(w) ?? unitEntry(t.raw) ?? (w.endsWith('s') ? unitEntry(w.slice(0, -1)) : null);
   if (!e && w in EXTRA_UNITS) e = canonicalUnit(EXTRA_UNITS[w]);
   if (e) { skipDot(); return { entry: e, end }; }
   if (UNKNOWN_UNITS.has(w)) return afterQty ? { unknown: true, end } : null;
@@ -631,6 +673,12 @@ function parseMeasure(T, i) {
     const u = unitAt(T, k, false);
     if (u && !u.unknown) return finish(T, { start, qty: 1, u, end: u.end, additive });
     i = j;
+  }
+  // "one heaping half cup": "one" is the article of a fractional measure
+  if (W(T, i) === 'one' && UNIT_MODS.has(W(T, i + 1) ?? '')) {
+    const k = skipMods(T, i + 1);
+    const inner = parseFraction(T, k, true) ? parseMeasure(T, k) : null;
+    if (inner && inner.unit && inner.qty < 1) return { ...inner, start, spoken: true };
   }
   const q = parseQuantity(T, i);
   if (q) {
@@ -725,7 +773,12 @@ function findMeasures(T) {
     const pronounOne = T[i].w === 'one' && q && q.end === i + 1 && (!nx || nx.type === 'punct' || nx.mark) && pv && pv.type === 'word' && !pv.mark
       && !/^(its|is|to|was|be|only|says|say|need|want|use|add|have|put|of)$/.test(pv.w);
     const pointed = pv && /^(those|these|them|both|other|you|us)$/.test(pv.w);          // "those two", "you two"
-    if (q && !pronounOne && !pointed && !(q.kind === 'frac' && !T[i].frac && q.end === i + 1 && T[i].w !== 'half')) {
+    // "this one gets…", "the chocolate one for bread": a determiner, at most one word, then "one"
+    const detOne = T[i].w === 'one' && q && q.end === i + 1 && pv && pv.type === 'word' && !pv.mark
+      && (/^(this|that|which|the|another)$/.test(pv.w) || (/^(the|this|that)$/.test(T[i - 2]?.w ?? '') && !FUNCTION_WORDS.has(pv.w) && !unitAt(T, i - 1, true)));
+    // "the third time", "my fourth try": an ordinal. Any other bare "third" / "quarter" is a fraction of something.
+    const ordinal = q && q.kind === 'frac' && !T[i].frac && q.end === i + 1 && T[i].w !== 'half' && pv && /^(the|my|this|that|your|our|his|her|a|every|each)$/.test(pv.w);
+    if (q && !pronounOne && !detOne && !pointed && !ordinal) {
       out.push({ start: i, end: q.end, qty: q.v, unit: null, bareQty: true, spoken: !q.digits, range: !!q.range });
       i = q.end; continue;
     }
@@ -744,7 +797,10 @@ function lookupWindow(words) {
   if (name) return { name, tier: 'exact' };
   name = IDX.stemmed.get(words.map(stem).join(' '));
   if (name) return { name, tier: 'stem' };
+  // The order-insensitive indexes drop "and" / "or", so "milk or butter" would read as "butter milk". A
+  // coordinating conjunction inside a window means a list; only a literal alias (above) may contain one.
   if (words.length > 1 && !BAG_STOP.has(words[0]) && !BAG_STOP.has(words[words.length - 1])
+      && !words.includes('and') && !words.includes('or')
       && !words.some((w, k) => BAG_BREAK.has(w) && !IDX.prepTrigrams.has(`${words[k - 1]} ${w} ${words[k + 1]}`))) {
     name = IDX.bag.get(bagKey(words));
     if (name) return { name, tier: 'bag' };
@@ -855,6 +911,8 @@ function findMentions(T, free, inMeasure, s) {
         }
         consider(idxs[len - 1] + 1, found.hit, len, found.typos, found.acc);
         best.allTypo = found.typos === len; best.ambiguous = ambiguous;
+        // the word that had to be respelt is short enough to be another real word ("cookie batter" → "cookie butter")
+        best.shortFix = found.acc.some((w, k) => w !== words[k] && words[k].length < 7);
         break;
       }
     }
@@ -933,10 +991,24 @@ export function extract(input) {
       for (let k = e; k > a; k--) tries.push([T.slice(a, k).map(t => t.w), k, null]);
       for (const [extra, end, eaten] of tries) {
         if (BAG_STOP.has(extra[extra.length - 1]) && extra[extra.length - 1] !== 'kind' && extra[extra.length - 1] !== 'one') continue;
+        if (extra.every(w => BAG_STOP.has(w))) continue;        // ", the one": adds nothing to the name
+        // a conjunction may join descriptors ("carrots, cooked and pureed"), never a second name ("olives, and oil")
+        if (eaten && (extra.includes('and') || extra.includes('or'))) continue;
         const ws = [...leftWords, ...extra];
-        const name = IDX.bagSet.get(setKey(ws)) ?? IDX.bag.get(bagKey(ws));
+        // ("pecans, finely chopped": an adverb in front of the descriptor is not part of any name)
+        const plain = ws.filter(w => !(DESCRIPTORS.has(w) && w.endsWith('ly')));
+        const name = IDX.bagSet.get(setKey(ws)) ?? IDX.bag.get(bagKey(ws)) ?? (plain.length < ws.length && plain.length > leftWords.length ? IDX.bagSet.get(setKey(plain)) ?? IDX.bag.get(bagKey(plain)) : undefined);
         if (!name) continue;
+        // "rice, flour": two complete names on either side of a bare comma that would combine into a third thing
+        // are a list, not "rice flour". A restatement of one of them ("sugar, brown sugar"; "fruit blend, yuletide
+        // cheer") or a qualifier ("starter, the bread flour one") is still one name.
+        if (left && eaten && extra.length === eaten.words.length && a === c + 1 && name !== left.name && name !== eaten.name
+            && !/^(kind|one|ones|type|sort|variety|version)$/.test(T[eaten.end]?.w ?? '')) continue;
         const merged = { start: leftStart, end, name, tier: left?.tier === 'typo' ? 'typo' : 'bag', typos: left?.typos ?? 0, len: ws.length, words: ws };
+        // "sugar, cinnamon": a bare word behind the comma that is not a descriptor completes the name ("flour, rye")
+        // or starts a list we cannot see the rest of. One of two readings.
+        merged.inverted = !!left && !eaten && a === c + 1 && name !== left.name && extra.some(w => !DESCRIPTORS.has(w) && w !== 'and' && w !== 'or')
+          && !/^(kind|one|ones|type|sort|variety|version)$/.test(extra[extra.length - 1]);
         const drop = new Set([left, eaten].filter(Boolean));
         const kept = mentions.filter(m => !drop.has(m));
         mentions.length = 0; mentions.push(...kept, merged); mentions.sort((x, y) => x.start - y.start);
@@ -976,6 +1048,7 @@ export function extract(input) {
     }
   }
   const groups = [];
+  const mentionAt = i => mentions.find(x => i >= x.start && i < x.end);
   const lastMain = () => { for (let k = groups.length - 1; k >= 0; k--) if (!groups[k].restated) return groups[k]; return null; };
   for (const m of measuresRaw) {
     if (m.restated) { groups.push({ ...m }); continue; }
@@ -986,14 +1059,31 @@ export function extract(input) {
         // "a quarter plus a quarter tablespoon"
         m.qty += prev.qty; m.start = prev.start; m.sum = true; groups.pop(); prev = lastMain();
       } else if (Number.isInteger(prev.qty) && prev.qty >= 1 && !prev.range && !m.compound) {
-        // "two 8 ounce packages", "1 (14-oz) can": a count of containers of a stated size
-        const paren = bw.length === 1 && bw[0] === '(' && T[m.end]?.w === ')';
+        // "two 8 ounce packages", "1 (14-oz) can", "2 small 5 oz cans", "4 4 oz sticks": a count of containers of
+        // a stated size. The container noun must be there: "2 8 oz cream cheese" is not read.
+        const mods = bw.filter(w => w !== '(');
+        const paren = bw[bw.length - 1] === '(' && T[m.end]?.w === ')';
         const c = m.end + (paren ? 1 : 0);
-        if ((bw.length === 0 || paren) && T[c]?.type === 'word' && UNKNOWN_UNITS.has(T[c].w) && !inMention[c]) {
+        const unitNoun = measuresRaw.find(x => x.bareUnit && x.start === c && !x.target);
+        const noun = T[c]?.type === 'word' && !T[c].mark && ((UNKNOWN_UNITS.has(T[c].w) && (!mentionAt(c) || mentionAt(c).start === c)) || !!unitNoun);
+        if (mods.length <= 2 && mods.every(w => UNIT_MODS.has(w)) && mods.length === bw.length - (paren ? 1 : 0) && noun) {
+          for (let i = prev.end; i <= c; i++) if (!mentionAt(i)) inMeasure[i] = true;
+          if (unitNoun) unitNoun.role = 'container';
           m.qty *= prev.qty; m.start = prev.start; m.counted = prev.qty > 1; groups.pop(); prev = lastMain();
+          if (!mentionAt(c)) m.end = c + 1;
         }
       }
     }
+    // "1 pkg (8 oz) cream cheese", "2 cans (15 oz) pumpkin": a count of containers, then their size in brackets
+    if (prev && prev === groups[groups.length - 1] && prev.unknownUnit && !prev.article && !prev.negated && !m.negated && isFull(m) && !m.compound
+        && Number.isInteger(prev.qty) && prev.qty >= 1 && m.start === prev.end + 1 && T[prev.end].w === '(' && /^(\)|each)$/.test(T[m.end]?.w ?? '')) {
+      if (T[m.end].w === 'each') { inMeasure[m.end] = true; m.end++; }
+      for (let i = prev.start; i < m.start; i++) inMeasure[i] = true;
+      m.qty *= prev.qty; m.start = prev.start; m.counted = prev.qty > 1; groups.pop(); prev = lastMain();
+    }
+    // "(1 stick plus 2 tbsp)": a sum inside a restatement continues the restatement, not the amount before it
+    const tail = groups[groups.length - 1];
+    if (tail && tail.restated && isFull(tail) && m.start === tail.end + 1 && /^(plus|\+|and|minus|less)$/.test(T[tail.end].w)) prev = tail;
     if (prev && !m.negated && !prev.negated && isFull(m) && isFull(prev) && !markerBetween(prev.end, m.start)) {
       const idx = []; for (let i = prev.end; i < m.start; i++) if (T[i].w !== ',') idx.push(i);
       const bw = idx.map(i => T[i].w);
@@ -1007,7 +1097,9 @@ export function extract(input) {
       const same = sameDimension(m.unit, prev.unit);
       const mentionAfter = mentions.some(x => x.start >= m.end && x.start <= m.end + 2);
       // "300 g flour + 200 g water": each amount has its own ingredient, so this is a list, not a sum
-      const ownIngredients = mentionAfter && idx.some(i => inMention[i]);
+      // …unless both name the same one ("1 cup flour + 1/2 cup flour")
+      const nameAfter = mentions.find(x => x.start >= m.end && x.start <= m.end + 2)?.name;
+      const ownIngredients = mentionAfter && idx.some(i => inMention[i] && inMention[i].name !== nameAfter);
       const joined = !ownIngredients && ((adjacent && (!same || unitSize(m.unit) < unitSize(prev.unit))) || plus || m.additive || (andAfterIngredient && !mentionAfter));
       if ((minus && !ownIngredients) || joined) {
         // "1 cup plus 2 oz": a weight and a volume cannot be added without choosing the ingredient first
@@ -1024,6 +1116,27 @@ export function extract(input) {
     groups.push({ ...m });
   }
 
+  // Punctuation or a repair cue between two token positions: they are in different clauses.
+  const clauseBreak = (a, b) => { for (let i = Math.min(a, b); i < Math.max(a, b); i++) if (T[i].type === 'punct' || T[i].mark) return true; return false; };
+  const sameClause = (x, y) => (x.start < y.start ? !clauseBreak(x.end, y.start) : !clauseBreak(y.end, x.start));
+  const afterPurpose = g => { const j = prevWord(g.start); return j >= 0 && !T[j].mark && PURPOSE_PREP.has(T[j].w); };
+  // What a number that is not the amount counts: a container or a noun right behind it.
+  const countsNoun = g => g.unknownUnit || (g.bareQty && T[g.end]?.type === 'word' && !T[g.end].mark && !inMeasure[g.end]
+    && (!!inMention[g.end] || !FUNCTION_WORDS.has(T[g.end].w)));
+  const otherMeasure = g => g.bareQty && T[g.end]?.type === 'word' && !T[g.end].lock && OTHER_MEASURES.has(T[g.end].w);
+
+  // "2 packages cream cheese, 8 oz each": the amount is per container. Multiply when exactly one whole-number
+  // count is there to multiply by; otherwise the total is unknown.
+  for (const m of groups) {
+    const each = T[m.end];
+    if (!isFull(m) || m.negated || m.restated || !each || each.mark || !/^(each|apiece)$/.test(each.w)) continue;
+    const counts = groups.filter(g => g !== m && !g.negated && !g.article && g.qty != null && countsNoun(g) && !otherMeasure(g) && !afterPurpose(g));
+    inMeasure[m.end] = true;
+    if (counts.length === 1 && Number.isInteger(counts[0].qty) && counts[0].qty >= 1 && inMention[m.end + 1] == null) {
+      m.qty *= counts[0].qty; m.counted = m.counted || counts[0].qty > 1; counts[0].role = 'count'; m.end++;
+    } else m.eachOfUnknown = true;
+  }
+
   // Walk the amounts in order. Each one ends up with a role; anything left without one is unexplained.
   const state = { qty: null, unit: null, group: null, implicitOne: false, corrected: false, unitCorrected: null, unitOnly: false, unknownUnit: false, typoUnit: false };
   let lastEnd = 0; let seenFull = false; let lastRejected = null;
@@ -1036,20 +1149,35 @@ export function extract(input) {
     if (u1 == null || u2 == null) return Math.abs(q1 - q2) < 1e-6;
     return sameDimension(u1, u2) && Math.abs(q1 * unitSize(u1) - q2 * unitSize(u2)) <= 0.02 * q2 * unitSize(u2);
   };
+  // Nothing but multiplication / grouping syntax between two amounts.
+  // (A comma counts only in front of the amount: "2, 3 cups". After it, "2 cups, one at a time" is another clause.)
+  const touching = (g, amt) => {
+    const [x, y] = g.start < amt.start ? [g, amt] : [amt, g];
+    for (let i = x.end; i < y.start; i++) if (!/^(x|of|times|and|~|\(|\))$/.test(T[i].w) && !(T[i].w === ',' && g === x)) return false;
+    return true;
+  };
   const supersede = (g, marked) => {
     const old = state.group;
     if (!old || old === g) return;
-    if (sameAmount(state.qty, state.unit, g.qty, g.unit)) old.role = 'repeated';
+    // the same amount again ("one fourth cup, a quarter cup") — but a bare number touching the amount ("4 4 oz",
+    // "half of a half cup") or joined to it by "of" / "x" / "times" multiplies it
+    const product = touching(old, g) && (old.bareQty || T.slice(old.end, g.start).some(t => /^(of|x|times)$/.test(t.w)));
+    if (sameAmount(state.qty, state.unit, g.qty, g.unit) && !product) old.role = 'repeated';
     else if (marked) { old.role = 'corrected'; state.corrected = true; }
     else old.role = null;
   };
   for (const g of groups) {
+    if (g.role === 'container' || g.role === 'count') continue;
     if (g.negated) { g.role = 'negated'; lastEnd = g.end; if (isFull(g)) lastRejected = g; continue; }
     if (g.restated) { g.role = 'restated'; lastEnd = g.end; continue; }
     if (g.bareUnit && g.target) { g.role = 'target'; continue; }
     const after = markerBetween(lastEnd, g.start) || (groups.some(x => x.negated && x.end <= g.start && x.end >= lastEnd));
     if (g.unknownUnit) {
       if (!seenFull) { supersede(g, after); state.qty = g.qty; state.unit = null; state.unknownUnit = true; state.unitWord = g.unitWord; state.group = g; }
+    } else if (isFull(g) && seenFull && !after && state.group && isFull(state.group) && !state.unitCorrected && !sameDimension(g.unit, state.unit)) {
+      // "250 grams flour, about two cups", "8 ounces of water which is a cup": a second amount in the other kind of
+      // unit with no repair cue says the same thing again. pipeline-a.js checks that the two agree.
+      g.role = 'restated'; g.loose = true;
     } else if (isFull(g)) {
       supersede(g, after);
       state.qty = g.qty; state.unit = g.unit; state.group = g; state.implicitOne = false; state.unknownUnit = false; state.unitOnly = false;
@@ -1062,7 +1190,11 @@ export function extract(input) {
       } else if (!anyFull && state.unit == null) {
         // "cup of flour": an implied "one"; only trusted at the start or before "of", and never for a plural
         const lead = g.start === 0 || T[g.end]?.w === 'of' || T.slice(0, g.start).every(t => UNIT_MODS.has(t.w));
-        if (lead && !g.plural) { state.unit = g.unit; if (state.qty == null) { state.qty = 1; state.implicitOne = true; } state.group = g; seenFull = true; }
+        // "tsp to grams salt": a unit directly followed by the unit to convert into is a question with no amount
+        const toTarget = /^(to|in|into)$/.test(T[g.end]?.w ?? '') && groups.some(x => x.bareUnit && x.target && x.start > g.end && x.start <= g.end + 2);
+        // A number that is not directly in front of the unit (a full measure, above) is not its quantity:
+        // "350 degrees, cup of flour" is one cup. The number stays behind as unexplained evidence.
+        if (lead && !g.plural && !toTarget) { state.unit = g.unit; state.qty = 1; state.implicitOne = true; state.group = g; seenFull = true; }
         else if (lead && state.qty == null) { state.unit = g.unit; state.unitOnly = true; state.group = g; }    // "cups of flour, two"
       }
     } else if (g.bareQty) {
@@ -1093,34 +1225,51 @@ export function extract(input) {
   if (state.unitOnly) { state.unit = null; state.group = null; }
 
   // ── Unexplained evidence around the amount ──
-  // Nothing but multiplication / grouping syntax between two amounts.
-  // (A comma counts only in front of the amount: "2, 3 cups". After it, "2 cups, one at a time" is another clause.)
-  const touching = (g, amt) => {
-    const [x, y] = g.start < amt.start ? [g, amt] : [amt, g];
-    for (let i = x.end; i < y.start; i++) if (!/^(x|of|times|and|~|\(|\))$/.test(T[i].w) && !(T[i].w === ',' && g === x)) return false;
-    return true;
-  };
   const amount = state.group;
+  // Every other number must be explained: positively something else (a temperature, a time, a purpose), the
+  // amount said twice, or a correction (roles, above). "Unknown" is not "explained": what is left either could
+  // be the quantity (it abstains) or counts something we do not know (it caps the confidence).
   for (const g of groups) {
     if (g === amount || g.role) continue;
     const near = !!amount && touching(g, amount);
-    if (g.bareUnit) { hazard('stray-unit'); continue; }
+    // a unit with no number: harmless when it repeats the amount's own unit or names another kind of unit (most
+    // likely what to convert into: "1 cup sugar -- grams"), but another unit of the same kind said after the amount
+    // with no repair cue ("a teaspoon, tablespoon of vanilla") may be a restart
+    if (g.bareUnit) {
+      const restart = amount?.unit && g.start > amount.start && !sameUnit(g.unit, amount.unit) && sameDimension(g.unit, amount.unit);
+      hazard(restart ? 'unit-restart' : 'stray-unit'); continue;
+    }
     if (g.article) continue;                              // "a bit", "a pinch": no number was said
-    if (sameAmount(g.qty, g.unit ?? null, state.qty, state.unit)) continue;     // said twice
-    if (g.unknownUnit && !near) continue;                 // "for 2 loaves": a count of something else
-    // "350 degrees", "12 muffins", "one second": a bare number right before an unknown noun counts that noun
-    const nx = T[g.end];
-    if (g.bareQty && nx && nx.type === 'word' && !nx.lock && !nx.mark && !inMention[g.end] && !inMeasure[g.end]
-        && !FUNCTION_WORDS.has(nx.w) && !MULTIPLIERS.has(nx.w)) continue;
-    // "half the recipe", "a third of that": a stray fraction scales something, it does not count anything
-    if (g.qty != null) hazard(near ? 'adjacent-number' : g.qty < 1 ? 'multiplier' : 'leftover-number');
+    if (g.qty == null) continue;
+    if (otherMeasure(g)) continue;                        // "350 degrees", "20 minutes", "12 people"
+    const noun = countsNoun(g);
+    if (!near && !noun && sameAmount(g.qty, g.unit ?? null, state.qty, state.unit)) continue;     // said twice
+    if (near) { hazard('adjacent-number'); continue; }    // "2 8 oz", "half of 2 cups", "1 500 g"
+    // a second full amount that no joiner, restatement or repair cue connects to the first
+    if (isFull(g)) { hazard(amount && isFull(amount) ? 'second-amount' : 'leftover-number'); continue; }
+    // "half the recipe", "a third of that": a stray fraction scales something
+    if (g.qty < 1 && !g.unknownUnit) { hazard('multiplier'); continue; }
+    if (!amount) { hazard('leftover-number'); continue; }
+    if (noun) {
+      // "for 2 loaves", "in 3 batches": a purpose. "2 packages cream cheese, 8 oz": how many of the thing itself.
+      const ofFood = g.qty !== 1 && (!!inMention[g.end] || (g.unknownUnit && !!inMention[T[g.end]?.w === 'of' ? g.end + 1 : g.end]));
+      if (g.unknownUnit && g.qty === 1 && !sameClause(g, amount)) continue;      // "1 can tomatoes, 14 oz"
+      if (g.unknownUnit && afterPurpose(g)) continue;                            // "for 2 loaves", "in 3 batches"
+      hazard(!afterPurpose(g) && (ofFood || sameClause(g, amount)) ? 'stray-count' : 'leftover-number');
+      continue;
+    }
+    // a number with nothing behind it: after the amount it reads as a restart with no repair cue ("two cups… well,
+    // two and a half"), in the amount's own clause it could be the quantity; earlier and apart it is a leftover
+    hazard(g.start > amount.start || sameClause(g, amount) ? 'second-amount' : 'leftover-number');
   }
+  if (groups.some(g => g.eachOfUnknown)) hazard('multiplier');
   // "4 sticks of butter (1 cup)": a restatement in the same kind of unit should agree with the amount
   for (const g of groups) {
     if (g.role !== 'restated' || !amount || !isFull(amount) || !sameDimension(g.unit, amount.unit)) continue;
     const ratio = (g.qty * unitSize(g.unit)) / (amount.qty * unitSize(amount.unit));
     if (ratio < 0.75 || ratio > 1.33) hazard('inconsistent-restatement');
   }
+  if (groups.some(g => g.loose)) hazard('loose-restatement');
   if (amount?.mixed) hazard('mixed-units');
   if (amount?.range) hazard('range');
   if (amount?.counted) hazard('container-count');
@@ -1294,7 +1443,10 @@ export function extract(input) {
     // "milk and honey", "flour or sugar", "each of flour and sugar": joined by a conjunction, with no amount of its own
     const coordinated = (a, b) => {
       const [x, y] = a.start < b.start ? [a, b] : [b, a];
-      let joiner = false;
+      // nothing but a comma between two names ("rice, flour") is a list too
+      // (the second name has to end the item: "baking powder, honey get down" goes on as a clause)
+      const ends = !T[y.end] || T[y.end].type === 'punct' || T[y.end].w === 'and' || T[y.end].w === 'or';
+      let joiner = y.start === x.end + 1 && T[x.end].w === ',' && ends;
       for (let i = x.end; i < y.start; i++) {
         if (/^(and|or|plus)$/.test(T[i].w) || (T[i].w === 'with' && !PREP_DET.has(T[i + 1]?.w))) joiner = true;
         else if (!(T[i].w === ',' || PREP_DET.has(T[i].w) || T[i].w === 'of' || inMention[i])) return false;
@@ -1310,12 +1462,16 @@ export function extract(input) {
       if (sc(m) >= sc(chosen) && sc(m) > 0) rivals++;
       else if (!chosen.gluedPrev || m.end > chosen.start || !glueChain(chosen).includes(m)) hazard('other-ingredient');
     }
+    // "eggs, milk, 2 cups flour": two other ingredients listed side by side make the whole line a list
+    const others = live.filter(m => m !== chosen && m.name !== chosen.name && !m.prep && !glueChain(chosen).includes(m));
+    if (!rivals && others.some((a, i) => others.some((b, j) => j > i && a.name !== b.name && !isSubset(a, b) && !isSubset(b, a) && coordinated(a, b)))) rivals++;
   }
 
   // ── Evidence around the chosen mention ──
   // Words inside a hyphenated compound ("no-sugar-added") are part of the noun phrase whatever they are.
   const isBoundary = i => i < 0 || i >= n || T[i].type === 'punct' || T[i].mark || inMeasure[i]
     || (!T[i].hy && (FUNCTION_WORDS.has(T[i].w) || T[i].w === 'one'));
+  let unitHead = false; let descriptors = []; let setOff = []; let postMod = []; let postName = [];
   let phrase = ''; let before = []; let after = []; let npStart = -1; let npEnd = -1; let glued = false; let qualifier = [];
   const typedShape = fullMeasures.length === 1 && fullMeasures[0].start === 0 && !T.some(t => t.mark) && !groups.some(g => g.negated);
 
@@ -1329,9 +1485,44 @@ export function extract(input) {
     }
     // Adverbs in front ("finely", "freshly") and participles/adverbs behind ("softened", "dissolved", "gently")
     // describe preparation; they do not change which ingredient is meant.
-    before = T.slice(a, chosen.start).map(t => t.w).filter((w, k) => !DESCRIPTORS.has(w) && !/..ly$/.test(w) && !misspeltDescriptor(w)
+    // Explained words: a known descriptor (or its misspelling), or a word of the matched database name itself,
+    // give or take a slip ("coconut flakes unsweetened" → "Coconut (unsweetened, large flakes)").
+    const ownWords = keyTokens(chosen.name).map(stem);
+    const own = w => {
+      const st = stem(w); const max = w.length >= 8 ? 2 : w.length >= 5 ? 1 : 0;
+      return ownWords.some(o => o === st || (max > 0 && Math.abs(o.length - st.length) <= max && osa(st, o, max) <= max)
+        || (st.length >= 4 && o.length - st.length <= 2 && o.startsWith(st)));      // "powder" for "powdered"
+    };
+    const known = w => DESCRIPTORS.has(w) || misspeltDescriptor(w) || own(w);
+    before = T.slice(a, chosen.start).map(t => t.w).filter((w, k) => !known(w)
       && !(UNKNOWN_UNITS.has(w) && inMeasure[a + k - 1]));          // "8 oz package cream cheese"
-    after = T.slice(chosen.end, b).map(t => t.w).filter(w => !DESCRIPTORS.has(w) && !/..(ed|ly)$/.test(w) && w !== 'of' && !PREP_DET.has(w));
+    after = T.slice(chosen.end, b).map(t => t.w).filter(w => !known(w) && w !== 'of' && !PREP_DET.has(w));
+    // "peanut butter cups", "butter sticks": a unit word with no role right behind the name is its head noun
+    const strayUnit = groups.find(g => g.bareUnit && !g.role && g !== amount && g.start === chosen.end);
+    unitHead = !!strayUnit;
+    // The descriptors said with the name. In front of it ("chopped walnuts") they are the state it is measured in;
+    // behind it, up to the next function word (so not "in a large bowl") or set off by a comma, bracket or dash
+    // ("ginger ground", "ginger, ground", "ginger (ground)", "ginger - ground"), they may be what is done to it.
+    descriptors = T.slice(a, chosen.start).map(t => t.w).filter(w => DESCRIPTORS.has(w));
+    setOff = T.slice(chosen.end, b).map(t => t.w).filter(w => DESCRIPTORS.has(w));
+    if (T[b] && /^[,(;:]$/.test(T[b].w)) {
+      let c = b + 1; const run = [];
+      while (c < n && T[c].type === 'word' && run.length < 4) { run.push(c); c++; }
+      // the run has to end there: at the end of the input, at the closing bracket, or where the amount starts
+      // ("flour, sifted, 2 cups"); "coconut, well, make that one cup" goes on with something else
+      const closed = c >= n || (T[b].w === '(' && T[c].w === ')') || (T[c].w === ',' && c + 1 < n && inMeasure[c + 1])
+        || (T[c].type === 'punct' && T.slice(c).every(t => t.type === 'punct'));
+      const plain = run.every(i => !T[i].mark && !inMeasure[i] && !inMention[i] && (!FUNCTION_WORDS.has(T[i].w) || T[i].w === 'and' || T[i].w === 'or'));
+      if (run.length && run.length <= 3 && closed && plain) {
+        for (const i of run) {
+          const w = T[i].w;
+          if (DESCRIPTORS.has(w)) setOff.push(w);
+          // unknown words set off behind the name: "butter, cubed" is preparation, but a word that names a food
+          // in the database ("milk, soy") is more likely the kind of food
+          else if (w !== 'and' && w !== 'or' && !known(w)) (IDX.nameVocab.has(stem(w)) ? postName : postMod).push(w);
+        }
+      }
+    }
     // "milk, the oat kind", "sugar, the brown one": a qualifier added afterwards. When it resolved to a known name
     // the two were merged above; when it did not, it is an unexplained modifier like any other.
     {
@@ -1340,7 +1531,7 @@ export function extract(input) {
         const from = c; while (c < n && PREP_DET.has(T[c].w)) c++;
         const q0 = c; while (c < n && c - q0 < 3 && T[c].type === 'word' && !T[c].mark && !inMeasure[c] && (inMention[c] || !FUNCTION_WORDS.has(T[c].w))) c++;
         if (c > q0 && c > from && c < n && !inMeasure[c] && /^(kind|one|ones|type|sort|variety|version)$/.test(T[c].w)) {
-          qualifier = T.slice(q0, c).map(t => t.w).filter(w => !DESCRIPTORS.has(w) && !/..(ed|ly)$/.test(w) && !misspeltDescriptor(w)
+          qualifier = T.slice(q0, c).map(t => t.w).filter(w => !known(w)
             && !(chosen.words ?? []).some(x => stem(x) === stem(w)));      // "raisins, i mean loose, the loose ones"
         }
       }
@@ -1394,6 +1585,7 @@ export function extract(input) {
   if (state.group?.homophone) { signals.push('homophone'); notes.push('homophone'); }
   if (notes.includes('truncated')) hazard('truncated');
   if (notes.includes('decimal-comma')) hazard('decimal-comma');
+  if (notes.includes('spaced-fraction')) hazard('spaced-fraction');
   if (notes.includes('homophone-name')) hazard('homophone-name');
 
   return {
@@ -1412,6 +1604,11 @@ export function extract(input) {
     rivals,
     before, after, glued, orphan,          // unexplained words around the mention / after the amount
     qualifier,                             // "…, the oat kind": a qualifier added afterwards that matched no known name
+    descriptors,                           // known descriptors in front of the name ("chopped walnuts")
+    setOff,                                // known descriptors behind it ("ginger ground", "ginger, ground", "ginger (ground)")
+    postMod,                               // unknown words set off behind the name ("butter, cubed")
+    postName,                              // …that are words of database names ("milk, soy")
+    unitHead,                              // a unit word with no role right behind the name ("peanut butter cups")
     phrase,                                // noun phrase around the mention (or best guess when there is none)
     typedShape, typedPhrase,
     tokens: n,
