@@ -1,0 +1,71 @@
+name: Publish model to S3
+
+# Copies one encoder version from its GitHub release to the S3 model bucket that
+# serves users. Releases are the record of what shipped; S3 is what browsers load.
+#
+# One-time setup (repository settings, see infra/MODEL-DEPLOY.md):
+#   vars.AWS_MODEL_ROLE_ARN  IAM role this workflow assumes through GitHub OIDC
+#   vars.MODEL_S3_URI        s3://<bucket>/<prefix> that VITE_MODEL_BASE_URL points at
+#   vars.AWS_REGION          region of that bucket
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Encoder version, e.g. ettin32m-v4 (release tag model-<version>)
+        required: true
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: publish-model
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ inputs.version }}
+      ROLE_ARN: ${{ vars.AWS_MODEL_ROLE_ARN }}
+      S3_URI: ${{ vars.MODEL_S3_URI }}
+      AWS_REGION: ${{ vars.AWS_REGION }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check inputs
+        run: |
+          [[ "$VERSION" =~ ^[a-z0-9][a-z0-9.-]{1,40}$ ]] || { echo "bad version: $VERSION"; exit 1; }
+          [ -n "$ROLE_ARN" ] && [ -n "$S3_URI" ] && [ -n "$AWS_REGION" ] || { echo "set AWS_MODEL_ROLE_ARN, MODEL_S3_URI and AWS_REGION repository variables"; exit 1; }
+
+      - name: Download release asset
+        run: |
+          gh release download "model-$VERSION" --repo "$GITHUB_REPOSITORY" --pattern "encoder-$VERSION.tar.gz" --pattern "encoder-$VERSION.sha256" --dir dl
+          cd dl && sha256sum -c "encoder-$VERSION.sha256"
+          mkdir ../model && tar -xzf "encoder-$VERSION.tar.gz" -C ../model
+          cd ../model && ls -la && for f in model.onnx tokenizer.json tokenizer_config.json labels.json; do [ -f "$f" ] || { echo "missing $f"; exit 1; }; done
+
+      - name: Assume the publishing role (short-lived OIDC credentials)
+        run: |
+          token=$(curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=sts.amazonaws.com" | jq -r .value)
+          creds=$(aws sts assume-role-with-web-identity --role-arn "$ROLE_ARN" --role-session-name "publish-model-$GITHUB_RUN_ID" \
+            --web-identity-token "$token" --duration-seconds 900 --query Credentials --output json)
+          echo "::add-mask::$(jq -r .SecretAccessKey <<<"$creds")"
+          echo "::add-mask::$(jq -r .SessionToken <<<"$creds")"
+          {
+            echo "AWS_ACCESS_KEY_ID=$(jq -r .AccessKeyId <<<"$creds")"
+            echo "AWS_SECRET_ACCESS_KEY=$(jq -r .SecretAccessKey <<<"$creds")"
+            echo "AWS_SESSION_TOKEN=$(jq -r .SessionToken <<<"$creds")"
+          } >> "$GITHUB_ENV"
+
+      - name: Upload to S3
+        run: |
+          dest="${S3_URI%/}/encoder/$VERSION"
+          # Versioned paths never change, so browsers may cache them for good.
+          if aws s3 ls "$dest/model.onnx" >/dev/null 2>&1; then echo "$dest already exists; versions are immutable"; exit 1; fi
+          cache="public, max-age=31536000, immutable"
+          aws s3 cp model/model.onnx "$dest/model.onnx" --content-type application/octet-stream --cache-control "$cache"
+          for f in tokenizer.json tokenizer_config.json labels.json; do
+            aws s3 cp "model/$f" "$dest/$f" --content-type application/json --cache-control "$cache"
+          done
+          aws s3 ls "$dest/"
