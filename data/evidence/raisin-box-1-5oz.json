@@ -2,7 +2,7 @@
  "id": "raisin-box-1-5oz",
  "name": "Raisins (1 small box, 1.5 oz)",
  "gramsEach": 43.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 43.0
  },
@@ -28,5 +28,5 @@
    "snippet": "\"82590\",\"168165\",\"4\",\"1\",\"9999\",\"\",\"small box (1.5 oz)\",\"43\",\"\",\"\",\"\""
   }
  ],
- "note": ""
+ "note": "USDA: Raisins | 1 small box (1.5 oz); Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program) | 1 small box (1.5 oz)"
 }

@@ -2,9 +2,10 @@
  "id": "gelatin-envelope",
  "name": "Gelatin (1 envelope, unflavored)",
  "gramsEach": 7.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "knox": 7.0,
+  "landolakes": 7.087,
   "usda": 7.0
  },
  "label_servings": null,
@@ -29,6 +30,15 @@
    "snippet": "The Original Pure Unflavoured Gelatine 84g = 12 individual packets, each containing 7g of Knox® Unflavoured Gelatine"
   },
   {
+   "source": "landolakes",
+   "tier": 1,
+   "url": "https://www.landolakes.com/kitchen-reference/ingredients-substitutions/",
+   "ingredient": "gelatin powder",
+   "measure": "Packets",
+   "grams": 7.087,
+   "snippet": "Packets of gelatin powder, which weigh 1/4 ounce"
+  },
+  {
    "source": "usda-sr",
    "tier": 1,
    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
@@ -38,5 +48,5 @@
    "snippet": "\"85198\",\"169599\",\"1\",\"1\",\"9999\",\"\",\"envelope (1 tbsp)\",\"7\",\"\",\"\",\"\""
   }
  ],
- "note": "Unflavored gelatin envelope (~7 g, ~2-1/4 tsp). USDA \"1 package (1 oz)\" is a multi-envelope box, excluded."
+ "note": "USDA: Gelatins, dry powder, unsweetened | 1 envelope (1 tbsp); also knox, landolakes"
 }

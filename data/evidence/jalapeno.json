@@ -2,7 +2,7 @@
  "id": "jalapeno",
  "name": "Jalapeño (1 pepper)",
  "gramsEach": 14.5,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 14.5
  },
@@ -28,5 +28,5 @@
    "snippet": "\"83357\",\"168576\",\"2\",\"1\",\"9999\",\"\",\"pepper\",\"14\",\"\",\"\",\"\""
   }
  ],
- "note": ""
+ "note": "USDA: Peppers, jalapeno, raw | 1 pepper; Peppers, jalapenos | 1 whole"
 }

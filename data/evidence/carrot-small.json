@@ -2,7 +2,7 @@
  "id": "carrot-small",
  "name": "Carrot (small)",
  "gramsEach": 50.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 50.0
  },
@@ -19,5 +19,5 @@
    "snippet": "\"86560\",\"170393\",\"6\",\"1\",\"9999\",\"\",\"small (5-1/2\"\" long)\",\"50\",\"\",\"\",\"\""
   }
  ],
- "note": "Raw carrot, trimmed (USDA/CNF ~61 g medium; AUSNUT larger, 129 g medium)."
+ "note": "USDA: Carrots, raw | 1 small (5-1/2\" long)"
 }

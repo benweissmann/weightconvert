@@ -2,7 +2,7 @@
  "id": "graham-cracker-sheet",
  "name": "Graham cracker (1 full sheet)",
  "gramsEach": 14.8,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 14.75
  },
@@ -37,5 +37,5 @@
    "snippet": "\"95264\",\"174957\",\"4\",\"1\",\"9999\",\"\",\"large rectangular piece or 2 squares or 4 small rectangular pieces\",\"14\",\"\",\"\",\"\""
   }
  ],
- "note": "One full rectangular sheet (2 squares / 4 sections)."
+ "note": "USDA: Cookies, graham crackers, plain or honey (includes cinnamon) | 1 cracker; Cookies, graham crackers, plain or honey (includes cinnamon) | 1 large rectangular piece or 2 squares or 4 small rectangular pieces; Graham crackers | 1 large rectangular piece or 2 squares or 4 small rectangular pieces"
 }

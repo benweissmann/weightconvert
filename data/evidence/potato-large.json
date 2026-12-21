@@ -2,7 +2,7 @@
  "id": "potato-large",
  "name": "Potato (large, raw, with skin)",
  "gramsEach": 369.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 369.0
  },
@@ -46,5 +46,5 @@
    "snippet": "\"85930\",\"170029\",\"2\",\"1\",\"9999\",\"\",\"potato large (3\"\" to 4-1/4\"\" dia)\",\"369\",\"\",\"\",\"\""
   }
  ],
- "note": "Raw potato, flesh and skin (USDA SR russet/white/red; AUSNUT unpeeled)."
+ "note": "USDA: Potatoes, flesh and skin, raw | 1 Potato large (3\" to 4-1/4\" dia); Potatoes, red, flesh and skin, raw | 1 potato large (3\" to 4-1/4\" dia); Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program) | 1 potato large (3\" to 4-1/4\" dia); Potatoes, white, flesh and skin, raw | 1 large (3\" to 4-1/4\" dia.)"
 }

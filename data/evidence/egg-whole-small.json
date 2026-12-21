@@ -2,7 +2,7 @@
  "id": "egg-whole-small",
  "name": "Egg, whole (small, without shell)",
  "gramsEach": 38.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 38.0
  },
@@ -19,5 +19,5 @@
    "snippet": "\"88379\",\"171287\",\"7\",\"1\",\"9999\",\"\",\"small\",\"38\",\"\",\"\",\"\""
   }
  ],
- "note": "Edible portion (shell removed): USDA SR / CNF, Baker Bettie (large)."
+ "note": "USDA: Egg, whole, raw, fresh | 1 small"
 }

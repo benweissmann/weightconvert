@@ -2,7 +2,7 @@
  "id": "carrot-large",
  "name": "Carrot (large)",
  "gramsEach": 72.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 72.0
  },
@@ -19,5 +19,5 @@
    "snippet": "\"86558\",\"170393\",\"4\",\"1\",\"9999\",\"\",\"large (7-1/4\"\" to 8-/1/2\"\" long)\",\"72\",\"\",\"\",\"\""
   }
  ],
- "note": "Raw carrot, trimmed (USDA/CNF ~61 g medium; AUSNUT larger, 129 g medium)."
+ "note": "USDA: Carrots, raw | 1 large (7-1/4\" to 8-/1/2\" long)"
 }

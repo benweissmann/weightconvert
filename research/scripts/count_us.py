@@ -7,7 +7,9 @@ import numpy as np, pandas as pd
 from common import entries, KA_COPY_SOURCES
 RAW = os.environ.get('WC_RAW', '/home/user/raw')
 US_SOURCES = {'usda-sr', 'usda-fndds', 'usda-foundation', 'usda-ams-eggs', 'fleischmanns', 'redstar', 'knox', 'cabot', 'hersheys',
-              'sunmaid', 'eaglebrand', 'bakefromscratch', 'atk'}
+              'sunmaid', 'eaglebrand', 'bakefromscratch', 'landolakes', 'quaker'}
+# US tier-3 sources (extension services, test kitchens, US baking sites) can veto a value but never confirm one.
+US_CHECK_ONLY = {'atk', 'nmsu-extension', 'ucanr-extension', 'reluctantgourmet', 'bakerbettie'}
 # Label rules: entry -> (product-name regex, serving-word regex, ingredient-list regex or None, name exclusions)
 FRUIT = lambda w: (rf'\b{w}', rf'^(1 )?(medium|med\.?)?\s*{w}?s?$|^medium$', rf'^\s*(organic )?{w}s?\.?\s*$', r'dried|juice|sauce|chip|bar|cup|slice')
 LABEL_RULES = {
@@ -23,9 +25,8 @@ LABEL_RULES = {
 }
 E = entries()
 m = pd.read_parquet(f'{RAW}/matched.parquet')
-m = m[(m.kind == 'count') & m.source_id.isin(US_SOURCES) & ~m.source_id.isin(KA_COPY_SOURCES)]
-# ATK's three onion rows were classed tier 1 by the collector (ATK recipe-testing standard), the rest of ATK is tier 3
-m = m[(m.tier.isin([1, 2])) | (m.source_id == 'atk') & m.ingredient_raw.str.contains('onion', case=False)]
+# Land O'Lakes and Quaker reproduce King Arthur's volume chart, which has no count units, so they are fine here.
+m = m[(m.kind == 'count') & m.source_id.isin(US_SOURCES | US_CHECK_ONLY)]
 m['origin'] = np.where(m.source_id.str.startswith('usda'), 'usda', m.source_id)
 lab = pd.read_json(f'{RAW}/obs/label-count-us.jsonl', lines=True).drop_duplicates(['gtin', 'grams'])
 lab['n'] = lab.ingredient_raw.fillna('').str.lower(); lab['i'] = lab.ingredients.fillna('').str.lower(); lab['s'] = lab['size'].fillna('').str.lower()
@@ -46,13 +47,16 @@ for i, e in E.items():
                             examples=[dict(product=r.ingredient_raw, serving=r.measure_raw, grams=r.grams, snippet=r.snippet) for r in x.head(10).itertuples()])
             vals['us-labels'] = float(x.grams.median())
     if not vals: continue
+    usda_rows = d[d.origin == 'usda'].groupby('source_id').grams.median()
+    usda_internal = float(np.log(usda_rows.max() / usda_rows.min())) if len(usda_rows) else 0.0
     usda = vals.get('usda')
     others = {k: v for k, v in vals.items() if k != 'usda'}
-    agree = {k: v for k, v in others.items() if usda and abs(np.log(v / usda)) <= np.log(1.10)}
-    disagree = {k: v for k, v in others.items() if usda and k not in agree}
+    agree = {k: v for k, v in others.items() if usda and abs(np.log(v / usda)) <= np.log(1.10) and k not in US_CHECK_ONLY}
+    disagree = {k: v for k, v in others.items() if usda and abs(np.log(v / usda)) > np.log(1.10)}
     out.append(dict(id=i, name=e['name'], size=(e.get('sizes') or [''])[0], usda=usda, values=vals, agree=agree, disagree=disagree,
-                    labels=lab_info, note=e.get('note', ''),
-                    strict=bool(usda and agree and not disagree), usda_only=bool(usda and not disagree)))
+                    labels=lab_info, usda_rows=usda_rows.to_dict(), usda_internal_pct=round(float(np.expm1(usda_internal) * 100), 1),
+                    usda_desc=sorted(set(d[d.origin == 'usda'].ingredient_raw + ' | ' + d[d.origin == 'usda'].measure_raw)),
+                    strict=bool(usda and agree and not disagree), usda_only=bool(usda and not disagree), note=''))
 r = pd.DataFrame(out)
 json.dump(out, open(os.path.join(os.path.dirname(__file__), '../reports/count_us.json'), 'w'), indent=1, default=str)
 pd.set_option('display.width', 250); pd.set_option('display.max_colwidth', 90)
@@ -65,23 +69,31 @@ print(r[['id', 'usda', 'values', 'strict', 'usda_only']].to_string())
 PRODUCE_LABELS_REGULATORY = {'banana-medium', 'apple-medium', 'pear-medium', 'orange-medium', 'lemon', 'lime', 'onion-medium',
                              'carrot-medium', 'potato-medium', 'sweet-potato-medium', 'garlic-clove'}
 REPO = '/home/user/weightconvert'
+RULE = ('US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source '
+        '(manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.')
+REJECT_UNSIZED = {'onion-sweet': 'USDA "1 onion" has no size, and onion sizes are defined inconsistently across US sources'}
+NAME_FIX = {'lemon-large': 'Lemon (2-3/8" dia, peeled flesh)', 'can-evaporated-milk': 'Evaporated milk (1 can, 12 fl oz / 13 oz net)'}
 pub, old = [], json.load(open(f'{REPO}/data/count-units.json'))
 for o in out:
     i = o['id']
     if i.endswith('-nfs') or i.startswith('egg-inshell') or not o['usda']: continue
     dis = {k: v for k, v in o['disagree'].items() if not (k == 'us-labels' and i in PRODUCE_LABELS_REGULATORY)}
+    if o['usda_internal_pct'] > 10: dis['usda-internal'] = o['usda_rows']      # USDA's own datasets must agree within 10%
+    if i in REJECT_UNSIZED: dis['unsized'] = REJECT_UNSIZED[i]
     o['accepted'] = not dis
     o['decisive_disagreement'] = dis
     if not o['accepted']: continue
-    xs = [v for k, v in o['values'].items() if not (k == 'us-labels' and i in PRODUCE_LABELS_REGULATORY)]
+    xs = [v for k, v in o['values'].items() if not (k == 'us-labels' and i in PRODUCE_LABELS_REGULATORY) and k not in US_CHECK_ONLY]
     g = round(float(np.median(xs)), 1)
-    pub.append(dict(id=i, name=o['name'], size=o['size'] or None, gramsEach=g, origin='usda' if len(xs) == 1 else 'consensus',
-                    evidence=f'evidence/{i}.json', sources=len(xs), note=o['note']))
+    name = NAME_FIX.get(i, o['name'])
+    note = 'USDA: ' + '; '.join(o['usda_desc'][:4]) + (f"; also {', '.join(k for k in o['agree'])}" if o['agree'] else '')
+    pub.append(dict(id=i, name=name, size=o['size'] or None, gramsEach=g, origin='usda' if len(xs) == 1 else 'consensus',
+                    evidence=f'evidence/{i}.json', sources=len(xs), note=note))
     d = m[m.entry == i]
     obs = [dict(source=r.source_id, tier=int(r.tier), url=r.url, ingredient=r.ingredient_raw, measure=r.measure_raw, grams=float(r.grams),
                 snippet=(r.snippet or '')[:300]) for r in d.itertuples()]
-    json.dump(dict(id=i, name=o['name'], gramsEach=g, rule='US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away',
-                   values=o['values'], label_servings=o['labels'], labels_regulatory=i in PRODUCE_LABELS_REGULATORY, observations=obs, note=o['note']),
+    json.dump(dict(id=i, name=name, gramsEach=g, rule=RULE, values=o['values'], label_servings=o['labels'],
+                   labels_regulatory=i in PRODUCE_LABELS_REGULATORY, observations=obs, note=note),
               open(f'{REPO}/data/evidence/{i}.json', 'w'), indent=1, ensure_ascii=False, default=str)
 for x in old:
     if x['id'] not in {p['id'] for p in pub}:

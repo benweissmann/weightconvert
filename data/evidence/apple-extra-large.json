@@ -2,7 +2,7 @@
  "id": "apple-extra-large",
  "name": "Apple (extra large, with skin, cored)",
  "gramsEach": 295.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 295.0
  },
@@ -19,5 +19,5 @@
    "snippet": "\"306066\",\"2709215\",\"4\",\"\",\"9999\",\"1 extra large\",\"60749\",\"295.0\",\"\",\"\",\"\""
   }
  ],
- "note": "USDA/CNF \"raw, with skin\" edible portion (core removed); AUSNUT unpeeled. Peeled has its own entry."
+ "note": "USDA: Apple, raw | 1 extra large"
 }

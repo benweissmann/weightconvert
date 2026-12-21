@@ -2,7 +2,7 @@
  "id": "apple-peeled-small",
  "name": "Apple (small, peeled and cored)",
  "gramsEach": 132.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 132.0
  },
@@ -19,5 +19,5 @@
    "snippet": "\"89200\",\"171689\",\"4\",\"1\",\"9999\",\"\",\"small (2-3/4\"\" dia)\",\"132\",\"19\",\"\",\"\""
   }
  ],
- "note": "Edible flesh only of one apple (USDA/CNF \"without skin\", AUSNUT peeled)."
+ "note": "USDA: Apples, raw, without skin | 1 small (2-3/4\" dia)"
 }

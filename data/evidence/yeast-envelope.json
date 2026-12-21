@@ -2,9 +2,10 @@
  "id": "yeast-envelope",
  "name": "Yeast (1 envelope/packet, active dry or instant)",
  "gramsEach": 7.1,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "fleischmanns": 7.087,
+  "quaker": 7.087,
   "redstar": 7.0,
   "usda": 7.2
  },
@@ -19,6 +20,15 @@
    "measure": "¼-ounce packet",
    "grams": 7.087,
    "snippet": "“How much dry yeast is in a ¼-ounce packet?” About 2-¼ teaspoons."
+  },
+  {
+   "source": "quaker",
+   "tier": 1,
+   "url": "https://www.quakeroats.com/cooking-and-recipes/baking-101/welcome-to-baking-101/ingredients-and-substitutions",
+   "ingredient": "Active dry yeast",
+   "measure": "1 1/4-ounce envelope",
+   "grams": 7.087,
+   "snippet": "Active dry yeast: 1 1/4-ounce envelope"
   },
   {
    "source": "redstar",
@@ -66,5 +76,5 @@
    "snippet": "\"95491\",\"175043\",\"3\",\"1\",\"9999\",\"\",\"packet\",\"7.2\",\"3\",\"\",\"\""
   }
  ],
- "note": "1/4-oz (7 g) envelope."
+ "note": "USDA: Leavening agents, yeast, baker's, active dry | 1 packet; also fleischmanns, quaker, redstar"
 }

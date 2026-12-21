@@ -2,7 +2,7 @@
  "id": "leek",
  "name": "Leek (whole, trimmed)",
  "gramsEach": 87.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 87.0
  },
@@ -28,5 +28,5 @@
    "snippet": "\"84504\",\"169246\",\"2\",\"1\",\"9999\",\"\",\"leek\",\"89\",\"\",\"\",\"\""
   }
  ],
- "note": "Bulb and lower leaf portion."
+ "note": "USDA: Leeks | 1 whole; Leeks, (bulb and lower leaf-portion), raw | 1 leek"
 }

@@ -2,7 +2,7 @@
  "id": "celery-stalk-medium",
  "name": "Celery (1 medium stalk)",
  "gramsEach": 40.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 40.0
  },
@@ -28,5 +28,5 @@
    "snippet": "\"85828\",\"169988\",\"5\",\"1\",\"9999\",\"\",\"stalk, medium (7-1/2\"\" - 8\"\" long)\",\"40\",\"\",\"\",\"\""
   }
  ],
- "note": "7-1/2\" to 8\" stalk."
+ "note": "USDA: Celery, raw | 1 stalk; Celery, raw | 1 stalk, medium (7-1/2\" - 8\" long)"
 }

@@ -2,7 +2,7 @@
  "id": "bell-pepper-small",
  "name": "Bell pepper (small)",
  "gramsEach": 74.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 74.0
  },
@@ -28,5 +28,5 @@
    "snippet": "\"86629\",\"170427\",\"7\",\"1\",\"9999\",\"\",\"small\",\"74\",\"\",\"\",\"\""
   }
  ],
- "note": "USDA edible portion (stem/seeds removed); UCANR as purchased (1 large = 6-8 oz)."
+ "note": "USDA: Peppers, sweet, green, raw | 1 small; Peppers, sweet, red, raw | 1 small"
 }

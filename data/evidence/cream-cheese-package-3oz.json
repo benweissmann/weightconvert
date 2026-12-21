@@ -2,7 +2,7 @@
  "id": "cream-cheese-package-3oz",
  "name": "Cream cheese (1 small 3-oz package)",
  "gramsEach": 85.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 85.0
  },
@@ -19,5 +19,5 @@
    "snippet": "\"92486\",\"173418\",\"6\",\"1\",\"9999\",\"\",\"package, small (3 oz)\",\"85\",\"\",\"\",\"\""
   }
  ],
- "note": "Small 3-oz package. No source gives the standard 8-oz block (nominal 226.8 g)."
+ "note": "USDA: Cheese, cream | 1 package, small (3 oz)"
 }

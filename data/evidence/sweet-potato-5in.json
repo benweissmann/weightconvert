@@ -2,7 +2,7 @@
  "id": "sweet-potato-5in",
  "name": "Sweet potato (5\" long, raw)",
  "gramsEach": 130.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 130.0
  },
@@ -19,5 +19,5 @@
    "snippet": "\"83167\",\"168482\",\"2\",\"1\",\"9999\",\"\",\"sweetpotato, 5\"\" long\",\"130\",\"\",\"\",\"\""
   }
  ],
- "note": "USDA SR \"1 sweetpotato, 5\" long\"."
+ "note": "USDA: Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program) | 1 sweetpotato, 5\" long"
 }

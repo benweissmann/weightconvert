@@ -1,10 +1,12 @@
 {
  "id": "butter-stick",
  "name": "Butter (1 stick, US)",
- "gramsEach": 113.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "gramsEach": 113.2,
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "cabot": 113.0,
+  "landolakes": 113.398,
+  "quaker": 113.398,
   "usda": 113.0
  },
  "label_servings": null,
@@ -18,6 +20,24 @@
    "measure": "1 stick",
    "grams": 113.0,
    "snippet": "1 stick = 1/2 cup of butter = 8 tablespoons of butter = 4 ounces of butter (by weight) = 113 grams of butter"
+  },
+  {
+   "source": "landolakes",
+   "tier": 1,
+   "url": "https://www.landolakes.com/kitchen-reference/ingredients-substitutions/",
+   "ingredient": "Butter",
+   "measure": "1 stick",
+   "grams": 113.398,
+   "snippet": "Butter Measurements: 2 cups = 4 sticks = 1 pound 1 cup = 2 sticks = 1/2 pound 1/2 cup = 1 stick = 1/4 pound 1/4 cup = 1/2 stick = 4 tablespoons"
+  },
+  {
+   "source": "quaker",
+   "tier": 1,
+   "url": "https://www.quakeroats.com/cooking-and-recipes/baking-101/welcome-to-baking-101/ingredients-and-substitutions",
+   "ingredient": "butter",
+   "measure": "1/4-pound sticks",
+   "grams": 113.398,
+   "snippet": "standard 1/4-pound sticks; there are 8 tablespoons butter per stick which is equivalent to 1/2 cup"
   },
   {
    "source": "usda-fndds",
@@ -47,5 +67,5 @@
    "snippet": "\"92514\",\"173430\",\"4\",\"1\",\"9999\",\"\",\"stick\",\"113\",\"\",\"\",\"\""
   }
  ],
- "note": "One US stick = 1/2 cup = 8 tablespoons = 4 oz nominal (113.4 g); 1 tablespoon (stick marking) = 1/8 stick."
+ "note": "USDA: Butter, salted | 1 stick; Butter, stick | 1 stick; Butter, without salt | 1 stick; also cabot, landolakes, quaker"
 }

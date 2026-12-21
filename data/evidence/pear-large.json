@@ -2,7 +2,7 @@
  "id": "pear-large",
  "name": "Pear (large)",
  "gramsEach": 228.5,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 228.5
  },
@@ -82,5 +82,5 @@
    "snippet": "\"84276\",\"169118\",\"5\",\"1\",\"9999\",\"\",\"large\",\"230\",\"125\",\"\",\"\""
   }
  ],
- "note": "Whole raw pear, edible portion (core removed), with skin."
+ "note": "USDA: Pears, bartlett, Pass 2, Region 4, ShopriteSupermarket (store #33) , NY/NJ1 - NFY0107EU | 1.0 each large; Pears, raw | 1 large; Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1 large; Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program) | 1.0 each large"
 }

@@ -2,7 +2,7 @@
  "id": "zucchini-small",
  "name": "Zucchini (small)",
  "gramsEach": 118.0,
- "rule": "US sources only; USDA-defined size; no US manufacturer or test-kitchen value >10% away",
+ "rule": "US sources only. USDA gives the size (by its own size word or dimension); USDA datasets agree within 10%; no other US source (manufacturer, test kitchen, extension service, label for packaged goods) is more than 10% away.",
  "values": {
   "usda": 118.0
  },
@@ -19,5 +19,5 @@
    "snippet": "\"84612\",\"169291\",\"6\",\"1\",\"9999\",\"\",\"small\",\"118\",\"\",\"\",\"\""
   }
  ],
- "note": "Raw zucchini, whole (trimmed ends negligible). NMSU 1 medium = 5-6 oz as purchased."
+ "note": "USDA: Squash, summer, zucchini, includes skin, raw | 1 small"
 }
