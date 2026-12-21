@@ -9,6 +9,7 @@
  * scripts/legacy/parse-legacy.mjs, for comparison only.)
  */
 
+import { gramsEachFor, normalizeSizes } from './sizes.js';
 import { extract, extractAmount, setExtractData, editDistance, MAX_INPUT_CHARS, DESCRIPTORS, UNIT_MODS } from './extract.js';
 
 // ─── Data (loaded once) ──────────────────────────────────────────────────────
@@ -143,7 +144,8 @@ function roundGrams(g) {
   return g < 10 ? Math.round(g * 100) / 100 : Math.round(g * 10) / 10;
 }
 
-export function computeGrams(quantity, unitMl, unitMassG, ingredient) {
+// `text` is the line the amount came from: it may name a size ("3 jumbo eggs") that changes the per-item weight.
+export function computeGrams(quantity, unitMl, unitMassG, ingredient, text = '') {
   if (!ingredient || quantity === null) return null;
   if (unitMl !== null) {
     if (!ingredient.gPerMl) return null;
@@ -152,7 +154,8 @@ export function computeGrams(quantity, unitMl, unitMassG, ingredient) {
   if (unitMassG !== null) return roundGrams(quantity * unitMassG);
   // Unitless count: per-item ingredient (eggs, etc.) — multiply by per-item weight
   if (unitMl === null && unitMassG === null && ingredient.perItem && ingredient.gramsEach) {
-    return roundGrams(quantity * ingredient.gramsEach);
+    const each = gramsEachFor(ingredient, text);
+    return each == null ? null : roundGrams(quantity * each);
   }
   return null;
 }
@@ -363,7 +366,8 @@ function partOfName(phrase, nameLower) {
  * signals: see the comments on the returned object. debug.normalizeSteps lists the rewrites that were applied
  * to the input before it could be read (empty for a clean typed line); it does not describe the evidence.
  */
-export function parse(input) {
+export function parse(rawInput) {
+  const input = normalizeSizes(String(rawInput ?? ''));     // "extra-large" / "x-large" -> "xl"
   const reasons = [];
   let x = null;
   let ingredient = null; let method = 'none'; let conf = 0; let topCandidates = []; let evidence = 'none';
@@ -522,7 +526,7 @@ export function parse(input) {
     const w = x.unknownUnitWord.replace(/s$/, '');
     if (COUNT_NOUNS.has(x.unknownUnitWord) || new RegExp(`\\b${w}s?\\b`).test(ingredient.nameLower)) unknownUnit = false;
   }
-  let grams = ingredient && !unknownUnit ? computeGrams(quantity, unitMl, unitMassG, ingredient) : null;
+  let grams = ingredient && !unknownUnit ? computeGrams(quantity, unitMl, unitMassG, ingredient, input) : null;
   if (!Number.isFinite(grams)) grams = null;
   // A per-item row weighs its own item: "Garlic (cloves, …)" is listed per "1 large head", so a count of garlic
   // or of cloves is not a count of heads. Rows listed as "1 large" (eggs) have no item noun and count as said.
@@ -545,7 +549,7 @@ export function parse(input) {
   // "2 cups (500 g) flour": the amount said again in another kind of unit should come to the same weight
   const hazards = [...x.hazards];
   for (const r of x.restated ?? []) {
-    const again = ingredient && grams ? computeGrams(r.qty, r.unit.ml ?? null, r.unit.massG ?? null, ingredient) : null;
+    const again = ingredient && grams ? computeGrams(r.qty, r.unit.ml ?? null, r.unit.massG ?? null, ingredient, input) : null;
     if (again != null && (again / grams < 0.75 || again / grams > 1.33) && !hazards.includes('inconsistent-restatement')) hazards.push('inconsistent-restatement');
   }
   // two amounts side by side that do not come to the same weight are two amounts, not one said twice
@@ -580,7 +584,7 @@ export function parse(input) {
   if (abstain) confidence = Math.min(confidence, ABSTAIN_CONFIDENCE);
 
   return {
-    input,
+    input: rawInput,
     quantity,
     unit,
     ingredient: ingredient?.name ?? null,

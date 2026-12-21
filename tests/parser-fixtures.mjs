@@ -489,6 +489,30 @@ const CASES = [
   { in: '2 / 3 eggs', abstain: true },
   { in: '11 /2 cups flour', abstain: true },
   { in: '6 / 175 g butter', abstain: true },
+  // ── Egg sizes: USDA whole-egg weights; whites and yolks scaled from the large row by the same ratio ──
+  { in: '3 jumbo eggs', ing: EGG, qty: 3, unit: null, grams: 189 },
+  { in: '3 extra large eggs', ing: EGG, qty: 3, unit: null, grams: 168 },
+  { in: '2 extra-large eggs', ing: EGG, qty: 2, unit: null, grams: 112 },
+  { in: '2 x-large eggs', ing: EGG, qty: 2, unit: null, grams: 112 },
+  { in: '2 XL eggs', ing: EGG, qty: 2, unit: null, grams: 112 },
+  { in: '4 lg eggs', ing: EGG, qty: 4, unit: null, grams: 200 },
+  { in: '2 medium eggs', ing: EGG, qty: 2, unit: null, grams: 88 },
+  { in: '2 small eggs', ing: EGG, qty: 2, unit: null, grams: 76 },
+  { in: '2 eggs, jumbo', ing: EGG, qty: 2, unit: null, grams: 126 },
+  { in: 'a jumbo egg', ing: EGG, qty: 1, unit: null, grams: 63 },
+  { in: '2 xl egg whites', ing: 'Egg white (fresh)', qty: 2, unit: null, grams: 72.8 },
+  { in: '2 extra-large egg whites', ing: 'Egg white (fresh)', qty: 2, unit: null, grams: 72.8 },
+  { in: '1 small egg yolk', ing: 'Egg yolk (fresh)', qty: 1, unit: null, grams: 10.6 },
+  { in: '3 eggs', ing: EGG, qty: 3, unit: null, grams: 150 },
+  // a spaced "x" after a number is a multiplier, not "extra"
+  { in: '2 x large eggs', either: [{ abstain: true }, { ing: EGG, qty: 2, unit: null, grams: 100 }] },
+  // a size after the egg counts only when it ends the phrase
+  { in: '2 eggs (small saucepan)', either: [{ abstain: true }, { ing: EGG, qty: 2, unit: null, grams: 100 }] },
+  { in: '1 egg, small pinch salt', either: [{ abstain: true }, { ing: EGG, qty: 1, unit: null, grams: 50 }] },
+  // two different sizes on one egg: no answer
+  { in: '1 small extra large egg', abstain: true },
+  // a size only applies to a count: a cup of beaten eggs weighs the same whatever the size
+  { in: '1 cup jumbo eggs, beaten', either: [{ abstain: true }, { ing: 'Eggs (whole, beaten)', grams: 240.1 }] },
 ];
 
 // ─── Runner ──────────────────────────────────────────────────────────────────

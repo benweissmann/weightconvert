@@ -29,10 +29,10 @@ for (const line of readFileSync(labelsPath, 'utf8').split('\n').filter(Boolean))
   const r = parse(row.input)
   const par = parserView(r, u => canon.get(u) ?? u)
   const enc = await encoder.predict(row.input)
-  enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsBy)
+  enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsBy, row.input)
   const d = route(row.input, enc, par)
   const pick = d.choice === 'enc' ? enc : d.choice === 'par' ? par : null
-  const options = d.choice === 'ask' ? suggestions(enc, par, d, byName, unitsBy).map(o => o.grams) : undefined
+  const options = d.choice === 'ask' ? suggestions(enc, par, d, byName, unitsBy, row.input).map(o => o.grams) : undefined
   console.log(JSON.stringify({ id: row.id, input: row.input, ingredient: pick?.ingredient ?? null, quantity: pick?.quantity ?? null,
     unit: pick?.unit ?? null, shown: pick != null, source: d.choice, options, conf: Number(d.prob.toFixed(5)) }))
 }
