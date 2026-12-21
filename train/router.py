@@ -29,7 +29,8 @@ FEATURES = ["enc_p_ing", "enc_p_unit", "enc_p_qty", "enc_logit_conf", "enc_shown
             "par_shown", "par_conf", "par_steps", "same_ing", "same_grams", "words", "has_digit"]
 # Evidence the parser reports about its own answer (parsers with `signals`, PR 4 on).
 SIGNALS = ["par_abstain", "sig_exact", "sig_multi_measure", "sig_unknown_after", "sig_rivals",
-           "sig_corrected", "sig_typed_shape", "sig_unexplained", "comma_decimal"]
+           "sig_corrected", "sig_typed_shape", "sig_unexplained", "comma_decimal",
+           "sig_shortfix", "par_band_mid", "par_band_low"]
 
 
 def signal_features(text, p):
@@ -45,6 +46,9 @@ def signal_features(text, p):
         "sig_typed_shape": float(bool(s.get("typedShape"))),
         "sig_unexplained": min((s.get("unexplainedBefore") or 0) + (s.get("unexplainedAfter") or 0), 5) / 5,
         "comma_decimal": float(re.search(r"[0-9],[0-9]", text) is not None),
+        "sig_shortfix": float(str(s.get("evidence") or "").endswith(":shortfix")),
+        "par_band_mid": float(0.5 <= (p.get("conf") or 0) < 0.85),
+        "par_band_low": float(0.15 <= (p.get("conf") or 0) < 0.5),
     }
 
 
@@ -217,7 +221,8 @@ def main():
         "encoder_always": score(test, [("enc" if e is not None else "ask", 1) for e, _ in ct], ct),
         "parser_always": score(test, [("par" if p is not None else "ask", 1) for _, p in ct], ct),
     }
-    report = {"target_precision": a.target, "max_regress": a.max_regress, "safety": a.safety, "max_ask": a.max_ask, "threshold": thr, "margin": margin,
+    calib_best = next(c for c in curve if c["threshold"] == thr and c["margin"] == margin)
+    report = {"calib_cv": calib_best, "target_precision": a.target, "max_regress": a.max_regress, "safety": a.safety, "max_ask": a.max_ask, "threshold": thr, "margin": margin,
               "test": score(test, choice, ct), "baselines_test": baselines}
     if a.typed_enc:
         typed = read_jsonl(DATA / "eval.jsonl")

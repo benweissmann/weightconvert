@@ -50,6 +50,9 @@ export function signalFeatures(input, par) {
     sig_typed_shape: +!!s.typedShape,
     sig_unexplained: Math.min((s.unexplainedBefore ?? 0) + (s.unexplainedAfter ?? 0), 5) / 5,
     comma_decimal: +/[0-9],[0-9]/.test(input),
+    sig_shortfix: +String(s.evidence ?? '').endsWith(':shortfix'),
+    par_band_mid: +((par.conf ?? 0) >= 0.5 && (par.conf ?? 0) < 0.85),
+    par_band_low: +((par.conf ?? 0) >= 0.15 && (par.conf ?? 0) < 0.5),
   }
 }
 

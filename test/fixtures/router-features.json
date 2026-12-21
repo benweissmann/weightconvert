@@ -20,7 +20,10 @@
 "sig_corrected",
 "sig_typed_shape",
 "sig_unexplained",
-"comma_decimal"
+"comma_decimal",
+"sig_shortfix",
+"par_band_mid",
+"par_band_low"
 ],
 "cases": [
 {
@@ -44,8 +47,10 @@
 "steps": 0,
 "abstain": "weak-match",
 "signals": {
-"evidence": "l:fuzzy:0.3",
+"evidence": "l:fuzzy:0.3:head",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -78,6 +83,9 @@
 0.0,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -98,12 +106,17 @@
 "ingredient": "Walnuts (whole)",
 "grams": 192,
 "shown": true,
-"conf": 0.8,
-"steps": 3,
+"conf": 0.45,
+"steps": 1,
 "abstain": null,
 "signals": {
-"evidence": "m:typo",
+"evidence": "m:typo:shortfix",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder",
+"typo"
+],
 "matchTier": "typo",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -122,8 +135,8 @@
 9.21024036697596,
 1.0,
 1.0,
-0.8,
-0.6,
+0.45,
+0.2,
 1.0,
 1.0,
 0.23333333333333334,
@@ -136,7 +149,10 @@
 0.0,
 0.0,
 0.0,
-0.0
+0.0,
+1.0,
+0.0,
+1.0
 ]
 },
 {
@@ -162,6 +178,8 @@
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -194,6 +212,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -220,6 +241,10 @@
 "signals": {
 "evidence": "l:none",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number"
+],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -252,6 +277,9 @@
 0.0,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -278,6 +306,11 @@
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number",
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -310,6 +343,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -331,11 +367,15 @@
 "grams": 100,
 "shown": true,
 "conf": 0.95,
-"steps": 1,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -355,13 +395,16 @@
 1.0,
 1.0,
 0.95,
-0.2,
+0.0,
 1.0,
 1.0,
 0.13333333333333333,
 1.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -388,12 +431,18 @@
 "ingredient": "Wheat germ",
 "grams": 28,
 "shown": true,
-"conf": 0.95,
-"steps": 3,
+"conf": 0.86,
+"steps": 2,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"correction",
+"spoken-number",
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -412,8 +461,8 @@
 9.21024036697596,
 1.0,
 1.0,
-0.95,
-0.6,
+0.86,
+0.4,
 1.0,
 1.0,
 0.3,
@@ -424,6 +473,9 @@
 0.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0
@@ -446,12 +498,18 @@
 "ingredient": "Boiled cider",
 "grams": 85,
 "shown": true,
-"conf": 0.8,
-"steps": 3,
+"conf": 0.45,
+"steps": 2,
 "abstain": null,
 "signals": {
-"evidence": "m:typo",
+"evidence": "m:typo:shortfix",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number",
+"reorder",
+"typo"
+],
 "matchTier": "typo",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -470,8 +528,8 @@
 9.21024036697596,
 1.0,
 1.0,
-0.8,
-0.6,
+0.45,
+0.4,
 1.0,
 1.0,
 0.16666666666666666,
@@ -484,7 +542,10 @@
 0.0,
 0.0,
 0.0,
-0.0
+0.0,
+1.0,
+0.0,
+1.0
 ]
 },
 {
@@ -510,6 +571,8 @@
 "signals": {
 "evidence": "l:none",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -542,6 +605,9 @@
 0.0,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -566,9 +632,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -576,7 +644,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 4
+"tokens": 2
 }
 },
 "x": [
@@ -593,12 +661,15 @@
 0.13333333333333333,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -621,11 +692,15 @@
 "grams": 198,
 "shown": false,
 "conf": 0.1,
-"steps": 1,
+"steps": 0,
 "abstain": "unexplained-modifier",
 "signals": {
 "evidence": "m:exact:mod",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 1,
 "unexplainedAfter": 0,
@@ -645,7 +720,7 @@
 1.0,
 0.0,
 0.1,
-0.2,
+0.0,
 0.0,
 0.0,
 0.13333333333333333,
@@ -658,6 +733,9 @@
 0.0,
 0.0,
 0.2,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -677,13 +755,15 @@
 "par": {
 "ingredient": "Mashed sweet potatoes",
 "grams": 453.6,
-"shown": true,
-"conf": 0.45,
+"shown": false,
+"conf": 0.1,
 "steps": 0,
-"abstain": null,
+"abstain": "unexplained-head",
 "signals": {
 "evidence": "m:exact:trail",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 1,
@@ -701,14 +781,14 @@
 1.0,
 5.8717568401748546,
 1.0,
-1.0,
-0.45,
+0.0,
+0.1,
 0.0,
 1.0,
-1.0,
+0.0,
 0.16666666666666666,
 1.0,
-0.0,
+1.0,
 1.0,
 0.0,
 0.0,
@@ -716,6 +796,9 @@
 0.0,
 0.0,
 0.2,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -737,11 +820,13 @@
 "grams": 106.5,
 "shown": true,
 "conf": 0.95,
-"steps": 1,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -761,13 +846,16 @@
 1.0,
 1.0,
 0.95,
-0.2,
+0.0,
 1.0,
 1.0,
 0.26666666666666666,
 1.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -800,6 +888,10 @@
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -832,6 +924,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -858,6 +953,10 @@
 "signals": {
 "evidence": "m:squash",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "squash",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -882,6 +981,9 @@
 1.0,
 0.23333333333333334,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -916,6 +1018,8 @@
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -948,6 +1052,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -967,13 +1074,20 @@
 "par": {
 "ingredient": "Cake Enhancer",
 "grams": 14,
-"shown": true,
-"conf": 0.95,
+"shown": false,
+"conf": 0.1,
 "steps": 2,
-"abstain": null,
+"abstain": "ambiguous-amount",
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [
+"multiplier"
+],
+"reading": [
+"spoken-number",
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -991,16 +1105,19 @@
 1.0,
 9.21024036697596,
 1.0,
-1.0,
-0.95,
+0.0,
+0.1,
 0.4,
 1.0,
-1.0,
+0.0,
 0.36666666666666664,
 0.0,
+1.0,
+1.0,
+1.0,
 0.0,
-1.0,
-1.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -1025,13 +1142,17 @@
 "par": {
 "ingredient": "Cherries (candied)",
 "grams": 100,
-"shown": true,
-"conf": 0.95,
+"shown": false,
+"conf": 0.1,
 "steps": 0,
-"abstain": null,
+"abstain": "ambiguous-amount",
 "signals": {
-"evidence": "m:exact",
+"evidence": "m:exact:postmod",
 "flags": [],
+"hazards": [
+"multiplier"
+],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -1049,20 +1170,23 @@
 1.0,
 9.21024036697596,
 1.0,
-1.0,
-0.95,
+0.0,
+0.1,
 0.0,
 1.0,
-1.0,
+0.0,
 0.13333333333333333,
 1.0,
-0.0,
+1.0,
 1.0,
 0.0,
 0.0,
 0.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0
 ]
@@ -1088,8 +1212,12 @@
 "steps": 1,
 "abstain": "weak-match",
 "signals": {
-"evidence": "l:fuzzy:0.2",
+"evidence": "l:fuzzy:0.2:head",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number"
+],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -1122,6 +1250,9 @@
 0.0,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -1146,9 +1277,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -1156,7 +1289,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 4
+"tokens": 2
 }
 },
 "x": [
@@ -1173,12 +1306,15 @@
 0.1,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -1199,13 +1335,15 @@
 "par": {
 "ingredient": "Apples (peeled, sliced)",
 "grams": 226,
-"shown": true,
-"conf": 0.45,
+"shown": false,
+"conf": 0.1,
 "steps": 0,
-"abstain": null,
+"abstain": "unexplained-head",
 "signals": {
 "evidence": "m:stem:trail",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "stem",
 "unexplainedBefore": 0,
 "unexplainedAfter": 1,
@@ -1223,14 +1361,14 @@
 0.99965,
 6.758174600543069,
 0.0,
-1.0,
-0.45,
+0.0,
+0.1,
 0.0,
 0.0,
 0.0,
 0.16666666666666666,
 1.0,
-0.0,
+1.0,
 0.0,
 0.0,
 0.0,
@@ -1238,6 +1376,9 @@
 0.0,
 0.0,
 0.2,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -1264,6 +1405,10 @@
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -1296,6 +1441,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -1314,15 +1462,19 @@
 },
 "par": {
 "ingredient": "Pineapple (crushed, drained)",
-"grams": 113.4,
-"shown": true,
-"conf": 0.83,
-"steps": 2,
-"abstain": null,
+"grams": null,
+"shown": false,
+"conf": 0.07,
+"steps": 0,
+"abstain": "no-quantity",
 "signals": {
 "evidence": "m:bag",
-"flags": [
-"homophone"
+"flags": [],
+"hazards": [
+"stray-unit"
+],
+"reading": [
+"reorder"
 ],
 "matchTier": "bag",
 "unexplainedBefore": 0,
@@ -1341,12 +1493,15 @@
 0.99783,
 7.221735757242082,
 1.0,
+0.0,
+0.07,
+0.0,
 1.0,
-0.83,
-0.4,
-1.0,
-1.0,
+0.0,
 0.16666666666666666,
+0.0,
+1.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -1377,11 +1532,15 @@
 "grams": 180,
 "shown": true,
 "conf": 0.95,
-"steps": 2,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -1401,13 +1560,16 @@
 1.0,
 1.0,
 0.95,
-0.4,
+0.0,
 1.0,
 1.0,
 0.2,
 1.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -1440,6 +1602,8 @@
 "signals": {
 "evidence": "m:bag",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "bag",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -1472,6 +1636,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -1496,8 +1663,10 @@
 "steps": 0,
 "abstain": "weak-match",
 "signals": {
-"evidence": "l:fuzzy:0.3",
+"evidence": "l:fuzzy:0.3:head",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -1530,6 +1699,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -1551,11 +1723,15 @@
 "grams": 106.5,
 "shown": true,
 "conf": 0.92,
-"steps": 2,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:bag",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "bag",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -1575,10 +1751,13 @@
 1.0,
 1.0,
 0.92,
-0.4,
+0.0,
 1.0,
 1.0,
 0.16666666666666666,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -1612,9 +1791,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -1622,7 +1803,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 5
+"tokens": 2
 }
 },
 "x": [
@@ -1639,12 +1820,15 @@
 0.16666666666666666,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -1672,10 +1856,14 @@
 "signals": {
 "evidence": "l:none",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number"
+],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
-"unknownAfterAmount": 0,
+"unknownAfterAmount": 2,
 "rivals": 0,
 "measures": 1,
 "corrected": false,
@@ -1699,10 +1887,13 @@
 1.0,
 0.0,
 0.0,
-0.0,
+1.0,
 0.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0
 ]
@@ -1730,6 +1921,8 @@
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -1762,6 +1955,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -1786,9 +1982,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -1796,7 +1994,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 4
+"tokens": 2
 }
 },
 "x": [
@@ -1813,12 +2011,15 @@
 0.13333333333333333,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -1841,11 +2042,15 @@
 "grams": 158.9,
 "shown": true,
 "conf": 0.95,
-"steps": 2,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -1865,13 +2070,16 @@
 1.0,
 1.0,
 0.95,
-0.4,
+0.0,
 1.0,
 1.0,
 0.23333333333333334,
 1.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -1902,9 +2110,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -1912,7 +2122,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 5
+"tokens": 2
 }
 },
 "x": [
@@ -1929,12 +2139,15 @@
 0.13333333333333333,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -1960,9 +2173,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -1970,7 +2185,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 4
+"tokens": 2
 }
 },
 "x": [
@@ -1987,12 +2202,15 @@
 0.13333333333333333,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -2015,11 +2233,16 @@
 "grams": 156,
 "shown": true,
 "conf": 0.95,
-"steps": 2,
+"steps": 1,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number",
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2039,13 +2262,16 @@
 1.0,
 1.0,
 0.95,
-0.4,
+0.2,
 1.0,
 1.0,
 0.13333333333333333,
 0.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -2076,9 +2302,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -2086,7 +2314,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 4
+"tokens": 2
 }
 },
 "x": [
@@ -2103,12 +2331,15 @@
 0.13333333333333333,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -2131,11 +2362,15 @@
 "grams": 14.1,
 "shown": true,
 "conf": 0.95,
-"steps": 1,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2155,13 +2390,16 @@
 1.0,
 1.0,
 0.95,
-0.2,
+0.0,
 1.0,
 1.0,
 0.1,
 1.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -2192,8 +2430,10 @@
 "steps": 0,
 "abstain": "weak-match",
 "signals": {
-"evidence": "l:fuzzy:0.5",
+"evidence": "l:fuzzy:0.5:head",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2226,6 +2466,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -2247,11 +2490,16 @@
 "grams": 28,
 "shown": true,
 "conf": 0.95,
-"steps": 2,
+"steps": 1,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number",
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2271,13 +2519,16 @@
 1.0,
 1.0,
 0.95,
-0.4,
+0.2,
 1.0,
 1.0,
 0.2,
 0.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -2304,12 +2555,14 @@
 "ingredient": "Milk (fresh)",
 "grams": null,
 "shown": false,
-"conf": 0.04,
+"conf": 0.01,
 "steps": 0,
-"abstain": "no-quantity",
+"abstain": "unexplained-head",
 "signals": {
 "evidence": "m:exact:trail",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 2,
@@ -2328,7 +2581,7 @@
 1.5733454095120412,
 1.0,
 0.0,
-0.04,
+0.01,
 0.0,
 1.0,
 0.0,
@@ -2342,6 +2595,9 @@
 0.0,
 0.0,
 0.4,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -2363,11 +2619,15 @@
 "grams": 114,
 "shown": true,
 "conf": 0.95,
-"steps": 1,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2387,13 +2647,16 @@
 1.0,
 1.0,
 0.95,
-0.2,
+0.0,
 1.0,
 1.0,
 0.13333333333333333,
 1.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -2421,11 +2684,16 @@
 "grams": 38,
 "shown": true,
 "conf": 0.95,
-"steps": 2,
+"steps": 1,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number",
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2445,13 +2713,16 @@
 1.0,
 1.0,
 0.95,
-0.4,
+0.2,
 1.0,
 1.0,
 0.36666666666666664,
 0.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -2484,6 +2755,8 @@
 "signals": {
 "evidence": "l:none",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2516,6 +2789,9 @@
 0.0,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -2537,11 +2813,13 @@
 "grams": 127.5,
 "shown": true,
 "conf": 0.95,
-"steps": 1,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2561,7 +2839,7 @@
 1.0,
 1.0,
 0.95,
-0.2,
+0.0,
 1.0,
 1.0,
 0.26666666666666666,
@@ -2573,6 +2851,9 @@
 0.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0
 ]
@@ -2598,9 +2879,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -2608,7 +2891,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 4
+"tokens": 2
 }
 },
 "x": [
@@ -2625,12 +2908,15 @@
 0.13333333333333333,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -2653,11 +2939,15 @@
 "grams": 520,
 "shown": true,
 "conf": 0.95,
-"steps": 1,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2677,7 +2967,7 @@
 1.0,
 1.0,
 0.95,
-0.2,
+0.0,
 1.0,
 1.0,
 0.26666666666666666,
@@ -2685,6 +2975,9 @@
 0.0,
 1.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -2716,6 +3009,10 @@
 "signals": {
 "evidence": "m:exact:trail1",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 1,
@@ -2748,6 +3045,9 @@
 0.0,
 0.0,
 0.2,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -2772,9 +3072,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -2782,7 +3084,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 5
+"tokens": 2
 }
 },
 "x": [
@@ -2799,12 +3101,15 @@
 0.16666666666666666,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -2832,6 +3137,8 @@
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2864,6 +3171,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -2885,11 +3195,13 @@
 "grams": 35.5,
 "shown": true,
 "conf": 0.95,
-"steps": 1,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2909,7 +3221,7 @@
 1.0,
 1.0,
 0.95,
-0.2,
+0.0,
 1.0,
 1.0,
 0.23333333333333334,
@@ -2917,6 +3229,9 @@
 0.0,
 1.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -2946,8 +3261,10 @@
 "steps": 0,
 "abstain": "weak-match",
 "signals": {
-"evidence": "l:fuzzy:0.2",
+"evidence": "l:fuzzy:0.2:head",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -2980,6 +3297,9 @@
 0.0,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -3001,11 +3321,15 @@
 "grams": 120,
 "shown": true,
 "conf": 0.95,
-"steps": 1,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -3025,13 +3349,16 @@
 1.0,
 1.0,
 0.95,
-0.2,
+0.0,
 1.0,
 1.0,
 0.13333333333333333,
 1.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -3059,11 +3386,15 @@
 "grams": 42.8,
 "shown": true,
 "conf": 0.95,
-"steps": 1,
+"steps": 0,
 "abstain": null,
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -3083,13 +3414,16 @@
 1.0,
 1.0,
 0.95,
-0.2,
+0.0,
 1.0,
 1.0,
 0.2,
 1.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -3122,6 +3456,10 @@
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number"
+],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -3154,6 +3492,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -3172,16 +3513,18 @@
 },
 "par": {
 "ingredient": "Baking powder",
-"grams": 8,
-"shown": true,
-"conf": 0.86,
-"steps": 2,
-"abstain": null,
+"grams": null,
+"shown": false,
+"conf": 0.07,
+"steps": 1,
+"abstain": "no-quantity",
 "signals": {
 "evidence": "m:exact",
-"flags": [
-"homophone"
+"flags": [],
+"hazards": [
+"stray-unit"
 ],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -3199,15 +3542,18 @@
 0.80143,
 0.90531250800813,
 1.0,
-1.0,
-0.86,
-0.4,
+0.0,
+0.07,
+0.2,
 0.0,
 0.0,
 0.16666666666666666,
 0.0,
-0.0,
 1.0,
+1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
@@ -3238,8 +3584,12 @@
 "steps": 1,
 "abstain": "weak-match",
 "signals": {
-"evidence": "l:fuzzy:0.2",
+"evidence": "l:fuzzy:0.2:head",
 "flags": [],
+"hazards": [],
+"reading": [
+"spoken-number"
+],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -3272,6 +3622,9 @@
 0.0,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -3296,9 +3649,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -3306,7 +3661,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 5
+"tokens": 2
 }
 },
 "x": [
@@ -3323,12 +3678,15 @@
 0.16666666666666666,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -3354,9 +3712,11 @@
 "steps": 0,
 "abstain": null,
 "signals": {
-"evidence": "m:exact",
+"evidence": "literal",
 "flags": [],
-"matchTier": "exact",
+"hazards": [],
+"reading": [],
+"matchTier": "literal",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
 "unknownAfterAmount": 0,
@@ -3364,7 +3724,7 @@
 "measures": 1,
 "corrected": false,
 "typedShape": true,
-"tokens": 5
+"tokens": 2
 }
 },
 "x": [
@@ -3381,12 +3741,15 @@
 0.16666666666666666,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
 1.0,
 0.0,
 0.0,
 0.0,
-0.0,
-1.0,
 0.0,
 0.0
 ]
@@ -3412,8 +3775,10 @@
 "steps": 0,
 "abstain": "weak-match",
 "signals": {
-"evidence": "l:fuzzy:0.2",
+"evidence": "l:fuzzy:0.2:head",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -3446,6 +3811,9 @@
 0.0,
 1.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -3472,6 +3840,8 @@
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -3504,6 +3874,9 @@
 0.0,
 0.0,
 0.0,
+0.0,
+0.0,
+0.0,
 0.0
 ]
 },
@@ -3528,8 +3901,10 @@
 "steps": 0,
 "abstain": "weak-match",
 "signals": {
-"evidence": "l:fuzzy:0.3",
+"evidence": "l:fuzzy:0.3:head",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": null,
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -3562,7 +3937,10 @@
 0.0,
 1.0,
 0.0,
-1.0
+1.0,
+0.0,
+0.0,
+0.0
 ]
 },
 {
@@ -3582,12 +3960,17 @@
 "ingredient": "Walnuts (whole)",
 "grams": 192,
 "shown": true,
-"conf": 0.8,
-"steps": 3,
+"conf": 0.45,
+"steps": 1,
 "abstain": null,
 "signals": {
-"evidence": "m:typo",
+"evidence": "m:typo:shortfix",
 "flags": [],
+"hazards": [],
+"reading": [
+"reorder",
+"typo"
+],
 "matchTier": "typo",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -3606,8 +3989,8 @@
 9.21024036697596,
 1.0,
 1.0,
-0.8,
-0.6,
+0.45,
+0.2,
 1.0,
 1.0,
 0.1,
@@ -3620,7 +4003,10 @@
 0.0,
 0.0,
 0.0,
-0.0
+0.0,
+1.0,
+0.0,
+1.0
 ]
 },
 {
@@ -3646,6 +4032,8 @@
 "signals": {
 "evidence": "m:exact",
 "flags": [],
+"hazards": [],
+"reading": [],
 "matchTier": "exact",
 "unexplainedBefore": 0,
 "unexplainedAfter": 0,
@@ -3672,6 +4060,9 @@
 0.0,
 0.0,
 1.0,
+0.0,
+0.0,
+0.0,
 0.0,
 0.0,
 0.0,
