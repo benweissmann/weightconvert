@@ -86,3 +86,36 @@ class Snapper:
 
 def geo_mean(ps):
     return math.exp(sum(math.log(max(p, 1e-9)) for p in ps) / len(ps))
+
+
+class Grams:
+    """Python port of scripts/nl/label.mjs gramsFor."""
+
+    def __init__(self):
+        self.ing = {i["name"]: i for i in json.load(open(DATA / "ingredients.json", encoding="utf8"))}
+        units = json.load(open(DATA / "units.json", encoding="utf8"))["lookup"]
+        self.unit = {}
+        for u in units.values():
+            self.unit.setdefault(u["canonical"], u)
+
+    def __call__(self, ingredient, quantity, unit):
+        if ingredient is None or quantity is None or ingredient not in self.ing:
+            return None
+        i = self.ing[ingredient]
+        if unit is None:
+            return round(quantity * i["gramsEach"], 2) if i.get("perItem") else None
+        u = self.unit.get(unit)
+        if not u:
+            return None
+        if u.get("massG"):
+            return round(quantity * u["massG"], 2)
+        if u.get("ml") and i.get("gPerMl"):
+            return round(quantity * u["ml"] * i["gPerMl"], 2)
+        return None
+
+
+def grams_ok(pred_grams, label):
+    """eval-nl's rule: within 5%; an out-of-db row is right only when nothing is shown."""
+    if label.get("ingredient") is None or label.get("grams") is None:
+        return pred_grams is None
+    return pred_grams is not None and abs(pred_grams - label["grams"]) / label["grams"] <= 0.05
