@@ -229,6 +229,14 @@ function buildFormWords(ingredients) {
 //     chopped", "butter, melted").
 //   "fresh", "raw", "whole" and the "un-" words ("uncooked") say that nothing was done to the food, so they too
 //     only disagree with a row that declares some other state ("fresh lemon juice" is fine).
+// Pieces: a row whose name says the food is in bits ("Chocolate Chips", "Toffee chunks", "Coconut (… shredded)",
+// "Walnuts (chopped)"). A cup of pieces holds air, so a word that says the pieces are gone or pressed together
+// ("melted chocolate chips", "packed shredded coconut") makes it a different cup. Fats, syrups and powders are not
+// pieces: "melted butter", "softened cream cheese", "packed brown sugar" weigh what the row says.
+const PIECE_NOUNS = new Set(['chip', 'chunk', 'piece', 'flake', 'bit', 'nib', 'shred', 'morsel', 'sliver', 'cube']);
+const CUT_WORDS = new Set(['chopped', 'diced', 'shredded', 'grated', 'sliced', 'slivered', 'minced', 'crushed', 'cubed']);
+const COLLAPSING = new Set(['melted', 'softened', 'mashed', 'packed', 'sifted', 'pureed', 'liquid']);
+const isPieces = nameLower => nameWordsOf(nameLower).some(w => PIECE_NOUNS.has(w.replace(/s$/, '')) || CUT_WORDS.has(w));
 function formConflict(descriptors, setOff, ingredient, mentionText) {
   const name = new Set([...nameWordsOf(ingredient.nameLower), ...nameWordsOf(mentionText ?? '')]);
   const alias = k => Object.hasOwn(_aliases, k) && _aliases[k] === ingredient.name;
@@ -236,6 +244,7 @@ function formConflict(descriptors, setOff, ingredient, mentionText) {
   const declared = nameWordsOf(ingredient.nameLower).some(w => FORM_WORDS.has(w));
   const odd = w => FORM_WORDS.has(w) && !name.has(w) && !covered(w);
   // ("powdered sugar, sifted" against "(unsifted)": sifting after measuring is exactly what the row describes)
+  if (isPieces(ingredient.nameLower) && [...descriptors, ...setOff].some(w => COLLAPSING.has(w) && !name.has(w) && !covered(w))) return true;
   return descriptors.some(w => odd(w) && (declared || !unprocessed(w))) || (declared && setOff.some(w => odd(w) && !name.has(`un${w}`)));
 }
 
@@ -516,6 +525,8 @@ export function parse(input) {
 
   let confidence = conf;
   const flags = [];
+  // "sugar, cinnamon": two names joined across a comma into one entry may equally be a list of two foods
+  if (M?.inverted) flags.push('possible-list');
   if (x.typoUnit) { confidence *= 0.9; flags.push('typo-unit'); }
   if (x.implicitOne) { confidence *= 0.85; flags.push('implicit-one'); }
   // "for cups", "have a cup": could be "four" / "half a", could be the words they are
@@ -569,7 +580,7 @@ export function parse(input) {
     // Evidence behind the confidence, for a learned router. All fields are cheap, deterministic features.
     signals: {
       evidence,                              // 'literal', 'm:exact', 'm:typo', 'm:exact:mod', 'l:fuzzy:0.4', 'l:contains:tail', …
-      flags,                                 // 'typo-unit' | 'implicit-one' | 'homophone' | 'rivals'
+      flags,                                 // 'typo-unit' | 'implicit-one' | 'homophone' | 'rivals' | 'possible-list'
       hazards,                               // unexplained evidence; keys of HAZARD_CAP
       reading: x.signals,                    // how it was read: compound-quantity | correction | spoken-number | reorder | typo | typo-unit | homophone
       matchTier: lit ? 'literal' : (M ? M.tier : null), // literal | exact | stem | bag | squash | typo | repair, null = whole-phrase fallback

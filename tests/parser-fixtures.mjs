@@ -449,6 +449,17 @@ const CASES = [
   { in: '1 pkg (8 oz) cream cheese', ing: CREAM_CHEESE, grams: 226.8 },
   { in: '2 cans (15 oz) pumpkin puree', ing: 'Pumpkin purée', grams: 850.5, maxConf: 0.85 },
   { in: 'two, um, cups of flour', ing: FLOUR, qty: 2, grams: 240 },
+  // Pieces that are melted or pressed together are a different cup; fats, syrups and powders are not pieces.
+  { in: '1 cup melted chocolate chips', abstain: true },
+  { in: '1 cup chocolate chips, melted', abstain: true },
+  { in: '1 cup melted shredded cheese', abstain: true },
+  { in: '1 cup packed shredded coconut', abstain: true },
+  { in: '100 g melted chocolate chips', grams: 100 },
+  { in: '1 cup melted butter', ing: 'Butter', grams: 226 },
+  { in: '1 cup melted coconut oil', ing: 'Coconut oil', grams: 226 },
+  { in: '1 cup softened cream cheese', ing: 'Cream cheese', grams: 227 },
+  { in: '1 cup packed brown sugar', grams: 213 },
+  { in: '1 cup sugar, cinnamon', either: [{ abstain: true }, { ing: 'Cinnamon-Sugar', maxConf: 0.5 }] },
 ];
 
 // ─── Runner ──────────────────────────────────────────────────────────────────
