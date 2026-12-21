@@ -62,8 +62,9 @@
       "az": "us-east-1b",
       "launched": "2026-12-21T00:38:29+00:00",
       "max_hours": 1.0,
-      "ended": null,
-      "state": "shutting-down"
+      "ended": "2026-12-21T00:56:44+00:00",
+      "state": "terminated",
+      "end_reason": "User initiated (2026-12-21 00:39:27 GMT)"
     },
     {
       "run": "20261221-004244",
@@ -75,7 +76,8 @@
       "az": "us-east-1c",
       "launched": "2026-12-21T00:42:54+00:00",
       "max_hours": 1.0,
-      "ended": null
+      "ended": null,
+      "state": "shutting-down"
     }
   ],
   "events": [
@@ -141,5 +143,5 @@
     }
   ],
   "account": "257259765677",
-  "spend_estimate_usd": 1.03
+  "spend_estimate_usd": 1.41
 }
