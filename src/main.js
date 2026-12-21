@@ -247,11 +247,8 @@ function renderDebugDeterministic(result) {
     ['method',     d.method ?? '—'],
   ]
   if (d.normalized && d.normalized !== result.input) rows.push(['read as', d.normalized])
-  if (d.unitMl) {
-    // unitMl is per unit; show the volume of the whole amount when there is one.
-    const ml = result.quantity != null ? result.quantity * d.unitMl : d.unitMl
-    rows.push(['volume', ml.toFixed(2) + ' mL'])
-  }
+  // unitMl is per unit; show the volume of the whole amount, and nothing when there is no usable amount.
+  if (d.unitMl && result.quantity > 0) rows.push(['volume', (result.quantity * d.unitMl).toFixed(2) + ' mL'])
   if (d.unitMassG && !d.unitMl)  rows.push(['mass unit', d.unitMassG + ' g/unit'])
 
   debugGrid.innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${escHtml(v)}</dd>`).join('')
