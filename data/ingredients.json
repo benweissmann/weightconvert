@@ -1299,9 +1299,12 @@
     "name": "Dried whole milk (powdered)",
     "volume": "1/2 cup",
     "volumeMl": 118.294,
-    "grams": 50,
-    "gPerMl": 0.4227,
-    "origin": "king-arthur"
+    "grams": 64,
+    "gPerMl": 0.5382,
+    "origin": "override",
+    "kaGrams": 50,
+    "kaGPerMl": 0.4227,
+    "evidence": "evidence/milk-dry-whole.json"
   },
   {
     "name": "Dulce de leche",
@@ -2847,9 +2850,12 @@
     "name": "Sorghum flour",
     "volume": "1 cup",
     "volumeMl": 236.588,
-    "grams": 138,
-    "gPerMl": 0.5833,
-    "origin": "king-arthur"
+    "grams": 113,
+    "gPerMl": 0.4781,
+    "origin": "override",
+    "kaGrams": 138,
+    "kaGPerMl": 0.5833,
+    "evidence": "evidence/flour-sorghum.json"
   },
   {
     "name": "Sour cream",
