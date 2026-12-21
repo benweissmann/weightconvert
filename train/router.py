@@ -49,7 +49,10 @@ def features(row, e, p, grams):
     return [f[k] for k in FEATURES], eg, pg
 
 
-def build(labels, enc, par, grams):
+def build(labels, enc, par, grams, known):
+    """known: ingredient names the encoder can output. If the parser names one the
+    encoder doesn't know (added to the database after training), the encoder
+    answer is dropped for that input: it can only be a guess at a sibling."""
     key = lambda x: x.get("id") or x["input"]
     E = {key(x): x for x in enc}
     P = {key(x): x for x in par}
@@ -57,6 +60,8 @@ def build(labels, enc, par, grams):
     for r in labels:
         e, p = E[key(r)], P[key(r)]
         f, eg, pg = features(r, e, p, grams)
+        if p["shown"] and p["ingredient"] and p["ingredient"] not in known:
+            eg = None
         X.append(f)
         # "right" means the shown answer is within 5%; an out-of-db row has no right answer to show
         y_enc.append(int(eg is not None and grams_ok(eg, r)))
@@ -140,13 +145,17 @@ def main():
                     help="max share of parser-right inputs that may now show a wrong answer (on calibration data)")
     ap.add_argument("--typed-enc", help="encoder preds on data/eval.jsonl (typed test set)")
     ap.add_argument("--typed-parser", help="parser preds on data/eval.jsonl")
+    ap.add_argument("--labels", required=True, help="the encoder's labels.json")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--report", help="also write the evaluation report here")
     a = ap.parse_args()
     grams = Grams()
+    ap_labels = json.load(open(a.labels))
+    known = set(ap_labels["ingredient"])
     calib = read_jsonl(DATA / "nl" / "calib-synth.jsonl")
     test = read_jsonl(DATA / "nl" / "test-synth.jsonl")
-    Xc, yec, ypc, cc = build(calib, read_jsonl(a.enc_calib), read_jsonl(a.parser_calib), grams)
-    Xt, yet, ypt, ct = build(test, read_jsonl(a.enc_test), read_jsonl(a.parser_test), grams)
+    Xc, yec, ypc, cc = build(calib, read_jsonl(a.enc_calib), read_jsonl(a.parser_calib), grams, known)
+    Xt, yet, ypt, ct = build(test, read_jsonl(a.enc_test), read_jsonl(a.parser_test), grams, known)
 
     thr, margin, curve = pick_threshold(Xc, yec, ypc, cc, calib, a.target, a.max_regress)
     me, mp = fit(Xc, yec), fit(Xc, ypc)
@@ -159,16 +168,18 @@ def main():
               "test": score(test, choice, ct), "baselines_test": baselines}
     if a.typed_enc:
         typed = read_jsonl(DATA / "eval.jsonl")
-        Xy, _, _, cy = build(typed, read_jsonl(a.typed_enc), read_jsonl(a.typed_parser), grams)
+        Xy, _, _, cy = build(typed, read_jsonl(a.typed_enc), read_jsonl(a.typed_parser), grams, known)
         ch = decide(me.predict_proba(Xy)[:, 1], mp.predict_proba(Xy)[:, 1], cy, thr, margin)
         report["typed_eval"] = score(typed, ch, cy)
         report["baselines_typed_eval"] = {
             "parser_always": score(typed, [("par" if p is not None else "ask", 1) for _, p in cy], cy)}
-    model = {"features": FEATURES, "threshold": thr, "margin": margin,
+    model = {"features": FEATURES, "threshold": thr, "margin": margin, "encoder_base": ap_labels.get("base"),
+             "known_ingredients": sorted(known - {"__none__"}),
              "encoder": {"coef": me.coef_[0].round(5).tolist(), "intercept": round(float(me.intercept_[0]), 5)},
              "parser": {"coef": mp.coef_[0].round(5).tolist(), "intercept": round(float(mp.intercept_[0]), 5)}}
     Path(a.out).write_text(json.dumps(model, indent=1) + "\n")
-    Path(a.out).with_suffix(".report.json").write_text(json.dumps(report, indent=1) + "\n")
+    if a.report:
+        Path(a.report).write_text(json.dumps(report, indent=1) + "\n")
     print(json.dumps(report, indent=1))
 
 

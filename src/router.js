@@ -41,12 +41,17 @@ export function features(input, enc, par) {
   return model.features.map(k => f[k])
 }
 
+// Ingredients the encoder was trained on. Newer database rows are left to the parser.
+const known = new Set(model.known_ingredients ?? [])
+const encoderKnows = name => !known.size || known.has(name)
+
 const score = (head, x) => sigmoid(head.intercept + head.coef.reduce((s, c, i) => s + c * x[i], 0))
 
 // Returns { choice: 'enc' | 'par' | 'ask', prob, pEnc, pPar }
 export function route(input, enc, par) {
   const x = features(input, enc, par)
-  const pEnc = enc.shown && enc.grams != null ? score(model.encoder, x) : 0
+  const parserOnlyIngredient = par.shown && par.ingredient && !encoderKnows(par.ingredient)
+  const pEnc = enc.shown && enc.grams != null && !parserOnlyIngredient ? score(model.encoder, x) : 0
   const pPar = par.shown && par.grams != null ? score(model.parser, x) : 0
   // the encoder overrides a parser answer only when clearly more likely right
   const margin = par.shown && par.grams != null ? (model.margin ?? 0) : 0
