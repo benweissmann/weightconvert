@@ -1,0 +1,193 @@
+{
+ "id": "tomato-puree",
+ "name": "Tomato purée",
+ "gPerMl": 1.071,
+ "scale": "king-arthur",
+ "cluster_values_raw": {
+  "label": 1.05,
+  "usda": 1.0567
+ },
+ "cluster_values_corrected": {
+  "label": 1.0739,
+  "usda": 1.0689
+ },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 0.5,
+ "agreement_pct": 0.3,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "Canned tomato purée.",
+ "observations": [
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Tomato products, canned, puree, without salt added",
+   "measure": "1 cup",
+   "grams": 250.0,
+   "gPerMl": 1.0567,
+   "snippet": "\"86700\",\"170460\",\"1\",\"1\",\"9999\",\"\",\"cup\",\"250\",\"\",\"\",\"\""
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Tomato products, canned, puree, with salt added",
+   "measure": "1 cup",
+   "grams": 250.0,
+   "gPerMl": 1.0567,
+   "snippet": "\"86831\",\"170546\",\"1\",\"1\",\"9999\",\"\",\"cup\",\"250\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 57,
+  "median_gPerMl": 1.05,
+  "iqr": [
+   1.0333,
+   1.05
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Tomato Puree",
+    "serving": "0.25 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0070796300011 serving_size=0.25 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Traditional Passata",
+    "serving": "0.25 cup (60 g)",
+    "grams": 60.0,
+    "snippet": "code=0070796900112 serving_size=0.25 cup (60 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Dei Fratelli Tomato Puree 28 oz",
+    "serving": "1/4 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0070900501273 serving_size=1/4 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Delallo, tomato puree",
+    "serving": "0.25 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0072368424385 serving_size=0.25 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato Puree",
+    "serving": "0.5 cup (110 g)",
+    "grams": 110.0,
+    "snippet": "code=0072368426235 serving_size=0.5 cup (110 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato puree, tomato",
+    "serving": "1/2 cup (110 g)",
+    "grams": 110.0,
+    "snippet": "code=0072368426273 serving_size=1/2 cup (110 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato Puree",
+    "serving": "1/4 Cup (61 g)",
+    "grams": 61.0,
+    "snippet": "code=0072940114154 serving_size=1/4 Cup (61 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato Puree",
+    "serving": "1/4 Cup (61 g)",
+    "grams": 61.0,
+    "snippet": "code=0072940114291 serving_size=1/4 Cup (61 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato puree",
+    "serving": "1/4 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0072940745013 serving_size=1/4 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Key food, tomato puree",
+    "serving": "0.25 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0073296005837 serving_size=0.25 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Nina, extra heavy tomato puree",
+    "serving": "0.25 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0073324901483 serving_size=0.25 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato Puree",
+    "serving": "0.25 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0073866107046 serving_size=0.25 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Market pantry, tomato puree",
+    "serving": "0.25 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0085239224090 serving_size=0.25 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Meijer, tomato puree",
+    "serving": "0.25 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0708820393080 serving_size=0.25 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato Puree",
+    "serving": "0.25 cup (61 g)",
+    "grams": 61.0,
+    "snippet": "code=0814251010059 serving_size=0.25 cup (61 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato Puree, Tomato",
+    "serving": "1/2 cup (125 g)",
+    "grams": 125.0,
+    "snippet": "code=8005121210101 serving_size=1/2 cup (125 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato Puree",
+    "serving": "1/4 cup (62 g) (62 g)",
+    "grams": 62.0,
+    "snippet": "code=0027000389638 serving_size=1/4 cup (62 g) (62 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato puree",
+    "serving": "0.25 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0070900501310 serving_size=0.25 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Tomato puree",
+    "serving": "0.25 cup (63 g)",
+    "grams": 63.0,
+    "snippet": "code=0018894775423 serving_size=0.25 cup (63 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organico Bello Passata",
+    "serving": "0.25 cup (60 g)",
+    "grams": 60.0,
+    "snippet": "code=0677294998216 serving_size=0.25 cup (60 g)"
+   }
+  ]
+ }
+}

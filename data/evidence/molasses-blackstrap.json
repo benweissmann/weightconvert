@@ -1,0 +1,110 @@
+{
+ "id": "molasses-blackstrap",
+ "name": "Molasses (blackstrap)",
+ "gPerMl": 1.3845,
+ "scale": "physical",
+ "cluster_values_raw": {
+  "cnf": 1.3863,
+  "label": 1.383
+ },
+ "cluster_values_corrected": {
+  "cnf": 1.3862,
+  "label": 1.3831
+ },
+ "correction": "none (physical scale)",
+ "max_pairwise_spread_pct": 0.2,
+ "agreement_pct": 0.1,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "cnf",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Sweets, molasses, blackstrap",
+   "measure": "100 ml",
+   "grams": 138.631,
+   "gPerMl": 1.3863,
+   "snippet": "4300,6,341,138.631,1999-06-14"
+  },
+  {
+   "source": "cnf",
+   "cluster": "cnf",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Sweets, molasses, blackstrap",
+   "measure": "15 ml",
+   "grams": 20.795,
+   "gPerMl": 1.3863,
+   "snippet": "4300,6,385,20.795,2003-11-19"
+  },
+  {
+   "source": "cnf",
+   "cluster": "cnf",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Sweets, molasses, blackstrap",
+   "measure": "125 ml",
+   "grams": 173.288,
+   "gPerMl": 1.3863,
+   "snippet": "4300,6,383,173.288,2003-11-19"
+  },
+  {
+   "source": "cnf",
+   "cluster": "cnf",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Sweets, molasses, blackstrap",
+   "measure": "250 ml",
+   "grams": 346.577,
+   "gPerMl": 1.3863,
+   "snippet": "4300,6,415,346.577,2003-11-19"
+  }
+ ],
+ "labels": {
+  "products": 5,
+  "median_gPerMl": 1.4,
+  "iqr": [
+   1.3333,
+   1.4
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Organic blackstrap Molasses",
+    "serving": "1 Tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=0030042503047 serving_size=1 Tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Holiday, Blackstrap Molasses",
+    "serving": "1 Tbsp (21 g)",
+    "grams": 21.0,
+    "snippet": "code=0070258026169 serving_size=1 Tbsp (21 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Blackstrap Molasses",
+    "serving": "1 tbsp (20 g)",
+    "grams": 20.0,
+    "snippet": "code=0056786000567 serving_size=1 tbsp (20 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Blackstrap molasses",
+    "serving": "1 tbsp (21 g)",
+    "grams": 21.0,
+    "snippet": "code=0070258024035 serving_size=1 tbsp (21 g)"
+   },
+   {
+    "source": "label-usda-branded",
+    "product": "BLACKSTRAP ORGANIC UNSULPHURED MOLASSES, BLACKSTRAP",
+    "serving": "1 Tbsp",
+    "grams": 21.0,
+    "snippet": "fdc_id=2297150 serving_size=21.0g household=1 Tbsp"
+   }
+  ]
+ }
+}

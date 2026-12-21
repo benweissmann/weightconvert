@@ -1,0 +1,215 @@
+{
+ "id": "strawberries-frozen",
+ "name": "Strawberries (frozen, whole, unsweetened)",
+ "gPerMl": 0.6196,
+ "scale": "king-arthur",
+ "cluster_values_raw": {
+  "label": 0.5833,
+  "usda": 0.6298
+ },
+ "cluster_values_corrected": {
+  "label": 0.5967,
+  "usda": 0.6371
+ },
+ "correction": "per-origin bias vs King Arthur, learned on King Arthur items in the same ingredient group",
+ "max_pairwise_spread_pct": 6.8,
+ "agreement_pct": 3.8,
+ "rule": ">=2 independent origins (>=1 tier 1), every pair within 10%; label data counts only when servings are >=5 g",
+ "note": "Frozen unsweetened, unthawed.",
+ "observations": [
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Strawberry, frozen, unsweetened",
+   "measure": "100 ml frozen",
+   "grams": 62.976,
+   "gPerMl": 0.6298,
+   "snippet": "1750,6,1019,62.976,2003-05-30"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Strawberry, frozen, unsweetened",
+   "measure": "125 ml frozen",
+   "grams": 78.719,
+   "gPerMl": 0.6298,
+   "snippet": "1750,6,1017,78.719,2003-05-30"
+  },
+  {
+   "source": "cnf",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/bb76d816-3ac0-4749-8c4b-f0dbfd0fac76/download/measure_weight_conversion.csv",
+   "ingredient": "Strawberry, frozen, unsweetened",
+   "measure": "250 ml frozen",
+   "grams": 157.439,
+   "gPerMl": 0.6298,
+   "snippet": "1750,6,1018,157.439,2003-05-30"
+  },
+  {
+   "source": "usda-sr",
+   "cluster": "usda",
+   "tier": 1,
+   "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+   "ingredient": "Strawberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",
+   "measure": "1 cup, unthawed",
+   "grams": 149.0,
+   "gPerMl": 0.6298,
+   "snippet": "\"82603\",\"168173\",\"2\",\"1\",\"9999\",\"\",\"cup, unthawed\",\"149\",\"\",\"\",\"\""
+  }
+ ],
+ "labels": {
+  "products": 94,
+  "median_gPerMl": 0.5833,
+  "iqr": [
+   0.5833,
+   0.5833
+  ],
+  "examples": [
+   {
+    "source": "label-off",
+    "product": "Giant eagle, nature's basket organic, organic whole strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0030034088446 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Whole Strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0070038638742 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Whole Strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0071202177159 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Dole, whole strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0071202177654 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Whole Strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0073866201225 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Whole Strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0073866201232 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Whole Strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0078742059839 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Whole Strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0079893401713 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Whole Strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0085239142318 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Whole Strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0085239231142 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Whole Strawberries",
+    "serving": "0.75 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0099482457136 serving_size=0.75 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic Whole Strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0708820217263 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Whole Strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0713733537872 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Meijer, true goodness, whole strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0719283593993 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "America's choice, whole strawberries",
+    "serving": "0.75 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0754807102138 serving_size=0.75 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Cambridge Farms, Organic Whole Strawberries",
+    "serving": "0.5 cup (114 g)",
+    "grams": 114.0,
+    "snippet": "code=0853010006063 serving_size=0.5 cup (114 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Whole strawberries",
+    "serving": "1 cup (145 g)",
+    "grams": 145.0,
+    "snippet": "code=0035826088284 serving_size=1 cup (145 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Whole strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0071202171188 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Whole strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0071202177272 serving_size=1 cup (140 g)"
+   },
+   {
+    "source": "label-off",
+    "product": "Organic whole strawberries",
+    "serving": "1 cup (140 g)",
+    "grams": 140.0,
+    "snippet": "code=0079893402758 serving_size=1 cup (140 g)"
+   }
+  ]
+ }
+}
