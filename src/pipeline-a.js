@@ -1,11 +1,16 @@
 /**
  * Pipeline A — Deterministic ingredient parser
  *
- * Input:  raw string, e.g. "1/2 c flour"
- * Output: { quantity, unit, ingredient, grams, confidence, debug }
+ * Input:  raw string, typed ("1/2 c flour") or dictated ("um two, no, three tablespoons of honey")
+ * Output: { quantity, unit, ingredient, grams, confidence, abstain, signals, debug }  (see parse())
+ *
+ * extract.js finds the amount and the ingredient mention; this file resolves names, computes grams and
+ * turns the evidence into a confidence. parseLegacy() is the original start-anchored parser, kept for
+ * comparison only.
  */
 
 import { normalize, setUnits } from './normalize.js';
+import { extract, setExtractData } from './extract.js';
 
 // ─── Data (loaded once) ──────────────────────────────────────────────────────
 
@@ -18,6 +23,10 @@ export function loadData(ingredientsJson, unitsJson, aliasesJson) {
   _units = unitsJson;
   _aliases = aliasesJson;
   setUnits(unitsJson);
+  setExtractData(ingredientsJson, unitsJson, aliasesJson);
+  _unitAliases = null;
+  _ingredientIndex = null;
+  _byName = null;
 }
 
 // ─── Tokenizer ───────────────────────────────────────────────────────────────
@@ -281,23 +290,211 @@ export function resolveIngredient(phrase) {
 
 // ─── Weight computation ───────────────────────────────────────────────────────
 
+// Two decimals below 10 g so that small amounts (1/8 tsp of yeast) are not rounded off by more than they weigh.
+function roundGrams(g) {
+  return g < 10 ? Math.round(g * 100) / 100 : Math.round(g * 10) / 10;
+}
+
 export function computeGrams(quantity, unitMl, unitMassG, ingredient) {
   if (!ingredient || quantity === null) return null;
   if (unitMl !== null) {
     if (!ingredient.gPerMl) return null;
-    return Math.round(quantity * unitMl * ingredient.gPerMl * 10) / 10;
+    return roundGrams(quantity * unitMl * ingredient.gPerMl);
   }
-  if (unitMassG !== null) return Math.round(quantity * unitMassG * 10) / 10;
+  if (unitMassG !== null) return roundGrams(quantity * unitMassG);
   // Unitless count: per-item ingredient (eggs, etc.) — multiply by per-item weight
   if (unitMl === null && unitMassG === null && ingredient.perItem && ingredient.gramsEach) {
-    return Math.round(quantity * ingredient.gramsEach * 10) / 10;
+    return roundGrams(quantity * ingredient.gramsEach);
   }
   return null;
 }
 
 // ─── Main parse function ──────────────────────────────────────────────────────
 
+let _byName = null;
+function byName(name) {
+  if (!_byName) _byName = new Map(getIngredientIndex().map(i => [i.name, i]));
+  return _byName.get(name) ?? null;
+}
+
+const MENTION_BASE = { exact: 0.95, stem: 0.93, bag: 0.92, squash: 0.9, typo: 0.8, repair: 0.85 };
+const COUNT_NOUNS = new Set(['piece', 'pieces', 'pc', 'pcs', 'ea', 'each', 'item', 'items']);
+const WHOLE_PHRASE_METHODS = new Set(['alias', 'exact', 'prefix', 'contains', 'alias+stripped', 'exact+stripped', 'prefix+stripped', 'contains+stripped']);
+// Trigram-Dice score of the whole phrase against a canonical name: ≥ GOOD is a near-identical spelling.
+const FUZZY_GOOD = 0.75;
+const FUZZY_OK = 0.6;
+const LEGACY_BASE = { alias: 0.95, exact: 0.95, prefix: 0.9, contains: 0.8, 'prefix-ambiguous': 0.6 };
+
+// main.js shows a deterministic result at or above SHOW_CONFIDENCE; abstentions are pinned below it.
+const SHOW_CONFIDENCE = 0.15;
+const ABSTAIN_CONFIDENCE = 0.1;
+
+/**
+ * parse(input) → { input, quantity, unit, ingredient, grams, confidence, abstain, signals, debug }
+ *
+ * The amount and the ingredient are located anywhere in the input (see extract.js), so typed lines
+ * ("1/2 c flour") and dictated ones ("um, flour, two no three cups") go through the same code.
+ *
+ * confidence describes the evidence, it is not a similarity score:
+ *   ≥ 0.85     a known name/alias sits next to an unambiguous amount
+ *   0.5–0.85   the same with one soft spot: a corrected typo, an implied "one", a misspelt unit, a
+ *              speech-recognition homophone, a repaired name
+ *   0.15–0.5   a plausible reading with unexplained words left over; shown, but worth a second opinion
+ *   < 0.15     abstain. `abstain` names the reason and nothing should be shown; ingredient / quantity /
+ *              unit still carry the best guess for debugging and for downstream models.
+ *
+ * abstain: null when an answer is offered, otherwise one of
+ *   'no-ingredient' | 'weak-match' | 'unexplained-modifier' | 'compound-ingredient' | 'unexplained-head' |
+ *   'ambiguous-ingredient' | 'multiple-ingredients' | 'unknown-unit' | 'no-quantity' | 'no-unit' |
+ *   'no-density' | 'low-confidence'
+ */
 export function parse(input) {
+  const x = extract(input);
+  const reasons = [];
+
+  // ── Ingredient ──
+  let ingredient = null; let method = 'none'; let conf = 0; let topCandidates = []; let evidence = 'none';
+  const M = x.mention;
+  const phrase = x.typedShape && x.typedPhrase != null ? x.typedPhrase : x.phrase;
+  let shownPhrase = phrase;
+  if (M) {
+    ingredient = byName(M.name);
+    method = `mention-${M.tier}`;
+    conf = MENTION_BASE[M.tier] - (M.tier === 'typo' ? 0.05 * (M.typos - 1) + (M.allTypo ? 0.1 : 0) : 0);
+    evidence = `m:${M.tier}`;
+    shownPhrase = x.mentionText || phrase;
+    const loose = x.before.length > 0 || x.after.length > 0;
+    if (loose && phrase) {
+      // Words next to the match are unaccounted for. Ask the whole-phrase resolver: if a name or alias
+      // explains the full phrase (prefix / contains / exact) that reading wins or confirms.
+      shownPhrase = phrase;
+      const L = resolveIngredient(phrase);
+      const whole = WHOLE_PHRASE_METHODS.has(L.method) && L.confidence >= 0.75;
+      if (L.ingredient && whole && L.ingredient.name === M.name) {
+        evidence += ':agree';
+      } else if (L.ingredient && whole) {
+        ingredient = L.ingredient; method = L.method; conf = LEGACY_BASE[L.method.replace(/\+.*/, '')] ?? 0.8; evidence = `l:${L.method}`;
+      } else if (x.glued || x.before.length) {
+        // Unexplained words in front of the match change what it is ("almond milk", "soy sauce"): abstain.
+        // The whole-phrase fuzzy reading is kept as the best guess, and shown when it is a near-identical spelling.
+        evidence += x.glued ? ':glued' : ':mod';
+        conf = ABSTAIN_CONFIDENCE; reasons.push(x.glued ? 'compound-ingredient' : 'unexplained-modifier');
+        const score = L.method === 'fuzzy' ? (L.topCandidates?.[0]?.score ?? 0) : 0;
+        if (L.ingredient && score >= FUZZY_GOOD) {
+          ingredient = L.ingredient; method = L.method; topCandidates = L.topCandidates ?? [];
+          evidence += ':fuzzy'; conf = 0.6; reasons.length = 0;
+        } else if (L.ingredient && L.method === 'fuzzy') {
+          ingredient = L.ingredient; method = L.method; topCandidates = L.topCandidates ?? []; evidence += ':lowfuzzy';
+        }
+      } else if (M.len === 1) {
+        // "almond extract", "chia pudding": English puts the head noun last, so a lone known word followed by
+        // an unexplained one is more likely the modifier of something we do not have.
+        evidence += ':trail1'; conf = ABSTAIN_CONFIDENCE; reasons.push('unexplained-head');
+      } else {
+        evidence += ':trail'; conf = Math.min(conf, 0.45);
+      }
+    }
+    if (x.orphan.length && !M.afterMeasure) { evidence += ':orphan'; conf = Math.min(conf, 0.6); }
+    if (M.ambiguous) { evidence += ':ambiguous'; conf = ABSTAIN_CONFIDENCE; reasons.push('ambiguous-ingredient'); }
+  } else if (phrase) {
+    const L = resolveIngredient(phrase);
+    ingredient = L.ingredient; method = L.method; topCandidates = L.topCandidates ?? [];
+    const base = L.method.replace(/\+.*/, '');
+    const extra = /\+(.*)/.exec(L.method)?.[1] ?? '';
+    evidence = `l:${base}${extra ? '+' : ''}`;
+    if (!ingredient) { conf = 0; reasons.push('no-ingredient'); }
+    else if (extra.includes('suffix')) { conf = ABSTAIN_CONFIDENCE; reasons.push('unexplained-modifier'); }
+    else if (base === 'fuzzy') {
+      const score = topCandidates[0]?.score ?? 0;
+      evidence += ':' + (Math.floor(score * 10) / 10).toFixed(1);
+      if (score >= FUZZY_GOOD) conf = 0.6; else if (score >= FUZZY_OK) conf = 0.4;
+      else { conf = ABSTAIN_CONFIDENCE; reasons.push('weak-match'); }
+    } else {
+      conf = (LEGACY_BASE[base] ?? 0.5) * (extra ? 0.95 : 1);
+      // a prefix / substring of a name is only evidence when there is enough of it ("soda", not "ap")
+      const letters = phrase.replace(/[^a-z]/g, '').length;
+      if (base !== 'alias' && base !== 'exact' && letters < 4) { conf = ABSTAIN_CONFIDENCE; reasons.push('weak-match'); }
+      else if (base === 'prefix-ambiguous') conf = Math.min(conf, 0.4);
+    }
+  } else {
+    reasons.push('no-ingredient');
+  }
+
+  // ── Amount ──
+  // "an egg": the article is the count for per-item ingredients
+  const quantity = x.quantity ?? (x.articleCount && ingredient?.perItem ? 1 : null);
+  const unitEntry = x.unit;
+  const unit = unitEntry?.canonical ?? null;
+  const unitMl = unitEntry?.ml ?? null;
+  const unitMassG = unitEntry?.massG ?? null;
+  // "four pieces" of a per-item ingredient, or its own count noun ("3 cloves" of "Garlic (cloves, …)"), is a count.
+  let unknownUnit = x.unknownUnit;
+  if (unknownUnit && ingredient?.perItem && x.unknownUnitWord) {
+    const w = x.unknownUnitWord.replace(/s$/, '');
+    if (COUNT_NOUNS.has(x.unknownUnitWord) || new RegExp(`\\b${w}s?\\b`).test(ingredient.nameLower)) unknownUnit = false;
+  }
+  const grams = ingredient && !unknownUnit ? computeGrams(quantity, unitMl, unitMassG, ingredient) : null;
+
+  let confidence = conf;
+  const flags = [];
+  if (x.typoUnit) { confidence *= 0.9; flags.push('typo-unit'); }
+  if (x.implicitOne) { confidence *= 0.85; flags.push('implicit-one'); }
+  if (x.homophone) { confidence *= 0.9; flags.push('homophone'); }
+  // Two different ingredients each attached to an amount ("2 cups flour and 1 cup sugar") is not one conversion.
+  if (x.rivals > 0) { confidence = Math.min(confidence, ABSTAIN_CONFIDENCE); flags.push('rivals'); reasons.unshift('multiple-ingredients'); }
+  if (unknownUnit) reasons.push('unknown-unit');
+  else if (quantity === null) reasons.push('no-quantity');
+  else if (unit === null && ingredient && !ingredient.perItem) reasons.push('no-unit');
+  else if (grams === null && ingredient) reasons.push('no-density');
+  if (quantity === null) confidence *= 0.5;
+  // unitless is fine for per-item ingredients; penalise only for volume/mass ingredients
+  if (unit === null && !ingredient?.perItem) confidence *= 0.6;
+  if (grams === null) confidence *= 0.3;
+  confidence = Math.round(confidence * 100) / 100;
+
+  const abstain = grams === null || confidence < SHOW_CONFIDENCE ? (reasons[0] ?? 'low-confidence') : null;
+
+  return {
+    input,
+    quantity,
+    unit,
+    ingredient: ingredient?.name ?? null,
+    grams,
+    confidence,
+    abstain,
+    // Evidence behind the confidence, for a learned router. All fields are cheap, deterministic features.
+    signals: {
+      evidence,                              // e.g. 'm:exact', 'm:typo', 'm:exact:mod', 'l:fuzzy:0.4'
+      flags,                                 // 'typo-unit' | 'implicit-one' | 'homophone' | 'rivals'
+      matchTier: M ? M.tier : null,          // exact | stem | bag | squash | typo | repair, null = whole-phrase fallback
+      unexplainedBefore: x.before.length,    // unknown words in front of the matched name
+      unexplainedAfter: x.after.length,      // unknown words right behind it
+      unknownAfterAmount: x.orphan.length,   // unknown words where the ingredient was expected
+      rivals: x.rivals,                      // other ingredients that also sit next to an amount
+      measures: x.measureCount,              // amounts mentioned (after merging "1 cup plus 2 tbsp")
+      corrected: x.signals.includes('correction'),
+      typedShape: x.typedShape,              // "<amount> <ingredient>" with nothing else
+      tokens: x.tokens,
+    },
+    debug: {
+      normalized: [quantity != null ? Math.round(quantity * 10000) / 10000 : null, unit, shownPhrase].filter(v => v != null && v !== '').join(' '),
+      normalizeSteps: x.signals,
+      ingredientPhrase: shownPhrase,
+      method,
+      evidence,
+      topCandidates,
+      unitMl,
+      unitMassG,
+      sourceRow: ingredient
+        ? { name: ingredient.name, grams: ingredient.grams, volume: ingredient.volume }
+        : null,
+    },
+  };
+}
+
+// ─── Original positional parser (kept as a reference and for comparison) ─────
+
+export function parseLegacy(input) {
   const { text: normalized, steps: normalizeSteps } = normalize(input);
   const { quantity, unit, unitMl, unitMassG, ingredientPhrase } = tokenize(normalized);
 

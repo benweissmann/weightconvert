@@ -180,7 +180,10 @@ function showState(name, failedResult) {
     const el = stateError.querySelector('.error-message')
     const phrase = failedResult.debug?.ingredientPhrase
     const det = phrase ? resolveIngredient(phrase) : null
-    if (det?.ingredient) {
+    if (failedResult.grams != null && failedResult.abstain && phrase) {
+      // The parser has a guess but declined to show it (unknown or ambiguous ingredient).
+      el.innerHTML = `Not sure what <em>${escHtml(phrase)}</em> is`
+    } else if (det?.ingredient) {
       el.innerHTML = `Couldn't compute weight —<br/><em>${escHtml(det.ingredient.name)}</em> has no volume data`
     } else if (phrase) {
       el.innerHTML = `Couldn't parse <em>${escHtml(phrase)}</em>`
