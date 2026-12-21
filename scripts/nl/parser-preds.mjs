@@ -11,7 +11,7 @@ for (const line of readFileSync(process.argv[2], 'utf8').split('\n').filter(Bool
   const r = parse(row.input);
   const shown = r.grams != null && r.confidence >= 0.15;
   console.log(JSON.stringify({
-    id: row.id, ingredient: r.ingredient ?? null, quantity: r.quantity ?? null,
+    id: row.id, input: row.input, ingredient: r.ingredient ?? null, quantity: r.quantity ?? null,
     unit: r.unit == null ? null : (unitCanon.get(r.unit) ?? r.unit), grams: r.grams ?? null,
     shown, conf: r.confidence ?? 0, steps: (r.debug?.normalizeSteps ?? []).length,
   }));

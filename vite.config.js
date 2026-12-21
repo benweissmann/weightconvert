@@ -1,11 +1,12 @@
 import { defineConfig } from 'vite'
 import path from 'path'
-import { copyFileSync, mkdirSync, readdirSync, existsSync, statSync, readFileSync } from 'fs'
+import { copyFileSync, cpSync, mkdirSync, readdirSync, existsSync, statSync, readFileSync } from 'fs'
 import { fileURLToPath } from 'url'
 
 const __dirname  = path.dirname(fileURLToPath(import.meta.url))
 const dataDir    = path.join(__dirname, 'data')
-const modelDir   = path.join(__dirname, 'finetune', 'mlc-model')
+// Encoder files: models/encoder/<version>/ (gitignored; see train/README or infra/RUNBOOK.md)
+const modelDir   = path.join(__dirname, 'models')
 const distData   = path.join(__dirname, 'dist', 'data')
 const distModel  = path.join(__dirname, 'dist', 'model')
 
@@ -16,7 +17,7 @@ function serveDir(localDir, urlPrefix) {
 
     // Check the file exists and is a regular file — never fall through to Vite
     // for paths under this prefix, since Vite's SPA catch-all returns index.html
-    // which web-llm then tries to JSON.parse, causing a confusing error.
+    // which the model loader would then try to parse, causing a confusing error.
     let isFile = false
     try { isFile = statSync(file).isFile() } catch {}
     if (!isFile) {
@@ -56,12 +57,8 @@ export default defineConfig({
       configureServer(server) {
         // Serve ../data/ at /data/
         server.middlewares.use('/data', serveDir(dataDir, '/data'))
-        // Serve finetune/mlc-model/ at /model/ and /model/resolve/main/
-        // (web-llm appends "resolve/main/" to non-HF URLs via cleanModelUrl)
-        server.middlewares.use('/model', (req, res, next) => {
-          req.url = req.url.replace(/^\/resolve\/main/, '')
-          serveDir(modelDir, '/model')(req, res, next)
-        })
+        // Serve models/ at /model/
+        server.middlewares.use('/model', serveDir(modelDir, '/model'))
       },
 
       closeBundle() {
@@ -77,10 +74,8 @@ export default defineConfig({
         // Copy model files to dist/model/ unless hosting on S3
         if (!process.env.VITE_MODEL_BASE_URL && existsSync(modelDir)) {
           mkdirSync(distModel, { recursive: true })
-          for (const f of readdirSync(modelDir)) {
-            copyFileSync(path.join(modelDir, f), path.join(distModel, f))
-          }
-          console.log(`Copied ${readdirSync(distModel).length} model files → dist/model/`)
+          cpSync(modelDir, distModel, { recursive: true })
+          console.log('Copied models/ → dist/model/')
         }
       },
     },

@@ -1,6 +1,6 @@
 # WeightConvert
 
-Converts ingredient quantities to grams. Two parsing pipelines: a fast deterministic parser and an in-browser fine-tuned language model.
+Converts ingredient quantities to grams, typed or spoken. A fast rule-based parser and an in-browser fine-tuned encoder (ettin-32m, 45 MB, ONNX on WASM) both read the input; a learned router picks one, or asks "did you mean" when neither is likely right.
 
 Weight data sourced from: https://www.kingarthurbaking.com/learn/ingredient-weight-chart
 
@@ -19,7 +19,7 @@ Requires Node ≥ 26, pnpm ≥ 11, Python ≥ 3.11.
 pnpm dev          # Vite dev server at http://localhost:5173
 ```
 
-Data files are served from `data/` at `/data/`, model files from `finetune/mlc-model/` at `/model/`.
+Data files are served from `data/` at `/data/`, model files from `models/` at `/model/`. The encoder lives in `models/encoder/<version>/` (`model.onnx`, `tokenizer.json`, `tokenizer_config.json`, `labels.json`); the version is set in `src/config.js`. Without it the app runs on the parser alone.
 
 ## Data pipeline
 
@@ -33,15 +33,20 @@ Data files are served from `data/` at `/data/`, model files from `finetune/mlc-m
 
 Run `pnpm eval` to score the deterministic parser against `data/eval.jsonl`.
 
-## Fine-tuning Pipeline B
+## Natural-language data, model and router
 
-```bash
-uv run python finetune/prepare_data.py   # convert to chat format
-uv run python finetune/train.py          # fine-tune SmolLM2-135M
-bash finetune/convert_to_mlc.sh          # convert to MLC for browser
-```
+| Step | Command | Output |
+|---|---|---|
+| Synthetic voice-style data | `scripts/nl/` (see `scripts/nl/prompts/`) | `data/nl/full/` |
+| Assemble splits | `node scripts/nl/assemble.mjs` | `data/nl/{train,calib,test}-synth.jsonl` |
+| Train on a GPU (AWS) | see [infra/RUNBOOK.md](infra/RUNBOOK.md) | `train/runs/<run>/` |
+| Shrink for the browser | `python train/shrink_onnx.py model.onnx model.small.onnx` | int8 embeddings + fp16 weights |
+| Fit the router | `python train/router.py ...` | `src/router-model.json` |
+| Score the whole app | `node scripts/nl/app-preds.mjs <labels> <model dir>` then `npm run eval:nl -- <labels> --preds ...` | |
 
-See [FINETUNE.md](docs/FINETUNE.md) for full instructions including model conversion prerequisites.
+`data/nl/test-synth.jsonl` (voice-style) and `data/eval.jsonl` (typed) are held out: never tune on them. Refit the router whenever the parser or the encoder changes.
+
+The older SmolLM2 pipeline (`finetune/`, [FINETUNE.md](docs/FINETUNE.md)) is no longer used by the app.
 
 ## Deployment
 
@@ -53,4 +58,4 @@ See [DEPLOY.md](docs/DEPLOY.md) for:
 - GitHub repo and Pages configuration
 - S3 CORS policy
 - Uploading updated data/model files
-- Deploying a new model version
+- Deploying a new model version (upload the encoder folder to `<VITE_MODEL_BASE_URL>/encoder/<version>/`)

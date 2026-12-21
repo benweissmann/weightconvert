@@ -50,11 +50,12 @@ def features(row, e, p, grams):
 
 
 def build(labels, enc, par, grams):
-    E = {x["id"]: x for x in enc}
-    P = {x["id"]: x for x in par}
+    key = lambda x: x.get("id") or x["input"]
+    E = {key(x): x for x in enc}
+    P = {key(x): x for x in par}
     X, y_enc, y_par, cand = [], [], [], []
     for r in labels:
-        e, p = E[r["id"]], P[r["id"]]
+        e, p = E[key(r)], P[key(r)]
         f, eg, pg = features(r, e, p, grams)
         X.append(f)
         # "right" means the shown answer is within 5%; an out-of-db row has no right answer to show
@@ -68,13 +69,15 @@ def fit(X, y):
     return LogisticRegression(C=1.0, max_iter=2000).fit(X, y)
 
 
-def decide(pe, pp, cand, thr):
-    """Return per row: 'enc' | 'par' | 'ask', and the chosen probability."""
+def decide(pe, pp, cand, thr, margin=0.0):
+    """Return per row: 'enc' | 'par' | 'ask', and the chosen probability.
+    The encoder overrides a parser answer only when it is more likely right by
+    `margin`; this protects inputs the parser already handles."""
     out = []
     for a, b, (eg, pg) in zip(pe, pp, cand):
         a = a if eg is not None else 0.0
         b = b if pg is not None else 0.0
-        src, prob = ("enc", a) if a >= b else ("par", b)
+        src, prob = ("enc", a) if a >= b + (margin if pg is not None else 0.0) else ("par", b)
         out.append((src if prob >= thr else "ask", prob))
     return out
 
@@ -90,14 +93,23 @@ def score(labels, choice, cand):
     in_db = sum(r.get("ingredient") is not None for r in labels)
     answered_right = sum(grams_ok(eg if s == "enc" else pg, r) for r, (s, _), (eg, pg) in zip(labels, choice, cand)
                          if s != "ask" and r.get("ingredient") is not None)
+    par_right = [grams_ok(pg, r) for r, (eg, pg) in zip(labels, cand)]
+    par_right = [ok and pg is not None for ok, (eg, pg) in zip(par_right, cand)]
+    reg_wrong = sum(pr and s != "ask" and not grams_ok(eg if s == "enc" else pg, r)
+                    for r, pr, (s, _), (eg, pg) in zip(labels, par_right, choice, cand))
+    reg_ask = sum(pr and s == "ask" for pr, (s, _) in zip(par_right, choice))
+    npr = max(sum(par_right), 1)
     return {"rows": n, "shown": shown, "coverage": round(shown / n, 4),
+            "parser_right": sum(par_right), "parser_right_now_wrong": reg_wrong,
+            "parser_right_now_wrong_rate": round(reg_wrong / npr, 4),
+            "parser_right_now_ask_rate": round(reg_ask / npr, 4),
             "precision": round(right / shown, 4) if shown else None,
             "wrong_shown_rate": round((shown - right) / n, 4),
             "in_db_answered_right": round(answered_right / in_db, 4),
             "by_source": {s: sum(c[0] == s for c in choice) for s in ("enc", "par", "ask")}}
 
 
-def pick_threshold(X, ye, yp, cand, labels, target, seed=13):
+def pick_threshold(X, ye, yp, cand, labels, target, max_regress, seed=13):
     """Cross-validated probabilities on calibration data, then the lowest threshold
     whose precision on shown answers reaches the target."""
     pe, pp = np.zeros(len(X)), np.zeros(len(X))
@@ -106,11 +118,15 @@ def pick_threshold(X, ye, yp, cand, labels, target, seed=13):
         pe[va] = fit(X[tr], ye[tr]).predict_proba(X[va])[:, 1]
         pp[va] = fit(X[tr], yp[tr]).predict_proba(X[va])[:, 1]
     curve = []
-    for thr in np.round(np.arange(0.30, 0.996, 0.005), 3):
-        s = score(labels, decide(pe, pp, cand, thr), cand)
-        curve.append({"threshold": float(thr), **{k: s[k] for k in ("coverage", "precision")}})
-    ok = [c for c in curve if c["precision"] is not None and c["precision"] >= target]
-    return (ok[0]["threshold"] if ok else curve[-1]["threshold"]), curve
+    for margin in (0.0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4):
+        for thr in np.round(np.arange(0.30, 0.996, 0.005), 3):
+            s = score(labels, decide(pe, pp, cand, thr, margin), cand)
+            curve.append({"threshold": float(thr), "margin": margin,
+                          **{k: s[k] for k in ("coverage", "precision", "parser_right_now_wrong_rate")}})
+    ok = [c for c in curve if c["precision"] is not None and c["precision"] >= target
+          and c["parser_right_now_wrong_rate"] <= max_regress]
+    best = max(ok, key=lambda c: (c["coverage"], -c["margin"])) if ok else curve[-1]
+    return best["threshold"], best["margin"], curve
 
 
 def main():
@@ -120,6 +136,10 @@ def main():
     ap.add_argument("--parser-calib", required=True)
     ap.add_argument("--parser-test", required=True)
     ap.add_argument("--target", type=float, default=0.99)
+    ap.add_argument("--max-regress", type=float, default=0.002,
+                    help="max share of parser-right inputs that may now show a wrong answer (on calibration data)")
+    ap.add_argument("--typed-enc", help="encoder preds on data/eval.jsonl (typed test set)")
+    ap.add_argument("--typed-parser", help="parser preds on data/eval.jsonl")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     grams = Grams()
@@ -128,16 +148,23 @@ def main():
     Xc, yec, ypc, cc = build(calib, read_jsonl(a.enc_calib), read_jsonl(a.parser_calib), grams)
     Xt, yet, ypt, ct = build(test, read_jsonl(a.enc_test), read_jsonl(a.parser_test), grams)
 
-    thr, curve = pick_threshold(Xc, yec, ypc, cc, calib, a.target)
+    thr, margin, curve = pick_threshold(Xc, yec, ypc, cc, calib, a.target, a.max_regress)
     me, mp = fit(Xc, yec), fit(Xc, ypc)
-    choice = decide(me.predict_proba(Xt)[:, 1], mp.predict_proba(Xt)[:, 1], ct, thr)
+    choice = decide(me.predict_proba(Xt)[:, 1], mp.predict_proba(Xt)[:, 1], ct, thr, margin)
     baselines = {
         "encoder_always": score(test, [("enc" if e is not None else "ask", 1) for e, _ in ct], ct),
         "parser_always": score(test, [("par" if p is not None else "ask", 1) for _, p in ct], ct),
     }
-    report = {"target_precision": a.target, "threshold": thr, "test": score(test, choice, ct),
-              "baselines_test": baselines, "calib_curve": curve[::10]}
-    model = {"features": FEATURES, "threshold": thr,
+    report = {"target_precision": a.target, "max_regress": a.max_regress, "threshold": thr, "margin": margin,
+              "test": score(test, choice, ct), "baselines_test": baselines}
+    if a.typed_enc:
+        typed = read_jsonl(DATA / "eval.jsonl")
+        Xy, _, _, cy = build(typed, read_jsonl(a.typed_enc), read_jsonl(a.typed_parser), grams)
+        ch = decide(me.predict_proba(Xy)[:, 1], mp.predict_proba(Xy)[:, 1], cy, thr, margin)
+        report["typed_eval"] = score(typed, ch, cy)
+        report["baselines_typed_eval"] = {
+            "parser_always": score(typed, [("par" if p is not None else "ask", 1) for _, p in cy], cy)}
+    model = {"features": FEATURES, "threshold": thr, "margin": margin,
              "encoder": {"coef": me.coef_[0].round(5).tolist(), "intercept": round(float(me.intercept_[0]), 5)},
              "parser": {"coef": mp.coef_[0].round(5).tolist(), "intercept": round(float(mp.intercept_[0]), 5)}}
     Path(a.out).write_text(json.dumps(model, indent=1) + "\n")

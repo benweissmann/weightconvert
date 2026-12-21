@@ -11,7 +11,7 @@ import numpy as np
 import onnxruntime as ort
 from transformers import AutoTokenizer
 
-from common import COUNT, NONE, geo_mean, load_splits, write_jsonl
+from common import COUNT, DATA, NONE, geo_mean, load_splits, read_jsonl, write_jsonl
 
 
 def softmax(x):
@@ -32,7 +32,7 @@ def main():
     tok = AutoTokenizer.from_pretrained(run / "tokenizer")
     so = ort.SessionOptions()
     sess = ort.InferenceSession(a.onnx, so, providers=["CPUExecutionProvider"])
-    rows = load_splits()[a.split]
+    rows = read_jsonl(DATA / "eval.jsonl") if a.split == "eval" else load_splits()[a.split]
     out = []
     t0 = time.time()
     for s in range(0, len(rows), a.bs):
@@ -46,7 +46,7 @@ def main():
             ing, unit, q = lab["ingredient"][ii], lab["unit"][iu], lab["quantity"][iq]
             shown = ing != NONE and unit != NONE and q != NONE
             p = [float(li[j][ii]), float(lu[j][iu]), float(lq[j][iq])]
-            out.append({"id": r["id"], "ingredient": ing if shown else None, "quantity": float(q) if shown else None,
+            out.append({"id": r.get("id"), "input": r["input"], "ingredient": ing if shown else None, "quantity": float(q) if shown else None,
                         "unit": None if (not shown or unit == COUNT) else unit, "shown": shown,
                         "conf": round(geo_mean(p), 5), "p": [round(x, 5) for x in p]})
     write_jsonl(a.out, out)

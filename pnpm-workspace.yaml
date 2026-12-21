@@ -1,5 +1,9 @@
 packages:
   - .
 
+allowBuilds:
+  onnxruntime-node: false
+  protobufjs: false
+
 settings:
   minimum-release-age: "5 days"
