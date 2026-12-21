@@ -21,6 +21,8 @@ jobs:
   # job must not set an environment. Keeps the current and previous model releases.
   publish-model:
     runs-on: ubuntu-latest
+    # While the model is switched off, a publishing problem must not block site deploys.
+    continue-on-error: ${{ vars.VITE_MODEL_ENABLED != 'true' }}
     permissions:
       contents: write   # prune old model releases
       id-token: write   # OIDC for the AWS role
@@ -102,14 +104,16 @@ jobs:
         run: |
           url="$PUBLIC_URL/$MODEL_PREFIX/$VERSION/model.onnx"
           for i in 1 2 3 4 5 6; do
-            headers=$(curl -sSI -H "Origin: $SITE_ORIGIN" "$url" || true)
-            grep -q '^HTTP/[0-9.]* 200' <<<"$headers" && break; sleep 20
+            # A ranged GET, as the browser's fetch does (HEAD may get no CORS headers).
+            headers=$(curl -sS -r 0-0 -D - -o /dev/null -H "Origin: $SITE_ORIGIN" "$url" || true)
+            grep -qE '^HTTP/[0-9.]+ 20[06]' <<<"$headers" && break; sleep 20
           done
           echo "$headers"
-          grep -q '^HTTP/[0-9.]* 200' <<<"$headers" || { echo "model.onnx is not served at $url"; exit 1; }
+          grep -qE '^HTTP/[0-9.]+ 20[06]' <<<"$headers" || { echo "model.onnx is not served at $url"; exit 1; }
           grep -qi '^access-control-allow-origin:' <<<"$headers" || { echo "no CORS header for $SITE_ORIGIN on $url"; exit 1; }
 
       - name: Prune old model releases (keep the current and the previous one)
+        continue-on-error: true   # housekeeping must not block the site deploy
         run: |
           gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
             --jq '[.[] | select(.tag_name | startswith("model-"))] | sort_by(.created_at) | reverse | .[].tag_name' > tags.txt

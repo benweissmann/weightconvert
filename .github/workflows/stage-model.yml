@@ -10,7 +10,8 @@ on:
     branches: ['model-staging/**']
 
 permissions:
-  contents: write
+  contents: write   # create the release, delete the staging branch
+  actions: write    # re-run the deploy so a waiting version bump goes live
 
 defaults:
   run:
@@ -33,8 +34,8 @@ jobs:
       - name: Create the release
         run: |
           if gh release view "model-$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            echo "model-$VERSION already exists; releases are immutable, nothing to do"
-            exit 0
+            echo "model-$VERSION already exists and releases are immutable: stage a new version name"
+            exit 1
           fi
           scripts/package-model.sh "models/encoder/$VERSION" "$VERSION"
           # Tag main, not this branch: the branch is deleted next.
@@ -46,3 +47,6 @@ jobs:
       - name: Delete the staging branch
         if: always()
         run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME"
+
+      - name: Deploy, in case main already asks for this version
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main
