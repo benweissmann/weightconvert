@@ -925,6 +925,10 @@ function findMentions(T, free, inMeasure, s) {
 
 // ─── Main ────────────────────────────────────────────────────────────────────
 
+// Index of the word in front of a mention, skipping one size word ("a jumbo egg").
+const SIZE_WORDS = set(`jumbo xl large lg medium med small sm`);
+const articleBefore = (T, start) => (SIZE_WORDS.has(T[start - 1]?.w) ? start - 2 : start - 1);
+
 export function extract(input) {
   const tk = tokenize(input);
   const s = tk.s;
@@ -1611,7 +1615,7 @@ export function extract(input) {
     homophone: !!state.group?.homophone,
     measureCount: fullMeasures.length,
     restated: groups.filter(g => g.role === 'restated').map(g => ({ qty: g.qty, unit: g.unit })),   // "(about 2 cups)"
-    articleCount: !!chosen && state.qty == null && !fullMeasures.length && (chosen.words?.[0] === 'an' || chosen.words?.[0] === 'a' || /^(a|an)$/.test(T[chosen.start - 1]?.w ?? '')),
+    articleCount: !!chosen && state.qty == null && !fullMeasures.length && (chosen.words?.[0] === 'an' || chosen.words?.[0] === 'a' || /^(a|an)$/.test(T[articleBefore(T, chosen.start)]?.w ?? '')),
     mention: chosen,                       // { name, tier, typos, afterMeasure, beforeMeasure, prep } or null
     mentionText: chosen ? (chosen.tier === 'repair' ? chosen.words.join(' ') : s.slice(T[chosen.start].s, T[chosen.end - 1].e).toLowerCase()) : '',
     rivals,
