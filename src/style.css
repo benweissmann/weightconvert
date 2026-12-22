@@ -30,6 +30,7 @@ body {
   color: var(--ink);
   font-family: var(--font-ui);
   font-weight: 300;
+  font-variant-numeric: lining-nums;   /* the display font's default 1 looks like a capital I */
 }
 
 /* ─── App shell ────────────────────────────────────────────────────────────── */
@@ -243,7 +244,6 @@ body {
   line-height: 1.35;
   color: var(--ink);
   text-wrap: balance;
-  font-variant-numeric: lining-nums;
 }
 .sentence s {
   color: var(--ink-muted);
