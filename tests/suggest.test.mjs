@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { ingredients, units, aliases, byName } from '../scripts/nl/label.mjs'
 import { loadData, parse } from '../src/pipeline-a.js'
 import { parserView, unitTable } from '../src/router.js'
-import { suggest, plainAmount, spellingIndex, mergeSame, ambiguousFor, bestCorrection, foodWords, niceNumber, sound } from '../src/suggest.js'
+import { suggest, plainAmount, spellingIndex, mergeSame, ambiguousFor, bestCorrection, foodWords, niceNumber, sound, unitSlip, properName } from '../src/suggest.js'
 import table from '../data/ambiguous.json' with { type: 'json' }
 
 loadData(ingredients, units, aliases)
@@ -105,11 +105,42 @@ test('coarse salt is a question even when the model answers table salt', () => {
   assert.deepEqual(suggest('1 tbsp coarse salt', parse('1 tbsp coarse salt'), e, e, ctx).suggest.options.map(o => Math.round(o.grams)), [8, 16])
 })
 
+test('a misspelt unit is not part of the food', () => {
+  for (const unit of ['stikz', 'cuup', 'tabelspon', 'teespoon', 'ounzes', 'pownds', 'kilo gramz', 'table spoonz']) {
+    for (const of of [' ', ' of ']) {
+      for (const food of ['butter', 'flour', 'honey', 'sugar', 'brown sugar', 'oats', 'milk']) {
+        const line = `2 ${unit}${of}${food}`
+        assert.notEqual(ask(line).suggest?.kind, 'correction', line)
+        assert.notEqual(ask(line, { ...enc(food === 'butter' ? 'Butter' : 'Honey', 0.9), unit: 'stick' }).suggest?.kind, 'correction', line)
+      }
+    }
+  }
+  assert.deepEqual(unitSlip('2 stikz of butter', units, ctx.index), ['stikz'])
+  assert.deepEqual(unitSlip('2 kilo gramz flour', units, ctx.index), ['kilo', 'gramz'])
+  // foods that look like units, and lines that have a unit
+  for (const line of ['2 cans', '1 cup cupz', '3 plums sliced', '2 cloves garlic', '1 cup of crean', '2 limes juiced']) assert.deepEqual(unitSlip(line, units, ctx.index), [], line)
+  // the food is still corrected
+  const line = '2 stikz of buttr', model = { ...enc('Butter', 0.95), quantity: 2, unit: 'stick', grams: 226 }
+  const r = suggest(line, parse(line), model, model, ctx)
+  assert.equal(r.suggest.phrase, 'buttr'); assert.equal(r.suggest.options[0].label, 'butter')
+})
+test('a unit that nobody could read is not dropped', () => {
+  for (const line of ['2 cuup egs', '2 cuup of bananna']) assert.equal(ask(line).suggest, null, line)
+})
+test('a correction adds no word that was not said', () => {
+  const name = (phrase, ingredient, text) => properName(phrase, { ingredient, text }, ctx.index)
+  assert.equal(name('buttr', 'Butter', 'sweet butter'), 'butter')
+  assert.equal(name('hunny', 'Honey', 'pure honey'), 'honey')
+  assert.equal(name('butter', 'Butter', 'sweet butter'), null)
+  assert.equal(name('sweat butter', 'Butter', 'sweet butter'), 'sweet butter')
+  assert.equal(ask('1 cup flor').suggest.options[0].label, 'flour')          // not "00 flour"
+  assert.equal(ask('2 cups gram flor').suggest, null)                        // chickpea flour, or grams?
+})
 test('corrections', () => {
   for (const [line, ingredient, word, model] of [
     ['1 cup shugar', 'Sugar (granulated white)', 'sugar', enc('Sugar (granulated white)', 0.98)],
-    ['1 cup semi leena', 'Semolina Flour', 'semolina flour', null],            // certain enough without the model
-    ['1 cup semi leena', 'Semolina Flour', 'semolina flour', enc('Nutella', 0.4)],   // and against its guess
+    ['1 cup semi leena', 'Semolina Flour', 'semolina', null],            // certain enough without the model
+    ['1 cup semi leena', 'Semolina Flour', 'semolina', enc('Nutella', 0.4)],   // and against its guess
   ]) {
     const r = ask(line, model)
     assert.equal(r.suggest?.kind, 'correction', line)

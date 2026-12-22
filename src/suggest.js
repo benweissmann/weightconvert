@@ -160,7 +160,8 @@ export function spellingIndex(ingredients, aliases) {
   const out = [], seen = new Set()
   const add = (text, ingredient) => {
     const f = formOf(text)
-    if (f.flat.length < 3 || seen.has(f.flat)) return
+    // letters only are compared, so "00 flour" would take the place of "flour"
+    if (f.flat.length < 3 || seen.has(f.flat) || /\d/.test(text.split('(')[0])) return
     seen.add(f.flat); out.push({ text, ingredient, ...f })
   }
   for (const [a, name] of Object.entries(aliases)) add(a, name)
@@ -187,6 +188,22 @@ export function foodWords(text, units) {
   const amounts = out.filter(isUnit)
   const left = out.filter(w => !isUnit(w) || amounts.indexOf(w) > 1)
   return left.join(' ')
+}
+
+// A misspelt unit is not a food word: "stikz" in "2 stikz of butter", "table spoonz" in "2 table spoonz honey". It
+// stands next to the number (or in front of the food: "a cuup of flour"), no other unit is there, more words follow,
+// and it looks or sounds like the unit that the model read, or very much like any unit. Returns its words.
+export function unitSlip(text, units, index, unit = null) {
+  const words = foodWords(text, units).split(' ')
+  if (words.length < 2 || wordsOf(digits(text)).some(w => units.lookup[w])) return []
+  const names = Object.keys(units.lookup).filter(u => u.length >= 3)
+  const at = Math.max(0, words.indexOf(/\d\s*-?\s*([a-z]+)/.exec(digits(text))?.[1]))
+  const pair = words.slice(at, at + 2)
+  if (words.length > 2 && names.some(u => u.length >= 6 && similar(pair.join(''), u) >= 0.8)) return pair
+  const word = words[at]
+  if (word.length < 3 || index.known(singular(word)) || OTHER_FOODS.has(singular(word)) || DESCRIPTORS.has(word)) return []
+  const near = u => Math.max(similar(word, u), similar(sound(word), sound(u)))
+  return names.some(u => near(u) >= (units.lookup[u].canonical === unit ? 0.6 : 0.75)) ? [word] : []
 }
 
 // The best entry for a misheard or misspelt phrase, with the evidence for it.
@@ -250,12 +267,32 @@ function respells(phrase, fixed) {
   return said.some(w => !entry.includes(w)) && entry.some(w => !said.includes(w))
 }
 
+// Does the entry hold a word that nothing on the line stands for? "sweet butter" does, for "buttr".
+function adds(phrase, fixed) {
+  const parts = t => wordsOf(t).filter(w => !NOISE.has(w)).flatMap(w => w.split('-')).map(w => singular(w.replace(/[^a-z0-9]/g, ''))).filter(Boolean)
+  const said = parts(phrase), entry = parts(fixed)
+  const left = said.filter(w => !entry.includes(w) && !DESCRIPTORS.has(w))
+  const heard = [...left, left.join('')]          // "semi leena" together stand for "semolina"
+  const like = (a, b) => Math.max(similar(a, b), similar(sound(a), sound(b))) >= 0.6
+  return entry.some(e => !said.includes(e) && !heard.some(w => w && like(w, e)))
+}
+
+// What to call the entry in a correction: the spelling that matched, unless it adds a word; then the closest one that
+// does not ("semolina", not "semolina flour", for "semi leena"), or else the entry's own name. Null when nothing was misspelt.
+export function properName(phrase, c, index) {
+  const matched = index.clean(c)
+  if (!respells(phrase, matched)) return null
+  if (!adds(phrase, matched)) return matched
+  const f = formOf(phrase)
+  const names = [...new Set(index.filter(e => e.ingredient === c.ingredient).map(index.clean))].filter(n => respells(phrase, n))
+  const close = n => { const e = formOf(n); return similar(f.flat, e.flat) + similar(f.sound, e.sound) }
+  const own = c.ingredient.split(/ ?[(;,]/)[0].toLowerCase()
+  return names.filter(n => !adds(phrase, n)).sort((a, b) => close(b) - close(a))[0] ?? (names.includes(own) ? own : null)
+}
+
 // May the line be a slip for this entry? A word of it is respelt, and nothing on the line names another food or
 // rules the entry out.
-function explains(text, c, ctx) {
-  const line = foodWords(text, ctx.units)
-  return !NEGATED.test(text) && !namesAnother(line, c, ctx.index) && respells(line, ctx.index.clean(c)) && respells(line, c.text)
-}
+const explains = (text, line, c, index) => !NEGATED.test(text) && !namesAnother(line, c, index) && respells(line, c.text)
 
 // A slip changes letters; when much more than that differs, the line said something the corrected word does not
 // ("part skim ricotta" is not "cheese").
@@ -268,7 +305,9 @@ const sameWords = (a, b) => { const x = formOf(a), y = formOf(b); return Math.ma
 // Returns { suggest, settled }: at most one of the two is set.
 export function suggest(text, result, shown, enc, ctx) {
   const none = { suggest: null, settled: null }
-  const phrase = result.debug?.ingredientPhrase ?? ''
+  const slip = unitSlip(text, ctx.units, ctx.index, enc?.unit)
+  const foodOnly = s => s.split(' ').filter(w => !slip.includes(w.toLowerCase())).join(' ')
+  const phrase = foodOnly(result.debug?.ingredientPhrase ?? ''), line = foodOnly(foodWords(text, ctx.units))
   const canonical = u => u == null ? null : ctx.units.lookup[u]?.canonical ?? u
   const grams = (ingredient, q, u) => gramsFor(ctx.byName.get(ingredient), q, u, ctx.unitsByCanonical, text)
   if (result.abstain === 'multiple-ingredients' || !plainAmount(text)) return none
@@ -277,7 +316,8 @@ export function suggest(text, result, shown, enc, ctx) {
   const sureAmount = enc && enc.p[1] >= SURE && enc.p[2] >= SURE
   const quantity = shown?.quantity ?? result.quantity ?? (sureAmount ? enc.rawQuantity : null) ?? null
   const unit = shown ? canonical(shown.unit) : result.quantity != null ? canonical(result.unit) : enc?.rawUnit ?? null
-  if (quantity == null) return none
+  // a misspelt unit that nobody read: "2 cuup egs" is not two eggs
+  if (quantity == null || (slip.length && unit == null)) return none
   const fromModel = shown && enc && shown === enc && result.abstain != null
 
   // food
@@ -312,7 +352,7 @@ export function suggest(text, result, shown, enc, ctx) {
   const respelt = fromModel || shown && enc && String(result.signals?.evidence ?? '').endsWith(':shortfix') && shown.ingredient === result.ingredient
     && !(enc.ingredient === shown.ingredient && enc.p[0] >= SURE)
   if (shown && !respelt) return ambiguousAfterTypo() ?? none
-  const c = bestCorrection(foodWords(text, ctx.units), enc, ctx.index)
+  const c = bestCorrection(line, enc, ctx.index)
   if (!c) return none
   // Spelt as we know it, so there is nothing to correct. The router doubted a line the parser read letter for
   // letter: the parser's reading stands. Otherwise the line says more than the name ("ground ginger").
@@ -321,22 +361,23 @@ export function suggest(text, result, shown, enc, ctx) {
     return literal ? { suggest: null, settled: { ingredient: result.ingredient, quantity: result.quantity, unit: canonical(result.unit), grams: result.grams, also: [] } } : none
   }
   if (fromModel && c.spelling === 1) return none
-  const line = foodWords(text, ctx.units)
-  const fixed = ctx.index.clean(c)
-  if (respelt && !fromModel ? !respells(line, fixed) || !respells(line, c.text) : !explains(text, c, ctx)) return none
+  const fixed = properName(line, c, ctx.index)
+  if (!fixed || (respelt && !fromModel ? !respells(line, c.text) : !explains(text, line, c, ctx.index))) return none
+  // "gram flor": a unit word that is part of another food's name
+  if (wordsOf(text).some(w => ctx.units.lookup[w] && ctx.index.some(e => e.text === `${w} ${fixed}` && e.ingredient !== c.ingredient))) return none
   if (respelt ? c.ingredient !== shown.ingredient : !likely(c, !!enc)) return none
-  const again = sameWords(fixed, foodWords(text, ctx.units)) && ambiguousFor(fixed, `${fixed} ${text}`)
+  const again = sameWords(fixed, line) && ambiguousFor(fixed, `${fixed} ${text}`)
   if (again) { const r = ask(again, fixed); if (r?.suggest) return r }
   const g = respelt ? shown.grams : grams(c.ingredient, quantity, unit)
   if (g == null || g > MAX_GRAMS) return none
-  return { suggest: { kind: 'correction', phrase: foodWords(text, ctx.units) || phrase, options: [{ ingredient: c.ingredient, quantity, unit, grams: g, label: fixed, also: [] }] }, settled: null }
+  return { suggest: { kind: 'correction', phrase: line || phrase, options: [{ ingredient: c.ingredient, quantity, unit, grams: g, label: fixed, also: [] }] }, settled: null }
 
   // The parser quietly read a slip in an ambiguous word ("hazlenusts", "cherrys"), or knows it as an alias.
   function ambiguousAfterTypo() {
     const known = ctx.index.clean({ text: phrase, ingredient: shown.ingredient })
     let fixed = known !== phrase.toLowerCase() ? known : null
     if (!fixed && /typo|repair|fuzzy/.test(`${result.signals?.matchTier} ${result.signals?.evidence}`)) {
-      const c = bestCorrection(foodWords(text, ctx.units), enc, ctx.index)
+      const c = bestCorrection(line, enc, ctx.index)
       if (c?.ingredient === shown.ingredient) fixed = ctx.index.clean(c)
     }
     const list = fixed && sameWords(fixed, phrase) ? ambiguousFor(fixed, `${fixed} ${text}`) : null
