@@ -291,7 +291,7 @@ function renderReading() {
   const names = x => food.kind === 'correction' ? x.ingredient : [x.label, ...x.also.map(a => a.label)].join('; ')
   readingMenu.innerHTML = listed === 'amount'
     ? amount.options.map((x, i) => row(`data-row="${i}" aria-pressed="${i === chosenAmount}"`, x.label + (x.middle ? ', the middle' : ''), inUse(undefined, x).grams)).join('') + row('data-row="reject"', 'Something else')
-    : food.options.map((x, i) => row(`data-row="${i}" aria-pressed="${i === chosen}"`, names(x), inUse(x).grams)).join('')
+    : food.options.map((x, i) => row(`data-row="${i}" aria-pressed="${i === chosen}"`, names(x), hold ? null : inUse(x).grams)).join('')
       + (food.kind === 'correction' ? row('data-row="reject"', 'Not that, let me fix it') : '')
   ingredientEl.hidden = parseTokens.hidden = true
   sentence.hidden = weighedAs.hidden = false

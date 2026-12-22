@@ -39,16 +39,17 @@ const PATTERNS = [
   // "2 half cups": that many halves, or a lost "and a".
   ['([2-9]) half', ([, n], u) => u === 'cup' && ['several', times(+n, 0.5, u), option(+n + 0.5, u)]],
   // "2 or 3 cups", "2-3 cups": a range, weighed at its middle; "2-8 oz" and "2-3 oz packages" may also be that
-  // many packages.
+  // many packages, and "1 to 14 cups" is an odd range.
   [`${NUM} ?(-|to|or) ?${NUM}`, ([, from, dash, to], u, word, pack) => {
     if (/^\d\d+\//.test(to)) return null                         // "1 to 11/2 cups"
     const a = value(from), b = value(to)
     if (!(b > a) || a <= 0) return null                         // "1-1/2 cups" is one and a half
-    const far = b > 2 * a, both = [times(a, b, u), middle(a, b, u)]
-    if (WEIGHT.includes(u) && (pack === 'several' || far && (pack || dash === '-'))) return ['hold', ...(far ? both : both.reverse())]
-    return ['several', middle(a, b, u), option(a, u), option(b, u)]
+    const far = b > 2 * a, both = [times(a, b, u), middle(a, b, u)], range = [middle(a, b, u), option(a, u), option(b, u)]
+    if (SPOON_OR_CUP.includes(u)) return [far && b >= 12 ? 'hold' : 'several', ...range]
+    if (pack === 'several' || pack && a < 5 || far && dash === '-') return ['hold', ...(far ? both : both.reverse())]
+    return ['several', ...range]
   }],
-  // "2 8 oz": two of 8 oz, when the count is small and the second number much larger; otherwise it may be a range
+  // "2 8 oz": two of 8 oz, when the count is up to 4 and the second number much larger; otherwise it may be a range
   // ("10 12 oz"), 2½ oz ("2 12 oz"), 1.5 g ("1 5 g"), or a number in thousands ("1 500 g").
   [`(\\d+) (\\d+|\\d*\\.\\d+)`, ([, count, size], u, word, pack) => {
     const n = +count, each = +size
@@ -59,18 +60,20 @@ const PATTERNS = [
     if (u === 'ounce' && slash && each > 2 * n) return ['hold', times(n, each, u), option(n + value(slash), u)]
     if (point && each > 2 * n) return ['hold', times(n, each, u), option(+`${n}.${size}`, u)]
     if (each < 1) return ['hold', times(n, each, u), option(n + each, u)]
-    if (each > 2 * n) return ['several', times(n, each, u), option(each, u)]
+    if (n <= 4 && each > 2 * n) return ['several', times(n, each, u), option(each, u)]
     return each > n && ['hold', middle(n, each, u), times(n, each, u), option(each, u)]
   }],
 ]
 
 export function unclearAmount(text, units) {
   const t = digits(String(text).replace(/[‐-―]/g, '-'), true).trim()
-  // The amount opens the line, but for words like "about", or closes it: "flour type 55 500 g" is no 55 packages.
+  // The amount opens the line, but for words like "about", or closes it. Two loose numbers have to open it: the first
+  // may belong to the food ("flour type 55 500 g", "flour no 1 12 cups").
   const opens = before => before.split(' ').every(w => !w || NOISE.has(w))
   // "2 spoons of honey": tablespoons, or teaspoons.
+  const goesOn = rest => /^ *(?:and|or|plus|minus)\b/.test(rest)          // "2-3 cups plus a tablespoon"
   const spoon = new RegExp(`^(\\D*?)(?<![\\w./])(?:${NUM}|an?) (?:spoons?|spoonfuls?|spoonsful)\\b(?= )(\\D*)$`).exec(t)
-  if (spoon && opens(spoon[1]) && !/\b(?:tea|table|dessert|heap\w*|level|round\w*|tsp|tbsp|teaspoons?|tablespoons?)\b/.test(t)) {
+  if (spoon && opens(spoon[1]) && !goesOn(spoon[3]) && !/\b(?:tea|table|dessert|heap\w*|level|round\w*|tsp|tbsp|teaspoons?|tablespoons?)\b/.test(t)) {
     const n = spoon[2] ? value(spoon[2]) : 1
     return build('several', [option(n, 'tablespoon'), option(n, 'teaspoon')], t.slice(spoon[1].length, t.length - spoon[3].length), spoon[1], 'tbsp', spoon[3])
   }
@@ -78,7 +81,7 @@ export function unclearAmount(text, units) {
     const m = new RegExp(`^(\\D*?)(?<![\\w./-])(${pattern}) ?-?([a-z]+)\\b\\.?(\\D*)$`).exec(t)
     if (!m) continue
     const word = m[m.length - 2], rest = m[m.length - 1], unit = units.lookup[word]?.canonical
-    if (!unit || !(opens(m[1]) || (!rest.trim() && !/oz|ounce|\bg|gram/.test(word))) || /^ *(?:and|or|plus|minus)\b/.test(rest)) continue
+    if (!unit || !(opens(m[1]) || (!rest.trim() && !/^\d+ [\d.]+$/.test(m[2]))) || goesOn(rest)) continue
     const next = /^ *([a-z]+)/.exec(rest)?.[1] ?? '', one = next.replace(/(?<=x|ss)es$|s$/, '')
     const pack = PACKAGES.has(one) ? next === one ? 'one' : 'several' : null
     const found = read(m.slice(2), unit, word, pack)
