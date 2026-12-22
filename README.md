@@ -19,7 +19,7 @@ Requires Node ≥ 26, pnpm ≥ 11, Python ≥ 3.11.
 pnpm dev          # Vite dev server at http://localhost:5173
 ```
 
-Data files are served from `data/` at `/data/`, model files from `models/` at `/model/`. The encoder lives in `models/encoder/<version>/` (`model.onnx`, `tokenizer.json`, `tokenizer_config.json`, `labels.json`); the version is set in `src/config.js`. Without it the app runs on the parser alone.
+The files in `data/` are built into the bundle; model files are served from `models/` at `/model/`. The encoder lives in `models/encoder/<version>/` (`model.onnx`, `tokenizer.json`, `tokenizer_config.json`, `labels.json`); the version is set in `src/config.js`. Without it the app runs on the parser alone.
 
 ## Data pipeline
 
@@ -52,10 +52,10 @@ The older SmolLM2 pipeline (`finetune/`, [FINETUNE.md](docs/FINETUNE.md)) is no 
 
 Push to `main` → GitHub Actions builds and deploys to [convert.fuzzy.codes](https://convert.fuzzy.codes).
 
-Data and model files are served from S3 separately from the Pages bundle.
+The ingredient data is built into the site; model files are served from S3.
 
 See [DEPLOY.md](docs/DEPLOY.md) for:
 - GitHub repo and Pages configuration
 - S3 CORS policy
-- Uploading updated data/model files
+- Uploading updated model files
 - Deploying a new model version (upload the encoder folder to `<VITE_MODEL_BASE_URL>/encoder/<version>/`)
