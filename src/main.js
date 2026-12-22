@@ -207,13 +207,9 @@ function showReading(suggest, source, speak, text) {
   if (speak) sayAnswer(words)
 }
 
-const SPOKEN = { 'fl oz': 'fluid ounce', oz: 'ounce', lb: 'pound', tbsp: 'tablespoon', tsp: 'teaspoon', g: 'gram', kg: 'kilogram', ml: 'milliliter' }
-function readingAloud({ kind, options, phrase, struck }, i = 0) {
-  const o = options[i]
-  const grams = `${speakable(o.grams)} grams`
-  const label = o.label.replace('×', 'times').replace('–', ' to ').replace(/(\S+) (fl oz|oz|lb|tbsp|tsp|kg|g|ml)\b/g,
-    (m, n, u) => `${n} ${SPOKEN[u]}${/^(1|[⅛¼⅓⅜½⅔⅝¾⅞])$/.test(n) ? '' : 's'}`)
-  return kind === 'correction' ? `${grams} of ${label}` : `${grams}, for ${label}${struck ? ` of ${phrase}` : ''}`
+function readingAloud({ kind, options }, i = 0) {
+  const { grams, label } = options[i]
+  return `${speakable(grams)} grams${kind === 'correction' ? ' of' : ', for'} ${label}`
 }
 
 function renderReading() {
@@ -226,7 +222,6 @@ function renderReading() {
   const word = `<button type="button" class="unsure-word" id="unsureWord" aria-expanded="${open}" aria-controls="readingMenu">${escHtml(o.label)}<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 5l4 4 4-4"/></svg></button>`
   const amount = escHtml(amountLabel(o.quantity, o.unit))
   sentence.innerHTML = s.kind === 'correction' ? `${amount} <s>${escHtml(s.phrase)}</s> ${word}`
-    : s.kind === 'amount' ? `${word} ${s.struck ? `<s>${escHtml(s.struck)}</s> ` : ''}${escHtml(s.phrase)}`
     : `${amount} ${escHtml(s.phrase)}, ${word}`
   const row = (attrs, text, grams) => `<button type="button" ${attrs}><span>${escHtml(text)}</span>${grams == null ? '' : `<b>${displayGrams(grams)} g</b>`}</button>`
   // options of the same weight are one row, with all their names

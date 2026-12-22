@@ -2,7 +2,7 @@
 //   node scripts/nl/dym-eval.mjs <lines.jsonl> <model dir | none> [--list] [--features out.jsonl]
 // Definitions (a weight is right within 5%):
 //   clear, correction   right: the weight shown is right.  asked: a suggestion came with it.
-//   ambiguous           asked: a suggestion came up.  first: its first option is one both labellers gave.
+//   which food/amount   (ambiguous lines) asked: a suggestion came up.  first: its first option is one both labellers gave.
 //                       covered: share of the readings both labellers gave that are among the options.
 //   none                quiet: no weight shown at all.
 import { readFileSync, writeFileSync, existsSync } from 'fs'
@@ -50,12 +50,14 @@ for (const line of readFileSync(file, 'utf8').split('\n').filter(Boolean)) {
     const c = bestCorrection(foodWords(row.input, units), enc, ctx.index)
     if (c && c.spelling < 1 && row.kind !== 'ambiguous') features.push({ id: row.id, input: row.input, x: correctionFeatures(c), shown: !!shown, y: +(row.readings.some(w => w.ingredient === c.ingredient || (byName.get(w.ingredient).gPerMl && Math.abs(byName.get(w.ingredient).gPerMl / byName.get(c.ingredient).gPerMl - 1) < 0.05 && w.ingredient.split(' ')[0] === c.ingredient.split(' ')[0]))), guess: c.ingredient })
   }
-  const k = row.kind
+  // Readings of one food differ in the amount; suggest.js does not ask about those.
+  const both = row.readings.filter(w => w.both)
+  const k = row.kind !== 'ambiguous' ? row.kind : new Set((both.length ? both : row.readings).map(w => w.ingredient)).size > 1 ? 'which food' : 'which amount'
   bump(k, 'n')
   let note = ''
   if (k === 'none') { bump(k, 'quiet', +(grams == null)); bump(k, 'quiet before', +(before == null)); note = grams == null ? 'ok' : 'BAD' }
-  else if (k === 'ambiguous') {
-    const both = row.readings.filter(w => w.both), hit = s ? both.filter(w => s.options.some(o => near(o.grams, w.grams))) : []
+  else if (row.kind === 'ambiguous') {
+    const hit = s ? both.filter(w => s.options.some(o => near(o.grams, w.grams))) : []
     bump(k, 'asked', +!!s); bump(k, 'first', +(s != null && both.some(w => near(w.grams, grams)))); bump(k, 'covered', hit.length / Math.max(1, both.length))
     bump(k, 'nothing shown', +(grams == null))
     bump(k, 'wrong lead', +(grams != null && !row.readings.some(w => near(w.grams, grams))))
@@ -71,5 +73,5 @@ for (const line of readFileSync(file, 'utf8').split('\n').filter(Boolean)) {
   if (note !== 'ok') list.push(`${k.padEnd(10)} ${note.padEnd(9)} [${row.input}] → ${s ? s.kind + ': ' + s.options.map(o => `${o.label} ${o.grams}`).join(' | ') : grams ?? '-'}   want ${row.readings.map(w => `${w.ingredient.slice(0, 30)} ${w.grams}`).join(' | ') || '-'}`)
 }
 if (args.includes('--list')) console.log(list.sort().join('\n'))
-for (const [k, s] of Object.entries(S)) console.log(k.padEnd(11), `n=${s.n}`, Object.entries(s).filter(([f]) => f !== 'n').map(([f, v]) => `${f} ${(100 * v / s.n).toFixed(1)}%`).join('  '))
+for (const [k, s] of Object.entries(S)) console.log(k.padEnd(12), `n=${s.n}`, Object.entries(s).filter(([f]) => f !== 'n').map(([f, v]) => `${f} ${(100 * v / s.n).toFixed(1)}%`).join('  '))
 if (featOut) writeFileSync(featOut, features.map(f => JSON.stringify(f)).join('\n') + '\n')
