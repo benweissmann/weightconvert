@@ -16,4 +16,7 @@ assert.equal(sameAnswer(enc, { ...par, grams: null, ingredient: null }), false, 
 const garlic = { name: 'Garlic (cloves, in skin for roasting)', perItem: true, gramsEach: 113 }
 assert.equal(gramsFor(garlic, 3, null, {}, '3 cloves garlic'), null, 'cloves are not heads')
 assert.equal(gramsFor(garlic, 2, null, {}, '2 heads of garlic, cloves separated'), 226, 'heads are')
-console.log('router: 9 passed')
+for (const line of ['3 cloves of garlic from one head', '2 cloves from a head of garlic', '3 cloves garlic bulb', 'garlic bulb, 3 cloves', '2 garlic']) {
+  assert.equal(gramsFor(garlic, 3, null, {}, line), null, line)
+}
+console.log('router: 14 passed')

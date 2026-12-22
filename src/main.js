@@ -98,6 +98,7 @@ function startModel() {
 
 // ─── Parse, route & render ────────────────────────────────────────────────────
 let lastGrams = null
+let shownLine = null     // the line whose weight is on screen
 let checkingTimer = null
 let dictated = null    // { line, answered } of the last dictated line, while it is still the line
 
@@ -121,8 +122,10 @@ function runParse(text, speakResult = false) {
   debugPanel.hidden = false
 
   if (modelState === 'ready') {
-    // A slow model must not leave the weight of the previous line under the new one.
-    checkingTimer = setTimeout(showChecking, turn.par.shown ? 600 : 300)
+    // A slow model must not leave the weight of the previous line under the new one. A weight for this same line
+    // (typed before the model was ready, or only a space added) stays.
+    if (!turn.par.shown) checkingTimer = setTimeout(showChecking, 300)
+    else if (shownLine !== lineOf(text)) checkingTimer = setTimeout(showChecking, 600)
     pendingId = `${Date.now()}-${Math.random()}`
     pendingTurn = turn
     worker.postMessage({ type: 'parse', id: pendingId, input: text })
@@ -165,6 +168,7 @@ function showAnswer(result, source, speak, text) {
   reading = null
   if (sentence.contains(document.activeElement) || readingMenu.contains(document.activeElement)) input.focus({ preventScroll: true })
   renderResult(result, source)
+  shownLine = lineOf(text)
   const words = `${speakable(result.grams)} grams${result.ingredient ? ' of ' + result.ingredient : ''}`
   announce(words)
   if (speak) sayAnswer(words)
@@ -204,6 +208,7 @@ function showReading(suggest, source, speak, text) {
   const open = !!reading?.open && reading.line === line
   reading = { suggest, source, chosen: Math.max(picked, 0), open, touched: open || picked >= 0, line }
   renderReading()
+  shownLine = line
   const words = readingAloud(suggest, reading.chosen)
   announce(words)
   if (speak) sayAnswer(words)
@@ -279,10 +284,10 @@ function showRejected(phrase) {
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && reading?.open) setMenu(false) })
 
 const TRY_FLOUR = 'try <em>1 cup flour</em>'
-// Only suggest a line that works when typed.
+// Only suggest a line that works when typed: one the parser is sure of, since the router may turn down the rest.
 const tryCupOf = phrase => {
-  const line = `1 cup ${phrase}`
-  return toParserView(parse(line), canonicalUnit).shown ? `try <em>${escHtml(line)}</em>` : TRY_FLOUR
+  const line = `1 cup ${phrase}`, par = parserView(parse(line))
+  return par.shown && par.conf >= 0.8 ? `try <em>${escHtml(line)}</em>` : TRY_FLOUR
 }
 
 function showState(name, failedResult, unknownFood = false) {
@@ -290,7 +295,7 @@ function showState(name, failedResult, unknownFood = false) {
   stateEmpty.hidden  = name !== 'empty'
   stateResult.hidden = name !== 'result'
   stateError.hidden  = name !== 'error'
-  if (name !== 'result') reading = null
+  if (name !== 'result') reading = shownLine = null
   if (name === 'empty') announce('')
 
   // On error, show what we did find in the error state
@@ -305,10 +310,16 @@ function showState(name, failedResult, unknownFood = false) {
     } else if (why === 'ambiguous-amount' || why === 'out-of-range') {
       showMessage(`Not sure about the amount —<br/> ${TRY_FLOUR}`)
     } else if (!phrase && failedResult.quantity != null) {
-      showMessage(`${escHtml(amountLabel(failedResult.quantity, failedResult.unit))} of what?<br/> ${TRY_FLOUR}`)
+      // the user's own words when short: the parsed amount drops units it does not know ("3 cloves")
+      const typed = lineOf(input.value).replace(/ of$/i, '')
+      const amount = typed.split(' ').length <= 4 ? typed : amountLabel(failedResult.quantity, failedResult.unit)
+      showMessage(`${escHtml(amount)} of what?<br/> ${TRY_FLOUR}`)
+    } else if (phrase && failedResult.quantity != null && failedResult.unit == null && why !== 'unknown-unit' && tryCupOf(phrase) !== TRY_FLOUR) {
+      showMessage(`Can't weigh <em>${escHtml(phrase)}</em> by count —<br/> ${tryCupOf(phrase)}`)
     } else if (unknownFood && !failedResult.signals?.matchTier) {
-      // Neither reader knows this food. Name it only when the line has an amount: "hello" is not a food.
-      showMessage(phrase && failedResult.quantity != null ? `No weight for <em>${escHtml(phrase.replace(/^an? /, ''))}</em> —<br/> not in the list yet` : `Couldn't parse that —<br/> ${TRY_FLOUR}`)
+      // Neither reader knows this food. It may still be a misspelt one, so don't claim that the list lacks it.
+      // Name it only when the line has an amount: "hello" is not a food.
+      showMessage(phrase && failedResult.quantity != null ? `Don't know a weight for<br/> <em>${escHtml(phrase.replace(/^an? /, ''))}</em>` : `Couldn't parse that —<br/> ${TRY_FLOUR}`)
     } else if (why === 'unknown-unit') {
       showMessage(`Can't convert that unit —<br/> try cups, spoons, ounces or grams`)
     } else if (why === 'no-quantity' || why === 'no-unit') {

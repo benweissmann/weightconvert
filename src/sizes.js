@@ -52,15 +52,21 @@ export function conflictingEggSizes(text) {
   return !!m && SIZE_WORDS[m[1].toLowerCase()] !== SIZE_WORDS[m[2].toLowerCase()];
 }
 
-// King Arthur weighs a whole head of garlic (113 g). "3 cloves garlic" is not three heads.
+// King Arthur weighs a whole head of garlic (113 g), so only heads can be counted, not cloves or just "2 garlic".
+// Their number comes before any cloves: "1 head garlic, cloves separated", not "2 cloves from a head".
 const GARLIC_HEAD = 'Garlic (cloves, in skin for roasting)';
+const HEADS_RE = /(?:[\d½¼¾⅓⅔]|\b(?:an?|one|two|three|four|five|six|seven|eight|nine|ten|half|whole))\s+(?:(?:whole|large|medium|small|garlic)\s+)*(?:heads?|bulbs?)\b/i;
+function countsHeads(text) {
+  const heads = text.search(HEADS_RE), cloves = text.search(/\bcloves?\b/i);
+  return heads >= 0 && (cloves < 0 || heads < cloves);
+}
 
 // Weight of one item of `row` in the size written in `text`; the row's own weight when no size applies;
 // null when the sizes written contradict each other, or the text counts something else than the row weighs.
 export function gramsEachFor(row, text) {
   if (!row?.perItem || !row.gramsEach) return null;
   if (SIZED_ROWS.has(row.name) && conflictingEggSizes(text)) return null;
-  if (row.name === GARLIC_HEAD && /\bcloves?\b/i.test(text) && !/\b(?:heads?|bulbs?)\b/i.test(text)) return null;
+  if (row.name === GARLIC_HEAD && !countsHeads(String(text ?? ''))) return null;
   const size = SIZED_ROWS.has(row.name) ? eggSize(text) : null;
   const whole = size ? WHOLE_BY_SIZE[size] : null;
   return whole ? row.gramsEach * whole / LARGE_EGG_G : row.gramsEach;
