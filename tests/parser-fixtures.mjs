@@ -584,5 +584,16 @@ console.log(`${CASES.length - caseFailures}/${CASES.length} fixture cases pass`)
   if (wrong.length) fail('alias round-trip', [...wrong.slice(0, 20), wrong.length > 20 ? `… and ${wrong.length - 20} more` : ''].filter(Boolean));
 }
 
+// ─── The examples on the start page ──────────────────────────────────────────
+{
+  const html = readFileSync(new URL('../src/index.html', import.meta.url), 'utf8');
+  const lines = [...html.matchAll(/class="example-chip" data-value="([^"]+)"/g)].map(m => m[1]);
+  if (!lines.length) fail('start page examples', ['none found in src/index.html']);
+  for (const line of lines) {
+    const r = parse(line);
+    if (r.grams == null || r.confidence < SHOW) fail(`start page example ${JSON.stringify(line)}`, [`no answer (${r.abstain})`]);
+  }
+}
+
 if (failed) { console.log(`\n${failed} failure${failed === 1 ? '' : 's'}`); process.exit(1); }
 console.log('all parser fixtures pass');
