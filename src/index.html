@@ -47,15 +47,12 @@
           <span class="gram-number" id="gramNumber">0</span><span class="gram-unit">g</span>
         </div>
         <div class="ingredient-resolved" id="ingredientResolved"></div>
+        <!-- "Did you mean": the line as read, with the unsure part as a button that lists the other readings -->
+        <p class="sentence" id="sentence" hidden></p>
+        <div class="reading-menu" id="readingMenu" hidden></div>
         <div class="parse-tokens" id="parseTokens"></div>
         <!-- Source icon: grid = rule-based parser, sparkle = model -->
         <div class="source-badge" id="sourceBadge"></div>
-      </div>
-
-      <!-- Not sure: let the user pick -->
-      <div class="state-ask" id="stateAsk" hidden>
-        <p class="ask-title">Did you mean</p>
-        <div class="ask-options" id="askOptions"></div>
       </div>
 
       <!-- Error -->

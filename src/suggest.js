@@ -330,8 +330,8 @@ export function suggest(text, result, shown, enc, ctx) {
     if (ingredient) {
       const options = readings.map(r => ({ ingredient, quantity: r.quantity, unit: r.unit, grams: grams(ingredient, r.quantity, r.unit), label: r.label }))
         .filter(o => o.grams != null).map(o => ({ ...o, also: [] }))
-      if (options.length > 1 && worthAsking(options)) return { suggest: { kind: 'amount', phrase: '', options }, settled: null }
-      if (options.length === 1 && !shown) return { suggest: { kind: 'amount', phrase: '', options }, settled: null }
+      if (options.length > 1 && worthAsking(options)) return { suggest: { kind: 'amount', phrase: phrase || ingredient.toLowerCase(), options }, settled: null }
+      if (options.length === 1 && !shown) return { suggest: { kind: 'amount', phrase: phrase || ingredient.toLowerCase(), options }, settled: null }
     }
   }
 
@@ -359,7 +359,9 @@ export function suggest(text, result, shown, enc, ctx) {
   // spelling
   // An answer that rests on a respelt short word ("cookie batter" as cookie butter) is marked as a correction,
   // unless the model reads the line the same way. Plain typos ("cake flur") would otherwise all be marked.
-  const respelt = shown && enc && String(result.signals?.evidence ?? '').endsWith(':shortfix') && shown.ingredient === result.ingredient
+  // So is an answer that only the model could give, for words the parser does not know ("shugar").
+  const fromModel = shown && enc && shown === enc && result.abstain != null && result.abstain !== 'ambiguous-amount'
+  const respelt = fromModel || shown && enc && String(result.signals?.evidence ?? '').endsWith(':shortfix') && shown.ingredient === result.ingredient
     && !(enc.ingredient === shown.ingredient && enc.p[0] >= SURE)
   if (shown && !respelt) return ambiguousAfterTypo() ?? none
   const c = bestCorrection(foodWords(text, ctx.units), enc, ctx.index)
@@ -370,13 +372,14 @@ export function suggest(text, result, shown, enc, ctx) {
     const literal = result.signals?.evidence === 'literal' && result.abstain == null && result.ingredient === c.ingredient
     return literal ? { suggest: null, settled: { ingredient: result.ingredient, quantity: result.quantity, unit: canonical(result.unit), grams: result.grams, also: [] } } : none
   }
+  if (fromModel && c.spelling === 1) return none
   if (respelt ? c.ingredient !== shown.ingredient : !likely(c, !!enc)) return none
   const fixed = ctx.index.clean(c)
   const again = sameWords(fixed, foodWords(text, ctx.units)) && ambiguousFor(fixed, `${fixed} ${text}`)
-  if (again) { const r = ask(again, phrase); if (r?.suggest) return r }
+  if (again) { const r = ask(again, fixed); if (r?.suggest) return r }
   const g = respelt ? shown.grams : grams(c.ingredient, quantity, unit)
   if (g == null || g > MAX_GRAMS) return none
-  return { suggest: { kind: 'correction', phrase, options: [{ ingredient: c.ingredient, quantity, unit, grams: g, label: fixed, also: [] }] }, settled: null }
+  return { suggest: { kind: 'correction', phrase: foodWords(text, ctx.units) || phrase, options: [{ ingredient: c.ingredient, quantity, unit, grams: g, label: fixed, also: [] }] }, settled: null }
 
   // The parser quietly read a slip in an ambiguous word ("hazlenusts", "cherrys"), or knows it as an alias.
   function ambiguousAfterTypo() {
@@ -387,6 +390,6 @@ export function suggest(text, result, shown, enc, ctx) {
       if (c?.ingredient === shown.ingredient) fixed = ctx.index.clean(c)
     }
     const list = fixed && sameWords(fixed, phrase) ? ambiguousFor(fixed, `${fixed} ${text}`) : null
-    return list?.some(o => o.ingredient === shown.ingredient) ? ask(list, phrase) : null
+    return list?.some(o => o.ingredient === shown.ingredient) ? ask(list, fixed) : null
   }
 }

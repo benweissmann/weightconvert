@@ -97,6 +97,12 @@ test('a guess the model shares is not questioned; one it does not share is', () 
   assert.equal(ask('1 cup cookie batter', enc('Cookie butter', 0.99)).suggest, null)
 })
 
+test('an answer only the model could give is marked as a correction', () => {
+  const e = { ...enc('Sugar (granulated white)', 0.99), grams: 198 }
+  const s = suggest('1 cup shugar', parse('1 cup shugar'), e, e, ctx).suggest
+  assert.equal(s.kind, 'correction'); assert.equal(s.options[0].grams, 198); assert.equal(s.phrase, 'shugar')
+})
+
 test('helpers', () => {
   assert.equal(niceNumber(1.5), '1½'); assert.equal(niceNumber(1 / 3), '⅓'); assert.equal(niceNumber(2), '2'); assert.equal(niceNumber(2.27), '2.27')
   assert.equal(sound('quinoa') === sound('kinoa'), true)

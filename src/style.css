@@ -96,7 +96,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: safe center;
   padding: 32px 0 16px;
   min-height: 0;
   overflow-y: auto;            /* scroll if content taller than available space */
@@ -146,6 +146,7 @@ body {
 
 /* ─── Result ───────────────────────────────────────────────────────────────── */
 .state-result {
+  width: 100%;
   text-align: center;
 }
 .gram-display {
@@ -191,6 +192,7 @@ body {
   gap: 6px;
   flex-wrap: wrap;
 }
+.parse-tokens[hidden] { display: none; }
 .token-chip {
   display: inline-flex;
   align-items: center;
@@ -225,55 +227,70 @@ body {
   color: var(--accent);
 }
 
-/* ─── "Did you mean" state ─────────────────────────────────────────────────── */
-.state-ask {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
-  width: 100%;
-  max-width: 360px;
-}
-.state-ask[hidden] { display: none; }
-.ask-title {
+/* ─── "Did you mean": tap the unsure word ───────────────────────────────────── */
+.sentence {
   font-family: var(--font-display);
   font-size: 1.6rem;
-  font-weight: 300;
-  font-style: italic;
+  line-height: 1.35;
+  color: var(--ink);
+  text-wrap: balance;
+  font-variant-numeric: lining-nums;
+}
+.sentence s {
   color: var(--ink-muted);
+  text-decoration-thickness: 1px;
 }
-.ask-options {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  width: 100%;
+.unsure-word {
+  font: inherit;
+  color: var(--accent-hover);
+  background: none;
+  border: 0;
+  border-bottom: 2px dotted var(--accent);
+  padding: 4px 2px;
+  cursor: pointer;
 }
-.ask-option {
-  display: flex;
-  align-items: baseline;
-  gap: 12px;
+.unsure-word svg { margin-left: 6px; vertical-align: 0.1em; }
+.reading-menu {
   width: 100%;
-  padding: 12px 16px;
+  max-width: 340px;
+  margin: 10px auto 0;
+  background: #fff;
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  background: var(--bg-panel);
+  box-shadow: 0 10px 28px #1c1a1722;
+  overflow: hidden;
+  text-align: left;
+}
+.reading-menu button {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  min-height: 50px;
+  padding: 8px 16px;
+  border: 0;
+  background: none;
   color: var(--ink);
   font-family: var(--font-ui);
   font-size: 0.95rem;
+  line-height: 1.2;
   text-align: left;
   cursor: pointer;
 }
-.ask-option:hover, .ask-option:focus-visible {
-  border-color: var(--accent);
-  background: var(--accent-tint);
-}
-.ask-grams {
+.reading-menu button + button { border-top: 1px solid var(--border); }
+.reading-menu button:hover, .reading-menu [aria-pressed=true] { background: var(--accent-tint); }
+.reading-menu [aria-pressed=true] { font-weight: 500; }
+.reading-menu button:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+.reading-menu b {
   font-family: var(--font-display);
-  font-size: 1.35rem;
-  color: var(--accent);
-  min-width: 4.5em;
+  font-weight: 500;
+  font-size: 1.3rem;
+  color: var(--accent-hover);
+  white-space: nowrap;
+  font-variant-numeric: lining-nums;
 }
-.ask-what { color: var(--ink-muted); }
+.unsure-word:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 /* ─── Debug panel ──────────────────────────────────────────────────────────── */
 .debug-panel {
