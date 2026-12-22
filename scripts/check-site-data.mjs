@@ -25,11 +25,16 @@ async function read(file) {
   return res.text()
 }
 
+/** Undoes JavaScript string escapes (the minifier writes some characters, such as a non-breaking space, as \xA0). */
+const NAMED = { n: '\n', r: '\r', t: '\t', b: '\b', f: '\f', v: '\v', 0: '\0', '\n': '' }
+const unescape = s => s.replace(/\\(?:x([\da-f]{2})|u([\da-f]{4})|u\{([\da-f]+)\}|(.))/gis,
+  (_, x, u, point, c) => c !== undefined ? NAMED[c] ?? c : String.fromCodePoint(parseInt(x ?? u ?? point, 16)))
+
 /** Every value the script holds as JSON.parse(<string literal>). */
 function embeddedJson(js) {
   const values = []
   for (const [, literal] of js.matchAll(/JSON\.parse\((`(?:\\.|[^`\\])*`|'(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*")\)/gs)) {
-    try { values.push(JSON.parse(literal.slice(1, -1).replace(/\\(.)/gs, '$1'))) } catch { /* not one of ours */ }
+    try { values.push(JSON.parse(unescape(literal.slice(1, -1)))) } catch { /* not one of ours */ }
   }
   return values
 }

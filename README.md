@@ -52,10 +52,10 @@ The older SmolLM2 pipeline (`finetune/`, [FINETUNE.md](docs/FINETUNE.md)) is no 
 
 Push to `main` → GitHub Actions builds and deploys to [convert.fuzzy.codes](https://convert.fuzzy.codes).
 
-Data and model files are served from S3 separately from the Pages bundle.
+The ingredient data is built into the site; model files are served from S3.
 
 See [DEPLOY.md](docs/DEPLOY.md) for:
 - GitHub repo and Pages configuration
 - S3 CORS policy
-- Uploading updated data/model files
+- Uploading updated model files
 - Deploying a new model version (upload the encoder folder to `<VITE_MODEL_BASE_URL>/encoder/<version>/`)
