@@ -63,6 +63,9 @@ export class Encoder {
       quantity: shown ? Number(q) : null,
       unit: !shown || unit === COUNT ? null : unit,
       shown,
+      // the amount on its own, for when only the ingredient is in doubt
+      rawQuantity: q === NONE ? null : Number(q),
+      rawUnit: unit === NONE || unit === COUNT ? null : unit,
       p,
       conf: Math.exp(p.reduce((s, x) => s + Math.log(Math.max(x, 1e-9)), 0) / 3),
       // alternatives for "did you mean"

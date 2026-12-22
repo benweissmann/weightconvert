@@ -1,0 +1,100 @@
+{"input": "two cups of peaches please", "kind": "ambiguous", "readings": [{"ingredient": "Peaches (peeled and diced)", "quantity": 2, "unit": "cup"}, {"ingredient": "Peaches (canned, drained)", "quantity": 2, "unit": "cup"}]}
+{"input": "half a cup of pie nuts", "kind": "correction", "readings": [{"ingredient": "Pine nuts", "quantity": 0.5, "unit": "cup"}]}
+{"input": "a cup of pistachio", "kind": "ambiguous", "readings": [{"ingredient": "Pistachio nuts (shelled)", "quantity": 1, "unit": "cup"}, {"ingredient": "Pistachio Paste", "quantity": 1, "unit": "cup"}]}
+{"input": "um half a cup of peanut butter", "kind": "clear", "readings": [{"ingredient": "Peanut butter", "quantity": 0.5, "unit": "cup"}]}
+{"input": "one cup of green peas", "kind": "none", "readings": []}
+{"input": "one cup of pineapple", "kind": "ambiguous", "readings": [{"ingredient": "Pineapple (fresh or canned, diced)", "quantity": 1, "unit": "cup"}, {"ingredient": "Pineapple (crushed, canned in juice, undrained)", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of polar enter", "kind": "correction", "readings": [{"ingredient": "Polenta (coarse ground cornmeal)", "quantity": 1, "unit": "cup"}]}
+{"input": "two tablespoons of black pepper", "kind": "none", "readings": []}
+{"input": "three quarters cup of pumpkin", "kind": "ambiguous", "readings": [{"ingredient": "Pumpkin purée", "quantity": 0.75, "unit": "cup"}, {"ingredient": "Pumpkin seeds", "quantity": 0.75, "unit": "cup"}]}
+{"input": "two tablespoons of poppa seat", "kind": "correction", "readings": [{"ingredient": "Poppy seeds", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "one cup tomato sauce", "kind": "ambiguous", "readings": [{"ingredient": "Marinara/pasta sauce", "quantity": 1, "unit": "cup"}, {"ingredient": "Pizza sauce", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of plain flour love", "kind": "clear", "readings": [{"ingredient": "All-Purpose Flour", "quantity": 1, "unit": "cup"}]}
+{"input": "a cup of keen wah", "kind": "correction", "readings": [{"ingredient": "Quinoa (whole)", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of pomegranate seeds", "kind": "none", "readings": []}
+{"input": "a half cup of rolled or steel oats whatever we have", "kind": "ambiguous", "readings": [{"ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Steel cut oats", "quantity": 0.5, "unit": "cup"}]}
+{"input": "one cup of rick otter cheese", "kind": "correction", "readings": [{"ingredient": "Cheese (Ricotta)", "quantity": 1, "unit": "cup"}]}
+{"input": "grandma can you turn the radio down", "kind": "none", "readings": []}
+{"input": "two tablespoons of the coarse sugar", "kind": "ambiguous", "readings": [{"ingredient": "Sparkling Sugar", "quantity": 2, "unit": "tablespoon"}, {"ingredient": "Turbinado sugar (raw)", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "one cup of rice krispy", "kind": "clear", "readings": [{"ingredient": "Rice Krispies", "quantity": 1, "unit": "cup"}]}
+{"input": "a cup of semi leaner flour", "kind": "correction", "readings": [{"ingredient": "Semolina Flour", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of gluten free sourdough starter", "kind": "ambiguous", "readings": [{"ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)", "quantity": 1, "unit": "cup"}, {"ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)", "quantity": 1, "unit": "cup"}]}
+{"input": "two teaspoon of salt", "kind": "clear", "readings": [{"ingredient": "Salt (table)", "quantity": 2, "unit": "teaspoon"}]}
+{"input": "two three quarter cups of oat flour", "kind": "ambiguous", "readings": [{"ingredient": "Oat Flour", "quantity": 2.75, "unit": "cup"}, {"ingredient": "Oat Flour", "quantity": 1.5, "unit": "cup"}]}
+{"input": "quarter cup of soy sauce", "kind": "none", "readings": []}
+{"input": "quarter cup of sunflower", "kind": "ambiguous", "readings": [{"ingredient": "Sunflower seeds", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Sunflower seed butter", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Sunflower oil", "quantity": 0.25, "unit": "cup"}]}
+{"input": "three tablespoons of tar heenie", "kind": "correction", "readings": [{"ingredient": "Tahini paste", "quantity": 3, "unit": "tablespoon"}]}
+{"input": "one cup of sesame", "kind": "ambiguous", "readings": [{"ingredient": "Sesame seeds", "quantity": 1, "unit": "cup"}, {"ingredient": "Sesame oil", "quantity": 1, "unit": "cup"}]}
+{"input": "a half a cup sweetened condense milk", "kind": "clear", "readings": [{"ingredient": "Sweetened condensed milk", "quantity": 0.5, "unit": "cup"}]}
+{"input": "one cup of tough flour the ethiopian one", "kind": "correction", "readings": [{"ingredient": "Teff flour", "quantity": 1, "unit": "cup"}]}
+{"input": "a teaspoon of turmeric", "kind": "none", "readings": []}
+{"input": "a spoon of matcha powder", "kind": "ambiguous", "readings": [{"ingredient": "Matcha powder", "quantity": 1, "unit": "teaspoon"}, {"ingredient": "Matcha powder", "quantity": 1, "unit": "tablespoon"}]}
+{"input": "one teaspoon of vanilla extra", "kind": "correction", "readings": [{"ingredient": "Vanilla Extract", "quantity": 1, "unit": "teaspoon"}]}
+{"input": "one cup water", "kind": "clear", "readings": [{"ingredient": "Water", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of bran", "kind": "ambiguous", "readings": [{"ingredient": "Wheat bran", "quantity": 1, "unit": "cup"}, {"ingredient": "Oat bran", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of wheat bury", "kind": "correction", "readings": [{"ingredient": "Wheat berries (red)", "quantity": 1, "unit": "cup"}]}
+{"input": "a cup of yoghurt", "kind": "clear", "readings": [{"ingredient": "Yogurt", "quantity": 1, "unit": "cup"}]}
+{"input": "two sweet potatoes for roasting", "kind": "none", "readings": []}
+{"input": "two cups shredded sue kini", "kind": "correction", "readings": [{"ingredient": "Zucchini (shredded)", "quantity": 2, "unit": "cup"}]}
+{"input": "fifteen or was it fifty grams of yeast", "kind": "ambiguous", "readings": [{"ingredient": "Yeast (instant)", "quantity": 15, "unit": "gram"}, {"ingredient": "Yeast (instant)", "quantity": 50, "unit": "gram"}]}
+{"input": "half cup of almond ground or in paste", "kind": "ambiguous", "readings": [{"ingredient": "Almond meal", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Almond paste (packed)", "quantity": 0.5, "unit": "cup"}]}
+{"input": "half a cup of a gave", "kind": "correction", "readings": [{"ingredient": "Agave syrup", "quantity": 0.5, "unit": "cup"}]}
+{"input": "one cup of almond milk", "kind": "none", "readings": []}
+{"input": "two mashed bananas like one cup", "kind": "clear", "readings": [{"ingredient": "Bananas (mashed)", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of brown rice", "kind": "ambiguous", "readings": [{"ingredient": "Rice (brown, dry)", "quantity": 1, "unit": "cup"}, {"ingredient": "Brown rice (cooked)", "quantity": 1, "unit": "cup"}]}
+{"input": "a cup of basil leaves", "kind": "none", "readings": []}
+{"input": "two cups of bull girl", "kind": "correction", "readings": [{"ingredient": "Bulgur", "quantity": 2, "unit": "cup"}]}
+{"input": "one cup of mung beans", "kind": "none", "readings": []}
+{"input": "one stick of butter", "kind": "clear", "readings": [{"ingredient": "Butter", "quantity": 1, "unit": "stick"}]}
+{"input": "one two cups of buttermilk", "kind": "ambiguous", "readings": [{"ingredient": "Buttermilk", "quantity": 1, "unit": "cup"}, {"ingredient": "Buttermilk", "quantity": 2, "unit": "cup"}]}
+{"input": "a quarter cup of kaka nibs", "kind": "correction", "readings": [{"ingredient": "Cacao nibs", "quantity": 0.25, "unit": "cup"}]}
+{"input": "two cups of cabbage", "kind": "none", "readings": []}
+{"input": "half a cup of caramel", "kind": "ambiguous", "readings": [{"ingredient": "Caramel (14-16 individual pieces, 1\" squares)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Caramel bits (chopped Heath or toffee)", "quantity": 0.5, "unit": "cup"}]}
+{"input": "one cup of cash you nuts chopped", "kind": "correction", "readings": [{"ingredient": "Cashews (chopped)", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of grated cheese", "kind": "ambiguous", "readings": [{"ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "quantity": 1, "unit": "cup"}, {"ingredient": "Cheese (grated Parmesan)", "quantity": 1, "unit": "cup"}]}
+{"input": "a cup of choc chips", "kind": "clear", "readings": [{"ingredient": "Chocolate Chips", "quantity": 1, "unit": "cup"}]}
+{"input": "chicken stock two cups", "kind": "none", "readings": []}
+{"input": "two tablespoons of cheer seeds", "kind": "correction", "readings": [{"ingredient": "Chia seeds", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "one cup of corn", "kind": "ambiguous", "readings": [{"ingredient": "Corn (fresh or frozen)", "quantity": 1, "unit": "cup"}, {"ingredient": "Creamed corn", "quantity": 1, "unit": "cup"}]}
+{"input": "one half cups of coconut flour", "kind": "ambiguous", "readings": [{"ingredient": "Coconut Flour", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Coconut Flour", "quantity": 1.5, "unit": "cup"}]}
+{"input": "quarter cup of coconut soil", "kind": "correction", "readings": [{"ingredient": "Coconut oil", "quantity": 0.25, "unit": "cup"}]}
+{"input": "half cup of coconut milk or powder of it", "kind": "ambiguous", "readings": [{"ingredient": "Coconut milk; canned, well shaken", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Coconut Milk Powder", "quantity": 0.5, "unit": "cup"}]}
+{"input": "one tablespoon of coriander", "kind": "none", "readings": []}
+{"input": "half cup of doll chay the lechay", "kind": "correction", "readings": [{"ingredient": "Dulce de leche", "quantity": 0.5, "unit": "cup"}]}
+{"input": "six egg yolk", "kind": "clear", "readings": [{"ingredient": "Egg yolk (fresh)", "quantity": 6, "unit": null}]}
+{"input": "quarter cup of egg white", "kind": "ambiguous", "readings": [{"ingredient": "Egg whites (by volume)", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Egg whites (dried)", "quantity": 0.25, "unit": "cup"}]}
+{"input": "one cup of eggplant diced", "kind": "none", "readings": []}
+{"input": "a tablespoon of express oh powder", "kind": "correction", "readings": [{"ingredient": "Espresso Powder", "quantity": 1, "unit": "tablespoon"}]}
+{"input": "quarter cup garlic", "kind": "ambiguous", "readings": [{"ingredient": "Garlic (minced)", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Garlic (peeled and sliced)", "quantity": 0.25, "unit": "cup"}]}
+{"input": "three tablespoons of gee the indian butter", "kind": "correction", "readings": [{"ingredient": "Ghee", "quantity": 3, "unit": "tablespoon"}]}
+{"input": "one cup of granolla", "kind": "clear", "readings": [{"ingredient": "Granola", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of grapes", "kind": "none", "readings": []}
+{"input": "half a cup of hazelnut", "kind": "ambiguous", "readings": [{"ingredient": "Hazelnuts (chopped)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Hazelnuts (whole)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Hazelnut spread", "quantity": 0.5, "unit": "cup"}]}
+{"input": "half cup of orange mama laid", "kind": "correction", "readings": [{"ingredient": "Orange marmalade", "quantity": 0.5, "unit": "cup"}]}
+{"input": "a tablespoon of horseradish", "kind": "none", "readings": []}
+{"input": "two cups brown sugar pack it down", "kind": "clear", "readings": [{"ingredient": "Brown sugar (dark or light, packed)", "quantity": 2, "unit": "cup"}]}
+{"input": "two one third cups of honey", "kind": "ambiguous", "readings": [{"ingredient": "Honey", "quantity": 2.333, "unit": "cup"}, {"ingredient": "Honey", "quantity": 0.667, "unit": "cup"}]}
+{"input": "half cup of strawberry jam", "kind": "clear", "readings": [{"ingredient": "Jam or preserves", "quantity": 0.5, "unit": "cup"}]}
+{"input": "two tablespoons of lemon juice the powder or the wet one", "kind": "ambiguous", "readings": [{"ingredient": "Lemon juice", "quantity": 2, "unit": "tablespoon"}, {"ingredient": "Lemon Juice Powder", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "one cup of more scar pony", "kind": "correction", "readings": [{"ingredient": "Mascarpone cheese", "quantity": 1, "unit": "cup"}]}
+{"input": "quarter cup of malt", "kind": "ambiguous", "readings": [{"ingredient": "Non-Diastatic Malt Powder", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Malt syrup", "quantity": 0.25, "unit": "cup"}]}
+{"input": "third of a cup of maple sirup", "kind": "clear", "readings": [{"ingredient": "Maple syrup", "quantity": 0.333, "unit": "cup"}]}
+{"input": "one cup of mango", "kind": "none", "readings": []}
+{"input": "one cup mashed potato in the box or made", "kind": "ambiguous", "readings": [{"ingredient": "Mashed potatoes", "quantity": 1, "unit": "cup"}, {"ingredient": "Dried potato flakes (instant mashed potatoes)", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of mill it", "kind": "correction", "readings": [{"ingredient": "Millet (whole)", "quantity": 1, "unit": "cup"}]}
+{"input": "quarter cup of mayo", "kind": "clear", "readings": [{"ingredient": "Mayonnaise", "quantity": 0.25, "unit": "cup"}]}
+{"input": "to a half cup of whole wheat flour", "kind": "ambiguous", "readings": [{"ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 2.5, "unit": "cup"}, {"ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 0.5, "unit": "cup"}]}
+{"input": "half cup no tella", "kind": "correction", "readings": [{"ingredient": "Nutella", "quantity": 0.5, "unit": "cup"}]}
+{"input": "how long till the bread is done", "kind": "none", "readings": []}
+{"input": "one cup of sour creams", "kind": "clear", "readings": [{"ingredient": "Sour cream", "quantity": 1, "unit": "cup"}]}
+{"input": "two cups of rye", "kind": "ambiguous", "readings": [{"ingredient": "Medium Rye Flour", "quantity": 2, "unit": "cup"}, {"ingredient": "Rye flakes", "quantity": 2, "unit": "cup"}]}
+{"input": "one cup of chopped onion", "kind": "clear", "readings": [{"ingredient": "Onions (fresh, diced)", "quantity": 1, "unit": "cup"}]}
+{"input": "half cup of cherries", "kind": "ambiguous", "readings": [{"ingredient": "Cherries (fresh, pitted, chopped)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Cherries (frozen)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Cherries (dried)", "quantity": 0.5, "unit": "cup"}]}
+{"input": "one cup of pan co", "kind": "correction", "readings": [{"ingredient": "Breadcrumbs (Japanese Panko)", "quantity": 1, "unit": "cup"}]}
+{"input": "one cup of parsnips grated", "kind": "none", "readings": []}
+{"input": "hundred gram of sugar", "kind": "clear", "readings": [{"ingredient": "Sugar (granulated white)", "quantity": 100, "unit": "gram"}]}
+{"input": "one cup of the pizza flour", "kind": "ambiguous", "readings": [{"ingredient": "'00' Pizza Flour", "quantity": 1, "unit": "cup"}, {"ingredient": "Gluten-Free Pizza Flour", "quantity": 1, "unit": "cup"}]}
+{"input": "two cups of black lentils", "kind": "none", "readings": []}
+{"input": "three or four tablespoons of cocoa", "kind": "ambiguous", "readings": [{"ingredient": "Cocoa (unsweetened)", "quantity": 3, "unit": "tablespoon"}, {"ingredient": "Cocoa (unsweetened)", "quantity": 4, "unit": "tablespoon"}]}
+{"input": "one cup of dates", "kind": "ambiguous", "readings": [{"ingredient": "Dates (chopped)", "quantity": 1, "unit": "cup"}, {"ingredient": "Date syrup", "quantity": 1, "unit": "cup"}]}
+{"input": "two cup of blue berries", "kind": "clear", "readings": [{"ingredient": "Blueberries (fresh or frozen)", "quantity": 2, "unit": "cup"}]}

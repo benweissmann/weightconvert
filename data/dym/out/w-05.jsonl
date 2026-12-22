@@ -1,0 +1,100 @@
+{"input": "100 g hazlenut parline pste", "kind": "correction", "readings": [{"ingredient": "Hazelnut Praline Paste", "quantity": 100, "unit": "gram"}]}
+{"input": "1 c filberts", "kind": "ambiguous", "readings": [{"ingredient": "Hazelnuts (whole)", "quantity": 1, "unit": "cup"}, {"ingredient": "Hazelnuts (chopped)", "quantity": 1, "unit": "cup"}]}
+{"input": "2 T himaze fibr", "kind": "correction", "readings": [{"ingredient": "Hi-Maize Natural Fiber", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1/2 c hazelnut oil", "kind": "none", "readings": []}
+{"input": "250 honey", "kind": "ambiguous", "readings": [{"ingredient": "Honey", "quantity": 250, "unit": "gram"}, {"ingredient": "Honey", "quantity": 250, "unit": "milliliter"}]}
+{"input": "2 c AP", "kind": "clear", "readings": [{"ingredient": "All-Purpose Flour", "quantity": 2, "unit": "cup"}]}
+{"input": "1/4 c instnt cleargel", "kind": "correction", "readings": [{"ingredient": "Instant Clearjel", "quantity": 0.25, "unit": "cup"}]}
+{"input": "2 T NDM", "kind": "ambiguous", "readings": [{"ingredient": "Dried nonfat milk (powdered)", "quantity": 2, "unit": "tablespoon"}, {"ingredient": "Non-Diastatic Malt Powder", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "100 g poolish", "kind": "none", "readings": []}
+{"input": "2 c first clea", "kind": "correction", "readings": [{"ingredient": "First Clear Flour", "quantity": 2, "unit": "cup"}]}
+{"input": "1 c CC", "kind": "ambiguous", "readings": [{"ingredient": "Chocolate Chips", "quantity": 1, "unit": "cup"}, {"ingredient": "Cream cheese", "quantity": 1, "unit": "cup"}]}
+{"input": "1 tsp vanila ext", "kind": "clear", "readings": [{"ingredient": "Vanilla Extract", "quantity": 1, "unit": "teaspoon"}]}
+{"input": "1/2 c cinnamon chips", "kind": "correction", "readings": [{"ingredient": "Cinnamon Sweet Bits", "quantity": 0.5, "unit": "cup"}]}
+{"input": "2 T Lyle's golden syrup", "kind": "none", "readings": []}
+{"input": "2 c GF AP", "kind": "ambiguous", "readings": [{"ingredient": "Gluten-Free All-Purpose Flour", "quantity": 2, "unit": "cup"}, {"ingredient": "Gluten-Free All-Purpose Baking Mix", "quantity": 2, "unit": "cup"}]}
+{"input": "1/2 c jamy bitz", "kind": "correction", "readings": [{"ingredient": "Jammy Bits", "quantity": 0.5, "unit": "cup"}]}
+{"input": "7 g SAF instant", "kind": "clear", "readings": [{"ingredient": "Yeast (instant)", "quantity": 7, "unit": "gram"}]}
+{"input": "23/4 c bread flour", "kind": "ambiguous", "readings": [{"ingredient": "Bread Flour", "quantity": 2.75, "unit": "cup"}, {"ingredient": "Bread Flour", "quantity": 5.75, "unit": "cup"}]}
+{"input": "2 c keto wheet flor", "kind": "correction", "readings": [{"ingredient": "Keto Wheat Flour", "quantity": 2, "unit": "cup"}]}
+{"input": "1/2 tsp Fiori di Sicilia", "kind": "none", "readings": []}
+{"input": "1 T kosher", "kind": "ambiguous", "readings": [{"ingredient": "Salt (Kosher, Diamond Crystal)", "quantity": 1, "unit": "tablespoon"}, {"ingredient": "Salt (Kosher, Morton's)", "quantity": 1, "unit": "tablespoon"}]}
+{"input": "1 1/2 c 10x", "kind": "clear", "readings": [{"ingredient": "Confectioners' sugar (unsifted)", "quantity": 1.5, "unit": "cup"}]}
+{"input": "1/3 c keylime jce", "kind": "correction", "readings": [{"ingredient": "Key Lime Juice", "quantity": 0.333, "unit": "cup"}]}
+{"input": "1 c Oreo crumbs", "kind": "ambiguous", "readings": [{"ingredient": "Chocolate wafer crumbs", "quantity": 1, "unit": "cup"}, {"ingredient": "Cookie crumbs", "quantity": 1, "unit": "cup"}]}
+{"input": "bake 425 20 min then drop to 375", "kind": "none", "readings": []}
+{"input": "2 T lemn juce pwdr", "kind": "correction", "readings": [{"ingredient": "Lemon Juice Powder", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "2 tsp BP", "kind": "clear", "readings": [{"ingredient": "Baking powder", "quantity": 2, "unit": "teaspoon"}]}
+{"input": "1/4 c malt", "kind": "ambiguous", "readings": [{"ingredient": "Malt syrup", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Non-Diastatic Malt Powder", "quantity": 0.25, "unit": "cup"}]}
+{"input": "1 c macadmia nts", "kind": "correction", "readings": [{"ingredient": "Macadamia nuts (whole)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 tsp diastatic malt pwd", "kind": "none", "readings": []}
+{"input": "11/2 tsp IDY", "kind": "ambiguous", "readings": [{"ingredient": "Yeast (instant)", "quantity": 1.5, "unit": "teaspoon"}, {"ingredient": "Yeast (instant)", "quantity": 5.5, "unit": "teaspoon"}]}
+{"input": "1/4 c maltd mlk pwdr", "kind": "correction", "readings": [{"ingredient": "Malted Milk Powder", "quantity": 0.25, "unit": "cup"}]}
+{"input": "1/2 c maple", "kind": "ambiguous", "readings": [{"ingredient": "Maple syrup", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Maple sugar", "quantity": 0.5, "unit": "cup"}]}
+{"input": "2 T cornstach", "kind": "clear", "readings": [{"ingredient": "Cornstarch", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1 tsp xanthan", "kind": "none", "readings": []}
+{"input": "1 c Marshmellow Fluf", "kind": "correction", "readings": [{"ingredient": "Marshmallow Fluff®", "quantity": 1, "unit": "cup"}]}
+{"input": "1 c marshmallow", "kind": "ambiguous", "readings": [{"ingredient": "Marshmallows (mini)", "quantity": 1, "unit": "cup"}, {"ingredient": "Marshmallow Fluff®", "quantity": 1, "unit": "cup"}]}
+{"input": "1 c HWC", "kind": "clear", "readings": [{"ingredient": "Cream (heavy cream, light cream, or half & half)", "quantity": 1, "unit": "cup"}]}
+{"input": "200 g marzapan", "kind": "correction", "readings": [{"ingredient": "Marzipan", "quantity": 200, "unit": "gram"}]}
+{"input": "1/2 c marshmallow spread", "kind": "ambiguous", "readings": [{"ingredient": "Marshmallow spread, store-bought", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Marshmallow spread, homemade", "quantity": 0.5, "unit": "cup"}]}
+{"input": "1/4 tsp ascorbic acid", "kind": "none", "readings": []}
+{"input": "2 c Mesaca", "kind": "correction", "readings": [{"ingredient": "Masa Harina", "quantity": 2, "unit": "cup"}]}
+{"input": "3 TS espresso pwd", "kind": "ambiguous", "readings": [{"ingredient": "Espresso Powder", "quantity": 3, "unit": "teaspoon"}, {"ingredient": "Espresso Powder", "quantity": 3, "unit": "tablespoon"}]}
+{"input": "14 oz SCM", "kind": "clear", "readings": [{"ingredient": "Sweetened condensed milk", "quantity": 14, "unit": "ounce"}]}
+{"input": "8 oz marscapone", "kind": "correction", "readings": [{"ingredient": "Mascarpone cheese", "quantity": 8, "unit": "ounce"}]}
+{"input": "1/2 c milk pwd", "kind": "ambiguous", "readings": [{"ingredient": "Dried whole milk (powdered)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Dried nonfat milk (powdered)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Dried nonfat milk (instant)", "quantity": 0.5, "unit": "cup"}]}
+{"input": "50 g feuilletine", "kind": "none", "readings": []}
+{"input": "1 T mertingue pwd", "kind": "correction", "readings": [{"ingredient": "Meringue powder", "quantity": 1, "unit": "tablespoon"}]}
+{"input": "1/4 c EVOO", "kind": "clear", "readings": [{"ingredient": "Olive oil", "quantity": 0.25, "unit": "cup"}]}
+{"input": "2 c oats", "kind": "ambiguous", "readings": [{"ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 2, "unit": "cup"}, {"ingredient": "Oats (King Arthur Rolled)", "quantity": 2, "unit": "cup"}, {"ingredient": "Steel cut oats", "quantity": 2, "unit": "cup"}]}
+{"input": "2 c med ryr flour", "kind": "correction", "readings": [{"ingredient": "Medium Rye Flour", "quantity": 2, "unit": "cup"}]}
+{"input": "1 c quark", "kind": "none", "readings": []}
+{"input": "1 c GF starter", "kind": "ambiguous", "readings": [{"ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)", "quantity": 1, "unit": "cup"}, {"ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)", "quantity": 1, "unit": "cup"}]}
+{"input": "2 T VWG", "kind": "clear", "readings": [{"ingredient": "Vital Wheat Gluten", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1/2 c blkstrap mollases", "kind": "correction", "readings": [{"ingredient": "Molasses (blackstrap)", "quantity": 0.5, "unit": "cup"}]}
+{"input": "1/2 unsalted butter", "kind": "ambiguous", "readings": [{"ingredient": "Butter", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Butter", "quantity": 0.5, "unit": "stick"}, {"ingredient": "Butter", "quantity": 0.5, "unit": "pound"}]}
+{"input": "2 T invert sugar", "kind": "none", "readings": []}
+{"input": "1/2 c potato", "kind": "ambiguous", "readings": [{"ingredient": "Potato Flour", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Potato starch", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Dried potato flakes (instant mashed potatoes)", "quantity": 0.5, "unit": "cup"}]}
+{"input": "2 c T55", "kind": "correction", "readings": [{"ingredient": "French-Style Flour", "quantity": 2, "unit": "cup"}]}
+{"input": "1 c M4M", "kind": "clear", "readings": [{"ingredient": "Gluten-Free Measure for Measure Flour", "quantity": 1, "unit": "cup"}]}
+{"input": "1 c rye", "kind": "ambiguous", "readings": [{"ingredient": "Medium Rye Flour", "quantity": 1, "unit": "cup"}, {"ingredient": "Rye Chops", "quantity": 1, "unit": "cup"}]}
+{"input": "1 c Wondra", "kind": "none", "readings": []}
+{"input": "1/4 c sanding sugar", "kind": "correction", "readings": [{"ingredient": "Sparkling Sugar", "quantity": 0.25, "unit": "cup"}]}
+{"input": "1 c rice flour", "kind": "ambiguous", "readings": [{"ingredient": "Rice flour (white)", "quantity": 1, "unit": "cup"}, {"ingredient": "Brown rice flour", "quantity": 1, "unit": "cup"}]}
+{"input": "1/2 c Crisco", "kind": "clear", "readings": [{"ingredient": "Vegetable shortening", "quantity": 0.5, "unit": "cup"}]}
+{"input": "2 T pizza doh flavor", "kind": "correction", "readings": [{"ingredient": "Pizza Dough Flavor", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1-2 c h2o", "kind": "ambiguous", "readings": [{"ingredient": "Water", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Water", "quantity": 1, "unit": "cup"}, {"ingredient": "Water", "quantity": 2, "unit": "cup"}]}
+{"input": "1 tsp Maldon", "kind": "none", "readings": []}
+{"input": "1/3 c raw sugar", "kind": "ambiguous", "readings": [{"ingredient": "Turbinado sugar (raw)", "quantity": 0.333, "unit": "cup"}, {"ingredient": "Demerara sugar", "quantity": 0.333, "unit": "cup"}]}
+{"input": "1/3 c Karo", "kind": "clear", "readings": [{"ingredient": "Corn syrup", "quantity": 0.333, "unit": "cup"}]}
+{"input": "1/2 c pistacio pste", "kind": "correction", "readings": [{"ingredient": "Pistachio Paste", "quantity": 0.5, "unit": "cup"}]}
+{"input": "1/4 c coarse sugar", "kind": "ambiguous", "readings": [{"ingredient": "Sparkling Sugar", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Swedish Pearl Sugar", "quantity": 0.25, "unit": "cup"}]}
+{"input": "1 tsp maple extract", "kind": "none", "readings": []}
+{"input": "1 # butter", "kind": "clear", "readings": [{"ingredient": "Butter", "quantity": 1, "unit": "pound"}]}
+{"input": "2 T sesame", "kind": "ambiguous", "readings": [{"ingredient": "Sesame seeds", "quantity": 2, "unit": "tablespoon"}, {"ingredient": "Sesame oil", "quantity": 2, "unit": "tablespoon"}, {"ingredient": "Tahini paste", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1 c pumpernikl flr", "kind": "correction", "readings": [{"ingredient": "Pumpernickel Flour", "quantity": 1, "unit": "cup"}]}
+{"input": "2 4 oz ss chips", "kind": "ambiguous", "readings": [{"ingredient": "Chocolate Chips", "quantity": 8, "unit": "ounce"}, {"ingredient": "Chocolate Chips", "quantity": 24, "unit": "ounce"}]}
+{"input": "1/2 c oat milk", "kind": "none", "readings": []}
+{"input": "2 lg eggs", "kind": "clear", "readings": [{"ingredient": "Egg (fresh)", "quantity": 2, "unit": null}]}
+{"input": "1/2 c tomato sauce", "kind": "ambiguous", "readings": [{"ingredient": "Marinara/pasta sauce", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Pizza sauce", "quantity": 0.5, "unit": "cup"}]}
+{"input": "1 c semolena", "kind": "correction", "readings": [{"ingredient": "Semolina Flour", "quantity": 1, "unit": "cup"}]}
+{"input": "2 T starch", "kind": "ambiguous", "readings": [{"ingredient": "Cornstarch", "quantity": 2, "unit": "tablespoon"}, {"ingredient": "Potato starch", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1 T nutritional yeast", "kind": "none", "readings": []}
+{"input": "1 c sugar", "kind": "clear", "readings": [{"ingredient": "Sugar (granulated white)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 c candied peel", "kind": "ambiguous", "readings": [{"ingredient": "Candied Orange Peel", "quantity": 1, "unit": "cup"}, {"ingredient": "Candied Lemon Peel", "quantity": 1, "unit": "cup"}]}
+{"input": "2 T Sno Wite topping sgr", "kind": "correction", "readings": [{"ingredient": "Snow White Non-Melting Topping Sugar", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1/4 1/3 c corn syrup", "kind": "ambiguous", "readings": [{"ingredient": "Corn syrup", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Corn syrup", "quantity": 0.333, "unit": "cup"}]}
+{"input": "1 cake fresh yeast", "kind": "none", "readings": []}
+{"input": "1 c bmilk", "kind": "clear", "readings": [{"ingredient": "Buttermilk", "quantity": 1, "unit": "cup"}]}
+{"input": "1/2 c enhancer", "kind": "ambiguous", "readings": [{"ingredient": "Cake Enhancer", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Pie Filling Enhancer", "quantity": 0.5, "unit": "cup"}]}
+{"input": "DDT 78F", "kind": "none", "readings": []}
+{"input": "3/4 c dk brn sugar, pkd", "kind": "clear", "readings": [{"ingredient": "Brown sugar (dark or light, packed)", "quantity": 0.75, "unit": "cup"}]}
+{"input": "2 T dough improver", "kind": "ambiguous", "readings": [{"ingredient": "Easy Roll Dough Improver", "quantity": 2, "unit": "tablespoon"}, {"ingredient": "Rye Bread Improver", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1 c choc pudding mix", "kind": "none", "readings": []}
+{"input": "2 c Craisins", "kind": "clear", "readings": [{"ingredient": "Cranberries (dried)", "quantity": 2, "unit": "cup"}]}
+{"input": "1/4 c bread topping", "kind": "ambiguous", "readings": [{"ingredient": "Artisan Bread Topping", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Everything Bagel Topping", "quantity": 0.25, "unit": "cup"}]}
+{"input": "bulk 3 hrs w/ 2 folds", "kind": "none", "readings": []}
+{"input": "1 c grain blend", "kind": "ambiguous", "readings": [{"ingredient": "Harvest Grains Blend", "quantity": 1, "unit": "cup"}, {"ingredient": "Six-Grain Blend", "quantity": 1, "unit": "cup"}, {"ingredient": "Super 10 Blend", "quantity": 1, "unit": "cup"}]}
+{"input": "227 g ripe levain", "kind": "clear", "readings": [{"ingredient": "Sourdough starter", "quantity": 227, "unit": "gram"}]}
+{"input": "1 c wheat, soaked", "kind": "ambiguous", "readings": [{"ingredient": "Wheat berries (red)", "quantity": 1, "unit": "cup"}, {"ingredient": "Cracked wheat", "quantity": 1, "unit": "cup"}]}

@@ -1,0 +1,100 @@
+{"input": "1 cupp mini marshmallwos", "kind": "clear", "readings": [{"ingredient": "Marshmallows (mini)", "quantity": 1, "unit": "cup"}]}
+{"input": "1/2 cup masrcapone", "kind": "clear", "readings": [{"ingredient": "Mascarpone cheese", "quantity": 0.5, "unit": "cup"}]}
+{"input": "1 cup mzrziapn", "kind": "correction", "readings": [{"ingredient": "Marzipan", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup miso paset", "kind": "none", "readings": []}
+{"input": "2 cups msaa hrniaa", "kind": "correction", "readings": [{"ingredient": "Masa Harina", "quantity": 2, "unit": "cup"}]}
+{"input": "1 cup mollases", "kind": "clear", "readings": [{"ingredient": "Molasses", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup hazlenusts", "kind": "ambiguous", "readings": [{"ingredient": "Hazelnuts (whole)", "quantity": 1, "unit": "cup"}, {"ingredient": "Hazelnuts (chopped)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup mustrad", "kind": "none", "readings": []}
+{"input": "2 tbsp oyster sauec", "kind": "none", "readings": []}
+{"input": "2 cups mlik", "kind": "clear", "readings": [{"ingredient": "Milk (fresh)", "quantity": 2, "unit": "cup"}]}
+{"input": "1 cup nutlela", "kind": "clear", "readings": [{"ingredient": "Nutella", "quantity": 1, "unit": "cup"}]}
+{"input": "2 cups oast", "kind": "ambiguous", "readings": [{"ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 2, "unit": "cup"}, {"ingredient": "Oats (King Arthur Rolled)", "quantity": 2, "unit": "cup"}, {"ingredient": "Steel cut oats", "quantity": 2, "unit": "cup"}]}
+{"input": "1/4 cup olvie oli", "kind": "clear", "readings": [{"ingredient": "Olive oil", "quantity": 0.25, "unit": "cup"}]}
+{"input": "1 cup papyaa", "kind": "none", "readings": []}
+{"input": "1 cup hlaf adn hlfa", "kind": "correction", "readings": [{"ingredient": "Half-and-half", "quantity": 1, "unit": "cup"}]}
+{"input": "3 tbsp oarnge marmalde", "kind": "clear", "readings": [{"ingredient": "Orange marmalade", "quantity": 3, "unit": "tablespoon"}]}
+{"input": "1 cup plam shrotneing", "kind": "correction", "readings": [{"ingredient": "Palm shortening", "quantity": 1, "unit": "cup"}]}
+{"input": "2 cups pastyr floru", "kind": "ambiguous", "readings": [{"ingredient": "Pastry Flour", "quantity": 2, "unit": "cup"}, {"ingredient": "Whole Wheat Pastry Flour / Graham Flour", "quantity": 2, "unit": "cup"}]}
+{"input": "1 cup parsnisp", "kind": "none", "readings": []}
+{"input": "1 cup peahces", "kind": "ambiguous", "readings": [{"ingredient": "Peaches (peeled and diced)", "quantity": 1, "unit": "cup"}, {"ingredient": "Peaches (canned, drained)", "quantity": 1, "unit": "cup"}]}
+{"input": "3/4 cup peantu buttre", "kind": "clear", "readings": [{"ingredient": "Peanut butter", "quantity": 0.75, "unit": "cup"}]}
+{"input": "1 cup pecna mael", "kind": "correction", "readings": [{"ingredient": "Pecan Meal", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup carrtos", "kind": "ambiguous", "readings": [{"ingredient": "Carrots (grated)", "quantity": 1, "unit": "cup"}, {"ingredient": "Carrots (diced)", "quantity": 1, "unit": "cup"}, {"ingredient": "Carrots (cooked and puréed)", "quantity": 1, "unit": "cup"}]}
+{"input": "1/2 cup persimmno pulp", "kind": "none", "readings": []}
+{"input": "1/2 cup pistcahios", "kind": "clear", "readings": [{"ingredient": "Pistachio nuts (shelled)", "quantity": 0.5, "unit": "cup"}]}
+{"input": "1 cup pineappel", "kind": "ambiguous", "readings": [{"ingredient": "Pineapple (fresh or canned, diced)", "quantity": 1, "unit": "cup"}, {"ingredient": "Pineapple (crushed, drained)", "quantity": 1, "unit": "cup"}, {"ingredient": "Pineapple (dried)", "quantity": 1, "unit": "cup"}]}
+{"input": "2 tbps popy sedes", "kind": "clear", "readings": [{"ingredient": "Poppy seeds", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1 cup ptaoto starhc", "kind": "correction", "readings": [{"ingredient": "Potato starch", "quantity": 1, "unit": "cup"}]}
+{"input": "1 tsp paprkia", "kind": "none", "readings": []}
+{"input": "1/2 cup dulec ed lehce", "kind": "correction", "readings": [{"ingredient": "Dulce de leche", "quantity": 0.5, "unit": "cup"}]}
+{"input": "15 oz can pumkpin puree", "kind": "clear", "readings": [{"ingredient": "Pumpkin purée", "quantity": 15, "unit": "ounce"}]}
+{"input": "1 cup quesso frseco", "kind": "clear", "readings": [{"ingredient": "Queso fresco", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup qunioa", "kind": "ambiguous", "readings": [{"ingredient": "Quinoa (whole)", "quantity": 1, "unit": "cup"}, {"ingredient": "Quinoa flour", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup plmus", "kind": "none", "readings": []}
+{"input": "1 cup raisnis", "kind": "ambiguous", "readings": [{"ingredient": "Raisins (loose)", "quantity": 1, "unit": "cup"}, {"ingredient": "Raisins (packed)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 pint rapsberreis", "kind": "clear", "readings": [{"ingredient": "Raspberries (fresh)", "quantity": 1, "unit": "pint"}]}
+{"input": "2 cups ryee floru", "kind": "ambiguous", "readings": [{"ingredient": "Medium Rye Flour", "quantity": 2, "unit": "cup"}, {"ingredient": "Pumpernickel Flour", "quantity": 2, "unit": "cup"}, {"ingredient": "Rye flakes", "quantity": 2, "unit": "cup"}]}
+{"input": "1 cup rcei", "kind": "ambiguous", "readings": [{"ingredient": "Rice (long grain, dry)", "quantity": 1, "unit": "cup"}, {"ingredient": "Brown rice (cooked)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup pomegranaet seeds", "kind": "none", "readings": []}
+{"input": "1 cup cornmael", "kind": "ambiguous", "readings": [{"ingredient": "Cornmeal (yellow, Quaker)", "quantity": 1, "unit": "cup"}, {"ingredient": "Cornmeal (whole)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 tbsp kosehr slat", "kind": "ambiguous", "readings": [{"ingredient": "Salt (Kosher, Diamond Crystal)", "quantity": 1, "unit": "tablespoon"}, {"ingredient": "Salt (Kosher, Morton's)", "quantity": 1, "unit": "tablespoon"}]}
+{"input": "1 cup slef risnig flour", "kind": "correction", "readings": [{"ingredient": "Self-Rising Flour", "quantity": 1, "unit": "cup"}]}
+{"input": "1/3 cup seasme oil", "kind": "clear", "readings": [{"ingredient": "Sesame oil", "quantity": 0.3333, "unit": "cup"}]}
+{"input": "2 cups radsihes", "kind": "none", "readings": []}
+{"input": "3 tbsp matled mlik pwodr", "kind": "correction", "readings": [{"ingredient": "Malted Milk Powder", "quantity": 3, "unit": "tablespoon"}]}
+{"input": "1 cup shalots", "kind": "clear", "readings": [{"ingredient": "Shallots (peeled and sliced)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup soruhgm flour", "kind": "correction", "readings": [{"ingredient": "Sorghum flour", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup suor craem", "kind": "correction", "readings": [{"ingredient": "Sour cream", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup ramen nooldes", "kind": "none", "readings": []}
+{"input": "2 cups suagr", "kind": "clear", "readings": [{"ingredient": "Sugar (granulated white)", "quantity": 2, "unit": "cup"}]}
+{"input": "1 cup sunflwoer", "kind": "ambiguous", "readings": [{"ingredient": "Sunflower seeds", "quantity": 1, "unit": "cup"}, {"ingredient": "Sunflower oil", "quantity": 1, "unit": "cup"}, {"ingredient": "Sunflower seed butter", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup sweetnede condesned mlik", "kind": "correction", "readings": [{"ingredient": "Sweetened condensed milk", "quantity": 1, "unit": "cup"}]}
+{"input": "2 tbsp tahnii", "kind": "clear", "readings": [{"ingredient": "Tahini paste", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1 tsp saffrno", "kind": "none", "readings": []}
+{"input": "1 cup tffe flour", "kind": "correction", "readings": [{"ingredient": "Teff flour", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup tomatoe", "kind": "ambiguous", "readings": [{"ingredient": "Tomatoes (canned, diced)", "quantity": 1, "unit": "cup"}, {"ingredient": "Sundried tomatoes (dry pack)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 tsp vnailla extrcat", "kind": "correction", "readings": [{"ingredient": "Vanilla Extract", "quantity": 1, "unit": "teaspoon"}]}
+{"input": "1 cup vgeetable shotrening", "kind": "correction", "readings": [{"ingredient": "Vegetable shortening", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup sald dresisng", "kind": "none", "readings": []}
+{"input": "4 oz gauvva psate", "kind": "correction", "readings": [{"ingredient": "Guava paste", "quantity": 4, "unit": "ounce"}]}
+{"input": "1 cup walnust", "kind": "ambiguous", "readings": [{"ingredient": "Walnuts (chopped)", "quantity": 1, "unit": "cup"}, {"ingredient": "Walnuts (whole)", "quantity": 1, "unit": "cup"}]}
+{"input": "2 cups watre", "kind": "clear", "readings": [{"ingredient": "Water", "quantity": 2, "unit": "cup"}]}
+{"input": "1 cup whaet gemr", "kind": "correction", "readings": [{"ingredient": "Wheat germ", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup spinahc", "kind": "none", "readings": []}
+{"input": "3 cups whoel weat", "kind": "correction", "readings": [{"ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 3, "unit": "cup"}]}
+{"input": "1 cup white choclate chisp", "kind": "clear", "readings": [{"ingredient": "White Chocolate Chips", "quantity": 1, "unit": "cup"}]}
+{"input": "2 tsp intsant yaest", "kind": "correction", "readings": [{"ingredient": "Yeast (instant)", "quantity": 2, "unit": "teaspoon"}]}
+{"input": "1 cup zuchcnii", "kind": "correction", "readings": [{"ingredient": "Zucchini (shredded)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup sqaush soup", "kind": "none", "readings": []}
+{"input": "1 cup almnod", "kind": "ambiguous", "readings": [{"ingredient": "Almonds, whole (unblanched)", "quantity": 1, "unit": "cup"}, {"ingredient": "Almonds (sliced)", "quantity": 1, "unit": "cup"}, {"ingredient": "Almond Flour", "quantity": 1, "unit": "cup"}]}
+{"input": "12 cup aplesauce", "kind": "ambiguous", "readings": [{"ingredient": "Applesauce", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Applesauce", "quantity": 12, "unit": "cup"}]}
+{"input": "1 cup bannanas", "kind": "clear", "readings": [{"ingredient": "Bananas (mashed)", "quantity": 1, "unit": "cup"}]}
+{"input": "2 cups berad crmubs", "kind": "ambiguous", "readings": [{"ingredient": "Breadcrumbs (dried)", "quantity": 2, "unit": "cup"}, {"ingredient": "Breadcrumbs (Japanese Panko)", "quantity": 2, "unit": "cup"}, {"ingredient": "Breadcrumbs (fresh)", "quantity": 2, "unit": "cup"}]}
+{"input": "1 tbsp tamarnid paste", "kind": "none", "readings": []}
+{"input": "2 tbsp conrtsrach", "kind": "correction", "readings": [{"ingredient": "Cornstarch", "quantity": 2, "unit": "tablespoon"}]}
+{"input": "1 cup bluebrery juiec", "kind": "correction", "readings": [{"ingredient": "Blueberry juice", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup butetrmlik powedr", "kind": "correction", "readings": [{"ingredient": "Buttermilk powder", "quantity": 1, "unit": "cup"}]}
+{"input": "2 2 1/2 cups floru", "kind": "ambiguous", "readings": [{"ingredient": "All-Purpose Flour", "quantity": 2.5, "unit": "cup"}, {"ingredient": "All-Purpose Flour", "quantity": 2, "unit": "cup"}]}
+{"input": "1 cup tofuu", "kind": "none", "readings": []}
+{"input": "1 cup cashwe btuter", "kind": "correction", "readings": [{"ingredient": "Cashew butter", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup chese", "kind": "ambiguous", "readings": [{"ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "quantity": 1, "unit": "cup"}, {"ingredient": "Cheese (grated Parmesan)", "quantity": 1, "unit": "cup"}, {"ingredient": "Cheese (Ricotta)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup choclate", "kind": "ambiguous", "readings": [{"ingredient": "Chocolate Chips", "quantity": 1, "unit": "cup"}, {"ingredient": "Chocolate syrup", "quantity": 1, "unit": "cup"}]}
+{"input": "2 cusp coconut", "kind": "ambiguous", "readings": [{"ingredient": "Coconut (sweetened, shredded)", "quantity": 2, "unit": "cup"}, {"ingredient": "Coconut (unsweetened, shredded)", "quantity": 2, "unit": "cup"}, {"ingredient": "Coconut (unsweetened, large flakes)", "quantity": 2, "unit": "cup"}]}
+{"input": "preheat oven to 3550", "kind": "none", "readings": []}
+{"input": "1 cup cranbrerise", "kind": "ambiguous", "readings": [{"ingredient": "Cranberries (fresh or frozen)", "quantity": 1, "unit": "cup"}, {"ingredient": "Cranberries (dried)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup dred mlik", "kind": "ambiguous", "readings": [{"ingredient": "Dried nonfat milk (powdered)", "quantity": 1, "unit": "cup"}, {"ingredient": "Dried nonfat milk (instant)", "quantity": 1, "unit": "cup"}, {"ingredient": "Dried whole milk (powdered)", "quantity": 1, "unit": "cup"}]}
+{"input": "1 1/22 cups suagr", "kind": "correction", "readings": [{"ingredient": "Sugar (granulated white)", "quantity": 1.5, "unit": "cup"}]}
+{"input": "2 3 tbsp hnoey", "kind": "ambiguous", "readings": [{"ingredient": "Honey", "quantity": 2, "unit": "tablespoon"}, {"ingredient": "Honey", "quantity": 3, "unit": "tablespoon"}]}
+{"input": "asdfj where did i put teh recipe", "kind": "none", "readings": []}
+{"input": "14 tsp slat", "kind": "ambiguous", "readings": [{"ingredient": "Salt (table)", "quantity": 0.25, "unit": "teaspoon"}, {"ingredient": "Salt (table)", "quantity": 14, "unit": "teaspoon"}]}
+{"input": "13 cup cocoa powedr", "kind": "ambiguous", "readings": [{"ingredient": "Cocoa (unsweetened)", "quantity": 0.3333, "unit": "cup"}, {"ingredient": "Cocoa (unsweetened)", "quantity": 13, "unit": "cup"}]}
+{"input": "1 or2 sticsk buttre", "kind": "ambiguous", "readings": [{"ingredient": "Butter", "quantity": 1, "unit": "stick"}, {"ingredient": "Butter", "quantity": 2, "unit": "stick"}]}
+{"input": "1 12 cups mlik", "kind": "ambiguous", "readings": [{"ingredient": "Milk (fresh)", "quantity": 1.5, "unit": "cup"}, {"ingredient": "Milk (fresh)", "quantity": 12, "unit": "cup"}]}
+{"input": "1 cup watermleon", "kind": "none", "readings": []}
+{"input": "34 cup vegtable oil", "kind": "ambiguous", "readings": [{"ingredient": "Vegetable oil", "quantity": 0.75, "unit": "cup"}, {"ingredient": "Vegetable oil", "quantity": 34, "unit": "cup"}]}
+{"input": "1 cup maplle", "kind": "ambiguous", "readings": [{"ingredient": "Maple syrup", "quantity": 1, "unit": "cup"}, {"ingredient": "Maple sugar", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup marshmalow", "kind": "ambiguous", "readings": [{"ingredient": "Marshmallows (mini)", "quantity": 1, "unit": "cup"}, {"ingredient": "Marshmallow Fluff®", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup pnaut", "kind": "ambiguous", "readings": [{"ingredient": "Peanuts (whole, shelled)", "quantity": 1, "unit": "cup"}, {"ingredient": "Peanut butter", "quantity": 1, "unit": "cup"}, {"ingredient": "Peanut oil", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup pumpkni", "kind": "ambiguous", "readings": [{"ingredient": "Pumpkin purée", "quantity": 1, "unit": "cup"}, {"ingredient": "Pumpkin seeds", "quantity": 1, "unit": "cup"}]}
+{"input": "1 cup strwaberries", "kind": "ambiguous", "readings": [{"ingredient": "Strawberries (fresh sliced)", "quantity": 1, "unit": "cup"}, {"ingredient": "Strawberries (frozen, whole, unsweetened)", "quantity": 1, "unit": "cup"}]}

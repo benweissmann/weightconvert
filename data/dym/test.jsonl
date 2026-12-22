@@ -1,0 +1,444 @@
+{"id":"01-0","input":"two cups of frozen bury's","kind":"correction","readings":[{"ingredient":"Berries (frozen)","quantity":2,"unit":"cup","grams":284}],"writer":"fable"}
+{"id":"01-1","input":"one cup of bread crumbs","kind":"ambiguous","readings":[{"ingredient":"Breadcrumbs (dried)","quantity":1,"unit":"cup","grams":112,"both":true},{"ingredient":"Breadcrumbs (fresh)","quantity":1,"unit":"cup","grams":83.99,"both":true},{"ingredient":"Breadcrumbs (Japanese Panko)","quantity":1,"unit":"cup","grams":49.99,"both":true}],"writer":"fable"}
+{"id":"01-2","input":"a quarter cup of chopped black wall nuts","kind":"correction","readings":[{"ingredient":"Black walnuts (chopped)","quantity":0.25,"unit":"cup","grams":29.8}],"writer":"fable"}
+{"id":"01-3","input":"one cup of flour","kind":"clear","readings":[{"ingredient":"All-Purpose Flour","quantity":1,"unit":"cup","grams":120}],"writer":"fable"}
+{"id":"01-4","input":"a cup of apple cider","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-5","input":"three tablespoons of boiled sider","kind":"correction","soft":true,"readings":[{"ingredient":"Boiled cider","quantity":3,"unit":"tablespoon","grams":63.75}],"writer":"fable"}
+{"id":"01-6","input":"one half cups of buttermilk","kind":"ambiguous","readings":[{"ingredient":"Buttermilk","quantity":1.5,"unit":"cup","grams":340.51,"both":true},{"ingredient":"Buttermilk","quantity":0.5,"unit":"cup","grams":113.5,"both":true}],"writer":"fable"}
+{"id":"01-8","input":"one cup of brand cereal","kind":"correction","readings":[{"ingredient":"Bran cereal","quantity":1,"unit":"cup","grams":60}],"writer":"fable"}
+{"id":"01-9","input":"two sticks of butter","kind":"clear","readings":[{"ingredient":"Butter","quantity":2,"unit":"stick","grams":225.99}],"writer":"fable"}
+{"id":"01-10","input":"one teaspoon of ground cinnamon","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-11","input":"four cups of bred flower","kind":"correction","readings":[{"ingredient":"Bread Flour","quantity":4,"unit":"cup","grams":479.99}],"writer":"fable"}
+{"id":"01-12","input":"a cup of buckwheat","kind":"ambiguous","readings":[{"ingredient":"Buckwheat Flour","quantity":1,"unit":"cup","grams":120,"both":true},{"ingredient":"Buckwheat (whole)","quantity":1,"unit":"cup","grams":169.99,"both":true}],"writer":"fable"}
+{"id":"01-13","input":"a cup of pan co bread crumbs","kind":"correction","readings":[{"ingredient":"Breadcrumbs (Japanese Panko)","quantity":1,"unit":"cup","grams":49.99}],"writer":"fable"}
+{"id":"01-14","input":"half a cup of almond milk","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-16","input":"a cup of sugar","kind":"clear","readings":[{"ingredient":"Sugar (granulated white)","quantity":1,"unit":"cup","grams":198}],"writer":"fable"}
+{"id":"01-17","input":"one cup of vulgar wheat","kind":"correction","readings":[{"ingredient":"Bulgur","quantity":1,"unit":"cup","grams":152.01}],"writer":"fable"}
+{"id":"01-18","input":"two cups of carrots","kind":"ambiguous","readings":[{"ingredient":"Carrots (grated)","quantity":2,"unit":"cup","grams":197.98,"both":true},{"ingredient":"Carrots (diced)","quantity":2,"unit":"cup","grams":284,"both":true},{"ingredient":"Carrots (cooked and puréed)","quantity":2,"unit":"cup","grams":511.98,"both":false}],"writer":"fable"}
+{"id":"01-19","input":"hey what's the weather like tomorrow","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-20","input":"two tablespoons of cow cow nibs","kind":"correction","readings":[{"ingredient":"Cacao nibs","quantity":2,"unit":"tablespoon","grams":15}],"writer":"fable"}
+{"id":"01-21","input":"three half cups of pumpkin puree","kind":"ambiguous","readings":[{"ingredient":"Pumpkin purée","quantity":3.5,"unit":"cup","grams":794.52,"both":true},{"ingredient":"Pumpkin purée","quantity":1.5,"unit":"cup","grams":340.51,"both":true}],"writer":"fable"}
+{"id":"01-22","input":"one and a quarter cups of milk","kind":"clear","readings":[{"ingredient":"Milk (fresh)","quantity":1.25,"unit":"cup","grams":283.76}],"writer":"fable"}
+{"id":"01-23","input":"a cup and a half of cheese","kind":"ambiguous","readings":[{"ingredient":"Cheese (grated cheddar, jack, mozzarella, or Swiss)","quantity":1.5,"unit":"cup","grams":169.49,"both":true},{"ingredient":"Cheese (grated Parmesan)","quantity":1.5,"unit":"cup","grams":150.01,"both":true},{"ingredient":"Cheese (Ricotta)","quantity":1.5,"unit":"cup","grams":340.51,"both":true}],"writer":"fable"}
+{"id":"01-24","input":"a teaspoon of care away seeds","kind":"correction","readings":[{"ingredient":"Caraway seeds","quantity":1,"unit":"teaspoon","grams":3}],"writer":"fable"}
+{"id":"01-25","input":"a teaspoon of cream of tartar","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-26","input":"two cups of cherries","kind":"ambiguous","readings":[{"ingredient":"Cherries (fresh, pitted, chopped)","quantity":2,"unit":"cup","grams":320.01,"both":true},{"ingredient":"Cherries (frozen)","quantity":2,"unit":"cup","grams":225.99,"both":true},{"ingredient":"Cherries (dried)","quantity":2,"unit":"cup","grams":284,"both":true}],"writer":"fable"}
+{"id":"01-27","input":"three eggs","kind":"clear","readings":[{"ingredient":"Egg (fresh)","quantity":3,"unit":null,"grams":150}],"writer":"fable"}
+{"id":"01-28","input":"a third of a cup of granola oil","kind":"correction","readings":[{"ingredient":"Canola oil","quantity":0.333,"unit":"cup","grams":73.05}],"writer":"fable"}
+{"id":"01-29","input":"one cup of shredded coconut","kind":"ambiguous","readings":[{"ingredient":"Coconut (sweetened, shredded)","quantity":1,"unit":"cup","grams":85.01,"both":true},{"ingredient":"Coconut (unsweetened, shredded)","quantity":1,"unit":"cup","grams":53,"both":true}],"writer":"fable"}
+{"id":"01-30","input":"a cup of orange juice","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-31","input":"two quarter cups of honey","kind":"ambiguous","readings":[{"ingredient":"Honey","quantity":2.25,"unit":"cup","grams":756.01,"both":true},{"ingredient":"Honey","quantity":0.5,"unit":"cup","grams":168,"both":true}],"writer":"fable"}
+{"id":"01-32","input":"two teaspoons of baking powder","kind":"clear","readings":[{"ingredient":"Baking powder","quantity":2,"unit":"teaspoon","grams":8}],"writer":"fable"}
+{"id":"01-33","input":"half a cup of currents","kind":"correction","readings":[{"ingredient":"Currants","quantity":0.5,"unit":"cup","grams":71}],"writer":"fable"}
+{"id":"01-35","input":"one tablespoon of lemon zest","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-37","input":"one cup of diced leaks","kind":"correction","readings":[{"ingredient":"Leeks (diced)","quantity":1,"unit":"cup","grams":92.01}],"writer":"fable"}
+{"id":"01-38","input":"a teaspoon of baking sodah","kind":"clear","readings":[{"ingredient":"Baking soda","quantity":1,"unit":"teaspoon","grams":6}],"writer":"fable"}
+{"id":"01-39","input":"one cup of cranberries","kind":"ambiguous","readings":[{"ingredient":"Cranberries (dried)","quantity":1,"unit":"cup","grams":114.01,"both":true},{"ingredient":"Cranberries (fresh or frozen)","quantity":1,"unit":"cup","grams":98.99,"both":true}],"writer":"fable"}
+{"id":"01-40","input":"set a timer for twelve minutes","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-41","input":"two tablespoons of tahiti paste","kind":"correction","readings":[{"ingredient":"Tahini paste","quantity":2,"unit":"tablespoon","grams":32}],"writer":"fable"}
+{"id":"01-42","input":"a third of a cup of dry milk","kind":"ambiguous","readings":[{"ingredient":"Dried nonfat milk (powdered)","quantity":0.333,"unit":"cup","grams":37.3,"both":true},{"ingredient":"Dried nonfat milk (instant)","quantity":0.333,"unit":"cup","grams":22.68,"both":true},{"ingredient":"Dried whole milk (powdered)","quantity":0.333,"unit":"cup","grams":42.51,"both":true}],"writer":"fable"}
+{"id":"01-43","input":"half a cup of packed brown sugar","kind":"clear","readings":[{"ingredient":"Brown sugar (dark or light, packed)","quantity":0.5,"unit":"cup","grams":106.5}],"writer":"fable"}
+{"id":"01-45","input":"a teaspoon of almond extract","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-46","input":"a quarter cup of all of oil","kind":"correction","readings":[{"ingredient":"Olive oil","quantity":0.25,"unit":"cup","grams":50}],"writer":"fable"}
+{"id":"01-48","input":"one cup of powdered sugar","kind":"clear","readings":[{"ingredient":"Confectioners' sugar (unsifted)","quantity":1,"unit":"cup","grams":112.99}],"writer":"fable"}
+{"id":"01-49","input":"two cups of corn flakes","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-50","input":"one cup of mask a pony cheese","kind":"correction","readings":[{"ingredient":"Mascarpone cheese","quantity":1,"unit":"cup","grams":227.01}],"writer":"fable"}
+{"id":"01-51","input":"a quarter cup of ginger","kind":"ambiguous","readings":[{"ingredient":"Ginger (fresh, sliced)","quantity":0.25,"unit":"cup","grams":57,"both":true},{"ingredient":"Mini Diced Ginger","quantity":0.25,"unit":"cup","grams":36.5,"both":true}],"writer":"fable"}
+{"id":"01-52","input":"two three cups of cake flour","kind":"ambiguous","readings":[{"ingredient":"Cake Flour (bleached)","quantity":0.667,"unit":"cup","grams":82.82,"both":false},{"ingredient":"Cake Flour (bleached)","quantity":2,"unit":"cup","grams":248.32,"both":true},{"ingredient":"Cake Flour (bleached)","quantity":3,"unit":"cup","grams":372.48,"both":true}],"writer":"fable"}
+{"id":"01-53","input":"two tablespoons of corn starch","kind":"clear","readings":[{"ingredient":"Cornstarch","quantity":2,"unit":"tablespoon","grams":14}],"writer":"fable"}
+{"id":"01-54","input":"three quarters of a cup of cream fresh","kind":"correction","readings":[{"ingredient":"Crème fraiche","quantity":0.75,"unit":"cup","grams":169.49}],"writer":"fable"}
+{"id":"01-55","input":"a quarter cup of popcorn kernels","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-56","input":"one cup of hazelnuts","kind":"ambiguous","readings":[{"ingredient":"Hazelnuts (whole)","quantity":1,"unit":"cup","grams":142,"both":true},{"ingredient":"Hazelnuts (chopped)","quantity":1,"unit":"cup","grams":113.96,"both":true}],"writer":"fable"}
+{"id":"01-57","input":"a cup of chocolate chips","kind":"clear","readings":[{"ingredient":"Chocolate Chips","quantity":1,"unit":"cup","grams":169.99}],"writer":"fable"}
+{"id":"01-58","input":"two teaspoons of macho powder","kind":"correction","readings":[{"ingredient":"Matcha powder","quantity":2,"unit":"teaspoon","grams":4}],"writer":"fable"}
+{"id":"01-59","input":"a cup of oatmeal","kind":"ambiguous","readings":[{"ingredient":"Oats (old-fashioned or quick-cooking)","quantity":1,"unit":"cup","grams":89,"both":true},{"ingredient":"Oats (prepared)","quantity":1,"unit":"cup","grams":146.99,"both":true}],"writer":"fable"}
+{"id":"01-60","input":"one cup of wild rice","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-61","input":"one stick uh cup of butter","kind":"ambiguous","readings":[{"ingredient":"Butter","quantity":1,"unit":"cup","grams":225.99,"both":true},{"ingredient":"Butter","quantity":1,"unit":"stick","grams":112.99,"both":true}],"writer":"fable"}
+{"id":"01-62","input":"eight ounces of cream cheese","kind":"clear","readings":[{"ingredient":"Cream cheese","quantity":8,"unit":"ounce","grams":226.8}],"writer":"fable"}
+{"id":"01-63","input":"a tablespoon of puppy seeds","kind":"correction","readings":[{"ingredient":"Poppy seeds","quantity":1,"unit":"tablespoon","grams":9}],"writer":"fable"}
+{"id":"01-64","input":"one cup of canned milk","kind":"ambiguous","readings":[{"ingredient":"Milk (evaporated)","quantity":1,"unit":"cup","grams":225.99,"both":true},{"ingredient":"Sweetened condensed milk","quantity":1,"unit":"cup","grams":311.99,"both":true}],"writer":"fable"}
+{"id":"01-65","input":"half a cup of pineapple juice","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-66","input":"one and a half cups of spelled flour","kind":"correction","readings":[{"ingredient":"Spelt Flour","quantity":1.5,"unit":"cup","grams":148.48}],"writer":"fable"}
+{"id":"01-67","input":"a cup of peaches","kind":"ambiguous","readings":[{"ingredient":"Peaches (peeled and diced)","quantity":1,"unit":"cup","grams":169.99,"both":true},{"ingredient":"Peaches (canned, drained)","quantity":1,"unit":"cup","grams":215.56,"both":true}],"writer":"fable"}
+{"id":"01-68","input":"two hundred and fifty grams of bread flour","kind":"clear","readings":[{"ingredient":"Bread Flour","quantity":250,"unit":"gram","grams":250}],"writer":"fable"}
+{"id":"01-69","input":"two cups of pineapple","kind":"ambiguous","readings":[{"ingredient":"Pineapple (fresh or canned, diced)","quantity":2,"unit":"cup","grams":339.98,"both":true},{"ingredient":"Pineapple (crushed, canned in juice, undrained)","quantity":2,"unit":"cup","grams":488.18,"both":true},{"ingredient":"Pineapple (dried)","quantity":2,"unit":"cup","grams":284,"both":false}],"writer":"fable"}
+{"id":"01-70","input":"a teaspoon of ground cloves","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-71","input":"a cup of durham flour","kind":"correction","readings":[{"ingredient":"Durum Flour","quantity":1,"unit":"cup","grams":124}],"writer":"fable"}
+{"id":"01-72","input":"two spoons of vanilla extract","kind":"ambiguous","readings":[{"ingredient":"Vanilla Extract","quantity":2,"unit":"teaspoon","grams":9.33,"both":true},{"ingredient":"Vanilla Extract","quantity":2,"unit":"tablespoon","grams":28,"both":true}],"writer":"fable"}
+{"id":"01-73","input":"one tablespoon of instant yeast","kind":"clear","readings":[{"ingredient":"Yeast (instant)","quantity":1,"unit":"tablespoon","grams":9}],"writer":"fable"}
+{"id":"01-74","input":"a quarter cup of potato uh the powdery kind","kind":"ambiguous","readings":[{"ingredient":"Potato Flour","quantity":0.25,"unit":"cup","grams":46,"both":true},{"ingredient":"Potato starch","quantity":0.25,"unit":"cup","grams":38,"both":true},{"ingredient":"Dried potato flakes (instant mashed potatoes)","quantity":0.25,"unit":"cup","grams":21.5,"both":true}],"writer":"fable"}
+{"id":"01-75","input":"two tablespoons of merengue powder","kind":"correction","readings":[{"ingredient":"Meringue powder","quantity":2,"unit":"tablespoon","grams":21.5}],"writer":"fable"}
+{"id":"01-76","input":"one cup of canned chickpeas","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-78","input":"half a cup of apple sauce","kind":"clear","readings":[{"ingredient":"Applesauce","quantity":0.5,"unit":"cup","grams":127.5}],"writer":"fable"}
+{"id":"01-79","input":"half a cup of turbo nado sugar","kind":"correction","readings":[{"ingredient":"Turbinado sugar (raw)","quantity":0.5,"unit":"cup","grams":90}],"writer":"fable"}
+{"id":"01-80","input":"one teaspoon of kosher salt","kind":"ambiguous","readings":[{"ingredient":"Salt (Kosher, Diamond Crystal)","quantity":1,"unit":"teaspoon","grams":2.67,"both":true},{"ingredient":"Salt (Kosher, Morton's)","quantity":1,"unit":"teaspoon","grams":5.33,"both":true}],"writer":"fable"}
+{"id":"01-81","input":"two tablespoons of tomato ketchup","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-82","input":"a quarter cup of unsweetened coco powder","kind":"clear","readings":[{"ingredient":"Cocoa (unsweetened)","quantity":0.25,"unit":"cup","grams":21}],"writer":"fable"}
+{"id":"01-83","input":"two cups of strawberries","kind":"ambiguous","readings":[{"ingredient":"Strawberries (fresh sliced)","quantity":2,"unit":"cup","grams":334.01,"both":true},{"ingredient":"Strawberries (frozen, whole, unsweetened)","quantity":2,"unit":"cup","grams":293.18,"both":true}],"writer":"fable"}
+{"id":"01-84","input":"a cup of plain yoga","kind":"correction","readings":[{"ingredient":"Yogurt","quantity":1,"unit":"cup","grams":227.01}],"writer":"fable"}
+{"id":"01-85","input":"a cup of grape juice","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-87","input":"one cup of peanut butter","kind":"clear","readings":[{"ingredient":"Peanut butter","quantity":1,"unit":"cup","grams":269.99}],"writer":"fable"}
+{"id":"01-89","input":"two cups of massa arena","kind":"correction","readings":[{"ingredient":"Masa Harina","quantity":2,"unit":"cup","grams":186.01}],"writer":"fable"}
+{"id":"01-90","input":"half a teaspoon of black pepper","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-91","input":"a quarter cup of tapioca","kind":"ambiguous","readings":[{"ingredient":"Tapioca (quick cooking)","quantity":0.25,"unit":"cup","grams":42,"both":true},{"ingredient":"Tapioca starch or flour","quantity":0.25,"unit":"cup","grams":28.25,"both":true}],"writer":"fable"}
+{"id":"01-92","input":"two egg yolks","kind":"clear","readings":[{"ingredient":"Egg yolk (fresh)","quantity":2,"unit":null,"grams":28}],"writer":"fable"}
+{"id":"01-93","input":"a tablespoon of arrow route","kind":"correction","readings":[{"ingredient":"Arrowroot (starch)","quantity":1,"unit":"tablespoon","grams":7.59}],"writer":"fable"}
+{"id":"01-94","input":"one cup of walnuts","kind":"ambiguous","readings":[{"ingredient":"Walnuts (chopped)","quantity":1,"unit":"cup","grams":112.99,"both":true},{"ingredient":"Walnuts (whole)","quantity":1,"unit":"cup","grams":127.99,"both":true}],"writer":"fable"}
+{"id":"01-95","input":"a tablespoon of gelatin","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-96","input":"a cup and a half of self raising flour","kind":"clear","readings":[{"ingredient":"Self-Rising Flour","quantity":1.5,"unit":"cup","grams":169.49}],"writer":"fable"}
+{"id":"01-97","input":"half a cup of bran","kind":"ambiguous","readings":[{"ingredient":"Wheat bran","quantity":0.5,"unit":"cup","grams":32,"both":true},{"ingredient":"Oat bran","quantity":0.5,"unit":"cup","grams":53,"both":true},{"ingredient":"Bran cereal","quantity":0.5,"unit":"cup","grams":30,"both":false}],"writer":"fable"}
+{"id":"01-98","input":"preheat the oven to three fifty","kind":"none","readings":[],"writer":"fable"}
+{"id":"01-99","input":"one tablespoon of expresso powder","kind":"clear","readings":[{"ingredient":"Espresso Powder","quantity":1,"unit":"tablespoon","grams":7}],"writer":"fable"}
+{"id":"03-0","input":"1 can (13.5 oz) coc nut mi1k","kind":"correction","readings":[{"ingredient":"Coconut milk; canned, well shaken","quantity":13.5,"unit":"ounce","grams":382.72}],"writer":"opus"}
+{"id":"03-1","input":"1 cup coconut, plus more for garn.","kind":"ambiguous","readings":[{"ingredient":"Coconut (sweetened, shredded)","quantity":1,"unit":"cup","grams":85.01,"both":true},{"ingredient":"Coconut (unsweetened, shredded)","quantity":1,"unit":"cup","grams":53,"both":true},{"ingredient":"Coconut (unsweetened, large flakes)","quantity":1,"unit":"cup","grams":60,"both":true}],"writer":"opus"}
+{"id":"03-2","input":"1/2cup coconut sugar","kind":"clear","readings":[{"ingredient":"Coconut sugar","quantity":0.5,"unit":"cup","grams":77}],"writer":"opus"}
+{"id":"03-3","input":"1 cup coconut water, chilled","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-5","input":"¾ cup con ectioners ugar","kind":"correction","readings":[{"ingredient":"Confectioners' sugar (unsifted)","quantity":0.75,"unit":"cup","grams":84.75}],"writer":"opus"}
+{"id":"03-6","input":"1 c. cookie or cracker crumbs","kind":"ambiguous","readings":[{"ingredient":"Cookie crumbs","quantity":1,"unit":"cup","grams":85.01,"both":true},{"ingredient":"Graham cracker crumbs (store-bought or crushed from whole)","quantity":1,"unit":"cup","grams":100.01,"both":true},{"ingredient":"Chocolate wafer crumbs","quantity":1,"unit":"cup","grams":115.45,"both":false}],"writer":"opus"}
+{"id":"03-7","input":"•2 Tbsp. cornstarch","kind":"clear","readings":[{"ingredient":"Cornstarch","quantity":2,"unit":"tablespoon","grams":14}],"writer":"opus"}
+{"id":"03-8","input":"2 cups corn flakes, lightly crushed","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-9","input":"1 cup cornmeal*","kind":"ambiguous","readings":[{"ingredient":"Cornmeal (whole)","quantity":1,"unit":"cup","grams":138,"both":true},{"ingredient":"Cornmeal (yellow, Quaker)","quantity":1,"unit":"cup","grams":156.01,"both":true}],"writer":"opus"}
+{"id":"03-10","input":"8 oz cre m chee e, sofened","kind":"correction","readings":[{"ingredient":"Cream cheese","quantity":8,"unit":"ounce","grams":226.8}],"writer":"opus"}
+{"id":"03-11","input":"1/2 cup cranberries (see n0te)","kind":"ambiguous","readings":[{"ingredient":"Cranberries (dried)","quantity":0.5,"unit":"cup","grams":57.01,"both":true},{"ingredient":"Cranberries (fresh or frozen)","quantity":0.5,"unit":"cup","grams":49.49,"both":true}],"writer":"opus"}
+{"id":"03-12","input":"1/2 tsp cream of tartar","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-13","input":"1c cottage chese","kind":"clear","readings":[{"ingredient":"Cottage cheese","quantity":1,"unit":"cup","grams":225.99}],"writer":"opus"}
+{"id":"03-14","input":"1/2 c creme fr che","kind":"correction","readings":[{"ingredient":"Crème fraiche","quantity":0.5,"unit":"cup","grams":112.99}],"writer":"opus"}
+{"id":"03-15","input":"1/3 cup dry milk","kind":"ambiguous","readings":[{"ingredient":"Dried nonfat milk (powdered)","quantity":0.333,"unit":"cup","grams":37.3,"both":true},{"ingredient":"Dried nonfat milk (instant)","quantity":0.333,"unit":"cup","grams":22.68,"both":true},{"ingredient":"Dried whole milk (powdered)","quantity":0.333,"unit":"cup","grams":42.51,"both":true}],"writer":"opus"}
+{"id":"03-16","input":"3 lg eggs, room temp","kind":"clear","readings":[{"ingredient":"Egg (fresh)","quantity":3,"unit":null,"grams":150}],"writer":"opus"}
+{"id":"03-17","input":"Yield: 2 doz. bars","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-18","input":"2 tbsp press0 powder (instant)","kind":"correction","readings":[{"ingredient":"Espresso Powder","quantity":2,"unit":"tablespoon","grams":14}],"writer":"opus"}
+{"id":"03-19","input":"1/4 cup flax","kind":"ambiguous","readings":[{"ingredient":"Flax meal","quantity":0.25,"unit":"cup","grams":25,"both":true},{"ingredient":"Flaxseed","quantity":0.25,"unit":"cup","grams":35,"both":true}],"writer":"opus"}
+{"id":"03-20","input":"1 cup glutenfree flour","kind":"ambiguous","readings":[{"ingredient":"Gluten-Free All-Purpose Flour","quantity":1,"unit":"cup","grams":156.01,"both":true},{"ingredient":"Gluten-Free Measure for Measure Flour","quantity":1,"unit":"cup","grams":120,"both":true},{"ingredient":"Gluten-Free Pizza Flour","quantity":1,"unit":"cup","grams":100.01,"both":false}],"writer":"opus"}
+{"id":"03-21","input":"1 1/2 c grah m cr cker cr mbs","kind":"correction","readings":[{"ingredient":"Graham cracker crumbs (store-bought or crushed from whole)","quantity":1.5,"unit":"cup","grams":150.01}],"writer":"opus"}
+{"id":"03-22","input":"1 pkg. unflavored gelatin","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-24","input":"½ cup half & half","kind":"clear","readings":[{"ingredient":"Half-and-half","quantity":0.5,"unit":"cup","grams":119.36}],"writer":"opus"}
+{"id":"03-25","input":"3/4 cup hazelnuts","kind":"ambiguous","readings":[{"ingredient":"Hazelnuts (whole)","quantity":0.75,"unit":"cup","grams":106.5,"both":true},{"ingredient":"Hazelnuts (chopped)","quantity":0.75,"unit":"cup","grams":85.47,"both":true}],"writer":"opus"}
+{"id":"03-26","input":"2 med. le ks, abt 1 cup d ced","kind":"correction","readings":[{"ingredient":"Leeks (diced)","quantity":1,"unit":"cup","grams":92.01}],"writer":"opus"}
+{"id":"03-27","input":"1/3 cup lemonjuice","kind":"clear","readings":[{"ingredient":"Lemon juice","quantity":0.333,"unit":"cup","grams":74.59}],"writer":"opus"}
+{"id":"03-28","input":"2 tsp lemon zest, packed","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-30","input":"1/2 cup macad mia n ts, wh le","kind":"correction","readings":[{"ingredient":"Macadamia nuts (whole)","quantity":0.5,"unit":"cup","grams":74.5}],"writer":"opus"}
+{"id":"03-31","input":"1 cup marshmallow","kind":"ambiguous","readings":[{"ingredient":"Marshmallows (mini)","quantity":1,"unit":"cup","grams":43.01,"both":true},{"ingredient":"Marshmallow spread, store-bought","quantity":1,"unit":"cup","grams":123,"both":false},{"ingredient":"Marshmallow Fluff®","quantity":1,"unit":"cup","grams":127.99,"both":false}],"writer":"opus"}
+{"id":"03-32","input":"100 g marz pan, rolled","kind":"correction","readings":[{"ingredient":"Marzipan","quantity":100,"unit":"gram","grams":100}],"writer":"opus"}
+{"id":"03-33","input":"1 cup mandarin oranges, drained","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-34","input":"¾ cup mas a har na","kind":"correction","readings":[{"ingredient":"Masa Harina","quantity":0.75,"unit":"cup","grams":69.75}],"writer":"opus"}
+{"id":"03-35","input":"1 cup milk, scalded","kind":"clear","readings":[{"ingredient":"Milk (fresh)","quantity":1,"unit":"cup","grams":227.01}],"writer":"opus"}
+{"id":"03-36","input":"1/2 cup mascar one","kind":"correction","readings":[{"ingredient":"Mascarpone cheese","quantity":0.5,"unit":"cup","grams":113.5}],"writer":"opus"}
+{"id":"03-37","input":"1 small can milk (abt. 1/2 cup)","kind":"ambiguous","readings":[{"ingredient":"Milk (evaporated)","quantity":0.5,"unit":"cup","grams":112.99,"both":true},{"ingredient":"Sweetened condensed milk","quantity":0.5,"unit":"cup","grams":155.99,"both":true}],"writer":"opus"}
+{"id":"03-38","input":"1/4 c b|ackstr p m0lass","kind":"correction","readings":[{"ingredient":"Molasses (blackstrap)","quantity":0.25,"unit":"cup","grams":81.89}],"writer":"opus"}
+{"id":"03-39","input":"1 Tbsp Dijon mustard","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-40","input":"1 cup sliced mushroms","kind":"clear","readings":[{"ingredient":"Mushrooms (sliced)","quantity":1,"unit":"cup","grams":78}],"writer":"opus"}
+{"id":"03-41","input":"2 cups oatmeal","kind":"ambiguous","readings":[{"ingredient":"Oats (old-fashioned or quick-cooking)","quantity":2,"unit":"cup","grams":178.01,"both":true},{"ingredient":"Oats (prepared)","quantity":2,"unit":"cup","grams":293.98,"both":true}],"writer":"opus"}
+{"id":"03-42","input":"1/4 cup candied peel, chopd","kind":"ambiguous","readings":[{"ingredient":"Candied Lemon Peel","quantity":0.25,"unit":"cup","grams":37,"both":true},{"ingredient":"Candied Orange Peel","quantity":0.25,"unit":"cup","grams":25,"both":true}],"writer":"opus"}
+{"id":"03-43","input":"3 Tbsp meri gue p wder","kind":"correction","readings":[{"ingredient":"Meringue powder","quantity":3,"unit":"tablespoon","grams":32.25}],"writer":"opus"}
+{"id":"03-44","input":"1 cup oat milk","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-45","input":"1 1/2 cups powderd sugar, sifted","kind":"clear","readings":[{"ingredient":"Confectioners' sugar (unsifted)","quantity":1.5,"unit":"cup","grams":169.49}],"writer":"opus"}
+{"id":"03-46","input":"1/4 cup olive oil, + for pan","kind":"clear","readings":[{"ingredient":"Olive oil","quantity":0.25,"unit":"cup","grams":50}],"writer":"opus"}
+{"id":"03-48","input":"1 cup split peas, rinsed","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-49","input":"1/2 cup p-nut butter","kind":"clear","readings":[{"ingredient":"Peanut butter","quantity":0.5,"unit":"cup","grams":135}],"writer":"opus"}
+{"id":"03-51","input":"1 c. pumpk n pur e (not pie fill)","kind":"correction","readings":[{"ingredient":"Pumpkin purée","quantity":1,"unit":"cup","grams":227.01}],"writer":"opus"}
+{"id":"03-52","input":"1/2 cup potato (starch/f1our?)","kind":"ambiguous","readings":[{"ingredient":"Potato starch","quantity":0.5,"unit":"cup","grams":76,"both":true},{"ingredient":"Potato Flour","quantity":0.5,"unit":"cup","grams":92,"both":true}],"writer":"opus"}
+{"id":"03-53","input":"2 Tbsp pop y s eds","kind":"correction","readings":[{"ingredient":"Poppy seeds","quantity":2,"unit":"tablespoon","grams":18}],"writer":"opus"}
+{"id":"03-55","input":"Bake 350° 25-30 min until golden","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-56","input":"2 c. rhu arb, sl'd 1/2\"","kind":"correction","readings":[{"ingredient":"Rhubarb (sliced, 1/2\" slices)","quantity":2,"unit":"cup","grams":260.01}],"writer":"opus"}
+{"id":"03-58","input":"1 tsp. salt","kind":"clear","readings":[{"ingredient":"Salt (table)","quantity":1,"unit":"teaspoon","grams":6}],"writer":"opus"}
+{"id":"03-59","input":"1 Tbsp kosher salt","kind":"ambiguous","readings":[{"ingredient":"Salt (Kosher, Diamond Crystal)","quantity":1,"unit":"tablespoon","grams":8,"both":true},{"ingredient":"Salt (Kosher, Morton's)","quantity":1,"unit":"tablespoon","grams":16,"both":true}],"writer":"opus"}
+{"id":"03-60","input":"1/2 cup rice vinegar","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-61","input":"2 c self-risin flour","kind":"clear","readings":[{"ingredient":"Self-Rising Flour","quantity":2,"unit":"cup","grams":225.99}],"writer":"opus"}
+{"id":"03-62","input":"1 cup sem lina f our","kind":"correction","readings":[{"ingredient":"Semolina Flour","quantity":1,"unit":"cup","grams":163.01}],"writer":"opus"}
+{"id":"03-63","input":"8oz sourcream","kind":"clear","readings":[{"ingredient":"Sour cream","quantity":8,"unit":"ounce","grams":226.8}],"writer":"opus"}
+{"id":"03-65","input":"1/3 cup tah ni pas e","kind":"correction","readings":[{"ingredient":"Tahini paste","quantity":0.333,"unit":"cup","grams":85.24}],"writer":"opus"}
+{"id":"03-66","input":"1¾cup sugar, gran.","kind":"clear","readings":[{"ingredient":"Sugar (granulated white)","quantity":1.75,"unit":"cup","grams":346.5}],"writer":"opus"}
+{"id":"03-67","input":"1/4 cup tapioca","kind":"ambiguous","readings":[{"ingredient":"Tapioca (quick cooking)","quantity":0.25,"unit":"cup","grams":42,"both":true},{"ingredient":"Tapioca starch or flour","quantity":0.25,"unit":"cup","grams":28.25,"both":true}],"writer":"opus"}
+{"id":"03-68","input":"2 T. Worcestershire sauce","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-69","input":"1 tsp vanila","kind":"clear","readings":[{"ingredient":"Vanilla Extract","quantity":1,"unit":"teaspoon","grams":4.67}],"writer":"opus"}
+{"id":"03-70","input":"1/4 cup vit l wh at glut n","kind":"correction","readings":[{"ingredient":"Vital Wheat Gluten","quantity":0.25,"unit":"cup","grams":36}],"writer":"opus"}
+{"id":"03-72","input":"2 cups zuch ni, shr ded & drain d","kind":"correction","readings":[{"ingredient":"Zucchini (shredded)","quantity":2,"unit":"cup","grams":270.99}],"writer":"opus"}
+{"id":"03-73","input":"2 1/4tsp yeast","kind":"clear","readings":[{"ingredient":"Yeast (instant)","quantity":2.25,"unit":"teaspoon","grams":6.75}],"writer":"opus"}
+{"id":"03-75","input":"1/4 cup apple cider vinegar","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-76","input":"½ cup apr cots, dr'd, dic d","kind":"correction","readings":[{"ingredient":"Apricots (dried, diced)","quantity":0.5,"unit":"cup","grams":64}],"writer":"opus"}
+{"id":"03-77","input":"1/2 cup almonds","kind":"ambiguous","readings":[{"ingredient":"Almonds, whole (unblanched)","quantity":0.5,"unit":"cup","grams":71,"both":true},{"ingredient":"Almonds (slivered)","quantity":0.5,"unit":"cup","grams":57.01,"both":true},{"ingredient":"Almonds (sliced)","quantity":0.5,"unit":"cup","grams":43,"both":true}],"writer":"opus"}
+{"id":"03-78","input":"1 cup apple sauce","kind":"clear","readings":[{"ingredient":"Applesauce","quantity":1,"unit":"cup","grams":254.99}],"writer":"opus"}
+{"id":"03-79","input":"1/2 tsp almond extract","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-80","input":"1 c brown sugar, pkd","kind":"clear","readings":[{"ingredient":"Brown sugar (dark or light, packed)","quantity":1,"unit":"cup","grams":213}],"writer":"opus"}
+{"id":"03-81","input":"2 tsp ba ing pow er","kind":"correction","readings":[{"ingredient":"Baking powder","quantity":2,"unit":"teaspoon","grams":8}],"writer":"opus"}
+{"id":"03-82","input":"3/4 cup bread crumbs","kind":"ambiguous","readings":[{"ingredient":"Breadcrumbs (dried)","quantity":0.75,"unit":"cup","grams":84,"both":true},{"ingredient":"Breadcrumbs (fresh)","quantity":0.75,"unit":"cup","grams":62.99,"both":true},{"ingredient":"Breadcrumbs (Japanese Panko)","quantity":0.75,"unit":"cup","grams":37.49,"both":true}],"writer":"opus"}
+{"id":"03-83","input":"1-2 T honey","kind":"ambiguous","readings":[{"ingredient":"Honey","quantity":1,"unit":"tablespoon","grams":21,"both":true},{"ingredient":"Honey","quantity":2,"unit":"tablespoon","grams":42,"both":true}],"writer":"opus"}
+{"id":"03-84","input":"1 cup fresh plums, diced","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-85","input":"1 cup butt rmi k","kind":"correction","readings":[{"ingredient":"Buttermilk","quantity":1,"unit":"cup","grams":227.01}],"writer":"opus"}
+{"id":"03-86","input":"1 cup butterscotch chips","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-87","input":"1 cup buckwheat","kind":"ambiguous","readings":[{"ingredient":"Buckwheat Flour","quantity":1,"unit":"cup","grams":120,"both":true},{"ingredient":"Buckwheat (whole)","quantity":1,"unit":"cup","grams":169.99,"both":true}],"writer":"opus"}
+{"id":"03-88","input":"2 stks butter, softend","kind":"clear","readings":[{"ingredient":"Butter","quantity":2,"unit":"stick","grams":225.99}],"writer":"opus"}
+{"id":"03-89","input":"1 (15oz) can black beans","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-90","input":"1/3 cup cacao","kind":"ambiguous","readings":[{"ingredient":"Cocoa (unsweetened)","quantity":0.333,"unit":"cup","grams":27.97,"both":true},{"ingredient":"Cacao nibs","quantity":0.333,"unit":"cup","grams":39.96,"both":true}],"writer":"opus"}
+{"id":"03-91","input":"1 tbsp car way se ds","kind":"correction","readings":[{"ingredient":"Caraway seeds","quantity":1,"unit":"tablespoon","grams":9}],"writer":"opus"}
+{"id":"03-93","input":"1/8 tsp ground cardamom","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-94","input":"1 c carrots","kind":"ambiguous","readings":[{"ingredient":"Carrots (grated)","quantity":1,"unit":"cup","grams":98.99,"both":true},{"ingredient":"Carrots (diced)","quantity":1,"unit":"cup","grams":142,"both":true},{"ingredient":"Carrots (cooked and puréed)","quantity":1,"unit":"cup","grams":255.99,"both":false}],"writer":"opus"}
+{"id":"03-95","input":"1 c. ch ckp a flour (besan)","kind":"correction","readings":[{"ingredient":"Chickpea flour","quantity":1,"unit":"cup","grams":85.01}],"writer":"opus"}
+{"id":"03-98","input":"1 cup sweet pickle relish","kind":"none","readings":[],"writer":"opus"}
+{"id":"03-99","input":"1/2 3/4 cup raisins","kind":"ambiguous","readings":[{"ingredient":"Raisins (loose)","quantity":0.5,"unit":"cup","grams":74.5,"both":true},{"ingredient":"Raisins (loose)","quantity":0.75,"unit":"cup","grams":111.75,"both":true}],"writer":"opus"}
+{"id":"05-0","input":"100 g hazlenut parline pste","kind":"correction","readings":[{"ingredient":"Hazelnut Praline Paste","quantity":100,"unit":"gram","grams":100}],"writer":"fable"}
+{"id":"05-1","input":"1 c filberts","kind":"ambiguous","readings":[{"ingredient":"Hazelnuts (whole)","quantity":1,"unit":"cup","grams":142,"both":true},{"ingredient":"Hazelnuts (chopped)","quantity":1,"unit":"cup","grams":113.96,"both":true}],"writer":"fable"}
+{"id":"05-2","input":"2 T himaze fibr","kind":"correction","readings":[{"ingredient":"Hi-Maize Natural Fiber","quantity":2,"unit":"tablespoon","grams":16}],"writer":"fable"}
+{"id":"05-3","input":"1/2 c hazelnut oil","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-5","input":"2 c AP","kind":"clear","readings":[{"ingredient":"All-Purpose Flour","quantity":2,"unit":"cup","grams":239.99}],"writer":"fable"}
+{"id":"05-6","input":"1/4 c instnt cleargel","kind":"correction","soft":true,"readings":[{"ingredient":"Instant Clearjel","quantity":0.25,"unit":"cup","grams":44}],"writer":"fable"}
+{"id":"05-7","input":"2 T NDM","kind":"ambiguous","readings":[{"ingredient":"Dried nonfat milk (powdered)","quantity":2,"unit":"tablespoon","grams":14,"both":true},{"ingredient":"Non-Diastatic Malt Powder","quantity":2,"unit":"tablespoon","grams":18,"both":false},{"ingredient":"Dried nonfat milk (instant)","quantity":2,"unit":"tablespoon","grams":8.51,"both":false}],"writer":"fable"}
+{"id":"05-8","input":"100 g poolish","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-9","input":"2 c first clea","kind":"correction","readings":[{"ingredient":"First Clear Flour","quantity":2,"unit":"cup","grams":211.98}],"writer":"fable"}
+{"id":"05-10","input":"1 c CC","kind":"ambiguous","readings":[{"ingredient":"Chocolate Chips","quantity":1,"unit":"cup","grams":169.99,"both":true},{"ingredient":"Cream cheese","quantity":1,"unit":"cup","grams":227.01,"both":true}],"writer":"fable"}
+{"id":"05-11","input":"1 tsp vanila ext","kind":"clear","readings":[{"ingredient":"Vanilla Extract","quantity":1,"unit":"teaspoon","grams":4.67}],"writer":"fable"}
+{"id":"05-13","input":"2 T Lyle's golden syrup","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-15","input":"1/2 c jamy bitz","kind":"correction","readings":[{"ingredient":"Jammy Bits","quantity":0.5,"unit":"cup","grams":92}],"writer":"fable"}
+{"id":"05-16","input":"7 g SAF instant","kind":"clear","readings":[{"ingredient":"Yeast (instant)","quantity":7,"unit":"gram","grams":7}],"writer":"fable"}
+{"id":"05-18","input":"2 c keto wheet flor","kind":"correction","soft":true,"readings":[{"ingredient":"Keto Wheat Flour","quantity":2,"unit":"cup","grams":239.99}],"writer":"fable"}
+{"id":"05-19","input":"1/2 tsp Fiori di Sicilia","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-20","input":"1 T kosher","kind":"ambiguous","readings":[{"ingredient":"Salt (Kosher, Diamond Crystal)","quantity":1,"unit":"tablespoon","grams":8,"both":true},{"ingredient":"Salt (Kosher, Morton's)","quantity":1,"unit":"tablespoon","grams":16,"both":true}],"writer":"fable"}
+{"id":"05-21","input":"1 1/2 c 10x","kind":"clear","readings":[{"ingredient":"Confectioners' sugar (unsifted)","quantity":1.5,"unit":"cup","grams":169.49}],"writer":"fable"}
+{"id":"05-22","input":"1/3 c keylime jce","kind":"correction","soft":true,"readings":[{"ingredient":"Key Lime Juice","quantity":0.333,"unit":"cup","grams":75.59}],"writer":"fable"}
+{"id":"05-24","input":"bake 425 20 min then drop to 375","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-25","input":"2 T lemn juce pwdr","kind":"correction","soft":true,"readings":[{"ingredient":"Lemon Juice Powder","quantity":2,"unit":"tablespoon","grams":18}],"writer":"fable"}
+{"id":"05-26","input":"2 tsp BP","kind":"clear","readings":[{"ingredient":"Baking powder","quantity":2,"unit":"teaspoon","grams":8}],"writer":"fable"}
+{"id":"05-27","input":"1/4 c malt","kind":"ambiguous","readings":[{"ingredient":"Malt syrup","quantity":0.25,"unit":"cup","grams":86,"both":false},{"ingredient":"Non-Diastatic Malt Powder","quantity":0.25,"unit":"cup","grams":36,"both":false},{"ingredient":"Malted Milk Powder","quantity":0.25,"unit":"cup","grams":35,"both":false},{"ingredient":"Barley malt syrup","quantity":0.25,"unit":"cup","grams":84,"both":false}],"writer":"fable"}
+{"id":"05-28","input":"1 c macadmia nts","kind":"correction","soft":true,"readings":[{"ingredient":"Macadamia nuts (whole)","quantity":1,"unit":"cup","grams":149}],"writer":"fable"}
+{"id":"05-29","input":"1 tsp diastatic malt pwd","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-31","input":"1/4 c maltd mlk pwdr","kind":"correction","soft":true,"readings":[{"ingredient":"Malted Milk Powder","quantity":0.25,"unit":"cup","grams":35}],"writer":"fable"}
+{"id":"05-32","input":"1/2 c maple","kind":"ambiguous","readings":[{"ingredient":"Maple syrup","quantity":0.5,"unit":"cup","grams":155.99,"both":true},{"ingredient":"Maple sugar","quantity":0.5,"unit":"cup","grams":78,"both":true}],"writer":"fable"}
+{"id":"05-33","input":"2 T cornstach","kind":"clear","readings":[{"ingredient":"Cornstarch","quantity":2,"unit":"tablespoon","grams":14}],"writer":"fable"}
+{"id":"05-34","input":"1 tsp xanthan","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-35","input":"1 c Marshmellow Fluf","kind":"correction","soft":true,"readings":[{"ingredient":"Marshmallow Fluff®","quantity":1,"unit":"cup","grams":127.99}],"writer":"fable"}
+{"id":"05-36","input":"1 c marshmallow","kind":"ambiguous","readings":[{"ingredient":"Marshmallows (mini)","quantity":1,"unit":"cup","grams":43.01,"both":true},{"ingredient":"Marshmallow Fluff®","quantity":1,"unit":"cup","grams":127.99,"both":true}],"writer":"fable"}
+{"id":"05-37","input":"1 c HWC","kind":"clear","readings":[{"ingredient":"Cream (heavy cream, light cream, or half & half)","quantity":1,"unit":"cup","grams":227.01}],"writer":"fable"}
+{"id":"05-38","input":"200 g marzapan","kind":"correction","soft":true,"readings":[{"ingredient":"Marzipan","quantity":200,"unit":"gram","grams":200}],"writer":"fable"}
+{"id":"05-40","input":"1/4 tsp ascorbic acid","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-41","input":"2 c Mesaca","kind":"correction","readings":[{"ingredient":"Masa Harina","quantity":2,"unit":"cup","grams":186.01}],"writer":"fable"}
+{"id":"05-43","input":"14 oz SCM","kind":"clear","readings":[{"ingredient":"Sweetened condensed milk","quantity":14,"unit":"ounce","grams":396.89}],"writer":"fable"}
+{"id":"05-44","input":"8 oz marscapone","kind":"correction","soft":true,"readings":[{"ingredient":"Mascarpone cheese","quantity":8,"unit":"ounce","grams":226.8}],"writer":"fable"}
+{"id":"05-45","input":"1/2 c milk pwd","kind":"ambiguous","readings":[{"ingredient":"Dried whole milk (powdered)","quantity":0.5,"unit":"cup","grams":63.83,"both":true},{"ingredient":"Dried nonfat milk (powdered)","quantity":0.5,"unit":"cup","grams":56,"both":true},{"ingredient":"Dried nonfat milk (instant)","quantity":0.5,"unit":"cup","grams":34.06,"both":true}],"writer":"fable"}
+{"id":"05-46","input":"50 g feuilletine","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-47","input":"1 T mertingue pwd","kind":"correction","soft":true,"readings":[{"ingredient":"Meringue powder","quantity":1,"unit":"tablespoon","grams":10.75}],"writer":"fable"}
+{"id":"05-48","input":"1/4 c EVOO","kind":"clear","readings":[{"ingredient":"Olive oil","quantity":0.25,"unit":"cup","grams":50}],"writer":"fable"}
+{"id":"05-50","input":"2 c med ryr flour","kind":"correction","soft":true,"readings":[{"ingredient":"Medium Rye Flour","quantity":2,"unit":"cup","grams":211.98}],"writer":"fable"}
+{"id":"05-51","input":"1 c quark","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-52","input":"1 c GF starter","kind":"ambiguous","readings":[{"ingredient":"Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)","quantity":1,"unit":"cup","grams":177.49,"both":true},{"ingredient":"Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)","quantity":1,"unit":"cup","grams":234.01,"both":true}],"writer":"fable"}
+{"id":"05-53","input":"2 T VWG","kind":"clear","readings":[{"ingredient":"Vital Wheat Gluten","quantity":2,"unit":"tablespoon","grams":18}],"writer":"fable"}
+{"id":"05-54","input":"1/2 c blkstrap mollases","kind":"correction","soft":true,"readings":[{"ingredient":"Molasses (blackstrap)","quantity":0.5,"unit":"cup","grams":163.78}],"writer":"fable"}
+{"id":"05-55","input":"1/2 unsalted butter","kind":"ambiguous","readings":[{"ingredient":"Butter","quantity":0.5,"unit":"cup","grams":112.99,"both":true},{"ingredient":"Butter","quantity":0.5,"unit":"stick","grams":56.5,"both":true},{"ingredient":"Butter","quantity":0.5,"unit":"pound","grams":226.8,"both":true}],"writer":"fable"}
+{"id":"05-56","input":"2 T invert sugar","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-57","input":"1/2 c potato","kind":"ambiguous","readings":[{"ingredient":"Potato Flour","quantity":0.5,"unit":"cup","grams":92,"both":true},{"ingredient":"Potato starch","quantity":0.5,"unit":"cup","grams":76,"both":false},{"ingredient":"Dried potato flakes (instant mashed potatoes)","quantity":0.5,"unit":"cup","grams":43,"both":true},{"ingredient":"Mashed potatoes","quantity":0.5,"unit":"cup","grams":106.5,"both":false}],"writer":"fable"}
+{"id":"05-58","input":"2 c T55","kind":"correction","soft":true,"readings":[{"ingredient":"French-Style Flour","quantity":2,"unit":"cup","grams":239.99}],"writer":"fable"}
+{"id":"05-59","input":"1 c M4M","kind":"clear","readings":[{"ingredient":"Gluten-Free Measure for Measure Flour","quantity":1,"unit":"cup","grams":120}],"writer":"fable"}
+{"id":"05-61","input":"1 c Wondra","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-62","input":"1/4 c sanding sugar","kind":"correction","soft":true,"readings":[{"ingredient":"Sparkling Sugar","quantity":0.25,"unit":"cup","grams":57}],"writer":"fable"}
+{"id":"05-64","input":"1/2 c Crisco","kind":"clear","readings":[{"ingredient":"Vegetable shortening","quantity":0.5,"unit":"cup","grams":92}],"writer":"fable"}
+{"id":"05-65","input":"2 T pizza doh flavor","kind":"correction","soft":true,"readings":[{"ingredient":"Pizza Dough Flavor","quantity":2,"unit":"tablespoon","grams":12}],"writer":"fable"}
+{"id":"05-66","input":"1-2 c h2o","kind":"ambiguous","readings":[{"ingredient":"Water","quantity":0.5,"unit":"cup","grams":113.5,"both":true},{"ingredient":"Water","quantity":1,"unit":"cup","grams":227.01,"both":true},{"ingredient":"Water","quantity":2,"unit":"cup","grams":454.01,"both":true}],"writer":"fable"}
+{"id":"05-67","input":"1 tsp Maldon","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-69","input":"1/3 c Karo","kind":"clear","readings":[{"ingredient":"Corn syrup","quantity":0.333,"unit":"cup","grams":103.89}],"writer":"fable"}
+{"id":"05-70","input":"1/2 c pistacio pste","kind":"correction","soft":true,"readings":[{"ingredient":"Pistachio Paste","quantity":0.5,"unit":"cup","grams":155.99}],"writer":"fable"}
+{"id":"05-71","input":"1/4 c coarse sugar","kind":"ambiguous","readings":[{"ingredient":"Sparkling Sugar","quantity":0.25,"unit":"cup","grams":57,"both":true},{"ingredient":"Swedish Pearl Sugar","quantity":0.25,"unit":"cup","grams":49,"both":false},{"ingredient":"Turbinado sugar (raw)","quantity":0.25,"unit":"cup","grams":45,"both":false}],"writer":"fable"}
+{"id":"05-72","input":"1 tsp maple extract","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-73","input":"1 # butter","kind":"clear","readings":[{"ingredient":"Butter","quantity":1,"unit":"pound","grams":453.59}],"writer":"fable"}
+{"id":"05-75","input":"1 c pumpernikl flr","kind":"correction","soft":true,"readings":[{"ingredient":"Pumpernickel Flour","quantity":1,"unit":"cup","grams":105.99}],"writer":"fable"}
+{"id":"05-77","input":"1/2 c oat milk","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-78","input":"2 lg eggs","kind":"clear","readings":[{"ingredient":"Egg (fresh)","quantity":2,"unit":null,"grams":100}],"writer":"fable"}
+{"id":"05-80","input":"1 c semolena","kind":"correction","soft":true,"readings":[{"ingredient":"Semolina Flour","quantity":1,"unit":"cup","grams":163.01}],"writer":"fable"}
+{"id":"05-82","input":"1 T nutritional yeast","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-83","input":"1 c sugar","kind":"clear","readings":[{"ingredient":"Sugar (granulated white)","quantity":1,"unit":"cup","grams":198}],"writer":"fable"}
+{"id":"05-84","input":"1 c candied peel","kind":"ambiguous","readings":[{"ingredient":"Candied Orange Peel","quantity":1,"unit":"cup","grams":100.01,"both":true},{"ingredient":"Candied Lemon Peel","quantity":1,"unit":"cup","grams":148.01,"both":true}],"writer":"fable"}
+{"id":"05-85","input":"2 T Sno Wite topping sgr","kind":"correction","readings":[{"ingredient":"Snow White Non-Melting Topping Sugar","quantity":2,"unit":"tablespoon","grams":14.25}],"writer":"fable"}
+{"id":"05-86","input":"1/4 1/3 c corn syrup","kind":"ambiguous","readings":[{"ingredient":"Corn syrup","quantity":0.25,"unit":"cup","grams":78,"both":true},{"ingredient":"Corn syrup","quantity":0.333,"unit":"cup","grams":103.89,"both":true}],"writer":"fable"}
+{"id":"05-87","input":"1 cake fresh yeast","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-88","input":"1 c bmilk","kind":"clear","readings":[{"ingredient":"Buttermilk","quantity":1,"unit":"cup","grams":227.01}],"writer":"fable"}
+{"id":"05-89","input":"1/2 c enhancer","kind":"ambiguous","readings":[{"ingredient":"Cake Enhancer","quantity":0.5,"unit":"cup","grams":56,"both":true},{"ingredient":"Pie Filling Enhancer","quantity":0.5,"unit":"cup","grams":92,"both":true}],"writer":"fable"}
+{"id":"05-90","input":"DDT 78F","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-91","input":"3/4 c dk brn sugar, pkd","kind":"clear","readings":[{"ingredient":"Brown sugar (dark or light, packed)","quantity":0.75,"unit":"cup","grams":159.75}],"writer":"fable"}
+{"id":"05-92","input":"2 T dough improver","kind":"ambiguous","readings":[{"ingredient":"Easy Roll Dough Improver","quantity":2,"unit":"tablespoon","grams":18,"both":true},{"ingredient":"Rye Bread Improver","quantity":2,"unit":"tablespoon","grams":14,"both":true}],"writer":"fable"}
+{"id":"05-93","input":"1 c choc pudding mix","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-94","input":"2 c Craisins","kind":"clear","readings":[{"ingredient":"Cranberries (dried)","quantity":2,"unit":"cup","grams":228.02}],"writer":"fable"}
+{"id":"05-95","input":"1/4 c bread topping","kind":"ambiguous","readings":[{"ingredient":"Artisan Bread Topping","quantity":0.25,"unit":"cup","grams":43,"both":true},{"ingredient":"Everything Bagel Topping","quantity":0.25,"unit":"cup","grams":35,"both":true}],"writer":"fable"}
+{"id":"05-96","input":"bulk 3 hrs w/ 2 folds","kind":"none","readings":[],"writer":"fable"}
+{"id":"05-97","input":"1 c grain blend","kind":"ambiguous","readings":[{"ingredient":"Harvest Grains Blend","quantity":1,"unit":"cup","grams":148.01,"both":true},{"ingredient":"Six-Grain Blend","quantity":1,"unit":"cup","grams":127.99,"both":true},{"ingredient":"Super 10 Blend","quantity":1,"unit":"cup","grams":105.99,"both":false},{"ingredient":"Whole Grain Flour Blend","quantity":1,"unit":"cup","grams":112.99,"both":false}],"writer":"fable"}
+{"id":"05-98","input":"227 g ripe levain","kind":"clear","readings":[{"ingredient":"Sourdough starter","quantity":227,"unit":"gram","grams":227}],"writer":"fable"}
+{"id":"07-0","input":"two cups of peaches please","kind":"ambiguous","readings":[{"ingredient":"Peaches (peeled and diced)","quantity":2,"unit":"cup","grams":339.98,"both":true},{"ingredient":"Peaches (canned, drained)","quantity":2,"unit":"cup","grams":431.11,"both":true}],"writer":"opus"}
+{"id":"07-1","input":"half a cup of pie nuts","kind":"correction","readings":[{"ingredient":"Pine nuts","quantity":0.5,"unit":"cup","grams":71}],"writer":"opus"}
+{"id":"07-3","input":"um half a cup of peanut butter","kind":"clear","readings":[{"ingredient":"Peanut butter","quantity":0.5,"unit":"cup","grams":135}],"writer":"opus"}
+{"id":"07-4","input":"one cup of green peas","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-5","input":"one cup of pineapple","kind":"ambiguous","readings":[{"ingredient":"Pineapple (fresh or canned, diced)","quantity":1,"unit":"cup","grams":169.99,"both":true},{"ingredient":"Pineapple (crushed, canned in juice, undrained)","quantity":1,"unit":"cup","grams":244.09,"both":false},{"ingredient":"Pineapple (crushed, drained)","quantity":1,"unit":"cup","grams":255.99,"both":false}],"writer":"opus"}
+{"id":"07-6","input":"one cup of polar enter","kind":"correction","readings":[{"ingredient":"Polenta (coarse ground cornmeal)","quantity":1,"unit":"cup","grams":163.01}],"writer":"opus"}
+{"id":"07-7","input":"two tablespoons of black pepper","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-9","input":"two tablespoons of poppa seat","kind":"correction","readings":[{"ingredient":"Poppy seeds","quantity":2,"unit":"tablespoon","grams":18}],"writer":"opus"}
+{"id":"07-11","input":"one cup of plain flour love","kind":"clear","readings":[{"ingredient":"All-Purpose Flour","quantity":1,"unit":"cup","grams":120}],"writer":"opus"}
+{"id":"07-12","input":"a cup of keen wah","kind":"correction","readings":[{"ingredient":"Quinoa (whole)","quantity":1,"unit":"cup","grams":176.99}],"writer":"opus"}
+{"id":"07-13","input":"one cup of pomegranate seeds","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-14","input":"a half cup of rolled or steel oats whatever we have","kind":"ambiguous","readings":[{"ingredient":"Oats (old-fashioned or quick-cooking)","quantity":0.5,"unit":"cup","grams":44.5,"both":true},{"ingredient":"Steel cut oats","quantity":0.5,"unit":"cup","grams":69.99,"both":true}],"writer":"opus"}
+{"id":"07-15","input":"one cup of rick otter cheese","kind":"correction","readings":[{"ingredient":"Cheese (Ricotta)","quantity":1,"unit":"cup","grams":227.01}],"writer":"opus"}
+{"id":"07-16","input":"grandma can you turn the radio down","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-17","input":"two tablespoons of the coarse sugar","kind":"ambiguous","readings":[{"ingredient":"Sparkling Sugar","quantity":2,"unit":"tablespoon","grams":28.5,"both":true},{"ingredient":"Turbinado sugar (raw)","quantity":2,"unit":"tablespoon","grams":22.5,"both":true},{"ingredient":"Swedish Pearl Sugar","quantity":2,"unit":"tablespoon","grams":24.5,"both":false}],"writer":"opus"}
+{"id":"07-18","input":"one cup of rice krispy","kind":"clear","readings":[{"ingredient":"Rice Krispies","quantity":1,"unit":"cup","grams":27.99}],"writer":"opus"}
+{"id":"07-19","input":"a cup of semi leaner flour","kind":"correction","readings":[{"ingredient":"Semolina Flour","quantity":1,"unit":"cup","grams":163.01}],"writer":"opus"}
+{"id":"07-20","input":"one cup of gluten free sourdough starter","kind":"ambiguous","readings":[{"ingredient":"Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)","quantity":1,"unit":"cup","grams":177.49,"both":true},{"ingredient":"Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)","quantity":1,"unit":"cup","grams":234.01,"both":true}],"writer":"opus"}
+{"id":"07-21","input":"two teaspoon of salt","kind":"clear","readings":[{"ingredient":"Salt (table)","quantity":2,"unit":"teaspoon","grams":12}],"writer":"opus"}
+{"id":"07-22","input":"two three quarter cups of oat flour","kind":"ambiguous","readings":[{"ingredient":"Oat Flour","quantity":2.75,"unit":"cup","grams":253.02,"both":true},{"ingredient":"Oat Flour","quantity":1.5,"unit":"cup","grams":138.01,"both":true}],"writer":"opus"}
+{"id":"07-23","input":"quarter cup of soy sauce","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-24","input":"quarter cup of sunflower","kind":"ambiguous","readings":[{"ingredient":"Sunflower seeds","quantity":0.25,"unit":"cup","grams":35,"both":true},{"ingredient":"Sunflower seed butter","quantity":0.25,"unit":"cup","grams":63.54,"both":true},{"ingredient":"Sunflower oil","quantity":0.25,"unit":"cup","grams":55.48,"both":true}],"writer":"opus"}
+{"id":"07-25","input":"three tablespoons of tar heenie","kind":"correction","readings":[{"ingredient":"Tahini paste","quantity":3,"unit":"tablespoon","grams":48}],"writer":"opus"}
+{"id":"07-26","input":"one cup of sesame","kind":"ambiguous","readings":[{"ingredient":"Sesame seeds","quantity":1,"unit":"cup","grams":142,"both":true},{"ingredient":"Sesame oil","quantity":1,"unit":"cup","grams":219.29,"both":true}],"writer":"opus"}
+{"id":"07-27","input":"a half a cup sweetened condense milk","kind":"clear","readings":[{"ingredient":"Sweetened condensed milk","quantity":0.5,"unit":"cup","grams":155.99}],"writer":"opus"}
+{"id":"07-28","input":"one cup of tough flour the ethiopian one","kind":"correction","readings":[{"ingredient":"Teff flour","quantity":1,"unit":"cup","grams":135}],"writer":"opus"}
+{"id":"07-29","input":"a teaspoon of turmeric","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-30","input":"a spoon of matcha powder","kind":"ambiguous","readings":[{"ingredient":"Matcha powder","quantity":1,"unit":"teaspoon","grams":2,"both":true},{"ingredient":"Matcha powder","quantity":1,"unit":"tablespoon","grams":6,"both":true}],"writer":"opus"}
+{"id":"07-31","input":"one teaspoon of vanilla extra","kind":"correction","readings":[{"ingredient":"Vanilla Extract","quantity":1,"unit":"teaspoon","grams":4.67}],"writer":"opus"}
+{"id":"07-32","input":"one cup water","kind":"clear","readings":[{"ingredient":"Water","quantity":1,"unit":"cup","grams":227.01}],"writer":"opus"}
+{"id":"07-33","input":"one cup of bran","kind":"ambiguous","readings":[{"ingredient":"Wheat bran","quantity":1,"unit":"cup","grams":64,"both":true},{"ingredient":"Oat bran","quantity":1,"unit":"cup","grams":105.99,"both":true}],"writer":"opus"}
+{"id":"07-34","input":"one cup of wheat bury","kind":"correction","readings":[{"ingredient":"Wheat berries (red)","quantity":1,"unit":"cup","grams":183.99}],"writer":"opus"}
+{"id":"07-35","input":"a cup of yoghurt","kind":"clear","readings":[{"ingredient":"Yogurt","quantity":1,"unit":"cup","grams":227.01}],"writer":"opus"}
+{"id":"07-36","input":"two sweet potatoes for roasting","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-37","input":"two cups shredded sue kini","kind":"correction","readings":[{"ingredient":"Zucchini (shredded)","quantity":2,"unit":"cup","grams":270.99}],"writer":"opus"}
+{"id":"07-38","input":"fifteen or was it fifty grams of yeast","kind":"ambiguous","readings":[{"ingredient":"Yeast (instant)","quantity":15,"unit":"gram","grams":15,"both":true},{"ingredient":"Yeast (instant)","quantity":50,"unit":"gram","grams":50,"both":true}],"writer":"opus"}
+{"id":"07-39","input":"half cup of almond ground or in paste","kind":"ambiguous","readings":[{"ingredient":"Almond meal","quantity":0.5,"unit":"cup","grams":41.99,"both":true},{"ingredient":"Almond paste (packed)","quantity":0.5,"unit":"cup","grams":129.5,"both":true},{"ingredient":"Almond Flour","quantity":0.5,"unit":"cup","grams":48,"both":false}],"writer":"opus"}
+{"id":"07-40","input":"half a cup of a gave","kind":"correction","readings":[{"ingredient":"Agave syrup","quantity":0.5,"unit":"cup","grams":168}],"writer":"opus"}
+{"id":"07-41","input":"one cup of almond milk","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-42","input":"two mashed bananas like one cup","kind":"clear","readings":[{"ingredient":"Bananas (mashed)","quantity":1,"unit":"cup","grams":227.01}],"writer":"opus"}
+{"id":"07-43","input":"one cup of brown rice","kind":"ambiguous","readings":[{"ingredient":"Rice (brown, dry)","quantity":1,"unit":"cup","grams":190.07,"both":true},{"ingredient":"Brown rice (cooked)","quantity":1,"unit":"cup","grams":169.99,"both":true}],"writer":"opus"}
+{"id":"07-44","input":"a cup of basil leaves","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-45","input":"two cups of bull girl","kind":"correction","readings":[{"ingredient":"Bulgur","quantity":2,"unit":"cup","grams":304.02}],"writer":"opus"}
+{"id":"07-46","input":"one cup of mung beans","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-47","input":"one stick of butter","kind":"clear","readings":[{"ingredient":"Butter","quantity":1,"unit":"stick","grams":112.99}],"writer":"opus"}
+{"id":"07-48","input":"one two cups of buttermilk","kind":"ambiguous","readings":[{"ingredient":"Buttermilk","quantity":1,"unit":"cup","grams":227.01,"both":true},{"ingredient":"Buttermilk","quantity":2,"unit":"cup","grams":454.01,"both":true},{"ingredient":"Buttermilk","quantity":0.5,"unit":"cup","grams":113.5,"both":false}],"writer":"opus"}
+{"id":"07-49","input":"a quarter cup of kaka nibs","kind":"correction","readings":[{"ingredient":"Cacao nibs","quantity":0.25,"unit":"cup","grams":30}],"writer":"opus"}
+{"id":"07-50","input":"two cups of cabbage","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-51","input":"half a cup of caramel","kind":"ambiguous","readings":[{"ingredient":"Caramel (14-16 individual pieces, 1\" squares)","quantity":0.5,"unit":"cup","grams":142,"both":true},{"ingredient":"Caramel bits (chopped Heath or toffee)","quantity":0.5,"unit":"cup","grams":78,"both":true}],"writer":"opus"}
+{"id":"07-52","input":"one cup of cash you nuts chopped","kind":"correction","readings":[{"ingredient":"Cashews (chopped)","quantity":1,"unit":"cup","grams":112.99}],"writer":"opus"}
+{"id":"07-53","input":"one cup of grated cheese","kind":"ambiguous","readings":[{"ingredient":"Cheese (grated cheddar, jack, mozzarella, or Swiss)","quantity":1,"unit":"cup","grams":112.99,"both":true},{"ingredient":"Cheese (grated Parmesan)","quantity":1,"unit":"cup","grams":100.01,"both":true}],"writer":"opus"}
+{"id":"07-54","input":"a cup of choc chips","kind":"clear","readings":[{"ingredient":"Chocolate Chips","quantity":1,"unit":"cup","grams":169.99}],"writer":"opus"}
+{"id":"07-55","input":"chicken stock two cups","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-56","input":"two tablespoons of cheer seeds","kind":"correction","readings":[{"ingredient":"Chia seeds","quantity":2,"unit":"tablespoon","grams":18.5}],"writer":"opus"}
+{"id":"07-58","input":"one half cups of coconut flour","kind":"ambiguous","readings":[{"ingredient":"Coconut Flour","quantity":0.5,"unit":"cup","grams":64,"both":true},{"ingredient":"Coconut Flour","quantity":1.5,"unit":"cup","grams":191.99,"both":true}],"writer":"opus"}
+{"id":"07-59","input":"quarter cup of coconut soil","kind":"correction","readings":[{"ingredient":"Coconut oil","quantity":0.25,"unit":"cup","grams":56.5}],"writer":"opus"}
+{"id":"07-60","input":"half cup of coconut milk or powder of it","kind":"ambiguous","readings":[{"ingredient":"Coconut milk; canned, well shaken","quantity":0.5,"unit":"cup","grams":120.49,"both":true},{"ingredient":"Coconut Milk Powder","quantity":0.5,"unit":"cup","grams":57.01,"both":true}],"writer":"opus"}
+{"id":"07-61","input":"one tablespoon of coriander","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-62","input":"half cup of doll chay the lechay","kind":"correction","readings":[{"ingredient":"Dulce de leche","quantity":0.5,"unit":"cup","grams":152.37}],"writer":"opus"}
+{"id":"07-63","input":"six egg yolk","kind":"clear","readings":[{"ingredient":"Egg yolk (fresh)","quantity":6,"unit":null,"grams":84}],"writer":"opus"}
+{"id":"07-65","input":"one cup of eggplant diced","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-66","input":"a tablespoon of express oh powder","kind":"correction","readings":[{"ingredient":"Espresso Powder","quantity":1,"unit":"tablespoon","grams":7}],"writer":"opus"}
+{"id":"07-67","input":"quarter cup garlic","kind":"ambiguous","readings":[{"ingredient":"Garlic (minced)","quantity":0.25,"unit":"cup","grams":56,"both":true},{"ingredient":"Garlic (peeled and sliced)","quantity":0.25,"unit":"cup","grams":37.25,"both":true}],"writer":"opus"}
+{"id":"07-68","input":"three tablespoons of gee the indian butter","kind":"correction","readings":[{"ingredient":"Ghee","quantity":3,"unit":"tablespoon","grams":33}],"writer":"opus"}
+{"id":"07-69","input":"one cup of granolla","kind":"clear","readings":[{"ingredient":"Granola","quantity":1,"unit":"cup","grams":112.99}],"writer":"opus"}
+{"id":"07-70","input":"one cup of grapes","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-71","input":"half a cup of hazelnut","kind":"ambiguous","readings":[{"ingredient":"Hazelnuts (chopped)","quantity":0.5,"unit":"cup","grams":56.98,"both":true},{"ingredient":"Hazelnuts (whole)","quantity":0.5,"unit":"cup","grams":71,"both":true},{"ingredient":"Hazelnut spread","quantity":0.5,"unit":"cup","grams":160,"both":false}],"writer":"opus"}
+{"id":"07-72","input":"half cup of orange mama laid","kind":"correction","readings":[{"ingredient":"Orange marmalade","quantity":0.5,"unit":"cup","grams":158.88}],"writer":"opus"}
+{"id":"07-73","input":"a tablespoon of horseradish","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-74","input":"two cups brown sugar pack it down","kind":"clear","readings":[{"ingredient":"Brown sugar (dark or light, packed)","quantity":2,"unit":"cup","grams":426}],"writer":"opus"}
+{"id":"07-75","input":"two one third cups of honey","kind":"ambiguous","readings":[{"ingredient":"Honey","quantity":2.333,"unit":"cup","grams":783.89,"both":true},{"ingredient":"Honey","quantity":0.667,"unit":"cup","grams":224.11,"both":true}],"writer":"opus"}
+{"id":"07-76","input":"half cup of strawberry jam","kind":"clear","readings":[{"ingredient":"Jam or preserves","quantity":0.5,"unit":"cup","grams":170}],"writer":"opus"}
+{"id":"07-77","input":"two tablespoons of lemon juice the powder or the wet one","kind":"ambiguous","readings":[{"ingredient":"Lemon juice","quantity":2,"unit":"tablespoon","grams":28,"both":true},{"ingredient":"Lemon Juice Powder","quantity":2,"unit":"tablespoon","grams":18,"both":true}],"writer":"opus"}
+{"id":"07-78","input":"one cup of more scar pony","kind":"correction","readings":[{"ingredient":"Mascarpone cheese","quantity":1,"unit":"cup","grams":227.01}],"writer":"opus"}
+{"id":"07-79","input":"quarter cup of malt","kind":"ambiguous","readings":[{"ingredient":"Non-Diastatic Malt Powder","quantity":0.25,"unit":"cup","grams":36,"both":true},{"ingredient":"Malt syrup","quantity":0.25,"unit":"cup","grams":86,"both":true}],"writer":"opus"}
+{"id":"07-80","input":"third of a cup of maple sirup","kind":"clear","readings":[{"ingredient":"Maple syrup","quantity":0.333,"unit":"cup","grams":103.89}],"writer":"opus"}
+{"id":"07-81","input":"one cup of mango","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-82","input":"one cup mashed potato in the box or made","kind":"ambiguous","readings":[{"ingredient":"Mashed potatoes","quantity":1,"unit":"cup","grams":213,"both":true},{"ingredient":"Dried potato flakes (instant mashed potatoes)","quantity":1,"unit":"cup","grams":86,"both":true}],"writer":"opus"}
+{"id":"07-83","input":"one cup of mill it","kind":"correction","readings":[{"ingredient":"Millet (whole)","quantity":1,"unit":"cup","grams":206}],"writer":"opus"}
+{"id":"07-84","input":"quarter cup of mayo","kind":"clear","readings":[{"ingredient":"Mayonnaise","quantity":0.25,"unit":"cup","grams":56.5}],"writer":"opus"}
+{"id":"07-85","input":"to a half cup of whole wheat flour","kind":"ambiguous","readings":[{"ingredient":"Whole Wheat Flour (Premium 100%)","quantity":2.5,"unit":"cup","grams":282.49,"both":true},{"ingredient":"Whole Wheat Flour (Premium 100%)","quantity":0.5,"unit":"cup","grams":56.5,"both":true}],"writer":"opus"}
+{"id":"07-86","input":"half cup no tella","kind":"correction","readings":[{"ingredient":"Nutella","quantity":0.5,"unit":"cup","grams":149}],"writer":"opus"}
+{"id":"07-87","input":"how long till the bread is done","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-88","input":"one cup of sour creams","kind":"clear","readings":[{"ingredient":"Sour cream","quantity":1,"unit":"cup","grams":227.01}],"writer":"opus"}
+{"id":"07-89","input":"two cups of rye","kind":"ambiguous","readings":[{"ingredient":"Medium Rye Flour","quantity":2,"unit":"cup","grams":211.98,"both":true},{"ingredient":"Rye flakes","quantity":2,"unit":"cup","grams":247.99,"both":true}],"writer":"opus"}
+{"id":"07-90","input":"one cup of chopped onion","kind":"clear","readings":[{"ingredient":"Onions (fresh, diced)","quantity":1,"unit":"cup","grams":142}],"writer":"opus"}
+{"id":"07-91","input":"half cup of cherries","kind":"ambiguous","readings":[{"ingredient":"Cherries (fresh, pitted, chopped)","quantity":0.5,"unit":"cup","grams":80,"both":true},{"ingredient":"Cherries (frozen)","quantity":0.5,"unit":"cup","grams":56.5,"both":false},{"ingredient":"Cherries (dried)","quantity":0.5,"unit":"cup","grams":71,"both":true},{"ingredient":"Cherries (candied)","quantity":0.5,"unit":"cup","grams":100.01,"both":false}],"writer":"opus"}
+{"id":"07-92","input":"one cup of pan co","kind":"correction","readings":[{"ingredient":"Breadcrumbs (Japanese Panko)","quantity":1,"unit":"cup","grams":49.99}],"writer":"opus"}
+{"id":"07-93","input":"one cup of parsnips grated","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-94","input":"hundred gram of sugar","kind":"clear","readings":[{"ingredient":"Sugar (granulated white)","quantity":100,"unit":"gram","grams":100}],"writer":"opus"}
+{"id":"07-96","input":"two cups of black lentils","kind":"none","readings":[],"writer":"opus"}
+{"id":"07-97","input":"three or four tablespoons of cocoa","kind":"ambiguous","readings":[{"ingredient":"Cocoa (unsweetened)","quantity":3,"unit":"tablespoon","grams":15.75,"both":true},{"ingredient":"Cocoa (unsweetened)","quantity":4,"unit":"tablespoon","grams":21,"both":true}],"writer":"opus"}
+{"id":"07-99","input":"two cup of blue berries","kind":"clear","readings":[{"ingredient":"Blueberries (fresh or frozen)","quantity":2,"unit":"cup","grams":309.98}],"writer":"opus"}
+{"id":"09-0","input":"1/4 c. Sweedish perl suger for the top","kind":"correction","soft":true,"readings":[{"ingredient":"Swedish Pearl Sugar","quantity":0.25,"unit":"cup","grams":49}],"writer":"fable"}
+{"id":"09-1","input":"1 c. tin milk","kind":"ambiguous","readings":[{"ingredient":"Milk (evaporated)","quantity":1,"unit":"cup","grams":225.99,"both":true},{"ingredient":"Sweetened condensed milk","quantity":1,"unit":"cup","grams":311.99,"both":true}],"writer":"fable"}
+{"id":"09-2","input":"14 oz. Eagle Brand milk","kind":"clear","readings":[{"ingredient":"Sweetened condensed milk","quantity":14,"unit":"ounce","grams":396.89}],"writer":"fable"}
+{"id":"09-3","input":"3 Tbsp. Minit tapioka","kind":"correction","soft":true,"readings":[{"ingredient":"Tapioca (quick cooking)","quantity":3,"unit":"tablespoon","grams":31.5}],"writer":"fable"}
+{"id":"09-4","input":"1 c. suet, chopped fine","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-5","input":"1/4 c. tapioca","kind":"ambiguous","readings":[{"ingredient":"Tapioca (quick cooking)","quantity":0.25,"unit":"cup","grams":42,"both":true},{"ingredient":"Tapioca starch or flour","quantity":0.25,"unit":"cup","grams":28.25,"both":true}],"writer":"fable"}
+{"id":"09-6","input":"1 c. tofee chuncks","kind":"correction","soft":true,"readings":[{"ingredient":"Toffee chunks","quantity":1,"unit":"cup","grams":156.01}],"writer":"fable"}
+{"id":"09-7","input":"1 tsp. vanilla","kind":"clear","readings":[{"ingredient":"Vanilla Extract","quantity":1,"unit":"teaspoon","grams":4.67}],"writer":"fable"}
+{"id":"09-8","input":"1 sm. can tomatoe past, 6 oz.","kind":"correction","soft":true,"readings":[{"ingredient":"Tomato paste","quantity":6,"unit":"ounce","grams":170.1}],"writer":"fable"}
+{"id":"09-9","input":"1 c. English walnuts","kind":"ambiguous","readings":[{"ingredient":"Walnuts (chopped)","quantity":1,"unit":"cup","grams":112.99,"both":true},{"ingredient":"Walnuts (whole)","quantity":1,"unit":"cup","grams":127.99,"both":true}],"writer":"fable"}
+{"id":"09-10","input":"1 c. tomato juice","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-11","input":"1 c. tomatoe puray","kind":"correction","soft":true,"readings":[{"ingredient":"Tomato purée","quantity":1,"unit":"cup","grams":253.39}],"writer":"fable"}
+{"id":"09-12","input":"1 T baking powder (or is it a small t?)","kind":"ambiguous","readings":[{"ingredient":"Baking powder","quantity":1,"unit":"teaspoon","grams":4,"both":true},{"ingredient":"Baking powder","quantity":1,"unit":"tablespoon","grams":12,"both":true}],"writer":"fable"}
+{"id":"09-13","input":"1 cup salad oil","kind":"clear","readings":[{"ingredient":"Vegetable oil","quantity":1,"unit":"cup","grams":198}],"writer":"fable"}
+{"id":"09-14","input":"1/2 c. turbanado suger","kind":"correction","soft":true,"readings":[{"ingredient":"Turbinado sugar (raw)","quantity":0.5,"unit":"cup","grams":90}],"writer":"fable"}
+{"id":"09-15","input":"1/2 c. fat","kind":"ambiguous","readings":[{"ingredient":"Butter","quantity":0.5,"unit":"cup","grams":112.99,"both":true},{"ingredient":"Vegetable shortening","quantity":0.5,"unit":"cup","grams":92,"both":true}],"writer":"fable"}
+{"id":"09-16","input":"bake in a moderate oven till done","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-17","input":"1/2 cup shortening","kind":"clear","readings":[{"ingredient":"Vegetable shortening","quantity":0.5,"unit":"cup","grams":92}],"writer":"fable"}
+{"id":"09-18","input":"1/2 c. wheat jerm","kind":"correction","soft":true,"readings":[{"ingredient":"Wheat germ","quantity":0.5,"unit":"cup","grams":56}],"writer":"fable"}
+{"id":"09-19","input":"1 c. cereal","kind":"ambiguous","readings":[{"ingredient":"Bran cereal","quantity":1,"unit":"cup","grams":60,"both":true},{"ingredient":"Grape Nuts","quantity":1,"unit":"cup","grams":114.01,"both":true},{"ingredient":"Rice Krispies","quantity":1,"unit":"cup","grams":27.99,"both":true}],"writer":"fable"}
+{"id":"09-20","input":"2 c. Wheaties","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-21","input":"1 Tbsp. instent yeest","kind":"correction","soft":true,"readings":[{"ingredient":"Yeast (instant)","quantity":1,"unit":"tablespoon","grams":9}],"writer":"fable"}
+{"id":"09-22","input":"1 c. yoghurt","kind":"clear","readings":[{"ingredient":"Yogurt","quantity":1,"unit":"cup","grams":227.01}],"writer":"fable"}
+{"id":"09-23","input":"lard, 1/2 cup - might be 1 1/2, the card is smudged","kind":"ambiguous","readings":[{"ingredient":"Lard","quantity":0.5,"unit":"cup","grams":112.99,"both":true},{"ingredient":"Lard","quantity":1.5,"unit":"cup","grams":338.98,"both":true}],"writer":"fable"}
+{"id":"09-24","input":"1 cup zuchini, shredded","kind":"clear","readings":[{"ingredient":"Zucchini (shredded)","quantity":1,"unit":"cup","grams":135.49}],"writer":"fable"}
+{"id":"09-25","input":"1 c. yams, sliced","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-26","input":"1 c. cocoanut","kind":"ambiguous","readings":[{"ingredient":"Coconut (sweetened, shredded)","quantity":1,"unit":"cup","grams":85.01,"both":true},{"ingredient":"Coconut (unsweetened, shredded)","quantity":1,"unit":"cup","grams":53,"both":true},{"ingredient":"Coconut (unsweetened, large flakes)","quantity":1,"unit":"cup","grams":60,"both":false}],"writer":"fable"}
+{"id":"09-27","input":"1 c. apple sass","kind":"correction","readings":[{"ingredient":"Applesauce","quantity":1,"unit":"cup","grams":254.99}],"writer":"fable"}
+{"id":"09-28","input":"2 c. flour, sifted","kind":"clear","readings":[{"ingredient":"All-Purpose Flour","quantity":2,"unit":"cup","grams":239.99}],"writer":"fable"}
+{"id":"09-30","input":"1/2 c. citron, cut fine","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-31","input":"1/2 c. aprecots, dried, cut fine","kind":"correction","soft":true,"readings":[{"ingredient":"Apricots (dried, diced)","quantity":0.5,"unit":"cup","grams":64}],"writer":"fable"}
+{"id":"09-32","input":"3 or 8 Tbsp. sour cream, can't read Mother's writing","kind":"ambiguous","readings":[{"ingredient":"Sour cream","quantity":3,"unit":"tablespoon","grams":42.56,"both":true},{"ingredient":"Sour cream","quantity":8,"unit":"tablespoon","grams":113.51,"both":true}],"writer":"fable"}
+{"id":"09-33","input":"1 c. sweet milk","kind":"clear","readings":[{"ingredient":"Milk (fresh)","quantity":1,"unit":"cup","grams":227.01}],"writer":"fable"}
+{"id":"09-34","input":"1 tsp. saleratus","kind":"correction","soft":true,"readings":[{"ingredient":"Baking soda","quantity":1,"unit":"teaspoon","grams":6}],"writer":"fable"}
+{"id":"09-35","input":"1 c. dried fruit","kind":"ambiguous","readings":[{"ingredient":"Raisins (loose)","quantity":1,"unit":"cup","grams":149,"both":true},{"ingredient":"Baker's Fruit Blend","quantity":1,"unit":"cup","grams":127.99,"both":true},{"ingredient":"Cranberries (dried)","quantity":1,"unit":"cup","grams":114.01,"both":true}],"writer":"fable"}
+{"id":"09-36","input":"1 c. mincemeat","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-37","input":"1 c. bannanas, mashd","kind":"correction","soft":true,"readings":[{"ingredient":"Bananas (mashed)","quantity":1,"unit":"cup","grams":227.01}],"writer":"fable"}
+{"id":"09-38","input":"1 c. candied fruit","kind":"ambiguous","readings":[{"ingredient":"Fruitcake Fruit Blend","quantity":1,"unit":"cup","grams":120,"both":true},{"ingredient":"Cherries (candied)","quantity":1,"unit":"cup","grams":200.01,"both":true},{"ingredient":"Candied Orange Peel","quantity":1,"unit":"cup","grams":100.01,"both":true}],"writer":"fable"}
+{"id":"09-39","input":"1/2 c. oleo","kind":"clear","readings":[{"ingredient":"Margarine (stick)","quantity":0.5,"unit":"cup","grams":111.69}],"writer":"fable"}
+{"id":"09-40","input":"1 c. sour milk","kind":"correction","soft":true,"readings":[{"ingredient":"Buttermilk","quantity":1,"unit":"cup","grams":227.01}],"writer":"fable"}
+{"id":"09-41","input":"1 lb. butter, or maybe it says tb.","kind":"ambiguous","readings":[{"ingredient":"Butter","quantity":1,"unit":"pound","grams":453.59,"both":true},{"ingredient":"Butter","quantity":1,"unit":"tablespoon","grams":14.12,"both":true}],"writer":"fable"}
+{"id":"09-43","input":"1 tsp. coarse salt","kind":"ambiguous","readings":[{"ingredient":"Salt (Kosher, Diamond Crystal)","quantity":1,"unit":"teaspoon","grams":2.67,"both":true},{"ingredient":"Salt (Kosher, Morton's)","quantity":1,"unit":"teaspoon","grams":5.33,"both":true}],"writer":"fable"}
+{"id":"09-44","input":"1 c. sugar","kind":"clear","readings":[{"ingredient":"Sugar (granulated white)","quantity":1,"unit":"cup","grams":198}],"writer":"fable"}
+{"id":"09-45","input":"1/4 c. carraway sead","kind":"correction","soft":true,"readings":[{"ingredient":"Caraway seeds","quantity":0.25,"unit":"cup","grams":36}],"writer":"fable"}
+{"id":"09-46","input":"1 c. cheese, grated","kind":"ambiguous","readings":[{"ingredient":"Cheese (grated cheddar, jack, mozzarella, or Swiss)","quantity":1,"unit":"cup","grams":112.99,"both":true},{"ingredient":"Cheese (grated Parmesan)","quantity":1,"unit":"cup","grams":100.01,"both":true}],"writer":"fable"}
+{"id":"09-47","input":"1 tsp. nutmeg","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-48","input":"1 c. cotage chese","kind":"correction","soft":true,"readings":[{"ingredient":"Cottage cheese","quantity":1,"unit":"cup","grams":225.99}],"writer":"fable"}
+{"id":"09-49","input":"1 c. almonds","kind":"ambiguous","readings":[{"ingredient":"Almonds (sliced)","quantity":1,"unit":"cup","grams":86,"both":true},{"ingredient":"Almonds (slivered)","quantity":1,"unit":"cup","grams":114.01,"both":true},{"ingredient":"Almonds, whole (unblanched)","quantity":1,"unit":"cup","grams":142,"both":true}],"writer":"fable"}
+{"id":"09-50","input":"1 tsp. soda","kind":"clear","readings":[{"ingredient":"Baking soda","quantity":1,"unit":"teaspoon","grams":6}],"writer":"fable"}
+{"id":"09-51","input":"1 pt. or qt. sliced strawberries","kind":"ambiguous","readings":[{"ingredient":"Strawberries (fresh sliced)","quantity":1,"unit":"pint","grams":334.01,"both":true},{"ingredient":"Strawberries (fresh sliced)","quantity":1,"unit":"quart","grams":668.03,"both":true}],"writer":"fable"}
+{"id":"09-52","input":"1/2 c. dried currans","kind":"correction","soft":true,"readings":[{"ingredient":"Currants","quantity":0.5,"unit":"cup","grams":71}],"writer":"fable"}
+{"id":"09-53","input":"1 pkg. lemon Jell-O","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-55","input":"2 eggs, well beaten","kind":"clear","readings":[{"ingredient":"Egg (fresh)","quantity":2,"unit":null,"grams":100}],"writer":"fable"}
+{"id":"09-56","input":"1 c. daits, chopped","kind":"correction","soft":true,"readings":[{"ingredient":"Dates (chopped)","quantity":1,"unit":"cup","grams":149}],"writer":"fable"}
+{"id":"09-58","input":"1 c. cold coffee","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-59","input":"1 or 7 cups cake flour, her ones and sevens look alike","kind":"ambiguous","readings":[{"ingredient":"Cake Flour (bleached)","quantity":1,"unit":"cup","grams":124.16,"both":true},{"ingredient":"Cake Flour (bleached)","quantity":7,"unit":"cup","grams":869.13,"both":true}],"writer":"fable"}
+{"id":"09-60","input":"1 c. gram cracker crums","kind":"correction","readings":[{"ingredient":"Graham cracker crumbs (store-bought or crushed from whole)","quantity":1,"unit":"cup","grams":100.01}],"writer":"fable"}
+{"id":"09-61","input":"1 cup chopped nuts","kind":"clear","readings":[{"ingredient":"Walnuts (chopped)","quantity":1,"unit":"cup","grams":112.99}],"writer":"fable"}
+{"id":"09-63","input":"1 c. hickory nut meats","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-64","input":"1/2 c. hunny","kind":"correction","soft":true,"readings":[{"ingredient":"Honey","quantity":0.5,"unit":"cup","grams":168}],"writer":"fable"}
+{"id":"09-65","input":"2 c. berries","kind":"ambiguous","readings":[{"ingredient":"Berries (frozen)","quantity":2,"unit":"cup","grams":284,"both":true},{"ingredient":"Strawberries (fresh sliced)","quantity":2,"unit":"cup","grams":334.01,"both":true},{"ingredient":"Raspberries (fresh)","quantity":2,"unit":"cup","grams":239.99,"both":true},{"ingredient":"Blueberries (fresh or frozen)","quantity":2,"unit":"cup","grams":309.98,"both":false}],"writer":"fable"}
+{"id":"09-66","input":"2 tsp. baking pwdr.","kind":"clear","readings":[{"ingredient":"Baking powder","quantity":2,"unit":"teaspoon","grams":8}],"writer":"fable"}
+{"id":"09-67","input":"1 Tbsp. lemmon juse","kind":"correction","soft":true,"readings":[{"ingredient":"Lemon juice","quantity":1,"unit":"tablespoon","grams":14}],"writer":"fable"}
+{"id":"09-69","input":"1 c. soda cracker crumbs","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-70","input":"1 c. nuts","kind":"ambiguous","readings":[{"ingredient":"Walnuts (whole)","quantity":1,"unit":"cup","grams":127.99,"both":false},{"ingredient":"Pecans (whole)","quantity":1,"unit":"cup","grams":105,"both":false},{"ingredient":"Almonds, whole (unblanched)","quantity":1,"unit":"cup","grams":142,"both":true},{"ingredient":"Walnuts (chopped)","quantity":1,"unit":"cup","grams":112.99,"both":false}],"writer":"fable"}
+{"id":"09-71","input":"1 c. confectioner sugar","kind":"clear","readings":[{"ingredient":"Confectioners' sugar (unsifted)","quantity":1,"unit":"cup","grams":112.99}],"writer":"fable"}
+{"id":"09-72","input":"2 Tbsp. sweet oil","kind":"correction","soft":true,"readings":[{"ingredient":"Olive oil","quantity":2,"unit":"tablespoon","grams":25}],"writer":"fable"}
+{"id":"09-74","input":"1/2 c. catsup","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-75","input":"1/2 lb. butter","kind":"clear","readings":[{"ingredient":"Butter","quantity":0.5,"unit":"pound","grams":226.8}],"writer":"fable"}
+{"id":"09-76","input":"2 c. pie plant, cut up","kind":"correction","soft":true,"readings":[{"ingredient":"Rhubarb (sliced, 1/2\" slices)","quantity":2,"unit":"cup","grams":260.01}],"writer":"fable"}
+{"id":"09-77","input":"1 c. crumbs","kind":"ambiguous","readings":[{"ingredient":"Breadcrumbs (dried)","quantity":1,"unit":"cup","grams":112,"both":true},{"ingredient":"Graham cracker crumbs (store-bought or crushed from whole)","quantity":1,"unit":"cup","grams":100.01,"both":true},{"ingredient":"Cookie crumbs","quantity":1,"unit":"cup","grams":85.01,"both":true}],"writer":"fable"}
+{"id":"09-78","input":"1 c. cream of wheat","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-79","input":"1 teacup molasses","kind":"ambiguous","readings":[{"ingredient":"Molasses","quantity":0.75,"unit":"cup","grams":255,"both":true},{"ingredient":"Molasses","quantity":1,"unit":"cup","grams":340,"both":true},{"ingredient":"Molasses","quantity":0.5,"unit":"cup","grams":170,"both":false}],"writer":"fable"}
+{"id":"09-80","input":"1 c. brown sugar, packed","kind":"clear","readings":[{"ingredient":"Brown sugar (dark or light, packed)","quantity":1,"unit":"cup","grams":213}],"writer":"fable"}
+{"id":"09-81","input":"1 c. evaporated apples","kind":"correction","soft":true,"readings":[{"ingredient":"Apples (dried, diced)","quantity":1,"unit":"cup","grams":85.01}],"writer":"fable"}
+{"id":"09-83","input":"1 env. Knox gelatine","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-84","input":"3 Tbsp. corn starch","kind":"clear","readings":[{"ingredient":"Cornstarch","quantity":3,"unit":"tablespoon","grams":21}],"writer":"fable"}
+{"id":"09-85","input":"2 Tbsp. flax","kind":"ambiguous","readings":[{"ingredient":"Flax meal","quantity":2,"unit":"tablespoon","grams":12.5,"both":true},{"ingredient":"Flaxseed","quantity":2,"unit":"tablespoon","grams":17.5,"both":true}],"writer":"fable"}
+{"id":"09-86","input":"1 c. XXXX sugar","kind":"correction","soft":true,"readings":[{"ingredient":"Confectioners' sugar (unsifted)","quantity":1,"unit":"cup","grams":112.99}],"writer":"fable"}
+{"id":"09-87","input":"1 tsp. vinegar","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-88","input":"1/2 c. powdered milk","kind":"ambiguous","readings":[{"ingredient":"Dried nonfat milk (powdered)","quantity":0.5,"unit":"cup","grams":56,"both":true},{"ingredient":"Dried nonfat milk (instant)","quantity":0.5,"unit":"cup","grams":34.06,"both":true},{"ingredient":"Dried whole milk (powdered)","quantity":0.5,"unit":"cup","grams":63.83,"both":false}],"writer":"fable"}
+{"id":"09-89","input":"1 pt. sour cream","kind":"clear","readings":[{"ingredient":"Sour cream","quantity":1,"unit":"pint","grams":454.01}],"writer":"fable"}
+{"id":"09-90","input":"1 c. cherries","kind":"ambiguous","readings":[{"ingredient":"Cherries (fresh, pitted, chopped)","quantity":1,"unit":"cup","grams":160,"both":true},{"ingredient":"Cherries (frozen)","quantity":1,"unit":"cup","grams":112.99,"both":true},{"ingredient":"Cherries (dried)","quantity":1,"unit":"cup","grams":142,"both":true}],"writer":"fable"}
+{"id":"09-91","input":"1 tsp. lemon extract","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-92","input":"1/2 c. top milk","kind":"correction","soft":true,"readings":[{"ingredient":"Cream (heavy cream, light cream, or half & half)","quantity":0.5,"unit":"cup","grams":113.5}],"writer":"fable"}
+{"id":"09-94","input":"Aunt Ruth's recipe, 1952","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-95","input":"1 c. dried plums","kind":"clear","readings":[{"ingredient":"Prunes (pitted)","quantity":1,"unit":"cup","grams":159.06}],"writer":"fable"}
+{"id":"09-96","input":"1 c. pineapple","kind":"ambiguous","readings":[{"ingredient":"Pineapple (crushed, drained)","quantity":1,"unit":"cup","grams":255.99,"both":false},{"ingredient":"Pineapple (fresh or canned, diced)","quantity":1,"unit":"cup","grams":169.99,"both":true},{"ingredient":"Pineapple (crushed, canned in juice, undrained)","quantity":1,"unit":"cup","grams":244.09,"both":false}],"writer":"fable"}
+{"id":"09-97","input":"serves 8 to 10","kind":"none","readings":[],"writer":"fable"}
+{"id":"09-99","input":"2 c. carrots","kind":"ambiguous","readings":[{"ingredient":"Carrots (grated)","quantity":2,"unit":"cup","grams":197.98,"both":true},{"ingredient":"Carrots (diced)","quantity":2,"unit":"cup","grams":284,"both":true}],"writer":"fable"}

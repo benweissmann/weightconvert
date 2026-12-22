@@ -1,0 +1,43 @@
+{
+ "features": [
+  "spelling",
+  "heard",
+  "shared",
+  "worst",
+  "model",
+  "lead",
+  "none",
+  "elsewhere",
+  "long"
+ ],
+ "withModel": {
+  "threshold": 0.8,
+  "coef": [
+   3.4961,
+   2.2924,
+   3.3002,
+   3.7244,
+   2.7335,
+   3.8223,
+   -2.037,
+   1.3332,
+   0.1205
+  ],
+  "intercept": -10.8027
+ },
+ "alone": {
+  "threshold": 0.8,
+  "coef": [
+   4.4925,
+   1.826,
+   4.3472,
+   4.9325,
+   0.0,
+   6.3874,
+   0.0,
+   0.0,
+   0.9805
+  ],
+  "intercept": -13.8292
+ }
+}

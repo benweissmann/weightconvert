@@ -1,0 +1,106 @@
+// "Did you mean" without the model: ambiguous foods, ambiguous amounts, corrections, and lines left alone.
+import assert from 'node:assert/strict'
+import { ingredients, units, aliases, byName } from '../scripts/nl/label.mjs'
+import { loadData, parse } from '../src/pipeline-a.js'
+import { parserView, unitTable } from '../src/router.js'
+import { suggest, spellingIndex, mergeSame, ambiguousFor, bestCorrection, foodWords, niceNumber, sound } from '../src/suggest.js'
+import table from '../data/ambiguous.json' with { type: 'json' }
+
+loadData(ingredients, units, aliases)
+const ctx = { byName, units, unitsByCanonical: unitTable(units), index: spellingIndex(ingredients, aliases) }
+const canonical = u => units.lookup[u]?.canonical ?? u
+function ask(text, enc = null) {
+  const result = parse(text), par = parserView(result, canonical)
+  return { ...suggest(text, result, par.shown ? par : null, enc, ctx), shown: par.shown ? par : null }
+}
+const grams = r => r.suggest?.options.map(o => Math.round(o.grams))
+let n = 0
+const test = (name, f) => { try { f(); n++ } catch (e) { console.error(`FAILED: ${name}`); throw e } }
+
+test('the table names real rows, and no term twice', () => {
+  const seen = new Set()
+  for (const row of table) {
+    for (const t of row.terms) { assert(!seen.has(t), t); seen.add(t) }
+    for (const o of row.options) assert(byName.has(o.ingredient), o.ingredient)
+  }
+})
+
+test('an ambiguous food: options, most likely first', () => {
+  const r = ask('1 tbsp kosher salt')
+  assert.equal(r.suggest.kind, 'ingredient')
+  assert.deepEqual(r.suggest.options.map(o => o.label), ['Diamond Crystal', "Morton's"])
+  assert.deepEqual(grams(r), [8, 16])
+  assert.equal(ask('1 cup coconut').shown, null)
+  assert.equal(ask('1 cup coconut').suggest.options[0].ingredient, 'Coconut (sweetened, shredded)')
+})
+test('the answer already shown leads', () => {
+  for (const line of ['1 cup cherries', '1 cup carrots', '1 tbsp starch', '1/4 cup powdered milk', '1 cup brown rice', '1 cup hazlenuts']) {
+    const r = ask(line)
+    assert(r.shown, line); assert(r.suggest, line)
+    assert.equal(r.suggest.options[0].ingredient, r.shown.ingredient, line)
+  }
+})
+test('equal weights are one option, and one option is an answer', () => {
+  const r = ask('1 cup chocolate')
+  assert.deepEqual(r.suggest.options[0].also.map(a => a.label), ['chips', 'chunks'])
+  assert.equal(mergeSame([{ ingredient: 'a', grams: 100 }, { ingredient: 'b', grams: 104 }, { ingredient: 'c', grams: 120 }]).length, 2)
+  const byWeight = ask('8 oz chocolate')
+  assert.equal(byWeight.suggest, null)
+  assert.equal(Math.round(byWeight.settled.grams), 227)
+})
+test('words with one standard meaning are not questioned', () => {
+  for (const line of ['1 cup flour', '1 cup sugar', '2 tbsp butter', '1 cup milk', '1/4 cup oil', '1 tsp salt', '2 eggs', '1 tbsp honey', '8 oz coconut', '100 g cherries', '1 cup peanuts']) {
+    assert.equal(ask(line).suggest, null, line)
+  }
+})
+test('saying which kind settles it', () => {
+  for (const line of ['1 cup dried cherries', '1 cup sliced almonds', "1 tbsp morton's kosher salt", '1 cup chopped walnuts', '1/3 cup dry milk powder, instant']) assert.equal(ask(line).suggest, null, line)
+  assert.equal(ambiguousFor('garlic', '1 cup sliced garlic').length, 1)
+})
+
+test('ambiguous amounts', () => {
+  assert.deepEqual(grams(ask('2 8 oz cream cheese')), [454, 227])
+  assert.equal(ask('2 8 oz cream cheese').suggest.options[0].label, '2 × 8 oz')
+  assert.deepEqual(grams(ask('11/2 cups flour')), [180, 660])          // 1 1/2 with the space lost
+  assert.deepEqual(grams(ask('1 1 2 cups flour')), [180])
+  assert.deepEqual(grams(ask('2 or 3 cups milk')).length, 3)
+  assert.deepEqual(ask('2 spoons of honey').suggest.options.map(o => o.unit), ['tablespoon', 'teaspoon'])
+  assert.deepEqual(grams(ask('13 cup sugar'))[0], 66)
+})
+test('plain amounts are left alone', () => {
+  for (const line of ['1 1/2 cups flour', '1½ cups flour', '1-1/2 cups flour', '2 14 oz cans condensed milk', 'one 14 oz can condensed milk', '1 cup plus 2 tbsp flour', '12 cups flour', '1.5 cups flour',
+    'two cups, no, three cups flour', '1 cup (120 g) flour', 'two and a half cups flour']) assert.equal(ask(line).suggest, null, line)
+})
+
+const enc = (label, p) => ({ ingredient: label, shown: true, p: [p, 1, 1], topIngredients: [{ label, p }], quantity: 1, unit: 'cup' })
+test('corrections', () => {
+  for (const [line, ingredient, word, model] of [
+    ['1 cup shugar', 'Sugar (granulated white)', 'sugar', enc('Sugar (granulated white)', 0.98)],
+    ['1 cup semi leena', 'Semolina Flour', 'semolina flour', null],            // certain enough without the model
+    ['1 cup semi leena', 'Semolina Flour', 'semolina flour', enc('Nutella', 0.4)],   // and against its guess
+  ]) {
+    const r = ask(line, model)
+    assert.equal(r.suggest?.kind, 'correction', line)
+    assert.equal(r.suggest.options.length, 1)
+    assert.equal(r.suggest.options[0].ingredient, ingredient)
+    assert.equal(r.suggest.options[0].label, word)
+  }
+})
+test('other foods are not corrected into ours', () => {
+  for (const line of ['1 cup soy sauce', '1 cup peas', '1 cup almond milk', '1 tsp cinnamon', '1 cup black beans', '1 cup coconut water', '1 cup oat milk', '1 tsp cream of tartar', '1 cup love', 'hello', '']) {
+    const r = ask(line)
+    assert.equal(r.suggest, null, line); assert.equal(r.settled, null, line)
+  }
+})
+test('a guess the model shares is not questioned; one it does not share is', () => {
+  assert.equal(ask('1 cup cookie batter', enc('Cookie butter', 0.6)).suggest.kind, 'correction')
+  assert.equal(ask('1 cup cookie batter', enc('Cookie butter', 0.99)).suggest, null)
+})
+
+test('helpers', () => {
+  assert.equal(niceNumber(1.5), '1½'); assert.equal(niceNumber(1 / 3), '⅓'); assert.equal(niceNumber(2), '2'); assert.equal(niceNumber(2.27), '2.27')
+  assert.equal(sound('quinoa') === sound('kinoa'), true)
+  assert.equal(foodWords('a cup of dry keen wah, please', units), 'dry keen wah')
+  assert.equal(bestCorrection('tahnii', null, ctx.index).ingredient, 'Tahini paste')
+})
+console.log(`suggest: ${n} passed`)
