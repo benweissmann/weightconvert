@@ -1,13 +1,11 @@
 import { defineConfig } from 'vite'
 import path from 'path'
-import { copyFileSync, cpSync, mkdirSync, readdirSync, existsSync, statSync, readFileSync } from 'fs'
+import { cpSync, mkdirSync, existsSync, statSync, readFileSync } from 'fs'
 import { fileURLToPath } from 'url'
 
 const __dirname  = path.dirname(fileURLToPath(import.meta.url))
-const dataDir    = path.join(__dirname, 'data')
 // Encoder files: models/encoder/<version>/ (gitignored; see docs/MODEL.md)
 const modelDir   = path.join(__dirname, 'models')
-const distData   = path.join(__dirname, 'dist', 'data')
 const distModel  = path.join(__dirname, 'dist', 'model')
 
 function serveDir(localDir, urlPrefix) {
@@ -43,6 +41,8 @@ function serveDir(localDir, urlPrefix) {
 
 export default defineConfig({
   root: 'src',
+  // Keep every imported JSON file as one JSON.parse string, which scripts/check-site-data.mjs reads back.
+  json: { stringify: true, namedExports: false },
   server: {
     fs: { allow: ['..'] },
   },
@@ -55,22 +55,11 @@ export default defineConfig({
       name: 'static-assets',
 
       configureServer(server) {
-        // Serve ../data/ at /data/
-        server.middlewares.use('/data', serveDir(dataDir, '/data'))
         // Serve models/ at /model/
         server.middlewares.use('/model', serveDir(modelDir, '/model'))
       },
 
       closeBundle() {
-        // Copy data files to dist/data/ unless hosting on S3
-        if (!process.env.VITE_DATA_BASE_URL) {
-          mkdirSync(distData, { recursive: true })
-          for (const f of readdirSync(dataDir).filter(f => f.endsWith('.json'))) {
-            copyFileSync(path.join(dataDir, f), path.join(distData, f))
-          }
-          console.log(`Copied ${readdirSync(distData).length} data files → dist/data/`)
-        }
-
         // Copy model files to dist/model/ unless hosting on S3
         if (!process.env.VITE_MODEL_BASE_URL && existsSync(modelDir)) {
           mkdirSync(distModel, { recursive: true })

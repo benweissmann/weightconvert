@@ -145,10 +145,12 @@ jobs:
       - name: Build
         run: pnpm build
         env:
-          VITE_DATA_BASE_URL: ${{ vars.VITE_DATA_BASE_URL }}
           VITE_MODEL_BASE_URL: ${{ vars.VITE_MODEL_BASE_URL }}
           # The model is on. To switch it off, set the repository variable VITE_MODEL_ENABLED to false.
           VITE_MODEL_ENABLED: ${{ vars.VITE_MODEL_ENABLED != 'false' }}
+
+      - name: Check the build holds the data in data/
+        run: node scripts/check-site-data.mjs dist
 
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
@@ -163,3 +165,22 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0
+
+  # Fails the run if visitors do not get the ingredient data on main.
+  check-live:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main   # not this run's commit, so re-running an old deploy fails here
+
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
+        with:
+          node-version: 24
+
+      - name: Compare the live data with data/
+        run: node scripts/check-site-data.mjs https://convert.fuzzy.codes
