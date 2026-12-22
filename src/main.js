@@ -1,19 +1,17 @@
+// Built into the bundle, so the page and its data always come from the same commit.
+import ingredients from '../data/ingredients.json'
+import units from '../data/units.json'
+import aliases from '../data/aliases.json'
 import { parse, loadData, resolveIngredient } from './pipeline-a.js'
 // Note: resolveIngredient is used in showState(error) to give helpful messages
 import EncoderWorker from './worker-enc.js?worker'
-import { fetchData, MODEL_ENABLED } from './config.js'
+import { MODEL_ENABLED } from './config.js'
 import { createVoiceInput } from './voice.js'
 import { gramsEachFor } from './sizes.js'
 import { route, sameAnswer, gramsFor, unitTable, notFood, parserView as toParserView, PARSER_MIN_CONFIDENCE } from './router.js'
 import { suggest, spellingIndex, amountLabel } from './suggest.js'
 
-let ingredients = [], units = { lookup: {} }, aliases = {}
-try {
-  ;({ ingredients, units, aliases } = await fetchData())
-  loadData(ingredients, units, aliases)
-} catch (e) {
-  console.error('Failed to load data files:', e)
-}
+loadData(ingredients, units, aliases)
 const byName = new Map(ingredients.map(i => [i.name, i]))
 const unitsByCanonical = unitTable(units)
 const suggestContext = { byName, units, unitsByCanonical, index: spellingIndex(ingredients, aliases) }
