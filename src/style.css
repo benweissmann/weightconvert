@@ -258,6 +258,16 @@ body {
   padding: 4px 2px;
   cursor: pointer;
 }
+.typed-amount {
+  color: var(--accent-hover);
+  border-bottom: 2px dotted var(--accent);
+  padding-bottom: 3px;
+}
+.weighed-as {
+  margin-top: 6px;
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+}
 .unsure-word svg { margin-left: 6px; vertical-align: 0.1em; }
 .reading-menu {
   width: 100%;

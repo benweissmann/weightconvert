@@ -10,6 +10,7 @@ import { createVoiceInput } from './voice.js'
 import { gramsEachFor } from './sizes.js'
 import { route, sameAnswer, gramsFor, unitTable, notFood, parserView as toParserView, PARSER_MIN_CONFIDENCE } from './router.js'
 import { suggest, spellingIndex, amountLabel } from './suggest.js'
+import { unclearAmount, weighed } from './amounts.js'
 
 loadData(ingredients, units, aliases)
 const byName = new Map(ingredients.map(i => [i.name, i]))
@@ -26,6 +27,9 @@ const stateResult    = document.getElementById('stateResult')
 const stateError     = document.getElementById('stateError')
 const sentence       = document.getElementById('sentence')
 const readingMenu    = document.getElementById('readingMenu')
+const weighedAs      = document.getElementById('weighedAs')
+const whichAmount    = document.getElementById('whichAmount')
+const gramDisplay    = document.querySelector('.gram-display')
 const gramNumber     = document.getElementById('gramNumber')
 const ingredientEl   = document.getElementById('ingredientResolved')
 const parseTokens    = document.getElementById('parseTokens')
@@ -115,10 +119,12 @@ function runParse(text, speakResult = false) {
     return
   }
   dictated = speakResult ? { line: lineOf(text), answered: false } : dictated?.line === lineOf(text) ? dictated : null
-  const result = parse(text)
-  const turn = { text, result, par: parserView(result), speak: speakResult }
+  // An amount with more than one reading: the food is read from the line with one of them written plainly.
+  const amount = unclearAmount(text, units), line = amount?.line ?? text
+  const result = parse(line)
+  const turn = { text, line, amount, result, par: parserView(result), speak: speakResult }
 
-  renderDebugDeterministic(result)
+  renderDebugDeterministic(result, amount && line)
   debugPanel.hidden = false
 
   if (modelState === 'ready') {
@@ -128,42 +134,48 @@ function runParse(text, speakResult = false) {
     else if (shownLine !== lineOf(text)) checkingTimer = setTimeout(showChecking, 600)
     pendingId = `${Date.now()}-${Math.random()}`
     pendingTurn = turn
-    worker.postMessage({ type: 'parse', id: pendingId, input: text })
+    worker.postMessage({ type: 'parse', id: pendingId, input: line })
   } else {
     if (modelState !== 'off') renderModelSection(modelState === 'loading' ? 'pending' : 'failed')
     parserOnly(turn)
   }
 }
 
-function parserOnly({ text, result, par, speak }) {
+function parserOnly(turn) {
   clearTimeout(checkingTimer)
-  const s = suggest(text, result, par.shown ? par : null, null, suggestContext)
-  if (s.suggest) showReading(s.suggest, 'det', speak, text)
-  else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak, text)
-  else if (par.shown) showAnswer(result, 'det', speak, text)
+  const { line, result, par } = turn
+  const s = suggest(line, result, par.shown ? par : null, null, suggestContext)
+  if (s.suggest) showReading(turn, s.suggest, 'det')
+  else if (s.settled) showAnswer(turn, plainResult(s.settled), 'det')
+  else if (par.shown) showAnswer(turn, result, 'det')
   else showState('error', result)
 }
 
 function decide(turn, enc) {
   clearTimeout(checkingTimer)
-  const { text, result, par, speak } = turn
-  enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsByCanonical, text)
-  const d = route(text, enc, par)
+  const { line, result, par } = turn
+  enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsByCanonical, line)
+  const d = route(line, enc, par)
   // When both read the input the same way, credit the parser.
   d.agrees = d.choice === 'enc' && sameAnswer(enc, par)
-  const s = suggest(text, result, d.choice === 'enc' ? enc : d.choice === 'par' ? par : null, enc, suggestContext)
+  const s = suggest(line, result, d.choice === 'enc' ? enc : d.choice === 'par' ? par : null, enc, suggestContext)
   renderModelSection(null, enc, d, s.suggest)
 
-  if (s.suggest) showReading(s.suggest, s.suggest.kind === 'correction' || (d.choice === 'enc' && !d.agrees) ? 'enc' : 'det', speak, text)
-  else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak, text)
-  else if (d.choice === 'par' || d.agrees) showAnswer(result, 'det', speak, text)
-  else if (d.choice === 'enc') showAnswer(plainResult(enc), 'enc', speak, text)
+  if (s.suggest) showReading(turn, s.suggest, s.suggest.kind === 'correction' || (d.choice === 'enc' && !d.agrees) ? 'enc' : 'det')
+  else if (s.settled) showAnswer(turn, plainResult(s.settled), 'det')
+  else if (d.choice === 'par' || d.agrees) showAnswer(turn, result, 'det')
+  else if (d.choice === 'enc') showAnswer(turn, plainResult(enc), 'enc')
   else showState('error', result, notFood(enc))
 }
 
 const plainResult = ({ quantity, unit, ingredient, grams }) => ({ quantity, unit, ingredient, grams, debug: {} })
 
-function showAnswer(result, source, speak, text) {
+function showAnswer(turn, result, source) {
+  const { text, speak } = turn
+  if (turn.amount) {
+    const phrase = turn.result.debug?.ingredientPhrase || result.ingredient.split(/ ?[(;,]/)[0].toLowerCase()
+    return showReading(turn, { kind: 'plain', phrase, options: [{ ...result, unit: canonicalUnit(result.unit), label: phrase, also: [] }] }, source)
+  }
   if (said?.line === lineOf(text) && said.rejected && said.ingredient === result.ingredient) return showRejected(said.phrase)
   reading = null
   if (sentence.contains(document.activeElement) || readingMenu.contains(document.activeElement)) input.focus({ preventScroll: true })
@@ -193,86 +205,138 @@ function showChecking() {
 }
 
 // ─── "Did you mean": tap the word ─────────────────────────────────────────────
-// The likeliest reading is the answer. The part we are not sure of is a button in the sentence under it; tapping
-// that lists the other readings.
-let reading = null   // { suggest, source, chosen, open, touched, line }
+// The likeliest reading is the answer. What we are not sure of, the food or the amount, is a button in the sentence
+// under it; tapping that lists the other readings. When no reading of the amount is clearly the likeliest, there is
+// no weight until one is picked ("Which amount?").
+//
+// food    { kind: 'ingredient' | 'correction' | 'plain', phrase, options }; `chosen` is the option used
+// amount  null when it is clear, else { kind, typed, options }; `chosenAmount` is null while no weight is shown
+// open    the list that is open: 'food', 'amount' or null
+let reading = null   // { food, chosen, amount, chosenAmount, open, source, touched, line }
 // What the user already said about this line. It holds until the line itself changes, so that a trailing space or
 // the model's later answer does not undo it.
-let said = null      // { line, label } for a pick, { line, rejected: true, phrase, ingredient } for "Not that"
+let said = null      // { line, label, amount } for picks, { line, rejected: true, phrase, ingredient } for "Not that"
 const lineOf = text => text.trim().replace(/\s+/g, ' ')   // case counts: T is a tablespoon
 
-function showReading(suggest, source, speak, text) {
-  const line = lineOf(text)
-  if (said?.line === line && said.rejected) return showRejected(suggest.phrase)
-  const picked = said?.line === line ? suggest.options.findIndex(o => o.label === said.label) : -1
-  const open = !!reading?.open && reading.line === line
-  reading = { suggest, source, chosen: Math.max(picked, 0), open, touched: open || picked >= 0, line }
+function showReading({ text, amount, speak }, food, source) {
+  const line = lineOf(text), mine = said?.line === line ? said : null
+  if (mine?.rejected) return mine.rejected === 'amount' ? showAmountRejected() : showRejected(food.phrase)
+  if (amount) {
+    const { plain } = amount, read = food.options[0]
+    // the food was read from a plain line; if even that was misread, there is nothing to go by
+    if (read.unit !== plain.unit || Math.abs(read.quantity - plain.quantity) > 0.01) return showAmountRejected()
+    const options = weighed(amount.options, read.ingredient, suggestContext)
+    if (!options.length) return showAmountRejected()
+    amount = options.length > 1 ? { ...amount, options } : null
+    if (!amount && food.kind === 'plain') return showAnswer({ text, speak, amount: null }, plainResult(read), source)
+  }
+  const at = (options, label) => label == null ? -1 : options.findIndex(o => o.label === label)
+  const picked = at(food.options, mine?.label), pickedAmount = amount ? at(amount.options, mine?.amount) : -1
+  const open = reading?.line === line ? reading.open : null
+  reading = { food, amount, source, line, open,
+    chosen: Math.max(picked, 0), chosenAmount: !amount || pickedAmount < 0 && amount.kind === 'hold' ? null : Math.max(pickedAmount, 0),
+    touched: !!open || picked >= 0 || pickedAmount >= 0 }
   renderReading()
-  shownLine = line
-  const words = readingAloud(suggest, reading.chosen)
-  announce(words)
-  if (speak) sayAnswer(words)
+  announce(readingAloud())
+  if (speak) sayAnswer(readingAloud())
 }
 
-function readingAloud({ kind, options }, i = 0) {
-  const { grams, label } = options[i]
-  return `${speakable(grams)} grams${kind === 'correction' ? ' of' : ', for'} ${label}`
+const holding = () => !!reading.amount && reading.chosenAmount == null
+// The food and amount in use, and what they weigh.
+function inUse(food = reading.food.options[reading.chosen], amount = reading.amount?.options[reading.chosenAmount ?? 0]) {
+  if (!amount) return food
+  const { quantity, unit } = amount
+  return { ...food, quantity, unit, grams: gramsFor(byName.get(food.ingredient), quantity, unit, unitsByCanonical, reading.line) }
 }
+const shortAmount = o => o.label.replace(', as typed', '')
+
+function readingAloud() {
+  const { food, amount } = reading, o = inUse()
+  if (holding()) return aloud(`I'm not sure about the amount. Is it ${amount.options.map(shortAmount).join(', or ')}?`)
+  const name = food.kind === 'ingredient' && amount ? `${o.label} ${food.phrase}` : o.label
+  if (amount) return aloud(`${speakable(o.grams)} grams, for ${shortAmount(amount.options[reading.chosenAmount])} of ${name}`)
+  return `${speakable(o.grams)} grams${food.kind === 'correction' ? ' of' : ', for'} ${name}`
+}
+const SPOKEN = { oz: 'ounces', tbsp: 'tablespoons', tsp: 'teaspoons', lb: 'pounds', g: 'grams', kg: 'kilograms', ml: 'milliliters', '×': 'times' }
+const aloud = words => words.replace(/×|\b(?:oz|tbsp|tsp|lb|g|kg|ml)\b/g, w => SPOKEN[w])
+
+const CARET = '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 5l4 4 4-4"/></svg>'
 
 function renderReading() {
   // the buttons are drawn anew: keep the keyboard focus where it was
-  const focused = document.activeElement, pick = focused.dataset?.pick
-  const focus = focused.id === 'unsureWord' ? '#unsureWord' : readingMenu.contains(focused) ? pick == null ? '[data-reject]' : `[data-pick="${pick}"]` : null
-  const { suggest: s, chosen, open, source } = reading
-  const o = s.options[chosen]
-  renderResult(plainResult(o), source)
-  const word = `<button type="button" class="unsure-word" id="unsureWord" aria-expanded="${open}" aria-controls="readingMenu">${escHtml(o.label)}<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 5l4 4 4-4"/></svg></button>`
-  const amount = escHtml(amountLabel(o.quantity, o.unit))
-  sentence.innerHTML = s.kind === 'correction' ? `${amount} <s>${escHtml(s.phrase)}</s> ${word}`
-    : `${amount} ${escHtml(s.phrase)}, ${word}`
-  const row = (attrs, text, grams) => `<button type="button" ${attrs}><span>${escHtml(text)}</span>${grams == null ? '' : `<b>${displayGrams(grams)} g</b>`}</button>`
+  const focused = document.activeElement
+  const focus = focused.id && sentence.contains(focused) ? '#' + focused.id
+    : readingMenu.contains(focused) ? `[data-row="${focused.dataset.row}"]` : null
+  const { food, amount, chosen, chosenAmount, open, source, line } = reading
+  const o = inUse(), hold = holding(), listed = hold ? 'amount' : open
+  if (hold) showState('result')
+  else renderResult(plainResult(o), source)
+  gramDisplay.hidden = sourceBadge.hidden = hold
+  whichAmount.hidden = !hold
+  shownLine = hold ? null : line
+
+  const word = (part, label) => `<button type="button" class="unsure-word" id="${part === 'food' ? 'unsureWord' : 'unsureAmount'}" data-open="${part}" aria-expanded="${open === part}" aria-controls="readingMenu">${escHtml(label)}${CARET}</button>`
+  const struck = text => `<s>${escHtml(text)}</s> `
+  sentence.innerHTML = (hold ? `<span class="typed-amount">${escHtml(amount.typed)}</span>`
+    : amount ? (amount.kind === 'slip' && chosenAmount === 0 ? struck(amount.typed) : '') + word('amount', shortAmount(amount.options[chosenAmount]))
+    : escHtml(amountLabel(o.quantity, o.unit))) + ' '
+    + (food.kind === 'correction' ? struck(food.phrase) + word('food', o.label)
+      : food.kind === 'ingredient' ? `${escHtml(food.phrase)}, ${word('food', o.label)}` : escHtml(food.phrase))
+  weighedAs.textContent = hold ? `Food: ${o.ingredient}` : `Weighed as ${amountLabel(o.quantity, o.unit)} of ${o.ingredient}`
+
+  const row = (attrs, text, grams) => `<button type="button" ${attrs}><span>${escHtml(capitalise(text))}</span>${grams == null ? '' : `<b>${displayGrams(grams)} g</b>`}</button>`
   // options of the same weight are one row, with all their names
-  const names = x => s.kind === 'correction' ? x.ingredient : [x.label, ...x.also.map(a => a.label)].join('; ')
-  readingMenu.innerHTML = s.options.map((x, i) => row(`data-pick="${i}" aria-pressed="${i === chosen}"`, capitalise(names(x)), x.grams)).join('')
-    + (s.kind === 'correction' ? row('data-reject', 'Not that, let me fix it') : '')
+  const names = x => food.kind === 'correction' ? x.ingredient : [x.label, ...x.also.map(a => a.label)].join('; ')
+  readingMenu.innerHTML = listed === 'amount'
+    ? amount.options.map((x, i) => row(`data-row="${i}" aria-pressed="${i === chosenAmount}"`, x.label + (x.middle ? ', the middle' : ''), inUse(undefined, x).grams)).join('') + row('data-row="reject"', 'Something else')
+    : food.options.map((x, i) => row(`data-row="${i}" aria-pressed="${i === chosen}"`, names(x), inUse(x).grams)).join('')
+      + (food.kind === 'correction' ? row('data-row="reject"', 'Not that, let me fix it') : '')
   ingredientEl.hidden = parseTokens.hidden = true
-  sentence.hidden = false
-  readingMenu.hidden = !open
-  if (focus) (document.querySelector(open || focus === '#unsureWord' ? focus : '#unsureWord') ?? document.getElementById('unsureWord')).focus({ preventScroll: true })
+  sentence.hidden = weighedAs.hidden = false
+  readingMenu.hidden = !listed
+  readingMenu.dataset.list = listed ?? ''
+  if (focus) (document.querySelector(focus) ?? sentence.querySelector('button') ?? input).focus({ preventScroll: true })
 }
 
 const capitalise = s => s.charAt(0).toUpperCase() + s.slice(1)
 
-function setMenu(open) {
+function setMenu(open, part = open) {
   if (!reading) return
   reading.open = open
   reading.touched = true
   renderReading()
-  document.getElementById('unsureWord').focus({ preventScroll: true })
+  sentence.querySelector(`[data-open="${part}"]`)?.focus({ preventScroll: true })
   if (open) readingMenu.scrollIntoView({ block: 'nearest' })
 }
 
 // a new line: the open list is about the old one
-function closeMenu() { if (reading?.open) { reading.open = false; renderReading() } }
+function closeMenu() { if (reading?.open) { reading.open = null; renderReading() } }
 
-sentence.addEventListener('click', e => { if (e.target.closest('.unsure-word')) setMenu(!reading.open) })
+sentence.addEventListener('click', e => {
+  const part = e.target.closest('.unsure-word')?.dataset.open
+  if (part) setMenu(reading.open === part ? null : part, part)
+})
 readingMenu.addEventListener('click', e => {
   const btn = e.target.closest('button')
   if (!btn) return
-  if (btn.dataset.pick != null) {
-    reading.chosen = Number(btn.dataset.pick)
-    said = { line: reading.line, label: reading.suggest.options[reading.chosen].label }
-    announce(readingAloud(reading.suggest, reading.chosen))
+  const part = readingMenu.dataset.list, { food, amount, line } = reading
+  if (btn.dataset.row !== 'reject') {
+    const i = Number(btn.dataset.row)
+    if (part === 'amount') reading.chosenAmount = i
+    else reading.chosen = i
+    said = { ...(said?.line === line ? said : { line }), ...(part === 'amount' ? { amount: amount.options[i].label } : { label: food.options[i].label }) }
     window.speechSynthesis?.cancel()     // it may still be saying the first answer
-    setMenu(false)
+    setMenu(null, part)
+    announce(readingAloud())
     return
   }
   // "Not that": say so, and select the word in the input so that typing replaces it
-  const { phrase } = reading.suggest
-  said = { line: reading.line, rejected: true, phrase, ingredient: reading.suggest.options[0].ingredient }
-  showRejected(phrase)
+  const phrase = part === 'amount' ? amount.typed : food.phrase
+  said = part === 'amount' ? { line, rejected: 'amount' } : { line, rejected: true, phrase, ingredient: food.options[0].ingredient }
+  if (part === 'amount') showAmountRejected()
+  else showRejected(phrase)
   const text = input.value.toLowerCase(), words = phrase.split(' ')
-  const from = text.indexOf(words[0]), last = words[words.length - 1], to = text.lastIndexOf(last) + last.length
+  const from = text.indexOf(words[0]), last = words[words.length - 1], to = part === 'amount' ? text.indexOf(last, from) + last.length : text.lastIndexOf(last) + last.length
   input.focus()
   if (from >= 0 && to > from) input.setSelectionRange(from, to)
   else input.select()
@@ -281,7 +345,11 @@ function showRejected(phrase) {
   showState('error', null)
   showMessage(`Not sure what <em>${escHtml(phrase)}</em> is`)
 }
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && reading?.open) setMenu(false) })
+function showAmountRejected() {
+  showState('error', null)
+  showMessage('Not sure about the amount')
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && reading?.open) setMenu(null, reading.open) })
 
 const TRY_FLOUR = 'try <em>1 cup flour</em>'
 // Only suggest a line that works when typed: one the parser is sure of, since the router may turn down the rest.
@@ -362,7 +430,8 @@ function renderResult(result, source = 'det') {
   ingredientEl.textContent = result.ingredient ?? ''
   renderSource(byName.get(result.ingredient))
   ingredientEl.hidden = parseTokens.hidden = false
-  sentence.hidden = readingMenu.hidden = true
+  sentence.hidden = readingMenu.hidden = weighedAs.hidden = whichAmount.hidden = true
+  gramDisplay.hidden = sourceBadge.hidden = false
 
   parseTokens.innerHTML = ''
   if (result.quantity != null)        appendChip(parseTokens, result.quantity, 'qty')
@@ -388,12 +457,13 @@ function appendChip(container, value, label) {
 }
 
 // ─── Debug panel ──────────────────────────────────────────────────────────────
-function renderDebugDeterministic(result) {
+function renderDebugDeterministic(result, rewritten) {
   const d = result.debug ?? {}
   const rows = [
     ['confidence', ((result.confidence ?? 0) * 100).toFixed(0) + '%'],
     ['method',     d.method ?? '—'],
   ]
+  if (rewritten) rows.push(['food read from', rewritten])
   if (d.normalized && d.normalized !== result.input) rows.push(['read as', d.normalized])
   // unitMl is per unit; show the volume of the whole amount, and nothing when there is no usable amount.
   if (d.unitMl && result.quantity > 0) rows.push(['volume', (result.quantity * d.unitMl).toFixed(2) + ' mL'])

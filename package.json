@@ -17,9 +17,9 @@
     "eval": "node scripts/eval.js",
     "test:parser": "node tests/parser-fixtures.mjs",
     "test:voice": "node tests/voice.test.mjs",
-    "test:suggest": "node tests/suggest.test.mjs",
+    "test:suggest": "node tests/suggest.test.mjs && node tests/amounts.test.mjs",
     "test:router": "node tests/router.test.mjs && node tests/router-parity.test.mjs",
-    "test": "node tests/parser-fixtures.mjs && node tests/voice.test.mjs && node tests/router.test.mjs && node tests/router-parity.test.mjs && node tests/suggest.test.mjs && node scripts/eval.js",
+    "test": "node tests/parser-fixtures.mjs && node tests/voice.test.mjs && node tests/router.test.mjs && node tests/router-parity.test.mjs && node tests/suggest.test.mjs && node tests/amounts.test.mjs && node scripts/eval.js",
     "eval:nl": "node scripts/nl/eval-nl.mjs"
   },
   "packageManager": "pnpm@11.1.2",

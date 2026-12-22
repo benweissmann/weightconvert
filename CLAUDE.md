@@ -26,6 +26,7 @@ The model is off in local builds. To turn it on, put its files in `models/encode
 | `src/encoder.js`, `src/worker-enc.js` | Runs the neural model in a worker |
 | `src/router.js`, `src/router-model.json` | Picks the parser's answer, the model's or neither |
 | `src/suggest.js` | "Did you mean": ambiguous words and likely slips |
+| `src/amounts.js` | Amounts with more than one reading: "11/2 cups", "2 8 oz" |
 | `src/sizes.js` | Egg sizes |
 | `src/voice.js` | Speech input, with iOS Safari workarounds |
 | `data/` | Runtime tables, training lines and test lines |
