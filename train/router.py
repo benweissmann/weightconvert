@@ -1,7 +1,7 @@
 """Learned router: for each utterance, show the encoder's answer, show the
 parser's answer, or ask the user ("did you mean ...?").
 
-It replaces the hand-set confidence cutoff in main.js. Two small logistic models
+Two small logistic models
 estimate P(encoder answer is right) and P(parser answer is right) from features
 both pipelines already produce. The router shows the more likely answer when
 that probability clears a threshold, and asks otherwise. The threshold is set on
@@ -27,7 +27,7 @@ from common import DATA, Grams, grams_ok, read_jsonl
 
 FEATURES = ["enc_p_ing", "enc_p_unit", "enc_p_qty", "enc_logit_conf", "enc_shown",
             "par_shown", "par_conf", "par_steps", "same_ing", "same_grams", "words", "has_digit"]
-# Evidence the parser reports about its own answer (parsers with `signals`, PR 4 on).
+# Evidence the parser reports about its own answer (its `signals`).
 SIGNALS = ["par_abstain", "sig_exact", "sig_multi_measure", "sig_unknown_after", "sig_rivals",
            "sig_corrected", "sig_typed_shape", "sig_unexplained", "comma_decimal",
            "sig_shortfix", "par_band_mid", "par_band_low"]

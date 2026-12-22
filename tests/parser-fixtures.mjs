@@ -10,21 +10,19 @@
 //   { in, …, gramsExact }           the grams must be exactly this value (rounding)
 //   { in, either: [a, b] }          any one of the alternatives is acceptable (each in the forms above)
 // An abstention must also sit at confidence 0.1 or below.
-// Cases come from the adversarial review of PR 4 (inputs written by hand, not taken from any dataset) and
-// from what that review found to work. The last section runs every alias and every canonical name through
-// "100 g <name>" and compares with the original parser.
+// Cases are written by hand, not taken from any dataset. The last section runs every alias and every
+// canonical name through "100 g <name>".
 import { readFileSync } from 'fs';
 import { dirname, resolve } from 'path';
 import { fileURLToPath } from 'url';
-import { parse } from '../src/pipeline-a.js';
-import { parseLegacy, loadLegacyData } from '../scripts/legacy/parse-legacy.mjs';
+import { loadData, parse } from '../src/pipeline-a.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const json = p => JSON.parse(readFileSync(resolve(ROOT, p), 'utf8'));
 const ingredients = json('data/ingredients.json');
 const units = json('data/units.json');
 const aliases = json('data/aliases.json');
-loadLegacyData(ingredients, units, aliases);     // also loads the data for parse()
+loadData(ingredients, units, aliases);
 
 const SHOW = 0.15;
 const UNSURE = 0.5;       // "shown, but not with confidence": must stay below this
@@ -567,24 +565,22 @@ const caseFailures = failed;
 console.log(`${CASES.length - caseFailures}/${CASES.length} fixture cases pass`);
 
 // ─── Every alias and every canonical name, typed as "100 g <name>" ───────────
-// A literal alias or name must resolve to its target (aliases win over names), and the current parser must
-// not do worse than the original one on any of them.
+// A literal alias or name must resolve to its target (aliases win over names).
 {
   const names = new Set(ingredients.map(i => i.name));
   const lower = new Map(Object.entries(aliases).map(([a, n]) => [a.toLowerCase(), n]));
   const list = [...Object.entries(aliases).filter(([, n]) => names.has(n)), ...ingredients.map(i => [i.name, i.name])];
-  let ok = 0; let legacyOk = 0; const wrong = []; const regressions = [];
+  let ok = 0; const wrong = [];
   for (const [text, name] of list) {
     const aliasTarget = lower.get(text.toLowerCase());
     const target = aliasTarget && names.has(aliasTarget) ? aliasTarget : name;
     const input = `100 g ${text}`;
-    const a = parse(input); const b = parseLegacy(input);
+    const a = parse(input);
     const good = r => r.grams != null && r.confidence >= SHOW && r.ingredient === target && near(r.grams, 100);
     if (good(a)) ok++; else wrong.push(`${input} → ${a.ingredient} (${a.abstain ?? `confidence ${a.confidence}`}), expected ${target}`);
-    if (good(b)) { legacyOk++; if (!good(a)) regressions.push(input); }
     if (good(a) && a.confidence < 0.9) wrong.push(`${input} → confidence ${a.confidence}, expected at least 0.9 for a literal name`);
   }
-  console.log(`alias round-trip: ${ok}/${list.length} resolve (original parser: ${legacyOk}), ${regressions.length} regressions`);
+  console.log(`alias round-trip: ${ok}/${list.length} resolve`);
   if (wrong.length) fail('alias round-trip', [...wrong.slice(0, 20), wrong.length > 20 ? `… and ${wrong.length - 20} more` : ''].filter(Boolean));
 }
 

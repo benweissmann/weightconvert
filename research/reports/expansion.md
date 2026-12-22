@@ -1,13 +1,12 @@
 # Ingredient expansion: verified to ±10%
 
-Fuzzy's rule (2026-12-20): keep the King Arthur dataset, add anything independent sources verify to within ±10%, and list candidates for overriding King Arthur.
+Rule: keep the King Arthur dataset, add anything independent sources verify to within ±10%, and list candidates for overriding King Arthur. Piece weights are in count_units_us.md.
 
 ## Acceptance rule
 - Volume: at least 2 independent origin clusters (at least 1 tier 1) and every pair of origins within 10% of each other. One outlier origin may be dropped only if 3 remain.
 - Label data (USDA Branded, Open Food Facts, manufacturer Nutrition Facts) is one origin, and counts only when the typical serving is at least 5 g (whole-gram rounding finer than ±10%).
 - Copy handling: CNF/AUSNUT/FAO values that reproduce USDA within 1% join the USDA origin; sources that reproduce King Arthur on half or more of their overlap are excluded; single rows more than 15% from their own source's median are dropped as typos.
 - Liquids, syrups, dairy, fats and pastes are on the physical scale, with plausibility bounds for oils (0.88–0.96 g/mL) and liquid dairy and egg (0.98–1.10). Other groups are corrected to King Arthur's lighter scale; evidence files show raw and corrected values.
-- Count units: at least 2 independent origins with every pair within 10%. They are in data/count-units.json, not wired into the parser (Pipeline A strips size words).
 - Measured precision on held-out King Arthur items (5-fold cross-fitting, earlier looser rule): about 63% within ±10% of King Arthur, 81% when origins agree within ±5%. Most misses are items where King Arthur differs from every other source.
 
 ## Added volume entries (45)
@@ -60,38 +59,12 @@ Fuzzy's rule (2026-12-20): keep the King Arthur dataset, add anything independen
 | Apple butter | 277 | 1.1708 | label 1.1821, usda 1.1601 | 1.9% | physical |
 | Dulce de leche | 305 | 1.2881 | cnf 1.3102, label 1.2832, usda 1.2764 | 2.6% | physical |
 
-## Count units (21, in data/count-units.json)
-
-| Item | grams each | origins |
-|---|---|---|
-| Egg, whole (jumbo, without shell) | 64.5 | cnf 66.1, usda 63.0 |
-| Egg, whole (extra large, without shell) | 57.0 | cnf 58.1, usda 56.0 |
-| Egg, whole (medium, without shell) | 44.8 | cnf 45.6, usda 44.0 |
-| Egg, whole (small, without shell) | 38.6 | cnf 39.1, usda 38.0 |
-| Butter (1 stick, US) | 113.0 | cabot 113.0, usda 113.0 |
-| Banana (large, peeled) | 140.8 | ausnut 145.6, usda 136.0 |
-| Banana (medium, peeled) | 122.7 | ausnut 127.4, usda 118.0 |
-| Apple (large, with skin, cored) | 229.1 | ausnut 239.0, usda 219.2 |
-| Apple (large, peeled and cored) | 212.0 | ausnut 208.0, usda 216.0 |
-| Apple (small, peeled and cored) | 134.0 | ausnut 136.0, usda 132.0 |
-| Pear (large) | 219.5 | ausnut 212.0, usda 227.0 |
-| Peach (large) | 182.0 | ausnut 190.0, usda 174.0 |
-| Peach (small) | 128.2 | ausnut 126.5, usda 130.0 |
-| Lime (whole, edible portion) | 69.0 | ausnut 71.0, usda 67.0 |
-| Plum (fresh) | 68.2 | ausnut 70.5, usda 66.0 |
-| Zucchini (large) | 316.5 | ausnut 310.0, usda 323.0 |
-| Onion (large) | 157.0 | ausnut 164.0, usda 150.0 |
-| Yeast (1 envelope/packet, active dry or instant) | 7.1 | fleischmanns 7.1, redstar 7.0, usda 7.2 |
-| Fresh yeast (0.6 oz cake) | 17.0 | fleischmanns 17.0, usda 17.0 |
-| Gelatin (1 envelope, unflavored) | 7.0 | knox 7.0, usda 7.0 |
-| Marshmallow (1 large/regular) | 7.3 | ausnut 7.5, usda 7.2 |
-
 ## King Arthur overrides
 
 Rule: at least 3 independent tier 1 origins including USDA; their 99% interval excludes King Arthur's value (widened by KA's gram rounding); gap at least 5%; no tier 1 origin within 5% of King Arthur, by raw or by bias-corrected value. Biases learned with the item removed.
 
-- **Dried whole milk (powdered)** (1/2 cup): KA 50 g (0.4227 g/mL) vs consensus 0.5396 g/mL (+27.7%). Raw: ausnut 0.52, fao-density 0.56, usda 0.541; labels 0.511. Applied (approved by Fuzzy 2026-12-21).
-- **Sorghum flour**: approved on 2026-12-21 but withdrawn after review. Bob's Red Mill's raw value (140 g/cup) agrees with King Arthur (138 g); only the bias-corrected value disagreed. KA kept.
+- **Dried whole milk (powdered)** (1/2 cup): KA 50 g (0.4227 g/mL) vs consensus 0.5396 g/mL (+27.7%). Raw: ausnut 0.52, fao-density 0.56, usda 0.541; labels 0.511. Applied 2026-12-21.
+- **Sorghum flour**: withdrawn after review. Bob's Red Mill's raw value (140 g/cup) agrees with King Arthur (138 g); only the bias-corrected value disagreed. KA kept.
 - **Cashews (whole), Cranberries (dried)**: no longer pass with the raw-value check; KA kept as recommended.
 
 Near misses (USDA plus one other tier 1 origin disagree with KA by 10% or more):

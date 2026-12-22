@@ -254,9 +254,15 @@ function renderDebugDeterministic(result) {
   debugGrid.innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${escHtml(v)}</dd>`).join('')
 
   if (d.sourceRow) {
+    const { origin, evidence, sources } = d.sourceRow
+    // Rows with an evidence file don't come from King Arthur: link the measurements behind them instead.
+    const [title, url] = evidence
+      ? [origin === 'override' ? 'Several sources, replacing King Arthur' : `Combined from ${sources} sources`,
+         `https://github.com/benweissmann/weightconvert/blob/main/data/${evidence}`]
+      : ['King Arthur source row', 'https://www.kingarthurbaking.com/learn/ingredient-weight-chart']
     debugSource.innerHTML = `
-      <p>King Arthur source row</p>
-      <a href="https://www.kingarthurbaking.com/learn/ingredient-weight-chart" target="_blank" rel="noopener">
+      <p>${escHtml(title)}</p>
+      <a href="${escHtml(url)}" target="_blank" rel="noopener">
         ${escHtml(d.sourceRow.volume)} ${escHtml(d.sourceRow.name)} = ${escHtml(String(d.sourceRow.grams))}g
       </a>`
     debugSource.hidden = false

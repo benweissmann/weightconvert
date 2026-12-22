@@ -6,7 +6,7 @@ creates access keys or other long-lived credentials: the instance gets a role,
 and the role only reaches this project's bucket.
 
   python infra/aws_ml.py setup                      # bucket, role, security group, cost tag
-  python infra/aws_ml.py launch --job train/jobs/all.sh [--max-hours 3] [--type g6.xlarge] [--on-demand]
+  python infra/aws_ml.py launch --job train/jobs/enc32.sh [--max-hours 3] [--type g6.xlarge] [--on-demand]
   python infra/aws_ml.py status                     # instances, spend estimate, finished runs
   python infra/aws_ml.py fetch --run <run-id>       # results -> train/runs/<run-id>/
   python infra/aws_ml.py teardown                   # delete everything in the ledger, then verify
@@ -405,7 +405,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("setup")
     lp = sub.add_parser("launch")
-    lp.add_argument("--job", default="train/jobs/all.sh")
+    lp.add_argument("--job", default="train/jobs/enc32.sh")
     lp.add_argument("--type", default="g6.xlarge")
     lp.add_argument("--max-hours", type=float, default=3)
     lp.add_argument("--on-demand", action="store_true")

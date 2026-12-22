@@ -1,61 +1,54 @@
 # WeightConvert
 
-Converts ingredient quantities to grams, typed or spoken. A fast rule-based parser and an in-browser fine-tuned encoder (ettin-32m, 45 MB, ONNX on WASM) both read the input; a learned router picks one, or asks "did you mean" when neither is likely right.
+Type or say an ingredient amount and get its weight in grams: "1/2 c flour" is 60 g. It runs at [convert.fuzzy.codes](https://convert.fuzzy.codes).
 
-Weight data sourced from: https://www.kingarthurbaking.com/learn/ingredient-weight-chart
+It copes with fractions, abbreviations, typos and speech. "Two cups, no wait, three cups of sugar" is 594 g.
 
-## Setup
+## How it works
 
-```bash
-pnpm install      # JS dependencies
-uv sync           # Python dependencies (fine-tuning only)
-```
+Converting a volume to a weight takes two steps: work out what the line says, then look up how much that ingredient weighs.
 
-Requires Node ≥ 26, pnpm ≥ 11, Python ≥ 3.11.
+**Reading the line.** Two readers look at every line.
 
-## Development
+- A rule-based parser finds the amount, the unit and the ingredient. It knows about 4,200 alternative names and tolerates misspellings. It answers instantly.
+- A small neural network (32 million parameters, a 45 MB download on the first visit) reads the same line and picks the likeliest ingredient, unit and amount from fixed lists. It handles loose phrasing better.
 
-```bash
-pnpm dev          # Vite dev server at http://localhost:5173
-```
+A third, much smaller model estimates how likely each reader is to be right. The app shows the better answer, or none if both look doubtful. The network never produces a weight itself; it only says what was asked for.
 
-Data files are served from `data/` at `/data/`, model files from `models/` at `/model/`. The encoder lives in `models/encoder/<version>/` (`model.onnx`, `tokenizer.json`, `tokenizer_config.json`, `labels.json`); the version is set in `src/config.js`. Without it the app runs on the parser alone.
+If one word is ambiguous or looks like a slip, the app shows the likeliest weight and underlines that word. Tapping it lists the other readings.
 
-## Data pipeline
+**Looking up the weight.** The weight is amount × volume of the unit × density of the ingredient. The table has 368 ingredients. Lines that already give a weight ("8 oz butter") skip the density, and eggs are weighed by the piece.
 
-| Step | Command | Output | Docs |
-|---|---|---|---|
-| Scrape King Arthur | `pnpm run build:scrape` | `data/ingredients.json` | [SCRAPING.md](docs/SCRAPING.md) |
-| Build units table | `pnpm run build:units` | `data/units.json` | [SCRAPING.md](docs/SCRAPING.md) |
-| Generate aliases | `pnpm run build:aliases` | `data/aliases.json` | [GEN_ALIASES.md](docs/GEN_ALIASES.md) |
-| Generate training data | `node scripts/gen-training-programmatic.js` | `data/training.jsonl`, `data/eval.jsonl` | [TRAINING_DATA.md](docs/TRAINING_DATA.md) |
-| Generate hard examples | `node scripts/gen-training-hard.js` | appended to training/eval | [TRAINING_DATA.md](docs/TRAINING_DATA.md) |
+The Details panel under each answer shows what the parser and the network read, and links to the source of the weight.
 
-Run `pnpm eval` to score the deterministic parser against `data/eval.jsonl`. `pnpm test` runs the parser fixture tests (`tests/parser-fixtures.mjs`, hand-written cases plus a round-trip over every alias; exits non-zero on failure) and then that eval. The original start-anchored parser is kept under `scripts/legacy/` for comparison only.
+**Where it runs.** All of this happens in your browser, so what you type isn't sent anywhere. The microphone uses your browser's own speech recognition, which may send audio to the browser's maker.
 
-## Natural-language data, model and router
+## How accurate the weights are
 
-| Step | Command | Output |
-|---|---|---|
-| Synthetic voice-style data | `scripts/nl/` (see `scripts/nl/prompts/`) | `data/nl/full/` |
-| Assemble splits | `node scripts/nl/assemble.mjs` | `data/nl/{train,calib,test}-synth.jsonl` |
-| Train on a GPU (AWS) | see [infra/RUNBOOK.md](infra/RUNBOOK.md) | `train/runs/<run>/` |
-| Shrink for the browser | `python train/shrink_onnx.py model.onnx model.small.onnx` | int8 embeddings + fp16 weights |
-| Fit the router | `python train/router.py ...` | `src/router-model.json` |
-| Score the whole app | `node scripts/nl/app-preds.mjs <labels> <model dir>` then `npm run eval:nl -- <labels> --preds ...` | |
+A cup of a dry ingredient isn't a fixed weight. It depends on how it was scooped, sifted or packed, and published sources for flours, nuts and other dry goods often differ by 10% or more. The app follows King Arthur's figures, so it matches recipes that use them. Liquids vary much less.
 
-`data/nl/test-synth.jsonl` (voice-style) and `data/eval.jsonl` (typed) are held out: never tune on them. Refit the router whenever the parser or the encoder changes.
+## Where the weights come from
 
-The older SmolLM2 pipeline (`finetune/`, [FINETUNE.md](docs/FINETUNE.md)) is no longer used by the app.
+**King Arthur Baking.** 322 of the 368 ingredients come straight from the [King Arthur Ingredient Weight Chart](https://www.kingarthurbaking.com/learn/ingredient-weight-chart), © King Arthur Baking Company. This project is not affiliated with King Arthur.
 
-## Deployment
+**Combined sources.** 45 ingredients that the chart lacks were added where at least two independent sources agree within 10%. For dry goods, the combined figure is adjusted to match King Arthur's lighter way of filling a cup. One King Arthur value, dried whole milk, was replaced because the other sources all put it at least 20% higher.
 
-Push to `main` → GitHub Actions builds and deploys to [convert.fuzzy.codes](https://convert.fuzzy.codes).
+| Source | Used for |
+|---|---|
+| [USDA FoodData Central](https://fdc.nal.usda.gov/) (SR Legacy, Foundation Foods, FNDDS), U.S. Department of Agriculture, Agricultural Research Service. Public domain. | Most of the 45, dried whole milk, and egg sizes other than large |
+| Nutrition labels, from USDA's Branded Foods and [Open Food Facts](https://world.openfoodfacts.org/) | Most of the 45 |
+| [Canadian Nutrient File](https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109), Health Canada | Chili powder, dulce de leche, egg substitute, blackstrap molasses (elsewhere it mostly repeats USDA, so it wasn't counted separately) |
+| [AUSNUT 2023](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/ausnut), © Food Standards Australia New Zealand, [CC BY 3.0 AU](https://creativecommons.org/licenses/by/3.0/au/) | Arrowroot, canned cherries, peaches and pineapple, cocoa butter, date syrup, dried whole milk |
+| [FAO/INFOODS Density Database 2.0](https://openknowledge.fao.org/handle/20.500.14283/ap815e) (2012), Food and Agriculture Organization of the United Nations | Dried whole egg, sunflower oil, dried whole milk |
+| [Bob's Red Mill flour weight chart](https://bobsredmill.com/articles/bobs-red-mill-flour-weight-chart) | Arrowroot, corn flour |
+| [Hershey's](https://www.hersheyland.com/products/hersheys-chocolate-syrup-24-oz-bottle.html) product label | Chocolate syrup |
 
-Data and model files are served from S3 separately from the Pages bundle.
+Open Food Facts data is available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). Canadian Nutrient File data contains information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).
 
-See [DEPLOY.md](docs/DEPLOY.md) for:
-- GitHub repo and Pages configuration
-- S3 CORS policy
-- Uploading updated data/model files
-- Deploying a new model version (upload the encoder folder to `<VITE_MODEL_BASE_URL>/encoder/<version>/`)
+Every combined weight has a file in [data/evidence](data/evidence) with the individual measurements and links. That folder also holds weights for single items such as a medium banana or a stick of butter. Apart from the egg sizes, the app doesn't use those yet. They come from USDA, with butter, yeast and gelatin confirmed by [Cabot](https://cabotcreamery.com/blogs/food/how-many-tablespoons-in-a-stick-of-butter), [Land O'Lakes](https://www.landolakes.com/kitchen-reference/ingredients-substitutions/), [Quaker](https://www.quakeroats.com/cooking-and-recipes/baking-101/welcome-to-baking-101/ingredients-and-substitutions), [Fleischmann's](https://www.fleischmannsyeast.com/frequently-asked-questions/), [Red Star](https://redstaryeast.com/yeast-conversion-chart/) and [Knox](https://knoxgelatine.com/products).
+
+## Where the model comes from
+
+The network is a fine-tuned copy of [Ettin 32M](https://huggingface.co/jhu-clsp/ettin-encoder-32m) (MIT license), from Weller et al., [Seq vs Seq: An Open Suite of Paired Encoders and Decoders](https://arxiv.org/abs/2507.11412), 2025. It runs in the browser on [ONNX Runtime Web](https://onnxruntime.ai/).
+
+Its training text is synthetic: about 22,000 example lines, some generated by a script and the rest written by Claude models. Claude also wrote most of the list of alternative names. No recordings or user data were used.

@@ -5,7 +5,7 @@ import { fileURLToPath } from 'url'
 
 const __dirname  = path.dirname(fileURLToPath(import.meta.url))
 const dataDir    = path.join(__dirname, 'data')
-// Encoder files: models/encoder/<version>/ (gitignored; see train/README or infra/RUNBOOK.md)
+// Encoder files: models/encoder/<version>/ (gitignored; see docs/MODEL.md)
 const modelDir   = path.join(__dirname, 'models')
 const distData   = path.join(__dirname, 'dist', 'data')
 const distModel  = path.join(__dirname, 'dist', 'model')

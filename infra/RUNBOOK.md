@@ -1,61 +1,48 @@
-# Training runbook (AWS, one L4 GPU)
+# Training on AWS
 
-Fuzzy's rules: this AWS account is for GPU training of custom models only (no Bedrock).
-The total budget is $50. Everything is tagged `Project=weightconvert-ml`, and every resource is tracked in `infra/ledger.json`.
-Clean up everything at the end. Never create access keys or other long-lived credentials.
+`infra/aws_ml.py` rents one GPU (an L4 on a spot g6.xlarge), runs a job from `train/jobs/` and shuts the machine down. A run takes about 15 to 45 minutes and costs well under a dollar.
 
-## What gets created
+Rules for this AWS account:
 
-- **S3 bucket** `weightconvert-ml-<account>-<random>`. It is private and encrypted, and objects expire after 30 days. It holds the code tarball and results.
-- **IAM role and instance profile** `weightconvert-ml-instance`. EC2 can assume the role, and it can only read and write that bucket.
-- **Security group** with no inbound rules. The instance is never logged into; it runs its job from user-data.
-- **One spot g6.xlarge per run.** It uses the Deep Learning Base GPU AMI (Ubuntu 22.04), a 120 GB encrypted gp3 disk and IMDSv2 only.
-  - It shuts itself down and terminates when the job finishes.
-  - A hard `shutdown` at `--max-hours` stops it even if the job hangs.
-- **Cost-allocation tag** `Project` is activated so Cost Explorer can report the tagged spend.
-
-`launch` refuses to start if the ledger estimate plus the run's worst case (max hours at the on-demand price) would pass $50.
+- GPU training only. No Bedrock.
+- The total budget is $50. `launch` refuses a run whose worst case would pass it. $2.29 was spent by December 2026.
+- Everything is tagged `Project=weightconvert-ml` and recorded in `infra/ledger.json`. Commit the ledger after every command that changes it.
+- No access keys or other long-lived credentials.
+- Tear everything down afterwards. Nothing is running now.
 
 ## Steps
 
-The commands run from the repository root, in a session that has the AWS keys. Use boto3, not the aws CLI.
+Run from the repository root with AWS credentials in the environment.
 
 ```bash
 python3 -m venv /tmp/awsv && /tmp/awsv/bin/pip install -q boto3
 PY=/tmp/awsv/bin/python
 
-$PY infra/aws_ml.py setup
-$PY infra/aws_ml.py launch --job train/jobs/smoke.sh --max-hours 0.75     # ~10 min sanity check
-$PY infra/aws_ml.py status            # repeat until the instance is terminated
-$PY infra/aws_ml.py fetch --run <run-id>
-cat train/runs/<run-id>/job.log       # expect "cuda True NVIDIA L4" and two summaries
+$PY infra/aws_ml.py setup                                                 # bucket, role, security group
+$PY infra/aws_ml.py launch --job train/jobs/smoke.sh --max-hours 0.75     # about 10 minutes
+$PY infra/aws_ml.py status                                                # until the instance is terminated
+$PY infra/aws_ml.py fetch --run <run-id>                                  # into train/runs/<run-id>/
 
-$PY infra/aws_ml.py launch --job train/jobs/all.sh --max-hours 3          # full bake-off
+$PY infra/aws_ml.py launch --job train/jobs/enc32.sh --max-hours 1
 $PY infra/aws_ml.py status
 $PY infra/aws_ml.py fetch --run <run-id>
-```
 
-To score a candidate on the held-out set, run:
-
-```bash
-node scripts/nl/eval-nl.mjs data/nl/test-synth.jsonl --preds train/runs/<run-id>/out/<candidate>/preds-test.jsonl
-```
-
-Commit `infra/ledger.json` after every command that changes it.
-
-Keep the bucket until the router work has what it needs: the calibration predictions and the encoder ONNX files. Then run:
-
-```bash
 $PY infra/aws_ml.py teardown
-$PY infra/aws_ml.py status            # spend estimate + Cost Explorer figure for the report
 ```
 
-If teardown lists tagged resources that remain, run it again an hour later. The tagging API lags behind.
+The smoke run's `job.log` should say `cuda True NVIDIA L4` and end with a training summary. Score the result as described in [docs/MODEL.md](../docs/MODEL.md).
+
+## What gets created
+
+- An S3 bucket, private and encrypted, whose objects expire after 30 days.
+- An IAM role and instance profile that can only read and write that bucket.
+- A security group with no inbound rules. Nobody logs in to the machine; it runs its job from user-data.
+- The instance. It terminates when the job ends, and at `--max-hours` even if the job hangs.
 
 ## If something goes wrong
 
-**Spot capacity.** `launch` tries each zone in turn. If none has capacity, use `--on-demand` (about $0.80 an hour for a g6.xlarge).
-
-**The job fails.** `job.log` is uploaded every 2 minutes to `s3://<bucket>/runs/<run-id>/job.log`. `fetch` downloads it.
-
-**The instance won't die.** `teardown` terminates every tagged instance. A single instance can also be terminated by id with the EC2 API.
+- **No spot capacity:** `launch` tries every zone. If none has room, add `--on-demand` (about $0.80 an hour).
+- **The job fails:** `fetch` downloads `job.log`, which is uploaded every 2 minutes.
+- **An instance won't stop:** `teardown` terminates every tagged instance.
+- **Teardown lists leftovers:** the tagging API lags. Run it again an hour later.
+- **"could not activate cost allocation tag":** an organization policy blocks this. Spend is estimated from the ledger instead.

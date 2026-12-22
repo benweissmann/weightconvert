@@ -2,7 +2,7 @@
 //
 // Labels are decided here, in code: ingredient, quantity, unit, and for
 // self-corrections the discarded "draft" value. Language models only write a
-// sentence that should resolve to the label (see docs/NL_DATA.md), and grams
+// sentence that should resolve to the label (see docs/MODEL.md), and grams
 // always come from data/ingredients.json.
 //
 //   node scripts/nl/scenarios.mjs --n 500 --seed 1 --out data/nl/scenarios-pilot.jsonl

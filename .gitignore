@@ -8,13 +8,14 @@ dist/
 __pycache__/
 *.pyc
 
-# Fine-tuning artifacts — published to GitHub model releases instead
-finetune/output/
-finetune/merged/
-finetune/mlc-model/
+# Model files, published as GitHub releases instead
 models/
+
+# Intermediate output of scripts/gen-training-*.js
 data/training-raw.jsonl
+data/hard-raw.jsonl
 
 .pnpm-store
-.claudedata/nl/free/blind/aliases.json
+.claude
+data/nl/free/blind/aliases.json
 data/nl/free/blind/ingredients.json

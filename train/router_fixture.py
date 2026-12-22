@@ -1,5 +1,5 @@
 """Write test/fixtures/router-features.json: inputs with encoder and parser outputs and
-the feature vector train/router.py computes for them. test/router-parity.test.mjs checks
+the feature vector train/router.py computes for them. tests/router-parity.test.mjs checks
 that src/router.js computes the same vector, so the browser decides as calibrated.
   python train/router_fixture.py --labels <labels.jsonl> --enc <enc preds> --parser <parser preds> [--n 60]"""
 import argparse, json, random
@@ -27,7 +27,7 @@ for i in idx + [None] * len(extra):
     x, eg, _ = R.features(r, e, p, grams)
     cases.append({"input": r["input"], "enc": {**{k: e[k] for k in ("ingredient", "shown", "conf")}, "p": e.get("p") or [0, 0, 0], "grams": eg},
                   "par": {k: p.get(k) for k in ("ingredient", "grams", "shown", "conf", "steps", "abstain", "signals")}, "x": x})
-out = Path(__file__).resolve().parent.parent / "test" / "fixtures" / "router-features.json"
+out = Path(__file__).resolve().parent.parent / "tests" / "fixtures" / "router-features.json"
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(json.dumps({"features": R.FEATURES, "cases": cases}, indent=0, ensure_ascii=False) + "\n")
 print(f"wrote {len(cases)} cases to {out}")
