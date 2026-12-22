@@ -127,15 +127,16 @@ test('a misspelt unit is not part of the food', () => {
 test('a unit that nobody could read is not dropped', () => {
   for (const line of ['2 cuup egs', '2 cuup of bananna']) assert.equal(ask(line).suggest, null, line)
 })
-test('a misspelt unit is never weighed as an unlike one', () => {
+test('a misspelt unit is not weighed on the model\'s guess', () => {
   const model = (food, unit) => ({ ...enc(food, 0.95), shown: false, rawQuantity: 1, rawUnit: unit })
-  assert.equal(ask('a poud of buttr', model('Butter', 'teaspoon')).suggest, null)
-  assert.deepEqual(grams(ask('a poud of buttr', model('Butter', 'pound'))), [454])
-  assert.equal(ask('a teespoon of honey', model('Honey', 'tablespoon')).settled, null)
-  assert.equal(ask('a onces of honey', { ...model('Honey', 'ounce'), rawQuantity: 2 }).settled, null)
-  const r = ask('a cuup of honey', model('Honey', 'cup'))
-  assert.equal(r.suggest, null); assert.equal(Math.round(r.settled.grams), 336)
-  assert.equal(ask('a cuup of honey', model('Honey', 'gram')).settled, null)
+  for (const [line, unit] of [['a poud of buttr', 'teaspoon'], ['a tsbp butter', 'teaspoon'], ['a tsbp of buttr', 'tablespoon'], ['a pintch of buttr', 'pint'], ['a dessertspoon of buttr', 'tablespoon']]) {
+    const r = ask(line, model('Butter', unit))
+    assert.equal(r.suggest, null, line); assert.equal(r.settled, null, line)
+  }
+})
+test('nor is it settled on the parser\'s guess, when the router declined', () => {
+  const line = '1 mound of butter'
+  assert.equal(suggest(line, parse(line), null, enc('Butter', 0.95), ctx).settled, null)
 })
 test('a correction adds no word that was not said', () => {
   const name = (phrase, ingredient, text) => properName(phrase, { ingredient, text }, ctx.index)

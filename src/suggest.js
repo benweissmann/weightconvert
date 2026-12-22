@@ -323,9 +323,10 @@ export function suggest(text, result, shown, enc, ctx) {
   const sureAmount = enc && enc.p[1] >= SURE && enc.p[2] >= SURE
   const quantity = shown?.quantity ?? result.quantity ?? (sureAmount ? enc.rawQuantity : null) ?? null
   const unit = shown ? canonical(shown.unit) : result.quantity != null ? canonical(result.unit) : enc?.rawUnit ?? null
-  // A misspelt unit has to be one it is spelt like: "2 cuup egs" is not two eggs, nor "a poud of buttr" a teaspoon.
-  if (quantity == null || (slip && !slip.units.has(unit))) return none
-  if (slip && result.quantity == null && quantity !== 1) return none       // "a onces of rye" is not two
+  if (quantity == null) return none
+  // A misspelt unit that the parser could not read is not weighed on the model's guess ("a tsbp butter", "a pintch of
+  // salt"). Nor is one weighed as a unit it is not spelt like: "2 cuup egs" is not two eggs.
+  if (slip && (!slip.units.has(unit) || (!shown && (result.quantity == null || result.unit == null)))) return none
   const fromModel = shown && enc && shown === enc && result.abstain != null
 
   // food
@@ -365,12 +366,7 @@ export function suggest(text, result, shown, enc, ctx) {
   // Spelt as we know it, so there is nothing to correct. The router doubted a line the parser read letter for
   // letter: the parser's reading stands. Otherwise the line says more than the name ("ground ginger").
   if (!respelt && c.spelling === 1 && wordsOf(c.text).length >= c.words) {
-    // Only the unit was misspelt ("a cuup of flour"), and the model reads the same food.
-    if (slip && !shown && enc?.ingredient === c.ingredient && enc.p[0] >= SURE && !NEGATED.test(text)) {
-      const g = grams(c.ingredient, quantity, unit)
-      if (g != null && g <= MAX_GRAMS) return { suggest: null, settled: { ingredient: c.ingredient, quantity, unit, grams: g, also: [] } }
-    }
-    const literal = result.signals?.evidence === 'literal' && result.abstain == null && result.ingredient === c.ingredient
+    const literal = !slip && result.signals?.evidence === 'literal' && result.abstain == null && result.ingredient === c.ingredient
     return literal ? { suggest: null, settled: { ingredient: result.ingredient, quantity: result.quantity, unit: canonical(result.unit), grams: result.grams, also: [] } } : none
   }
   if (fromModel && c.spelling === 1) return none
