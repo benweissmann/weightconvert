@@ -115,10 +115,10 @@ test('a misspelt unit is not part of the food', () => {
       }
     }
   }
-  assert.deepEqual(unitSlip('2 stikz of butter', units, ctx.index), ['stikz'])
-  assert.deepEqual(unitSlip('2 kilo gramz flour', units, ctx.index), ['kilo', 'gramz'])
+  assert.deepEqual(unitSlip('2 stikz of butter', units, ctx.index).words, ['stikz'])
+  assert.deepEqual(unitSlip('2 kilo gramz flour', units, ctx.index).words, ['kilo', 'gramz'])
   // foods that look like units, and lines that have a unit
-  for (const line of ['2 cans', '1 cup cupz', '3 plums sliced', '2 cloves garlic', '1 cup of crean', '2 limes juiced']) assert.deepEqual(unitSlip(line, units, ctx.index), [], line)
+  for (const line of ['2 cans', '1 cup cupz', '3 plums sliced', '2 cloves garlic', '1 cup of crean', '2 limes juiced', 'two cedar nuts', "1 hen's egg", 'a ccoa nibs']) assert.equal(unitSlip(line, units, ctx.index), null, line)
   // the food is still corrected
   const line = '2 stikz of buttr', model = { ...enc('Butter', 0.95), quantity: 2, unit: 'stick', grams: 226 }
   const r = suggest(line, parse(line), model, model, ctx)
@@ -127,6 +127,16 @@ test('a misspelt unit is not part of the food', () => {
 test('a unit that nobody could read is not dropped', () => {
   for (const line of ['2 cuup egs', '2 cuup of bananna']) assert.equal(ask(line).suggest, null, line)
 })
+test('a misspelt unit is never weighed as an unlike one', () => {
+  const model = (food, unit) => ({ ...enc(food, 0.95), shown: false, rawQuantity: 1, rawUnit: unit })
+  assert.equal(ask('a poud of buttr', model('Butter', 'teaspoon')).suggest, null)
+  assert.deepEqual(grams(ask('a poud of buttr', model('Butter', 'pound'))), [454])
+  assert.equal(ask('a teespoon of honey', model('Honey', 'tablespoon')).settled, null)
+  assert.equal(ask('a onces of honey', { ...model('Honey', 'ounce'), rawQuantity: 2 }).settled, null)
+  const r = ask('a cuup of honey', model('Honey', 'cup'))
+  assert.equal(r.suggest, null); assert.equal(Math.round(r.settled.grams), 336)
+  assert.equal(ask('a cuup of honey', model('Honey', 'gram')).settled, null)
+})
 test('a correction adds no word that was not said', () => {
   const name = (phrase, ingredient, text) => properName(phrase, { ingredient, text }, ctx.index)
   assert.equal(name('buttr', 'Butter', 'sweet butter'), 'butter')
@@ -134,6 +144,7 @@ test('a correction adds no word that was not said', () => {
   assert.equal(name('butter', 'Butter', 'sweet butter'), null)
   assert.equal(name('sweat butter', 'Butter', 'sweet butter'), 'sweet butter')
   assert.equal(ask('1 cup flor').suggest.options[0].label, 'flour')          // not "00 flour"
+  assert.equal(ask('1 cup cup for cup flor').suggest, null)                  // a gluten-free flour
   assert.equal(ask('2 cups gram flor').suggest, null)                        // chickpea flour, or grams?
 })
 test('corrections', () => {

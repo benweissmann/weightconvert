@@ -174,6 +174,7 @@ export function spellingIndex(ingredients, aliases) {
   const own = new Set(ingredients.flatMap(i => wordsOf(i.name)).map(singular))
   out.own = w => own.has(w)                // a word of one of our names
   out.known = w => uses.get(w) >= 4
+  out.written = w => uses.has(w)           // in any name or alias, however rare
   for (const [w, n] of [...uses]) uses.set(singular(w), Math.max(n, uses.get(singular(w)) ?? 0))
   out.clean = ({ text, ingredient }) => wordsOf(text).every(w => uses.get(w) >= 4 || uses.get(singular(w)) >= 4) ? text.split(/ ?\(/)[0].toLowerCase() : ingredient.split(/ ?[(;,]/)[0].toLowerCase()
   return out
@@ -192,18 +193,24 @@ export function foodWords(text, units) {
 
 // A misspelt unit is not a food word: "stikz" in "2 stikz of butter", "table spoonz" in "2 table spoonz honey". It
 // stands next to the number (or in front of the food: "a cuup of flour"), no other unit is there, more words follow,
-// and it looks or sounds like the unit that the model read, or very much like any unit. Returns its words.
+// no food we know is written with it, and it is spelt like the unit that the model read, or very much like any unit.
+// Returns its words and the units they may be, or null.
 export function unitSlip(text, units, index, unit = null) {
   const words = foodWords(text, units).split(' ')
-  if (words.length < 2 || wordsOf(digits(text)).some(w => units.lookup[w])) return []
+  if (words.length < 2 || wordsOf(digits(text)).some(w => units.lookup[w])) return null
   const names = Object.keys(units.lookup).filter(u => u.length >= 3)
+  const like = test => new Set(names.filter(test).map(u => units.lookup[u].canonical))
   const at = Math.max(0, words.indexOf(/\d\s*-?\s*([a-z]+)/.exec(digits(text))?.[1]))
   const pair = words.slice(at, at + 2)
-  if (words.length > 2 && names.some(u => u.length >= 6 && similar(pair.join(''), u) >= 0.8)) return pair
+  const joined = like(u => u.length >= 6 && similar(pair.join(''), u) >= 0.8)
+  if (words.length > 2 && joined.size) return { words: pair, units: joined }
   const word = words[at]
-  if (word.length < 3 || index.known(singular(word)) || OTHER_FOODS.has(singular(word)) || DESCRIPTORS.has(word)) return []
-  const near = u => Math.max(similar(word, u), similar(sound(word), sound(u)))
-  return names.some(u => near(u) >= (units.lookup[u].canonical === unit ? 0.6 : 0.75)) ? [word] : []
+  if (word.length < 3 || index.known(singular(word)) || index.written(word) || OTHER_FOODS.has(singular(word)) || DESCRIPTORS.has(word)) return null
+  // only the units it is most like: "teespoon" is not a tablespoon
+  const likeness = u => { const spelt = similar(word, u); return spelt >= 0.5 ? Math.max(spelt, similar(sound(word), sound(u))) : 0 }
+  const best = Math.max(...names.map(likeness))
+  const near = like(u => likeness(u) >= Math.max(best - 0.05, units.lookup[u].canonical === unit ? 0.6 : 0.75))
+  return near.size ? { words: [word], units: near } : null
 }
 
 // The best entry for a misheard or misspelt phrase, with the evidence for it.
@@ -306,7 +313,7 @@ const sameWords = (a, b) => { const x = formOf(a), y = formOf(b); return Math.ma
 export function suggest(text, result, shown, enc, ctx) {
   const none = { suggest: null, settled: null }
   const slip = unitSlip(text, ctx.units, ctx.index, enc?.unit)
-  const foodOnly = s => s.split(' ').filter(w => !slip.includes(w.toLowerCase())).join(' ')
+  const foodOnly = s => s.split(' ').filter(w => !slip?.words.includes(w.toLowerCase())).join(' ')
   const phrase = foodOnly(result.debug?.ingredientPhrase ?? ''), line = foodOnly(foodWords(text, ctx.units))
   const canonical = u => u == null ? null : ctx.units.lookup[u]?.canonical ?? u
   const grams = (ingredient, q, u) => gramsFor(ctx.byName.get(ingredient), q, u, ctx.unitsByCanonical, text)
@@ -316,8 +323,9 @@ export function suggest(text, result, shown, enc, ctx) {
   const sureAmount = enc && enc.p[1] >= SURE && enc.p[2] >= SURE
   const quantity = shown?.quantity ?? result.quantity ?? (sureAmount ? enc.rawQuantity : null) ?? null
   const unit = shown ? canonical(shown.unit) : result.quantity != null ? canonical(result.unit) : enc?.rawUnit ?? null
-  // a misspelt unit that nobody read: "2 cuup egs" is not two eggs
-  if (quantity == null || (slip.length && unit == null)) return none
+  // A misspelt unit has to be one it is spelt like: "2 cuup egs" is not two eggs, nor "a poud of buttr" a teaspoon.
+  if (quantity == null || (slip && !slip.units.has(unit))) return none
+  if (slip && result.quantity == null && quantity !== 1) return none       // "a onces of rye" is not two
   const fromModel = shown && enc && shown === enc && result.abstain != null
 
   // food
@@ -357,14 +365,20 @@ export function suggest(text, result, shown, enc, ctx) {
   // Spelt as we know it, so there is nothing to correct. The router doubted a line the parser read letter for
   // letter: the parser's reading stands. Otherwise the line says more than the name ("ground ginger").
   if (!respelt && c.spelling === 1 && wordsOf(c.text).length >= c.words) {
+    // Only the unit was misspelt ("a cuup of flour"), and the model reads the same food.
+    if (slip && !shown && enc?.ingredient === c.ingredient && enc.p[0] >= SURE && !NEGATED.test(text)) {
+      const g = grams(c.ingredient, quantity, unit)
+      if (g != null && g <= MAX_GRAMS) return { suggest: null, settled: { ingredient: c.ingredient, quantity, unit, grams: g, also: [] } }
+    }
     const literal = result.signals?.evidence === 'literal' && result.abstain == null && result.ingredient === c.ingredient
     return literal ? { suggest: null, settled: { ingredient: result.ingredient, quantity: result.quantity, unit: canonical(result.unit), grams: result.grams, also: [] } } : none
   }
   if (fromModel && c.spelling === 1) return none
   const fixed = properName(line, c, ctx.index)
   if (!fixed || (respelt && !fromModel ? !respells(line, c.text) : !explains(text, line, c, ctx.index))) return none
-  // "gram flor": a unit word that is part of another food's name
-  if (wordsOf(text).some(w => ctx.units.lookup[w] && ctx.index.some(e => e.text === `${w} ${fixed}` && e.ingredient !== c.ingredient))) return none
+  // "gram flor", "cup for cup flor": with a unit word, the line names another food
+  const all = wordsOf(text), longer = e => e.text.endsWith(` ${fixed}`) && wordsOf(e.text.slice(0, -fixed.length))
+  if (ctx.index.some(e => e.ingredient !== c.ingredient && longer(e) && longer(e).some(w => ctx.units.lookup[w]) && longer(e).every(w => all.includes(w)))) return none
   if (respelt ? c.ingredient !== shown.ingredient : !likely(c, !!enc)) return none
   const again = sameWords(fixed, line) && ambiguousFor(fixed, `${fixed} ${text}`)
   if (again) { const r = ask(again, fixed); if (r?.suggest) return r }
