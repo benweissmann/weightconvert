@@ -30,6 +30,7 @@ check('13 cup sugar', 'slip', ['⅓ cup', '13 cup, as typed'], [0.333, 13])
 check('2 12 cups flour', 'slip', ['2½ cups', '12 cups'], [2.5, 12])
 // several readings, one clearly likeliest
 check('2 or 3 cups milk', 'several', ['2 to 3 cups', '2 cups', '3 cups'], [2.5, 2, 3])
+check('one quarter to one third cup sugar', 'several', ['¼ to ⅓ cup', '¼ cup', '⅓ cup'])
 check('two to three T honey', 'several', ['2 to 3 tbsp', '2 tbsp', '3 tbsp'])
 check('about 1/2–3/4 cup sugar', 'several', ['½ to ¾ cup', '½ cup', '¾ cup'], [0.625, 0.5, 0.75])
 check('8-10 oz bag of chocolate chips', 'several', ['8 to 10 oz', '8 oz', '10 oz'])
@@ -43,11 +44,21 @@ check('1 .25 oz active dry yeast', 'hold', ['1 × ¼ oz', '1¼ oz'], [0.25, 1.25
 check('2-8 oz packages cream cheese', 'hold', ['2 × 8 oz', '2 to 8 oz'], [16, 5])
 check('8-10 oz packages of cream cheese', 'hold', ['8 to 10 oz', '8 × 10 oz'])
 check('12 cup flour', 'hold', ['½ cup', '12 cup, as typed'])
+check('1-12 cup sugar', 'hold', ['1½ cups', '1 to 12 cups'], [1.5, 6.5])
+check('2 to 8 oz packages cream cheese', 'hold', ['2 × 8 oz', '2 to 8 oz'])
+check('2 12 oz butter', 'hold', ['2 × 12 oz', '2½ oz'])
+check('1 5 g salt', 'hold', ['1 × 5 g', '1½ g'], [5, 1.5])
+check('2 75 oz butter', 'hold', ['2 × 75 oz', '2¾ oz'])
+check('1 500 g flour', 'hold', ['1 × 500 g', '1500 g'], [500, 1500])
 check('14 tsp salt', 'hold'); check('34 c milk', 'hold')
 // clear amounts, and amounts we have no pattern for
 for (const line of ['1 1/2 cups flour', '1-1/2 cups flour', '2½ cups milk', 'two and a half cups milk', '12 cups flour', '14 cups flour', '12 tbsp butter',
   '14 tablespoons butter', 'one half cup milk', '3 quarter cups milk', '2 8 oz packages cream cheese', '1 14.5 oz can pumpkin', '2 (8 oz) packages cream cheese',
   '2 or 3 eggs', '3-2 cups flour', '0-1 cup milk', '2 cups flour 3 eggs', '1 cup (120 g) flour', '2 cups plus 1 tbsp sugar', 'T55 450g', '1 2 cups flour',
+  // numbers and words that belong to something else
+  'flour type 55 500 g', 'T 55 500 g flour', 'flour T 55 500 g', 'chocolate 70 200 g', '55 500 g flour', '1 050 g flour', '2 spoons (tsp) salt',
+  '1 to 11/2 cups flour', '1-2 cups plus a tablespoon flour', '2-3 cups and a half of flour', 'half a spoon of honey', 'half of 1 8 oz cream cheese',
+  '1 0.25 oz envelope active dry yeast', '6 8 oz glasses milk', 'one third cup milk',
   '2 tea spoons salt', '2 heaping spoons sugar', 'flour', '', '2 cups']) check(line, null)
 
 // readings of the same weight are one, and one without a weight is not offered

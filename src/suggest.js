@@ -24,7 +24,7 @@ const MAX_OPTIONS = 4
 const SURE = 0.9            // the model's probability for its ingredient
 const MAX_GRAMS = 20000     // a correction to more than this rests on a misread amount
 
-const NOISE = new Set(('a an the of some about around roughly like maybe please thanks um uh er hmm so just say worth that this ' +
+export const NOISE = new Set(('a an the of some about around roughly like maybe please thanks um uh er hmm so just say worth that this ' +
   'my your i need needs want got have with for in into stuff kind sort type any other plain regular recipe says calls add use using spoon spoons spoonful spoonfuls spoonsful big small heaped heaping level').split(' '))
 const wordsOf = s => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[®™]/g, '')
   .split(/[^a-z0-9'&-]+/).filter(Boolean)
@@ -90,6 +90,7 @@ export function digits(text, half = false) {   // `half` keeps the word, for "2 
   return prepText(String(text)).toLowerCase()      // "T" is a tablespoon, "t" a teaspoon
     .replace(/[½¼¾⅓⅔⅛⅜⅝⅞]/g, (c, i, s) => (/\d/.test(s[i - 1] ?? '') ? ' ' : '') + UNICODE[c])
     .replace(/\bthree[ -]quarters?\b/g, '3/4').replace(/\btwo[ -]thirds?\b/g, '2/3')
+    .replace(/\bone[ -](third|quarter|half)\b/g, (m, f) => NUMBER_WORDS[f])
     .replace(/\b(\w+) and an? (half|quarter|third)\b/g, (m, a, f) => (a in NUMBER_WORDS || /^\d+$/.test(a)) ? `${NUMBER_WORDS[a] ?? a} ${NUMBER_WORDS[f]}` : m)
     .replace(/[a-z]+/g, w => half && w === 'half' ? w : NUMBER_WORDS[w] ?? w)
     .replace(/\s+/g, ' ')

@@ -268,9 +268,11 @@ function renderReading() {
   const focus = focused.id && sentence.contains(focused) ? '#' + focused.id
     : readingMenu.contains(focused) ? `[data-row="${focused.dataset.row}"]` : null
   const { food, amount, chosen, chosenAmount, open, source, line } = reading
-  const o = inUse(), hold = holding(), listed = hold ? 'amount' : open
-  if (hold) showState('result')
-  else renderResult(plainResult(o), source)
+  const o = inUse(), hold = holding(), listed = open ?? (hold ? 'amount' : null)
+  if (hold) {
+    showState('result')
+    renderSource(byName.get(o.ingredient))
+  } else renderResult(plainResult(o), source)
   gramDisplay.hidden = sourceBadge.hidden = hold
   whichAmount.hidden = !hold
   shownLine = hold ? null : line
@@ -318,7 +320,7 @@ sentence.addEventListener('click', e => {
 })
 readingMenu.addEventListener('click', e => {
   const btn = e.target.closest('button')
-  if (!btn) return
+  if (!btn || lineOf(input.value) !== reading.line) return      // the list of a line that has just been changed
   const part = readingMenu.dataset.list, { food, amount, line } = reading
   if (btn.dataset.row !== 'reject') {
     const i = Number(btn.dataset.row)
@@ -335,8 +337,10 @@ readingMenu.addEventListener('click', e => {
   said = part === 'amount' ? { line, rejected: 'amount' } : { line, rejected: true, phrase, ingredient: food.options[0].ingredient }
   if (part === 'amount') showAmountRejected()
   else showRejected(phrase)
-  const text = input.value.toLowerCase(), words = phrase.split(' ')
-  const from = text.indexOf(words[0]), last = words[words.length - 1], to = part === 'amount' ? text.indexOf(last, from) + last.length : text.lastIndexOf(last) + last.length
+  // (the phrase may be spelt out: "tbsp" for "T")
+  const text = input.value.toLowerCase(), whole = text.indexOf(phrase), words = text.includes(phrase.split(' ')[0]) ? phrase.split(' ').filter(w => text.includes(w)) : []
+  const from = whole >= 0 ? whole : text.indexOf(words[0]), last = words[words.length - 1]
+  const to = whole >= 0 ? whole + phrase.length : (part === 'amount' ? text.indexOf(last, from) : text.lastIndexOf(last)) + (last?.length ?? 0)
   input.focus()
   if (from >= 0 && to > from) input.setSelectionRange(from, to)
   else input.select()
