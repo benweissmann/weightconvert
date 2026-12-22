@@ -10,7 +10,7 @@
 import { readFileSync } from 'node:fs'
 import { isDeepStrictEqual } from 'node:util'
 
-const FILES = ['ingredients.json', 'units.json', 'aliases.json', 'count-units.json']
+const FILES = ['ingredients.json', 'units.json', 'aliases.json', 'count-units.json', 'ambiguous.json']
 const RETRY_MS = 20_000
 const GIVE_UP_MS = 12 * 60_000
 

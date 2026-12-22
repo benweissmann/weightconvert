@@ -1,0 +1,200 @@
+{"id": "q800", "kind": "none", "readings": []}
+{"id": "q801", "kind": "correction", "readings": [{"ingredient": "Olive oil", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q802", "kind": "ambiguous", "readings": [{"ingredient": "Chocolate Chips", "quantity": 4.0, "unit": "ounce"}, {"ingredient": "Chocolate Chips", "quantity": 5.0, "unit": "ounce"}]}
+{"id": "q803", "kind": "correction", "readings": [{"ingredient": "Lemon juice", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q804", "kind": "ambiguous", "readings": [{"ingredient": "Almonds, whole (unblanched)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Almonds (sliced)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Almond Flour", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q805", "kind": "clear", "readings": [{"ingredient": "Butter", "quantity": 2.0, "unit": "stick"}]}
+{"id": "q806", "kind": "correction", "readings": [{"ingredient": "Whole Wheat Flour (Premium 100%)", "quantity": 3.0, "unit": "cup"}]}
+{"id": "q807", "kind": "correction", "readings": [{"ingredient": "Tahini paste", "quantity": 3.0, "unit": "tablespoon"}]}
+{"id": "q808", "kind": "ambiguous", "readings": [{"ingredient": "Cranberries (fresh or frozen)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Cranberries (dried)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q809", "kind": "clear", "readings": [{"ingredient": "Strawberries (fresh sliced)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q810", "kind": "ambiguous", "readings": [{"ingredient": "Carrots (grated)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Carrots (diced)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q811", "kind": "clear", "readings": [{"ingredient": "Yeast (instant)", "quantity": 2.25, "unit": "teaspoon"}]}
+{"id": "q812", "kind": "correction", "readings": [{"ingredient": "Zucchini (shredded)", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q813", "kind": "clear", "readings": [{"ingredient": "'00' Pizza Flour", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q814", "kind": "none", "readings": []}
+{"id": "q815", "kind": "ambiguous", "readings": [{"ingredient": "Oats (old-fashioned or quick-cooking)", "quantity": 2.0, "unit": "cup"}, {"ingredient": "Oats (prepared)", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q816", "kind": "correction", "readings": [{"ingredient": "Salt (table)", "quantity": 0.25, "unit": "teaspoon"}]}
+{"id": "q817", "kind": "correction", "readings": [{"ingredient": "Confectioners' sugar (unsifted)", "quantity": 0.75, "unit": "cup"}]}
+{"id": "q818", "kind": "clear", "readings": [{"ingredient": "Peaches (peeled and diced)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q819", "kind": "ambiguous", "readings": [{"ingredient": "Pineapple (fresh or canned, diced)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Pineapple (crushed, drained)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q820", "kind": "correction", "readings": [{"ingredient": "Rice (long grain, dry)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q821", "kind": "none", "readings": []}
+{"id": "q822", "kind": "clear", "readings": [{"ingredient": "Egg whites (by volume)", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q823", "kind": "clear", "readings": [{"ingredient": "Coconut sugar", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q824", "kind": "ambiguous", "readings": [{"ingredient": "Cranberries (fresh or frozen)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Cranberries (dried)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q825", "kind": "clear", "readings": [{"ingredient": "Half-and-half", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q826", "kind": "none", "readings": []}
+{"id": "q827", "kind": "clear", "readings": [{"ingredient": "Pistachio nuts (shelled)", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q828", "kind": "ambiguous", "readings": [{"ingredient": "Cookie crumbs", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Graham cracker crumbs (store-bought or crushed from whole)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q829", "kind": "ambiguous", "readings": [{"ingredient": "Milk (evaporated)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Sweetened condensed milk", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q830", "kind": "correction", "readings": [{"ingredient": "Queso fresco", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q831", "kind": "clear", "readings": [{"ingredient": "Mascarpone cheese", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q832", "kind": "correction", "readings": [{"ingredient": "Coconut oil", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q833", "kind": "ambiguous", "readings": [{"ingredient": "Dried milk (Baker's Special Dry Milk)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Dried nonfat milk (instant)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Dried whole milk (powdered)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q834", "kind": "clear", "readings": [{"ingredient": "Sugar (granulated white)", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q835", "kind": "clear", "readings": [{"ingredient": "Corn (fresh or frozen)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q836", "kind": "correction", "readings": [{"ingredient": "Buttermilk powder", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q837", "kind": "none", "readings": []}
+{"id": "q838", "kind": "clear", "readings": [{"ingredient": "Self-Rising Flour", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q839", "kind": "correction", "readings": [{"ingredient": "Espresso Powder", "quantity": 2.0, "unit": "tablespoon"}]}
+{"id": "q840", "kind": "clear", "readings": [{"ingredient": "All-Purpose Flour", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q841", "kind": "none", "readings": []}
+{"id": "q842", "kind": "none", "readings": []}
+{"id": "q843", "kind": "none", "readings": []}
+{"id": "q844", "kind": "ambiguous", "readings": [{"ingredient": "Malt syrup", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Non-Diastatic Malt Powder", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Malted Milk Powder", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q845", "kind": "clear", "readings": [{"ingredient": "Sundried tomatoes (dry pack)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q846", "kind": "ambiguous", "readings": [{"ingredient": "Maple syrup", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Maple sugar", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q847", "kind": "none", "readings": []}
+{"id": "q848", "kind": "none", "readings": []}
+{"id": "q849", "kind": "correction", "readings": [{"ingredient": "Baker's Special Sugar (superfine sugar, castor sugar)", "quantity": 100.0, "unit": "gram"}]}
+{"id": "q850", "kind": "correction", "readings": [{"ingredient": "Demerara sugar", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q851", "kind": "none", "readings": []}
+{"id": "q852", "kind": "none", "readings": []}
+{"id": "q853", "kind": "ambiguous", "readings": [{"ingredient": "Butter", "quantity": 1.0, "unit": "stick"}, {"ingredient": "Butter", "quantity": 2.0, "unit": "stick"}]}
+{"id": "q854", "kind": "correction", "readings": [{"ingredient": "Molasses", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q855", "kind": "correction", "readings": [{"ingredient": "Sorghum flour", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q856", "kind": "none", "readings": []}
+{"id": "q857", "kind": "none", "readings": []}
+{"id": "q858", "kind": "none", "readings": []}
+{"id": "q859", "kind": "ambiguous", "readings": [{"ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Cheese (grated Parmesan)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Cheese (Ricotta)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q860", "kind": "ambiguous", "readings": [{"ingredient": "Buttermilk", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Buttermilk", "quantity": 2.0, "unit": "cup"}, {"ingredient": "Buttermilk", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q861", "kind": "ambiguous", "readings": [{"ingredient": "Cornmeal (yellow, Quaker)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Cornmeal (whole)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q862", "kind": "clear", "readings": [{"ingredient": "Margarine (stick)", "quantity": 1.0, "unit": "stick"}]}
+{"id": "q863", "kind": "none", "readings": []}
+{"id": "q864", "kind": "none", "readings": []}
+{"id": "q865", "kind": "correction", "readings": [{"ingredient": "Mascarpone cheese", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q866", "kind": "clear", "readings": [{"ingredient": "Cherries (fresh, pitted, chopped)", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q867", "kind": "none", "readings": []}
+{"id": "q868", "kind": "ambiguous", "readings": [{"ingredient": "Buckwheat Flour", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Buckwheat (whole)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q869", "kind": "correction", "readings": [{"ingredient": "Baking powder", "quantity": 2.0, "unit": "teaspoon"}]}
+{"id": "q870", "kind": "correction", "readings": [{"ingredient": "Cocoa (unsweetened)", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q871", "kind": "none", "readings": []}
+{"id": "q872", "kind": "none", "readings": []}
+{"id": "q873", "kind": "correction", "readings": [{"ingredient": "Vegetable shortening", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q874", "kind": "clear", "readings": [{"ingredient": "Pumpkin purée", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q875", "kind": "none", "readings": []}
+{"id": "q876", "kind": "correction", "readings": [{"ingredient": "Zucchini (shredded)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q877", "kind": "ambiguous", "readings": [{"ingredient": "Sunflower seeds", "quantity": 0.3333, "unit": "cup"}, {"ingredient": "Sunflower oil", "quantity": 0.3333, "unit": "cup"}, {"ingredient": "Sunflower seed butter", "quantity": 0.3333, "unit": "cup"}]}
+{"id": "q878", "kind": "none", "readings": []}
+{"id": "q879", "kind": "correction", "readings": [{"ingredient": "Chia seeds", "quantity": 2.0, "unit": "tablespoon"}]}
+{"id": "q880", "kind": "correction", "readings": [{"ingredient": "Rice Krispies", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q881", "kind": "none", "readings": []}
+{"id": "q882", "kind": "ambiguous", "readings": [{"ingredient": "Marshmallows (mini)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Marshmallow Fluff®", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q883", "kind": "clear", "readings": [{"ingredient": "Cashews (whole)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q884", "kind": "correction", "readings": [{"ingredient": "Bread Flour", "quantity": 500.0, "unit": "gram"}]}
+{"id": "q885", "kind": "correction", "readings": [{"ingredient": "Polenta (coarse ground cornmeal)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q886", "kind": "none", "readings": []}
+{"id": "q887", "kind": "none", "readings": []}
+{"id": "q888", "kind": "correction", "readings": [{"ingredient": "Orange marmalade", "quantity": 3.0, "unit": "tablespoon"}]}
+{"id": "q889", "kind": "none", "readings": []}
+{"id": "q890", "kind": "clear", "readings": [{"ingredient": "Salt (table)", "quantity": 2.0, "unit": "teaspoon"}]}
+{"id": "q891", "kind": "ambiguous", "readings": [{"ingredient": "Buckwheat Flour", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Buckwheat (whole)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q892", "kind": "ambiguous", "readings": [{"ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Bread Flour)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Gluten-Free sourdough starter (made with Gluten-Free Measure for Measure Flour)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q893", "kind": "clear", "readings": [{"ingredient": "Mayonnaise", "quantity": 2.0, "unit": "tablespoon"}]}
+{"id": "q894", "kind": "ambiguous", "readings": [{"ingredient": "Milk (evaporated)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Sweetened condensed milk", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q895", "kind": "clear", "readings": [{"ingredient": "Sugar (granulated white)", "quantity": 100.0, "unit": "gram"}]}
+{"id": "q896", "kind": "correction", "readings": [{"ingredient": "Mascarpone cheese", "quantity": 0.75, "unit": "cup"}]}
+{"id": "q897", "kind": "correction", "readings": [{"ingredient": "Crème fraiche", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q898", "kind": "none", "readings": []}
+{"id": "q899", "kind": "correction", "readings": [{"ingredient": "Wheat berries (red)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q900", "kind": "none", "readings": []}
+{"id": "q901", "kind": "none", "readings": []}
+{"id": "q902", "kind": "correction", "readings": [{"ingredient": "Vegetable oil", "quantity": 0.75, "unit": "cup"}]}
+{"id": "q903", "kind": "none", "readings": []}
+{"id": "q904", "kind": "correction", "readings": [{"ingredient": "Sweetened condensed milk", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q905", "kind": "ambiguous", "readings": [{"ingredient": "Candied Orange Peel", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Candied Lemon Peel", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q906", "kind": "clear", "readings": [{"ingredient": "Jam or preserves", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q907", "kind": "ambiguous", "readings": [{"ingredient": "Dried nonfat milk (powdered)", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Dried whole milk (powdered)", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Dried nonfat milk (instant)", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q908", "kind": "none", "readings": []}
+{"id": "q909", "kind": "correction", "readings": [{"ingredient": "Zucchini (shredded)", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q910", "kind": "none", "readings": []}
+{"id": "q911", "kind": "ambiguous", "readings": [{"ingredient": "Marshmallows (mini)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Marshmallow Fluff®", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q912", "kind": "clear", "readings": [{"ingredient": "Vanilla Extract", "quantity": 1.0, "unit": "teaspoon"}]}
+{"id": "q913", "kind": "none", "readings": []}
+{"id": "q914", "kind": "correction", "readings": [{"ingredient": "Bulgur", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q915", "kind": "ambiguous", "readings": [{"ingredient": "Breadcrumbs (dried)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Breadcrumbs (fresh)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Breadcrumbs (Japanese Panko)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q916", "kind": "none", "readings": []}
+{"id": "q917", "kind": "ambiguous", "readings": [{"ingredient": "Flaxseed", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Flax meal", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q918", "kind": "clear", "readings": [{"ingredient": "Flaxseed", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q919", "kind": "correction", "readings": [{"ingredient": "Palm shortening", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q920", "kind": "ambiguous", "readings": [{"ingredient": "Cheese (grated cheddar, jack, mozzarella, or Swiss)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Cheese (grated Parmesan)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q921", "kind": "clear", "readings": [{"ingredient": "Molasses", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q922", "kind": "correction", "readings": [{"ingredient": "Semolina Flour", "quantity": 0.6667, "unit": "cup"}]}
+{"id": "q923", "kind": "ambiguous", "readings": [{"ingredient": "Sunflower seeds", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Sunflower oil", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Sunflower seed butter", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q924", "kind": "clear", "readings": [{"ingredient": "Onions (fresh, diced)", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q925", "kind": "none", "readings": []}
+{"id": "q926", "kind": "clear", "readings": [{"ingredient": "Corn syrup", "quantity": 1.5, "unit": "cup"}]}
+{"id": "q927", "kind": "clear", "readings": [{"ingredient": "Honey", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q928", "kind": "correction", "readings": [{"ingredient": "Espresso Powder", "quantity": 1.0, "unit": "tablespoon"}]}
+{"id": "q929", "kind": "correction", "readings": [{"ingredient": "Raspberries (fresh)", "quantity": 1.0, "unit": "pint"}]}
+{"id": "q930", "kind": "correction", "readings": [{"ingredient": "Dulce de leche", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q931", "kind": "clear", "readings": [{"ingredient": "Rice Krispies", "quantity": 3.0, "unit": "cup"}]}
+{"id": "q932", "kind": "clear", "readings": [{"ingredient": "Tomato paste", "quantity": 2.0, "unit": "tablespoon"}]}
+{"id": "q933", "kind": "clear", "readings": [{"ingredient": "Baking soda", "quantity": 1.0, "unit": "teaspoon"}]}
+{"id": "q934", "kind": "clear", "readings": [{"ingredient": "Brown sugar (dark or light, packed)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q935", "kind": "ambiguous", "readings": [{"ingredient": "Cherries (fresh, pitted, chopped)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Cherries (dried)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Cherries (candied)", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q936", "kind": "ambiguous", "readings": [{"ingredient": "Rice (brown, dry)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Brown rice (cooked)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q937", "kind": "clear", "readings": [{"ingredient": "Milk (fresh)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q938", "kind": "correction", "readings": [{"ingredient": "Teff flour", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q939", "kind": "clear", "readings": [{"ingredient": "Marshmallow Fluff®", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q940", "kind": "ambiguous", "readings": [{"ingredient": "Butter", "quantity": 2.0, "unit": "stick"}, {"ingredient": "Butter", "quantity": 3.0, "unit": "stick"}]}
+{"id": "q941", "kind": "none", "readings": []}
+{"id": "q942", "kind": "correction", "readings": [{"ingredient": "Graham cracker crumbs (store-bought or crushed from whole)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q943", "kind": "clear", "readings": [{"ingredient": "Sugar (granulated white)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q944", "kind": "correction", "readings": [{"ingredient": "Teff flour", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q945", "kind": "correction", "readings": [{"ingredient": "Marzipan", "quantity": 100.0, "unit": "gram"}]}
+{"id": "q946", "kind": "none", "readings": []}
+{"id": "q947", "kind": "clear", "readings": [{"ingredient": "Celery (diced)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q948", "kind": "ambiguous", "readings": [{"ingredient": "Coconut (sweetened, shredded)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Coconut (unsweetened, shredded)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Coconut (unsweetened, large flakes)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q949", "kind": "ambiguous", "readings": [{"ingredient": "Chickpea flour", "quantity": 2.0, "unit": "tablespoon"}, {"ingredient": "Chickpea flour", "quantity": 2.0, "unit": "teaspoon"}]}
+{"id": "q950", "kind": "none", "readings": []}
+{"id": "q951", "kind": "correction", "readings": [{"ingredient": "Graham cracker crumbs (store-bought or crushed from whole)", "quantity": 1.5, "unit": "cup"}]}
+{"id": "q952", "kind": "correction", "readings": [{"ingredient": "Rice (long grain, dry)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q953", "kind": "clear", "readings": [{"ingredient": "Pumpkin seeds", "quantity": 150.0, "unit": "gram"}]}
+{"id": "q954", "kind": "clear", "readings": [{"ingredient": "Water", "quantity": 350.0, "unit": "milliliter"}]}
+{"id": "q955", "kind": "correction", "readings": [{"ingredient": "Blueberry juice", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q956", "kind": "clear", "readings": [{"ingredient": "Egg (fresh)", "quantity": 3.0, "unit": null}]}
+{"id": "q957", "kind": "clear", "readings": [{"ingredient": "All-Purpose Flour", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q958", "kind": "clear", "readings": [{"ingredient": "Cherries (candied)", "quantity": 100.0, "unit": "gram"}]}
+{"id": "q959", "kind": "none", "readings": []}
+{"id": "q960", "kind": "none", "readings": []}
+{"id": "q961", "kind": "correction", "readings": [{"ingredient": "Pecan Meal", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q962", "kind": "none", "readings": []}
+{"id": "q963", "kind": "clear", "readings": [{"ingredient": "Hazelnuts (whole)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q964", "kind": "clear", "readings": [{"ingredient": "Maple syrup", "quantity": 0.3333, "unit": "cup"}]}
+{"id": "q965", "kind": "clear", "readings": [{"ingredient": "Vanilla Extract", "quantity": 1.0, "unit": "teaspoon"}]}
+{"id": "q966", "kind": "none", "readings": []}
+{"id": "q967", "kind": "clear", "readings": [{"ingredient": "Brown sugar (dark or light, packed)", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q968", "kind": "clear", "readings": [{"ingredient": "Salt (table)", "quantity": 1.0, "unit": "tablespoon"}]}
+{"id": "q969", "kind": "clear", "readings": [{"ingredient": "Mushrooms (sliced)", "quantity": 8.0, "unit": "ounce"}]}
+{"id": "q970", "kind": "correction", "readings": [{"ingredient": "Olive oil", "quantity": 0.3333, "unit": "cup"}]}
+{"id": "q971", "kind": "clear", "readings": [{"ingredient": "Sugar (granulated white)", "quantity": 1.75, "unit": "cup"}]}
+{"id": "q972", "kind": "none", "readings": []}
+{"id": "q973", "kind": "clear", "readings": [{"ingredient": "Vegetable shortening", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q974", "kind": "correction", "readings": [{"ingredient": "Vanilla Extract", "quantity": 1.0, "unit": "teaspoon"}]}
+{"id": "q975", "kind": "clear", "readings": [{"ingredient": "Vegetable oil", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q976", "kind": "clear", "readings": [{"ingredient": "Water", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q977", "kind": "none", "readings": []}
+{"id": "q978", "kind": "clear", "readings": [{"ingredient": "Walnuts (whole)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q979", "kind": "correction", "readings": [{"ingredient": "Masa Harina", "quantity": 0.75, "unit": "cup"}]}
+{"id": "q980", "kind": "ambiguous", "readings": [{"ingredient": "Apples (peeled, sliced)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Apples (dried, diced)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Applesauce", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q981", "kind": "ambiguous", "readings": [{"ingredient": "Cornmeal (yellow, Quaker)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Cornmeal (whole)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q982", "kind": "ambiguous", "readings": [{"ingredient": "Caramel (14-16 individual pieces, 1\" squares)", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Caramel bits (chopped Heath or toffee)", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q983", "kind": "clear", "readings": [{"ingredient": "Chocolate Chips", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q984", "kind": "correction", "readings": [{"ingredient": "Poppy seeds", "quantity": 2.0, "unit": "tablespoon"}]}
+{"id": "q985", "kind": "correction", "readings": [{"ingredient": "Vanilla Extract", "quantity": 1.0, "unit": "teaspoon"}]}
+{"id": "q986", "kind": "clear", "readings": [{"ingredient": "Garlic (minced)", "quantity": 2.0, "unit": "tablespoon"}]}
+{"id": "q987", "kind": "clear", "readings": [{"ingredient": "Bread Flour", "quantity": 2.25, "unit": "cup"}]}
+{"id": "q988", "kind": "none", "readings": []}
+{"id": "q989", "kind": "correction", "readings": [{"ingredient": "Mascarpone cheese", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q990", "kind": "ambiguous", "readings": [{"ingredient": "Milk (evaporated)", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Sweetened condensed milk", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q991", "kind": "ambiguous", "readings": [{"ingredient": "All-Purpose Flour", "quantity": 0.5, "unit": "cup"}, {"ingredient": "All-Purpose Flour", "quantity": 1.0, "unit": "cup"}, {"ingredient": "All-Purpose Flour", "quantity": 2.0, "unit": "cup"}]}
+{"id": "q992", "kind": "none", "readings": []}
+{"id": "q993", "kind": "ambiguous", "readings": [{"ingredient": "Potato Flour", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Potato starch", "quantity": 0.25, "unit": "cup"}, {"ingredient": "Dried potato flakes (instant mashed potatoes)", "quantity": 0.25, "unit": "cup"}]}
+{"id": "q994", "kind": "correction", "readings": [{"ingredient": "Pine nuts", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q995", "kind": "ambiguous", "readings": [{"ingredient": "Mashed potatoes", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Potato Flour", "quantity": 1.0, "unit": "cup"}, {"ingredient": "Dried potato flakes (instant mashed potatoes)", "quantity": 1.0, "unit": "cup"}]}
+{"id": "q996", "kind": "none", "readings": []}
+{"id": "q997", "kind": "correction", "readings": [{"ingredient": "Poppy seeds", "quantity": 2.0, "unit": "tablespoon"}]}
+{"id": "q998", "kind": "ambiguous", "readings": [{"ingredient": "Maple syrup", "quantity": 0.5, "unit": "cup"}, {"ingredient": "Maple sugar", "quantity": 0.5, "unit": "cup"}]}
+{"id": "q999", "kind": "ambiguous", "readings": [{"ingredient": "Honey", "quantity": 1.0, "unit": "tablespoon"}, {"ingredient": "Honey", "quantity": 2.0, "unit": "tablespoon"}]}

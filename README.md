@@ -15,7 +15,7 @@ Converting a volume to a weight takes two steps: work out what the line says, th
 
 A third, much smaller model estimates how likely each reader is to be right. The app shows the better answer, or none if both look doubtful. The network never produces a weight itself; it only says what was asked for.
 
-If one word is ambiguous or looks like a slip, the app shows the likeliest weight and underlines that word. Tapping it lists the other readings.
+If the ingredient is ambiguous ("kosher salt" varies by brand) or looks misspelled, the app shows the likeliest weight and underlines the word. Tapping it lists the other options.
 
 **Looking up the weight.** The weight is amount × volume of the unit × density of the ingredient. The table has 368 ingredients. Lines that already give a weight ("8 oz butter") skip the density, and eggs are weighed by the piece.
 

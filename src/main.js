@@ -8,11 +8,13 @@ import EncoderWorker from './worker-enc.js?worker'
 import { MODEL_ENABLED } from './config.js'
 import { createVoiceInput } from './voice.js'
 import { gramsEachFor } from './sizes.js'
-import { route, sameAnswer, gramsFor, unitTable, suggestions, notFood, parserView as toParserView, PARSER_MIN_CONFIDENCE } from './router.js'
+import { route, sameAnswer, gramsFor, unitTable, notFood, parserView as toParserView, PARSER_MIN_CONFIDENCE } from './router.js'
+import { suggest, spellingIndex, amountLabel } from './suggest.js'
 
 loadData(ingredients, units, aliases)
 const byName = new Map(ingredients.map(i => [i.name, i]))
 const unitsByCanonical = unitTable(units)
+const suggestContext = { byName, units, unitsByCanonical, index: spellingIndex(ingredients, aliases) }
 const canonicalUnit = u => u == null ? null : (units.lookup[u]?.canonical ?? u)
 
 // ─── Elements ─────────────────────────────────────────────────────────────────
@@ -21,8 +23,8 @@ const micBtn         = document.getElementById('micBtn')
 const stateEmpty     = document.getElementById('stateEmpty')
 const stateResult    = document.getElementById('stateResult')
 const stateError     = document.getElementById('stateError')
-const stateAsk       = document.getElementById('stateAsk')
-const askOptions     = document.getElementById('askOptions')
+const sentence       = document.getElementById('sentence')
+const readingMenu    = document.getElementById('readingMenu')
 const gramNumber     = document.getElementById('gramNumber')
 const ingredientEl   = document.getElementById('ingredientResolved')
 const parseTokens    = document.getElementById('parseTokens')
@@ -65,20 +67,28 @@ function startModel() {
   worker.onerror = (e) => {
     console.error('[main] worker error:', e.message)
     setModelStatus('failed', 'Model unavailable')
+    if (pendingId) { pendingId = null; parserOnly(pendingTurn) }
   }
   worker.onmessage = ({ data: msg }) => {
     if (msg.type === 'load:progress') {
       slmStatus.title = `Model: downloading ${Math.round(msg.progress * 100)}%`
     } else if (msg.type === 'load:done') {
       setModelStatus('ready', 'Model ready')
-      if (input.value.trim()) runParse(input.value)
+      // Answer again with the model, unless the user is already choosing between readings or was told the answer
+      // aloud: what was heard and what is on screen stay the same. A dictated line without an answer still gets one.
+      const line = lineOf(input.value)
+      if (line && !(reading?.touched && reading.line === line) && dictated?.line !== line) runParse(input.value)
+      // (silently while the user is already dictating the next one: the microphone would hear it)
+      else if (line && dictated?.line === line && !dictated.answered) runParse(input.value, !micBtn.classList.contains('listening'))
     } else if (msg.type === 'load:error') {
       setModelStatus('failed', `Model unavailable: ${msg.error}`)
       console.warn('[model] load error:', msg.error)
     } else if (msg.type === 'parse:result' && msg.id === pendingId) {
+      pendingId = null
       decide(pendingTurn, msg.result)
     } else if (msg.type === 'parse:error' && msg.id === pendingId) {
       console.warn('[model] parse error:', msg.error)
+      pendingId = null
       parserOnly(pendingTurn)
     }
   }
@@ -87,15 +97,20 @@ function startModel() {
 
 // ─── Parse, route & render ────────────────────────────────────────────────────
 let lastGrams = null
+let checkingTimer = null
+let dictated = null    // { line, answered } of the last dictated line, while it is still the line
 
 const parserView = result => toParserView(result, canonicalUnit)
 
 function runParse(text, speakResult = false) {
+  clearTimeout(debounceTimer)      // typing just before dictating must not run the line again, silently
+  clearTimeout(checkingTimer)
   if (!text.trim()) {
     showState('empty')
     pendingId = null
     return
   }
+  dictated = speakResult ? { line: lineOf(text), answered: false } : dictated?.line === lineOf(text) ? dictated : null
   const result = parse(text)
   const turn = { text, result, par: parserView(result), speak: speakResult }
 
@@ -103,6 +118,7 @@ function runParse(text, speakResult = false) {
   debugPanel.hidden = false
 
   if (modelState === 'ready') {
+    if (!turn.par.shown) checkingTimer = setTimeout(showChecking, 300)
     pendingId = `${Date.now()}-${Math.random()}`
     pendingTurn = turn
     worker.postMessage({ type: 'parse', id: pendingId, input: text })
@@ -112,106 +128,210 @@ function runParse(text, speakResult = false) {
   }
 }
 
-function parserOnly({ result, par, speak }) {
-  if (par.shown) {
-    renderResult(result, 'det')
-    if (speak) speakGrams(result.grams, result.ingredient)
-  } else {
-    showState('error', result)
-  }
+function parserOnly({ text, result, par, speak }) {
+  clearTimeout(checkingTimer)
+  const s = suggest(text, result, par.shown ? par : null, null, suggestContext)
+  if (s.suggest) showReading(s.suggest, 'det', speak, text)
+  else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak, text)
+  else if (par.shown) showAnswer(result, 'det', speak, text)
+  else showState('error', result)
 }
 
 function decide(turn, enc) {
+  clearTimeout(checkingTimer)
   const { text, result, par, speak } = turn
   enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsByCanonical, text)
   const d = route(text, enc, par)
   // When both read the input the same way, credit the parser.
   d.agrees = d.choice === 'enc' && sameAnswer(enc, par)
-  renderModelSection(null, enc, d)
+  const s = suggest(text, result, d.choice === 'enc' ? enc : d.choice === 'par' ? par : null, enc, suggestContext)
+  renderModelSection(null, enc, d, s.suggest)
 
-  if (d.choice === 'par' || d.agrees) {
-    renderResult(result, 'det')
-    if (speak) speakGrams(result.grams, result.ingredient)
-  } else if (d.choice === 'enc') {
-    renderResult(modelResult(enc), 'enc')
-    if (speak) speakGrams(enc.grams, enc.ingredient)
-  } else {
-    const options = suggestions(enc, par, d, byName, unitsByCanonical, text)
-    if (options.length) showAsk(options)
-    else showState('error', notFood(enc) ? null : result)
+  if (s.suggest) showReading(s.suggest, s.suggest.kind === 'correction' || (d.choice === 'enc' && !d.agrees) ? 'enc' : 'det', speak, text)
+  else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak, text)
+  else if (d.choice === 'par' || d.agrees) showAnswer(result, 'det', speak, text)
+  else if (d.choice === 'enc') showAnswer(plainResult(enc), 'enc', speak, text)
+  else showState('error', notFood(enc) ? null : result)
+}
+
+const plainResult = ({ quantity, unit, ingredient, grams }) => ({ quantity, unit, ingredient, grams, debug: {} })
+
+function showAnswer(result, source, speak, text) {
+  if (said?.line === lineOf(text) && said.rejected && said.ingredient === result.ingredient) return showRejected(said.phrase)
+  reading = null
+  if (sentence.contains(document.activeElement) || readingMenu.contains(document.activeElement)) input.focus({ preventScroll: true })
+  renderResult(result, source)
+  const words = `${speakable(result.grams)} grams${result.ingredient ? ' of ' + result.ingredient : ''}`
+  announce(words)
+  if (speak) sayAnswer(words)
+}
+function sayAnswer(words) {
+  if (dictated) dictated.answered = true
+  speakText(words)
+}
+
+// For screen readers: the weight is drawn large, but nothing else says that it changed.
+const statusEl = document.getElementById('status')
+function announce(words) { if (statusEl.textContent !== words) statusEl.textContent = words }
+function showMessage(html) {
+  const el = stateError.querySelector('.error-message')
+  el.innerHTML = html
+  announce(el.textContent)
+}
+
+function showChecking() {
+  showState('error', null)
+  showMessage('Checking…')
+}
+
+// ─── "Did you mean": tap the word ─────────────────────────────────────────────
+// The likeliest reading is the answer. The part we are not sure of is a button in the sentence under it; tapping
+// that lists the other readings.
+let reading = null   // { suggest, source, chosen, open, touched, line }
+// What the user already said about this line. It holds until the line itself changes, so that a trailing space or
+// the model's later answer does not undo it.
+let said = null      // { line, label } for a pick, { line, rejected: true, phrase, ingredient } for "Not that"
+const lineOf = text => text.trim().replace(/\s+/g, ' ')   // case counts: T is a tablespoon
+
+function showReading(suggest, source, speak, text) {
+  const line = lineOf(text)
+  if (said?.line === line && said.rejected) return showRejected(suggest.phrase)
+  const picked = said?.line === line ? suggest.options.findIndex(o => o.label === said.label) : -1
+  const open = !!reading?.open && reading.line === line
+  reading = { suggest, source, chosen: Math.max(picked, 0), open, touched: open || picked >= 0, line }
+  renderReading()
+  const words = readingAloud(suggest, reading.chosen)
+  announce(words)
+  if (speak) sayAnswer(words)
+}
+
+function readingAloud({ kind, options }, i = 0) {
+  const { grams, label } = options[i]
+  return `${speakable(grams)} grams${kind === 'correction' ? ' of' : ', for'} ${label}`
+}
+
+function renderReading() {
+  // the buttons are drawn anew: keep the keyboard focus where it was
+  const focused = document.activeElement, pick = focused.dataset?.pick
+  const focus = focused.id === 'unsureWord' ? '#unsureWord' : readingMenu.contains(focused) ? pick == null ? '[data-reject]' : `[data-pick="${pick}"]` : null
+  const { suggest: s, chosen, open, source } = reading
+  const o = s.options[chosen]
+  renderResult(plainResult(o), source)
+  const word = `<button type="button" class="unsure-word" id="unsureWord" aria-expanded="${open}" aria-controls="readingMenu">${escHtml(o.label)}<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 5l4 4 4-4"/></svg></button>`
+  const amount = escHtml(amountLabel(o.quantity, o.unit))
+  sentence.innerHTML = s.kind === 'correction' ? `${amount} <s>${escHtml(s.phrase)}</s> ${word}`
+    : `${amount} ${escHtml(s.phrase)}, ${word}`
+  const row = (attrs, text, grams) => `<button type="button" ${attrs}><span>${escHtml(text)}</span>${grams == null ? '' : `<b>${displayGrams(grams)} g</b>`}</button>`
+  // options of the same weight are one row, with all their names
+  const names = x => s.kind === 'correction' ? x.ingredient : [x.label, ...x.also.map(a => a.label)].join('; ')
+  readingMenu.innerHTML = s.options.map((x, i) => row(`data-pick="${i}" aria-pressed="${i === chosen}"`, capitalise(names(x)), x.grams)).join('')
+    + (s.kind === 'correction' ? row('data-reject', 'Not that, let me fix it') : '')
+  ingredientEl.hidden = parseTokens.hidden = true
+  sentence.hidden = false
+  readingMenu.hidden = !open
+  if (focus) (document.querySelector(open || focus === '#unsureWord' ? focus : '#unsureWord') ?? document.getElementById('unsureWord')).focus({ preventScroll: true })
+}
+
+const capitalise = s => s.charAt(0).toUpperCase() + s.slice(1)
+
+function setMenu(open) {
+  if (!reading) return
+  reading.open = open
+  reading.touched = true
+  renderReading()
+  document.getElementById('unsureWord').focus({ preventScroll: true })
+  if (open) readingMenu.scrollIntoView({ block: 'nearest' })
+}
+
+// a new line: the open list is about the old one
+function closeMenu() { if (reading?.open) { reading.open = false; renderReading() } }
+
+sentence.addEventListener('click', e => { if (e.target.closest('.unsure-word')) setMenu(!reading.open) })
+readingMenu.addEventListener('click', e => {
+  const btn = e.target.closest('button')
+  if (!btn) return
+  if (btn.dataset.pick != null) {
+    reading.chosen = Number(btn.dataset.pick)
+    said = { line: reading.line, label: reading.suggest.options[reading.chosen].label }
+    announce(readingAloud(reading.suggest, reading.chosen))
+    window.speechSynthesis?.cancel()     // it may still be saying the first answer
+    setMenu(false)
+    return
   }
+  // "Not that": say so, and select the word in the input so that typing replaces it
+  const { phrase } = reading.suggest
+  said = { line: reading.line, rejected: true, phrase, ingredient: reading.suggest.options[0].ingredient }
+  showRejected(phrase)
+  const text = input.value.toLowerCase(), words = phrase.split(' ')
+  const from = text.indexOf(words[0]), last = words[words.length - 1], to = text.lastIndexOf(last) + last.length
+  input.focus()
+  if (from >= 0 && to > from) input.setSelectionRange(from, to)
+  else input.select()
+})
+function showRejected(phrase) {
+  showState('error', null)
+  showMessage(`Not sure what <em>${escHtml(phrase)}</em> is`)
 }
-
-function modelResult(enc, ingredient = enc.ingredient, grams = enc.grams) {
-  return { quantity: enc.quantity, unit: enc.unit, ingredient, grams, debug: {} }
-}
-
-function showAsk(options) {
-  askOptions.replaceChildren(...options.map(o => {
-    const btn = document.createElement('button')
-    btn.className = 'ask-option'
-    btn.type = 'button'
-    const g = Math.round(o.grams * 10) / 10
-    const amount = [o.quantity, o.unit?.replace('_', ' ')].filter(x => x != null).join(' ')
-    btn.innerHTML = `<span class="ask-grams">${escHtml(String(g))} g</span>` +
-      `<span class="ask-what">${escHtml(amount)} ${escHtml(o.ingredient)}</span>`
-    btn.addEventListener('click', () => renderResult(o, 'ask'))
-    return btn
-  }))
-  showState('ask')
-}
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && reading?.open) setMenu(false) })
 
 function showState(name, failedResult) {
   if (name !== 'result') renderSource(null)
   stateEmpty.hidden  = name !== 'empty'
   stateResult.hidden = name !== 'result'
   stateError.hidden  = name !== 'error'
-  stateAsk.hidden    = name !== 'ask'
+  if (name !== 'result') reading = null
+  if (name === 'empty') announce('')
 
   // On error, show what we did find in the error state
   if (name === 'error' && !failedResult) {
-    stateError.querySelector('.error-message').innerHTML = `Couldn't parse that —<br/>try <em>1 cup flour</em>`
+    showMessage(`Couldn't parse that —<br/> try <em>1 cup flour</em>`)
   } else if (name === 'error') {
-    const el = stateError.querySelector('.error-message')
     const phrase = failedResult.debug?.ingredientPhrase
     const det = phrase ? resolveIngredient(phrase) : null
     const why = failedResult.abstain
     if (why === 'multiple-ingredients') {
-      el.innerHTML = `That looks like more than one ingredient —<br/>try one at a time`
+      showMessage(`That looks like more than one ingredient —<br/> try one at a time`)
     } else if (why === 'ambiguous-amount' || why === 'out-of-range') {
-      el.innerHTML = `Not sure about the amount —<br/>try <em>1 cup flour</em>`
+      showMessage(`Not sure about the amount —<br/> try <em>1 cup flour</em>`)
     } else if (why === 'unknown-unit') {
-      el.innerHTML = `Can't convert that unit —<br/>try cups, spoons, ounces or grams`
+      showMessage(`Can't convert that unit —<br/> try cups, spoons, ounces or grams`)
     } else if (why === 'no-quantity' || why === 'no-unit') {
-      el.innerHTML = phrase ? `How much <em>${escHtml(phrase)}</em>?<br/>try <em>1 cup ${escHtml(phrase)}</em>` : `Couldn't parse that —<br/>try <em>1 cup flour</em>`
+      showMessage(phrase ? `How much <em>${escHtml(phrase)}</em>?<br/> try <em>1 cup ${escHtml(phrase)}</em>` : `Couldn't parse that —<br/> try <em>1 cup flour</em>`)
     } else if (failedResult.grams != null && why && phrase) {
       // The parser has a guess but declined to show it (unknown or ambiguous ingredient).
-      el.innerHTML = `Not sure what <em>${escHtml(phrase)}</em> is`
+      showMessage(`Not sure what <em>${escHtml(phrase)}</em> is`)
     } else if (det?.ingredient) {
-      el.innerHTML = `Couldn't compute weight —<br/><em>${escHtml(det.ingredient.name)}</em> has no volume data`
+      showMessage(`Couldn't compute weight —<br/> <em>${escHtml(det.ingredient.name)}</em> has no volume data`)
     } else if (phrase) {
-      el.innerHTML = `Couldn't parse <em>${escHtml(phrase)}</em>`
+      showMessage(`Couldn't parse <em>${escHtml(phrase)}</em>`)
     } else {
-      el.innerHTML = `Couldn't parse that —<br/>try <em>1 cup flour</em>`
+      showMessage(`Couldn't parse that —<br/> try <em>1 cup flour</em>`)
     }
   }
 }
 
+function displayGrams(grams) {
+  const g = Math.round(grams * 10) / 10
+  return Number.isInteger(g) ? String(g) : g.toFixed(1)
+}
+
 function renderResult(result, source = 'det') {
   const newGrams = Math.round(result.grams * 10) / 10
-  const display  = Number.isInteger(newGrams) ? String(newGrams) : newGrams.toFixed(1)
+  const display  = displayGrams(result.grams)
 
   if (lastGrams !== newGrams) {
     gramNumber.classList.add('flash')
     requestAnimationFrame(() => requestAnimationFrame(() => {
       gramNumber.textContent = display
       gramNumber.classList.remove('flash')
-      lastGrams = newGrams
     }))
+    lastGrams = newGrams
   }
 
   ingredientEl.textContent = result.ingredient ?? ''
   renderSource(byName.get(result.ingredient))
+  ingredientEl.hidden = parseTokens.hidden = false
+  sentence.hidden = readingMenu.hidden = true
 
   parseTokens.innerHTML = ''
   if (result.quantity != null)        appendChip(parseTokens, result.quantity, 'qty')
@@ -221,9 +341,6 @@ function renderResult(result, source = 'det') {
   if (source === 'enc') {
     sourceBadge.innerHTML = `<span class="source-slm">${ICON_SLM}</span>`
     sourceBadge.title = 'Read by the model'
-  } else if (source === 'ask') {
-    sourceBadge.innerHTML = `<span class="source-slm">${ICON_SLM}</span>`
-    sourceBadge.title = 'You picked this'
   } else {
     sourceBadge.innerHTML = `<span class="source-det">${ICON_DET}</span>`
     sourceBadge.title = 'Read by the rule-based parser'
@@ -293,7 +410,7 @@ function renderSource(row) {
     </a>`
 }
 
-function renderModelSection(state, enc, d) {
+function renderModelSection(state, enc, d, asked) {
   if (state === 'pending') {
     debugSlm.innerHTML = '<span class="debug-slm-idle">Model downloading…</span>'
   } else if (state === 'failed') {
@@ -301,12 +418,13 @@ function renderModelSection(state, enc, d) {
   } else if (enc) {
     const pct = x => `${Math.round(x * 100)}%`
     const gramsStr = enc.grams != null ? `${enc.grams}g` : 'no weight'
-    const pick = { enc: 'model', par: 'parser', ask: 'ask the user' }[d.choice]
+    const pick = { enc: 'model', par: 'parser', ask: 'neither' }[d.choice]
     debugSlm.innerHTML = `
       <div class="slm-result">
         <span class="slm-ingredient">${escHtml(enc.ingredient ?? '—')}</span>
         <span class="slm-detail">${enc.quantity ?? '?'} ${escHtml(enc.unit ?? '')} → ${gramsStr}</span>
         <span class="slm-detail">router: ${pick} (model ${pct(d.pEnc)}, parser ${pct(d.pPar)})</span>
+        ${asked ? `<span class="slm-detail">did you mean: ${escHtml(asked.kind)}, ${asked.options.length} reading${asked.options.length > 1 ? 's' : ''}</span>` : ''}
         ${d.agrees ? '<span class="slm-detail">same answer as the parser: credited to the parser</span>' : ''}
       </div>`
   } else {
@@ -317,6 +435,7 @@ function renderModelSection(state, enc, d) {
 // ─── Debounced input ──────────────────────────────────────────────────────────
 let debounceTimer
 input.addEventListener('input', () => {
+  closeMenu()
   clearTimeout(debounceTimer)
   debounceTimer = setTimeout(() => runParse(input.value, false), 150)
 })
@@ -335,6 +454,7 @@ if (SR) {
     SR,
     onTranscript: (transcript) => {
       input.value = transcript
+      closeMenu()
       runParse(transcript, true)
     },
     onStateChange: (listening) => micBtn.classList.toggle('listening', listening),
@@ -362,10 +482,9 @@ if (SR) {
 }
 
 // ─── Speech synthesis ─────────────────────────────────────────────────────────
-function speakGrams(grams, ingredient) {
+const speakable = grams => String(Math.round(grams * 10) / 10)
+function speakText(text) {
   if (!window.speechSynthesis) return
-  const rounded = Math.round(grams * 10) / 10
-  const text = `${rounded} grams${ingredient ? ' of ' + ingredient : ''}`
   window.speechSynthesis.cancel()
   const utt = new SpeechSynthesisUtterance(text)
   utt.rate = 0.92

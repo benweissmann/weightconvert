@@ -58,4 +58,4 @@ pnpm eval:nl <labels.jsonl> --preds preds.jsonl
 
 ## "Did you mean"
 
-`data/ambiguous.json` lists words with more than one reading, built by `scripts/build-ambiguous.mjs`. Corrections use a small logistic model, `src/suggest-model.json`, fitted by `scripts/nl/dym-fit.py`. [data/dym/README.md](../data/dym/README.md) covers its test lines.
+It asks about ingredients only, not amounts. `data/ambiguous.json` lists words with more than one reading, built by `scripts/build-ambiguous.mjs`. Corrections use a small logistic model, `src/suggest-model.json`, fitted by `scripts/nl/dym-fit.py`. [data/dym/README.md](../data/dym/README.md) covers its test lines.
