@@ -45,7 +45,9 @@ SIGNALS=1 train/refit-router.sh src/pipeline-a.js <encoder run dir>
 
 This rewrites `src/router-model.json`, `train/router-report-v4.json` and the fixture for `tests/router-parity.test.mjs`. The run dir needs `labels.json`, `tokenizer/` and `model.small.onnx`.
 
-It also needs `numpy` and `scikit-learn`, which `train/requirements.txt` leaves out because the GPU job doesn't use them. The threshold is chosen on calibration data so that, on that data, the app shows fewer wrong answers than the parser alone.
+It also needs `numpy` and `scikit-learn`, which `train/requirements.txt` leaves out because the GPU job doesn't use them.
+
+The threshold is chosen on calibration data so that, on that data, the app shows fewer wrong answers than the parser alone.
 
 ## Score the whole app
 
