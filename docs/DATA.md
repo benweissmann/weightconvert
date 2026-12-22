@@ -1,6 +1,6 @@
 # Data tables
 
-The app loads `ingredients.json`, `units.json` and `aliases.json` from `data/`. `count-units.json` is bundled into the build.
+`ingredients.json`, `units.json`, `aliases.json` and `count-units.json` are built into the site's JavaScript.
 
 ## ingredients.json
 
@@ -40,4 +40,4 @@ Lowercase alternative name → exact ingredient name. Generic words get the usua
 
 ## Publishing changes
 
-The live site reads `ingredients.json`, `units.json` and `aliases.json` from S3, not from the site bundle. See [DEPLOY.md](DEPLOY.md#data-files).
+Merge to `main`. The deploy checks that the live site has the new data; see [DEPLOY.md](DEPLOY.md#data-files).
