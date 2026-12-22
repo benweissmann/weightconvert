@@ -4,7 +4,7 @@ Static web app: an ingredient amount in, grams out. README.md says what it does 
 
 ## Commands
 
-Node ≥ 26 and pnpm ≥ 11. Python is only needed for training (`train/requirements.txt`) and `research/`.
+`package.json` asks for Node ≥ 26 and pnpm ≥ 11; the deploy workflow builds on Node 24. Python is only needed for training (`train/requirements.txt`) and `research/`.
 
 ```bash
 pnpm install

@@ -1,4 +1,4 @@
-"""Write test/fixtures/router-features.json: inputs with encoder and parser outputs and
+"""Write tests/fixtures/router-features.json: inputs with encoder and parser outputs and
 the feature vector train/router.py computes for them. tests/router-parity.test.mjs checks
 that src/router.js computes the same vector, so the browser decides as calibrated.
   python train/router_fixture.py --labels <labels.jsonl> --enc <enc preds> --parser <parser preds> [--n 60]"""

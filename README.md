@@ -25,7 +25,7 @@ The Details panel under each answer shows what the parser and the network read, 
 
 ## How accurate the weights are
 
-A cup of a dry ingredient isn't a fixed weight. It depends on how it was scooped, sifted or packed, and published sources for flours, nuts and other dry goods often differ by 10% or more. The app follows King Arthur's figures, so it matches recipes that use them. Liquids vary much less.
+A cup of a dry ingredient isn't a fixed weight. It depends on how it was scooped, sifted or packed, and published sources for flours, nuts and other dry goods often differ by 10% or more. The app follows King Arthur's figures, so it matches recipes that use them. Liquids vary much less, though King Arthur's figures for water, milk and cream run about 4% to 9% light.
 
 ## Where the weights come from
 
@@ -45,7 +45,7 @@ A cup of a dry ingredient isn't a fixed weight. It depends on how it was scooped
 
 Open Food Facts data is available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). Canadian Nutrient File data contains information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada).
 
-Every combined weight has a file in [data/evidence](data/evidence) with the individual measurements and links. That folder also holds weights for single items such as a medium banana or a stick of butter. Apart from the egg sizes, the app doesn't use those yet. They come from USDA, with butter, yeast and gelatin confirmed by [Cabot](https://cabotcreamery.com/blogs/food/how-many-tablespoons-in-a-stick-of-butter), [Land O'Lakes](https://www.landolakes.com/kitchen-reference/ingredients-substitutions/), [Quaker](https://www.quakeroats.com/cooking-and-recipes/baking-101/welcome-to-baking-101/ingredients-and-substitutions), [Fleischmann's](https://www.fleischmannsyeast.com/frequently-asked-questions/), [Red Star](https://redstaryeast.com/yeast-conversion-chart/) and [Knox](https://knoxgelatine.com/products).
+Every combined weight has a file in [data/evidence](data/evidence) with the measurements behind it and a sample of the labels.
 
 ## Where the model comes from
 

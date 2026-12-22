@@ -2,7 +2,7 @@
 
 The encoder is `jhu-clsp/ettin-encoder-32m` with three classification heads: ingredient, unit and amount. An amount or ingredient outside its lists is left to the parser. It ships as a 45 MB ONNX file and runs on the CPU through WASM.
 
-Ettin 32M was chosen in a comparison on `test-synth` in December 2026: 95.6% of weights right, against 93.6% for Ettin 68M, 95.8% for Gemma 3 270M (about 150 MB), 88.9% for SmolLM2 135M and 87.6% for SmolLM2 360M.
+Ettin 32M was chosen in a comparison on `test-synth` in December 2026: 95.6% of weights right, against 93.6% for Ettin 68M, 95.8% for Gemma 3 270M (about 150 MB), 88.9% for SmolLM2 135M and 87.6% for SmolLM2 360M. Gemma's tiny lead wasn't worth three times the download. Those scores are for the unshrunk models, on an earlier and smaller `test-synth`, so don't compare new results with them.
 
 ## Training lines
 

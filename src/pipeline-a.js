@@ -615,10 +615,6 @@ export function parse(rawInput) {
       topCandidates,
       unitMl,
       unitMassG,
-      sourceRow: ingredient
-        ? { name: ingredient.name, grams: ingredient.grams, volume: ingredient.volume, origin: ingredient.origin,
-            evidence: ingredient.evidence, sources: ingredient.sources }
-        : null,
     },
   };
 }

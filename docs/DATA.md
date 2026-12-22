@@ -22,7 +22,9 @@ It rewrites the whole file, so afterwards only bare King Arthur rows are left. T
 
 ## count-units.json
 
-Weights of single items ("1 medium banana"), from US sources only. USDA defines the size. The app uses only the egg sizes (`src/sizes.js`). America's Test Kitchen, university extension guides and two US cooking sites were used to reject doubtful values, never to supply one; [count_units_us.md](../research/reports/count_units_us.md) has the details.
+Weights of single items ("1 medium banana"), from US sources only. USDA defines the size. The app uses only the egg sizes (`src/sizes.js`).
+
+Butter, yeast and gelatin are confirmed by manufacturers: [Cabot](https://cabotcreamery.com/blogs/food/how-many-tablespoons-in-a-stick-of-butter), [Land O'Lakes](https://www.landolakes.com/kitchen-reference/ingredients-substitutions/), [Quaker](https://www.quakeroats.com/cooking-and-recipes/baking-101/welcome-to-baking-101/ingredients-and-substitutions), [Fleischmann's](https://www.fleischmannsyeast.com/frequently-asked-questions/), [Red Star](https://redstaryeast.com/yeast-conversion-chart/) and [Knox](https://knoxgelatine.com/products) (its Canadian site; the US sources give the same 7 g). America's Test Kitchen, university extension guides and two US cooking sites were used to reject doubtful values, never to supply one; [count_units_us.md](../research/reports/count_units_us.md) has the details.
 
 ## units.json
 
@@ -38,4 +40,4 @@ Lowercase alternative name → exact ingredient name. Generic words get the usua
 
 ## Publishing changes
 
-The live site reads these three files from S3, not from the site bundle. See [DEPLOY.md](DEPLOY.md#data-files).
+The live site reads `ingredients.json`, `units.json` and `aliases.json` from S3, not from the site bundle. See [DEPLOY.md](DEPLOY.md#data-files).
