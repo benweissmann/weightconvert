@@ -1,8 +1,13 @@
 # Deployment
 
 The app deploys to **GitHub Pages** at `convert.fuzzy.codes` on every push to `main`.  
-Static data and model files are served from **S3 behind CloudFront** at
-`convert-assets.fuzzy.codes`, to keep the Pages bundle small.
+The ingredient data (`data/ingredients.json`, `units.json`, `aliases.json`, `count-units.json`) is built
+into the site's JavaScript, so merging a data change to `main` is all it takes to publish it, and the page
+and its data can't come from different commits. The workflow checks the data in the build before it
+deploys (`scripts/check-site-data.mjs dist`) and in the live site afterwards, and fails if either
+differs from `data/`.
+
+Model files are served from **S3 behind CloudFront** at `convert-assets.fuzzy.codes`.
 
 ## Asset layout
 
@@ -13,10 +18,7 @@ The current deployed prefix is `dist-v1/`:
 
 ```
 dist-v1/
-  data/
-    ingredients.json
-    units.json
-    aliases.json
+  data/                    ← unused since the data moved into the site
   model/
     resolve/main/          ← web-llm requires this path prefix
       mlc-chat-config.json
@@ -30,13 +32,6 @@ dist-v1/
 > URL that doesn't already contain it (originally designed for HuggingFace repos).
 > We include it in `VITE_MODEL_BASE_URL` so the path passes through unchanged, which
 > means the files on S3 must also live under that prefix.
-
-Upload data files after re-scraping or updating aliases:
-```bash
-aws s3 sync data/ s3://convert-assets-fuzzy-codes/dist-v1/data/ \
-  --profile Websites:AdministratorAccess \
-  --exclude "*" --include "ingredients.json" --include "units.json" --include "aliases.json"
-```
 
 Upload model files after re-running conversion (see [FINETUNE.md](FINETUNE.md)):
 ```bash
@@ -85,7 +80,6 @@ convert.fuzzy.codes  CNAME  benweissmann.github.io
 
 | Name | Value |
 |---|---|
-| `VITE_DATA_BASE_URL` | `https://convert-assets.fuzzy.codes/dist-v1` |
 | `VITE_MODEL_BASE_URL` | `https://convert-assets.fuzzy.codes/dist-v1/model` |
 
 Note: `VITE_MODEL_BASE_URL` points at the `model/` subdirectory. The encoder loads from `<VITE_MODEL_BASE_URL>/encoder/<ENCODER_VERSION>/`, which the `publish-model` job in `.github/workflows/deploy.yml` fills from the GitHub release (see `infra/MODEL-DEPLOY.md`). The deploy workflow builds with the model on; set the repository variable `VITE_MODEL_ENABLED` to exactly `false` to switch it off.
@@ -111,4 +105,4 @@ pnpm build
 pnpm preview
 ```
 
-The preview server won't serve data/model files from S3 — run `pnpm dev` for local development.
+The preview server won't serve model files from S3 — run `pnpm dev` for local development.
