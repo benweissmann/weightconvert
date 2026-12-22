@@ -45,12 +45,14 @@
 
       <!-- Result -->
       <div class="state-result" id="stateResult" hidden>
+        <p class="error-message" id="whichAmount" hidden>Which amount?</p>
         <div class="gram-display">
           <span class="gram-number" id="gramNumber">0</span><span class="gram-unit">g</span>
         </div>
         <div class="ingredient-resolved" id="ingredientResolved"></div>
-        <!-- "Did you mean": the line as read, with the unsure part as a button that lists the other readings -->
+        <!-- "Did you mean": the line as read, with each unsure part as a button that lists its other readings -->
         <p class="sentence" id="sentence" hidden></p>
+        <p class="weighed-as" id="weighedAs" hidden></p>
         <div class="reading-menu" id="readingMenu" hidden></div>
         <div class="parse-tokens" id="parseTokens"></div>
         <!-- Source icon: grid = rule-based parser, sparkle = model -->

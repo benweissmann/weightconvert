@@ -24,7 +24,7 @@ const MAX_OPTIONS = 4
 const SURE = 0.9            // the model's probability for its ingredient
 const MAX_GRAMS = 20000     // a correction to more than this rests on a misread amount
 
-const NOISE = new Set(('a an the of some about around roughly like maybe please thanks um uh er hmm so just say worth that this ' +
+export const NOISE = new Set(('a an the of some about around roughly like maybe please thanks um uh er hmm so just say worth that this ' +
   'my your i need needs want got have with for in into stuff kind sort type any other plain regular recipe says calls add use using spoon spoons spoonful spoonfuls spoonsful big small heaped heaping level').split(' '))
 const wordsOf = s => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[®™]/g, '')
   .split(/[^a-z0-9'&-]+/).filter(Boolean)
@@ -80,18 +80,19 @@ export function ambiguousFor(phrase, text = phrase) {
 // ─── Amounts ───────────────────────────────────────────────────────
 // "coconut, not sweetened" rules a reading out, and we do not work out which
 const NEGATED = /\b(?:not(?! sure)|no|without|except|isn't)\b/i
-const CONTAINERS = new Set('can tin bag box package pkg packet pack jar pouch bottle block brick tub carton bar container case tube sleeve stick'.split(' '))
+export const CONTAINERS = new Set('can tin bag box package pkg packet pack jar pouch bottle block brick tub carton bar container case tube sleeve stick'.split(' '))
 
 const NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11,
   twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, half: '1/2', third: '1/3', thirds: '1/3', quarter: '1/4', quarters: '1/4' }
 const UNICODE = { '½': '1/2', '¼': '1/4', '¾': '3/4', '⅓': '1/3', '⅔': '2/3', '⅛': '1/8', '⅜': '3/8', '⅝': '5/8', '⅞': '7/8' }
 const NUM = String.raw`(?:\d+[ -]\d+/\d+|\d+/\d+|\d*\.\d+|\d+)`
-function digits(text) {
+export function digits(text, half = false) {   // `half` keeps the word, for "2 half cups"
   return prepText(String(text)).toLowerCase()      // "T" is a tablespoon, "t" a teaspoon
     .replace(/[½¼¾⅓⅔⅛⅜⅝⅞]/g, (c, i, s) => (/\d/.test(s[i - 1] ?? '') ? ' ' : '') + UNICODE[c])
     .replace(/\bthree[ -]quarters?\b/g, '3/4').replace(/\btwo[ -]thirds?\b/g, '2/3')
+    .replace(/\bone[ -](third|quarter|half)\b/g, (m, f) => NUMBER_WORDS[f])
     .replace(/\b(\w+) and an? (half|quarter|third)\b/g, (m, a, f) => (a in NUMBER_WORDS || /^\d+$/.test(a)) ? `${NUMBER_WORDS[a] ?? a} ${NUMBER_WORDS[f]}` : m)
-    .replace(/[a-z]+/g, w => NUMBER_WORDS[w] ?? w)
+    .replace(/[a-z]+/g, w => half && w === 'half' ? w : NUMBER_WORDS[w] ?? w)
     .replace(/\s+/g, ' ')
 }
 const COMMON = [[1 / 8, '⅛'], [1 / 4, '¼'], [1 / 3, '⅓'], [3 / 8, '⅜'], [1 / 2, '½'], [2 / 3, '⅔'], [5 / 8, '⅝'], [3 / 4, '¾'], [7 / 8, '⅞']]
@@ -106,7 +107,8 @@ const unitWord = (u, q) => u == null ? '' : SHORT[u] ?? (q > 1 ? u + 's' : u)
 export const amountLabel = (q, u) => `${niceNumber(q)} ${unitWord(u, q)}`.trim()
 
 // Is the amount one plain number? Ranges, "2 8 oz", "11/2 cups", "13 cup" (a lost slash?) and spoons can be read in
-// more than one way. Such a line gets no suggestion, so it shows what the parser and the router make of it.
+// more than one way. Such a line gets no suggestion about its food. amounts.js rewrites the kinds it knows plainly first;
+// the others show what the parser and the router make of them.
 export function plainAmount(text) {
   const t = digits(text), m = new RegExp(NUM).exec(t)
   if (!m || /\bspoon(?:s|fuls?|sful)?\b/.test(t)) return !/\bspoon/.test(t)
