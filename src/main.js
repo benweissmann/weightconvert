@@ -76,7 +76,7 @@ function startModel() {
     } else if (msg.type === 'load:done') {
       setModelStatus('ready', 'Model ready')
       // answer again with the model, unless the user is already choosing between readings
-      if (input.value.trim() && !reading?.touched) runParse(input.value)
+      if (input.value.trim() && !(reading?.touched && reading.line === lineOf(input.value))) runParse(input.value)
     } else if (msg.type === 'load:error') {
       setModelStatus('failed', `Model unavailable: ${msg.error}`)
       console.warn('[model] load error:', msg.error)
@@ -97,6 +97,7 @@ let checkingTimer = null
 const parserView = result => toParserView(result, canonicalUnit)
 
 function runParse(text, speakResult = false) {
+  clearTimeout(checkingTimer)
   if (!text.trim()) {
     showState('empty')
     pendingId = null
@@ -108,7 +109,6 @@ function runParse(text, speakResult = false) {
   renderDebugDeterministic(result)
   debugPanel.hidden = false
 
-  clearTimeout(checkingTimer)
   if (modelState === 'ready') {
     if (!turn.par.shown) checkingTimer = setTimeout(showChecking, 300)
     pendingId = `${Date.now()}-${Math.random()}`
@@ -123,7 +123,7 @@ function runParse(text, speakResult = false) {
 function parserOnly({ text, result, par, speak }) {
   clearTimeout(checkingTimer)
   const s = suggest(text, result, par.shown ? par : null, null, suggestContext)
-  if (s.suggest) showReading(s.suggest, 'det', speak)
+  if (s.suggest) showReading(s.suggest, 'det', speak, text)
   else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak)
   else if (par.shown) showAnswer(result, 'det', speak)
   else showState('error', result)
@@ -139,7 +139,7 @@ function decide(turn, enc) {
   const s = suggest(text, result, d.choice === 'enc' ? enc : d.choice === 'par' ? par : null, enc, suggestContext)
   renderModelSection(null, enc, d, s.suggest)
 
-  if (s.suggest) showReading(s.suggest, s.suggest.kind === 'correction' || (d.choice === 'enc' && !d.agrees) ? 'enc' : 'det', speak)
+  if (s.suggest) showReading(s.suggest, s.suggest.kind === 'correction' || (d.choice === 'enc' && !d.agrees) ? 'enc' : 'det', speak, text)
   else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak)
   else if (d.choice === 'par' || d.agrees) showAnswer(result, 'det', speak)
   else if (d.choice === 'enc') showAnswer(plainResult(enc), 'enc', speak)
@@ -151,26 +151,48 @@ const plainResult = ({ quantity, unit, ingredient, grams }) => ({ quantity, unit
 function showAnswer(result, source, speak) {
   reading = null
   renderResult(result, source)
-  if (speak) speakText(`${speakable(result.grams)} grams${result.ingredient ? ' of ' + result.ingredient : ''}`)
+  const words = `${speakable(result.grams)} grams${result.ingredient ? ' of ' + result.ingredient : ''}`
+  announce(words)
+  if (speak) speakText(words)
+}
+
+// For screen readers: the weight is drawn large, but nothing else says that it changed.
+const statusEl = document.getElementById('status')
+function announce(words) { if (statusEl.textContent !== words) statusEl.textContent = words }
+function showMessage(html) {
+  const el = stateError.querySelector('.error-message')
+  el.innerHTML = html
+  announce(el.textContent)
 }
 
 function showChecking() {
   showState('error', null)
-  stateError.querySelector('.error-message').textContent = 'Checking…'
+  showMessage('Checking…')
 }
 
 // ─── "Did you mean": tap the word ─────────────────────────────────────────────
 // The likeliest reading is the answer. The part we are not sure of is a button in the sentence under it; tapping
 // that lists the other readings.
-let reading = null   // { suggest, source, chosen, open, touched }
+let reading = null   // { suggest, source, chosen, open, touched, line }
+// What the user already said about this line. It holds until the line itself changes, so that a trailing space or
+// the model's later answer does not undo it.
+let said = null      // { line, label } for a pick, { line, rejected: true } for "Not that"
+const lineOf = text => text.trim().replace(/\s+/g, ' ')   // case counts: T is a tablespoon
 
-function showReading(suggest, source, speak) {
-  reading = { suggest, source, chosen: 0, open: false, touched: false }
+function showReading(suggest, source, speak, text) {
+  const line = lineOf(text)
+  if (said?.line === line && said.rejected) return showRejected(suggest.phrase)
+  const picked = said?.line === line ? suggest.options.findIndex(o => o.label === said.label) : -1
+  const open = !!reading?.open && reading.line === line
+  reading = { suggest, source, chosen: Math.max(picked, 0), open, touched: open || picked >= 0, line }
   renderReading()
-  if (speak) speakText(readingAloud(suggest))
+  const words = readingAloud(suggest, reading.chosen)
+  announce(words)
+  if (speak) speakText(words)
 }
 
-function readingAloud({ kind, options: [o] }) {
+function readingAloud({ kind, options }, i = 0) {
+  const o = options[i]
   const grams = `${speakable(o.grams)} grams`
   const label = o.label.replace('×', 'times').replace(/\boz\b/g, 'ounces').replace(/\blb\b/g, 'pounds').replace(/\btbsp\b/g, 'tablespoons').replace(/\btsp\b/g, 'teaspoons').replace('–', ' to ')
   return kind === 'correction' ? `${grams} of ${label}` : `${grams}, for ${label}`
@@ -198,6 +220,7 @@ function renderReading() {
 const capitalise = s => s.charAt(0).toUpperCase() + s.slice(1)
 
 function setMenu(open) {
+  if (!reading) return
   reading.open = open
   reading.touched = true
   renderReading()
@@ -211,17 +234,25 @@ readingMenu.addEventListener('click', e => {
   if (!btn) return
   if (btn.dataset.pick != null) {
     reading.chosen = Number(btn.dataset.pick)
+    said = { line: reading.line, label: reading.suggest.options[reading.chosen].label }
+    announce(readingAloud(reading.suggest, reading.chosen))
     setMenu(false)
     return
   }
   // "Not that": say so, and select the word in the input so that typing replaces it
   const { phrase } = reading.suggest
-  const at = input.value.toLowerCase().indexOf(phrase)
-  showState('error', null)
-  stateError.querySelector('.error-message').innerHTML = `Not sure what <em>${escHtml(phrase)}</em> is`
+  said = { line: reading.line, rejected: true }
+  showRejected(phrase)
+  const text = input.value.toLowerCase(), words = phrase.split(' ')
+  const from = text.indexOf(words[0]), last = words[words.length - 1], to = text.lastIndexOf(last) + last.length
   input.focus()
-  input.setSelectionRange(at < 0 ? 0 : at, at < 0 ? input.value.length : at + phrase.length)
+  if (from >= 0 && to > from) input.setSelectionRange(from, to)
+  else input.select()
 })
+function showRejected(phrase) {
+  showState('error', null)
+  showMessage(`Not sure what <em>${escHtml(phrase)}</em> is`)
+}
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && reading?.open) setMenu(false) })
 
 function showState(name, failedResult) {
@@ -229,32 +260,32 @@ function showState(name, failedResult) {
   stateResult.hidden = name !== 'result'
   stateError.hidden  = name !== 'error'
   if (name !== 'result') reading = null
+  if (name === 'empty') announce('')
 
   // On error, show what we did find in the error state
   if (name === 'error' && !failedResult) {
-    stateError.querySelector('.error-message').innerHTML = `Couldn't parse that —<br/>try <em>1 cup flour</em>`
+    showMessage(`Couldn't parse that —<br/> try <em>1 cup flour</em>`)
   } else if (name === 'error') {
-    const el = stateError.querySelector('.error-message')
     const phrase = failedResult.debug?.ingredientPhrase
     const det = phrase ? resolveIngredient(phrase) : null
     const why = failedResult.abstain
     if (why === 'multiple-ingredients') {
-      el.innerHTML = `That looks like more than one ingredient —<br/>try one at a time`
+      showMessage(`That looks like more than one ingredient —<br/> try one at a time`)
     } else if (why === 'ambiguous-amount' || why === 'out-of-range') {
-      el.innerHTML = `Not sure about the amount —<br/>try <em>1 cup flour</em>`
+      showMessage(`Not sure about the amount —<br/> try <em>1 cup flour</em>`)
     } else if (why === 'unknown-unit') {
-      el.innerHTML = `Can't convert that unit —<br/>try cups, spoons, ounces or grams`
+      showMessage(`Can't convert that unit —<br/> try cups, spoons, ounces or grams`)
     } else if (why === 'no-quantity' || why === 'no-unit') {
-      el.innerHTML = phrase ? `How much <em>${escHtml(phrase)}</em>?<br/>try <em>1 cup ${escHtml(phrase)}</em>` : `Couldn't parse that —<br/>try <em>1 cup flour</em>`
+      showMessage(phrase ? `How much <em>${escHtml(phrase)}</em>?<br/> try <em>1 cup ${escHtml(phrase)}</em>` : `Couldn't parse that —<br/> try <em>1 cup flour</em>`)
     } else if (failedResult.grams != null && why && phrase) {
       // The parser has a guess but declined to show it (unknown or ambiguous ingredient).
-      el.innerHTML = `Not sure what <em>${escHtml(phrase)}</em> is`
+      showMessage(`Not sure what <em>${escHtml(phrase)}</em> is`)
     } else if (det?.ingredient) {
-      el.innerHTML = `Couldn't compute weight —<br/><em>${escHtml(det.ingredient.name)}</em> has no volume data`
+      showMessage(`Couldn't compute weight —<br/> <em>${escHtml(det.ingredient.name)}</em> has no volume data`)
     } else if (phrase) {
-      el.innerHTML = `Couldn't parse <em>${escHtml(phrase)}</em>`
+      showMessage(`Couldn't parse <em>${escHtml(phrase)}</em>`)
     } else {
-      el.innerHTML = `Couldn't parse that —<br/>try <em>1 cup flour</em>`
+      showMessage(`Couldn't parse that —<br/> try <em>1 cup flour</em>`)
     }
   }
 }
@@ -378,6 +409,7 @@ function renderModelSection(state, enc, d, asked) {
 // ─── Debounced input ──────────────────────────────────────────────────────────
 let debounceTimer
 input.addEventListener('input', () => {
+  if (reading?.open) { reading.open = false; renderReading() }   // the open list is about the old line
   clearTimeout(debounceTimer)
   debounceTimer = setTimeout(() => runParse(input.value, false), 150)
 })

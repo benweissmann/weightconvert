@@ -6,7 +6,7 @@ Synthetic lines for `src/suggest.js`, written in a Claude session (no recordings
 - `blind/` a second model labelled every line without seeing the writer's label (`dym-label.md`).
 - `dev.jsonl`, `test.jsonl` lines both agree on, split by brief; `disputed.jsonl` the rest. Rebuild with `node scripts/nl/dym-merge.mjs`.
 
-`dev.jsonl` is for tuning. `test.jsonl` is held out: score it, don't read it or tune on it. `data/ambiguous.json` was written before any line was opened; entries marked with `=` and a few words (sesame, sunflower, cacao, rye, maize, porridge, potato powder) were added after reading dev.
+`dev.jsonl` is for tuning. `test.jsonl` is held out: score it, don't read it or tune on it. `data/ambiguous.json` was written before any line was opened; entries marked with `=` and a few words (sesame, sunflower, cacao, rye, maize, porridge, potato powder) were added after reading dev, and coarse and flaky salt after code review. Lines that also occur in dev are left out of test.
 
     node scripts/nl/dym-eval.mjs data/dym/dev.jsonl <model dir | none> --list
 

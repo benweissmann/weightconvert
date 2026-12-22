@@ -34,6 +34,9 @@ for (const b of briefs) jsonl(`${D}/out/w-${b.id}.jsonl`).forEach((w, i) => {
   if (row) out[b.split].push({ id, input: w.input, ...row, writer: b.writer })
   else out.disputed.push({ id, input: w.input, split: b.split, writer: { kind: w.kind, readings: W }, labeller: { kind: x.kind, readings: X } })
 })
+// a line that also occurs in dev is not held out
+const inDev = new Set(out.dev.map(r => r.input.toLowerCase()))
+out.test = out.test.filter(r => !inDev.has(r.input.toLowerCase()))
 for (const k of Object.keys(out)) writeFileSync(`${D}/${k}.jsonl`, out[k].map(r => JSON.stringify(r)).join('\n') + '\n')
 const count = rs => rs.reduce((m, r) => (m[r.kind + (r.soft ? ' (soft)' : '')] = (m[r.kind + (r.soft ? ' (soft)' : '')] ?? 0) + 1, m), {})
 console.log('dev', out.dev.length, count(out.dev), '\ntest', out.test.length, count(out.test), '\ndisputed', out.disputed.length, '\n(writer / labeller)', table)

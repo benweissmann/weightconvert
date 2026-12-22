@@ -58,10 +58,12 @@ for (const line of readFileSync(file, 'utf8').split('\n').filter(Boolean)) {
     const both = row.readings.filter(w => w.both), hit = s ? both.filter(w => s.options.some(o => near(o.grams, w.grams))) : []
     bump(k, 'asked', +!!s); bump(k, 'first', +(s != null && both.some(w => near(w.grams, grams)))); bump(k, 'covered', hit.length / Math.max(1, both.length))
     bump(k, 'nothing shown', +(grams == null))
+    bump(k, 'wrong lead', +(grams != null && !row.readings.some(w => near(w.grams, grams))))
     note = !s ? 'NOT ASKED' : hit.length === both.length ? 'ok' : 'partial'
   } else {
     const ok = near(grams, row.readings[0].grams)
     bump(k, 'right', +ok); bump(k, 'right before', +near(before, row.readings[0].grams)); bump(k, 'asked', +!!s)
+    bump(k, 'broken (right before, wrong now)', +(near(before, row.readings[0].grams) && !ok))
     bump(k, 'wrong', +(grams != null && !ok)); bump(k, 'wrong before', +(before != null && !near(before, row.readings[0].grams)))
     note = ok ? (s ? 'ok asked' : 'ok') : grams == null ? 'NOTHING' : 'WRONG'
   }

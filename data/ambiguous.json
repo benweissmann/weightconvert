@@ -1,5 +1,5 @@
 [
- {"terms":["kosher salt","kosher","coarse salt","coarse kosher salt","flaky salt"],"options":[{"ingredient":"Salt (Kosher, Diamond Crystal)","label":"Diamond Crystal"},{"ingredient":"Salt (Kosher, Morton's)","label":"Morton's"}]},
+ {"terms":["kosher salt","kosher","coarse salt","coarse kosher salt","flaky salt","flaky sea salt","coarse sea salt"],"options":[{"ingredient":"Salt (Kosher, Diamond Crystal)","label":"Diamond Crystal"},{"ingredient":"Salt (Kosher, Morton's)","label":"Morton's"}]},
  {"terms":["coconut"],"options":[{"ingredient":"Coconut (sweetened, shredded)","label":"sweetened, shredded"},{"ingredient":"Coconut (unsweetened, shredded)","label":"unsweetened, shredded"},{"ingredient":"Coconut (unsweetened, large flakes)","label":"unsweetened, large flakes"},{"ingredient":"Coconut (unsweetened, desiccated)","label":"desiccated"},{"ingredient":"Coconut (toasted)","label":"toasted"},{"ingredient":"Coconut Flour","label":"coconut flour"}]},
  {"terms":["shredded coconut","grated coconut"],"options":[{"ingredient":"Coconut (sweetened, shredded)","label":"sweetened, shredded"},{"ingredient":"Coconut (unsweetened, shredded)","label":"unsweetened, shredded"}]},
  {"terms":["dried coconut"],"options":[{"ingredient":"Coconut (sweetened, shredded)","label":"sweetened, shredded"},{"ingredient":"Coconut (unsweetened, shredded)","label":"unsweetened, shredded"},{"ingredient":"Coconut (unsweetened, desiccated)","label":"desiccated"},{"ingredient":"Coconut (unsweetened, large flakes)","label":"unsweetened, large flakes"}]},
@@ -29,7 +29,8 @@
  {"terms":["=apple"],"options":[{"ingredient":"Apples (peeled, sliced)","label":"fresh, sliced"},{"ingredient":"Applesauce","label":"applesauce"},{"ingredient":"Apples (dried, diced)","label":"dried"}]},
  {"terms":["=pumpkin"],"options":[{"ingredient":"Pumpkin purée","label":"purée"},{"ingredient":"Pumpkin seeds","label":"seeds"}]},
  {"terms":["=marshmallow"],"options":[{"ingredient":"Marshmallows (mini)","label":"mini marshmallows"},{"ingredient":"Marshmallow Fluff®","label":"fluff"}]},
- {"terms":["=potato","potato powder"],"options":[{"ingredient":"Potato Flour","label":"flour"},{"ingredient":"Potato starch","label":"starch"},{"ingredient":"Dried potato flakes (instant mashed potatoes)","label":"flakes"}]},
+ {"terms":["=potato"],"options":[{"ingredient":"Mashed potatoes","label":"mashed"},{"ingredient":"Dried potato flakes (instant mashed potatoes)","label":"flakes"},{"ingredient":"Potato Flour","label":"flour"}]},
+ {"terms":["potato powder"],"options":[{"ingredient":"Potato Flour","label":"flour"},{"ingredient":"Potato starch","label":"starch"},{"ingredient":"Dried potato flakes (instant mashed potatoes)","label":"flakes"}]},
  {"terms":["cacao"],"options":[{"ingredient":"Cocoa (unsweetened)","label":"cocoa powder"},{"ingredient":"Cacao nibs","label":"nibs"}]},
  {"terms":["rye"],"options":[{"ingredient":"Medium Rye Flour","label":"flour"},{"ingredient":"Rye flakes","label":"flakes"},{"ingredient":"Rye Chops","label":"chops"}]},
  {"terms":["maize"],"options":[{"ingredient":"Corn (fresh or frozen)","label":"kernels"},{"ingredient":"Cornmeal (yellow, Quaker)","label":"cornmeal"},{"ingredient":"Corn Flour (whole grain)","label":"corn flour"}]},

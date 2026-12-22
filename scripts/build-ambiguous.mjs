@@ -15,7 +15,7 @@ const SHREDDED = ['Coconut (sweetened, shredded)|sweetened, shredded', 'Coconut 
 const DRY_MILK = ["Dried milk (Baker's Special Dry Milk)|baker's dry milk", 'Dried nonfat milk (powdered)|nonfat', 'Dried nonfat milk (instant)|instant nonfat', 'Dried whole milk (powdered)|whole']
 const BLOCK_CHOC = ['Chocolate (chopped)|chopped', 'Chocolate Chips|chips', 'Chocolate Chunks|chunks']
 const T = [
-  ['kosher salt, kosher, coarse salt, coarse kosher salt, flaky salt', 'Salt (Kosher, Diamond Crystal)|Diamond Crystal', "Salt (Kosher, Morton's)|Morton's"],
+  ['kosher salt, kosher, coarse salt, coarse kosher salt, flaky salt, flaky sea salt, coarse sea salt', 'Salt (Kosher, Diamond Crystal)|Diamond Crystal', "Salt (Kosher, Morton's)|Morton's"],
   ['coconut', ...SHREDDED, 'Coconut (unsweetened, large flakes)|unsweetened, large flakes', 'Coconut (unsweetened, desiccated)|desiccated', 'Coconut (toasted)|toasted', 'Coconut Flour|coconut flour'],
   ['shredded coconut, grated coconut', ...SHREDDED],
   ['dried coconut', ...SHREDDED, 'Coconut (unsweetened, desiccated)|desiccated', 'Coconut (unsweetened, large flakes)|unsweetened, large flakes'],
@@ -46,7 +46,8 @@ const T = [
   ['=apple', 'Apples (peeled, sliced)|fresh, sliced', 'Applesauce|applesauce', 'Apples (dried, diced)|dried'],
   ['=pumpkin', 'Pumpkin purée|purée', 'Pumpkin seeds|seeds'],
   ['=marshmallow', 'Marshmallows (mini)|mini marshmallows', 'Marshmallow Fluff®|fluff'],
-  ['=potato, potato powder', 'Potato Flour|flour', 'Potato starch|starch', 'Dried potato flakes (instant mashed potatoes)|flakes'],
+  ['=potato', 'Mashed potatoes|mashed', 'Dried potato flakes (instant mashed potatoes)|flakes', 'Potato Flour|flour'],
+  ['potato powder', 'Potato Flour|flour', 'Potato starch|starch', 'Dried potato flakes (instant mashed potatoes)|flakes'],
   ['cacao', 'Cocoa (unsweetened)|cocoa powder', 'Cacao nibs|nibs'],
   ['rye', 'Medium Rye Flour|flour', 'Rye flakes|flakes', 'Rye Chops|chops'],
   ['maize', 'Corn (fresh or frozen)|kernels', 'Cornmeal (yellow, Quaker)|cornmeal', 'Corn Flour (whole grain)|corn flour'],

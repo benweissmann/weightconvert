@@ -62,7 +62,10 @@ test('ambiguous amounts', () => {
   assert.deepEqual(grams(ask('2 8 oz cream cheese')), [454, 227])
   assert.equal(ask('2 8 oz cream cheese').suggest.options[0].label, '2 × 8 oz')
   assert.deepEqual(grams(ask('11/2 cups flour')), [180, 660])          // 1 1/2 with the space lost
-  assert.deepEqual(grams(ask('1 1 2 cups flour')), [180])
+  assert.deepEqual(grams(ask('1 1 2 cups flour')), [180, 240])
+  assert.deepEqual(grams(ask('1-2 T butter')), [21, 14, 28])           // T is a tablespoon
+  assert.deepEqual(grams(ask('12 2 oz chocolate')), [680, 57])
+  assert.equal(grams(ask('1 3 cups milk')).length, 2)                  // never a single reading with no way out
   assert.deepEqual(grams(ask('2 or 3 cups milk')).length, 3)
   assert.deepEqual(ask('2 spoons of honey').suggest.options.map(o => o.unit), ['tablespoon', 'teaspoon'])
   assert.deepEqual(grams(ask('13 cup sugar'))[0], 66)
@@ -73,6 +76,29 @@ test('plain amounts are left alone', () => {
 })
 
 const enc = (label, p) => ({ ingredient: label, shown: true, p: [p, 1, 1], topIngredients: [{ label, p }], quantity: 1, unit: 'cup' })
+test('several measures on a line are the parser\'s business', () => {
+  for (const line of ['2 cups flour plus 1-2 tbsp for dusting', '1/2 cup plus 1 or 2 tablespoons water', '1 lb 8 to 10 oz flour', '1 cup butter (1-2 sticks)', '1 stick plus 1 to 2 tbsp butter',
+    '2 1 lb boxes powdered sugar', '2 8 oz containers sour cream', '1 2 oz chocolate']) {
+    const r = ask(line)
+    assert.equal(r.suggest, null, line); assert.equal(r.settled, null, line)
+  }
+})
+test('a row that does not fit what was said is not settled on', () => {
+  for (const line of ['1 cup cooked carrots', '1 cup whole strawberries', '1 cup coconut, not sweetened']) { const r = ask(line); assert.equal(r.suggest, null, line); assert.equal(r.settled, null, line) }
+})
+test('what the line rules out is not offered', () => {
+  assert.equal(ask('1 cup coconut, not sweetened', enc('Coconut (sweetened, shredded)', 0.6)).suggest, null)
+})
+test('proper words for other foods are not slips', () => {
+  for (const [line, label] of [['1 cup blackberries', 'Blueberries (fresh or frozen)'], ['1 cup peanut brittle', 'Peanut butter'], ['1 cup diced potato', 'Mashed potatoes'], ['1 tsp celery salt', 'Celery (diced)'], ['1 cup smoked almonds', 'Almonds (sliced)']]) {
+    assert.equal(ask(line, enc(label, 0.9)).suggest, null, line)
+  }
+})
+test('coarse salt is a question even when the model answers table salt', () => {
+  const e = { ...enc('Salt (table)', 0.99), quantity: 1, unit: 'tablespoon', grams: 18 }
+  assert.deepEqual(suggest('1 tbsp coarse salt', parse('1 tbsp coarse salt'), e, e, ctx).suggest.options.map(o => Math.round(o.grams)), [8, 16])
+})
+
 test('corrections', () => {
   for (const [line, ingredient, word, model] of [
     ['1 cup shugar', 'Sugar (granulated white)', 'sugar', enc('Sugar (granulated white)', 0.98)],
