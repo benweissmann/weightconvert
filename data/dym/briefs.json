@@ -1,0 +1,62 @@
+[
+ {
+  "id": "00",
+  "split": "dev",
+  "writer": "opus",
+  "persona": "typed quickly on a phone while cooking: thumbs slipping, autocorrect, missing letters, no punctuation"
+ },
+ {
+  "id": "01",
+  "split": "test",
+  "writer": "fable",
+  "persona": "dictated to a phone: speech-recognition mistakes, homophones, hesitations, amounts as words"
+ },
+ {
+  "id": "02",
+  "split": "dev",
+  "writer": "sonnet",
+  "persona": "a home baker who knows recipes but not the exact product names, and uses short everyday words"
+ },
+ {
+  "id": "03",
+  "split": "test",
+  "writer": "opus",
+  "persona": "lines pasted or copied from recipe cards, blogs and scans: broken fractions, lost spaces, stray characters, clipped words"
+ },
+ {
+  "id": "04",
+  "split": "dev",
+  "writer": "fable",
+  "persona": "a beginner who is unsure what things are called and describes or half-remembers them"
+ },
+ {
+  "id": "05",
+  "split": "test",
+  "writer": "fable",
+  "persona": "an experienced baker using shorthand, trade names and abbreviations"
+ },
+ {
+  "id": "06",
+  "split": "dev",
+  "writer": "sonnet",
+  "persona": "someone typing on a laptop, fast and careless, with transposed and doubled letters"
+ },
+ {
+  "id": "07",
+  "split": "test",
+  "writer": "opus",
+  "persona": "dictated in a noisy kitchen by different family members, some with an accent the recogniser struggles with"
+ },
+ {
+  "id": "08",
+  "split": "dev",
+  "writer": "opus",
+  "persona": "bakers from the UK, Australia, India and Latin America using their own words and spellings for US ingredients"
+ },
+ {
+  "id": "09",
+  "split": "test",
+  "writer": "fable",
+  "persona": "an older cook working from handwritten family recipes with vague names"
+ }
+]

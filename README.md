@@ -1,6 +1,6 @@
 # WeightConvert
 
-Converts ingredient quantities to grams, typed or spoken. A fast rule-based parser and an in-browser fine-tuned encoder (ettin-32m, 45 MB, ONNX on WASM) both read the input; a learned router picks one, or asks "did you mean" when neither is likely right.
+Converts ingredient quantities to grams, typed or spoken. A fast rule-based parser and an in-browser fine-tuned encoder (ettin-32m, 45 MB, ONNX on WASM) both read the input; a learned router picks one, or neither. When a word is ambiguous ("kosher salt") or very likely a slip ("shugar"), the app shows the likeliest weight and underlines the unsure word; tapping it lists the other readings (`src/suggest.js`).
 
 Weight data sourced from: https://www.kingarthurbaking.com/learn/ingredient-weight-chart
 
@@ -41,6 +41,9 @@ Run `pnpm eval` to score the deterministic parser against `data/eval.jsonl`. `pn
 | Assemble splits | `node scripts/nl/assemble.mjs` | `data/nl/{train,calib,test}-synth.jsonl` |
 | Train on a GPU (AWS) | see [infra/RUNBOOK.md](infra/RUNBOOK.md) | `train/runs/<run>/` |
 | Shrink for the browser | `python train/shrink_onnx.py model.onnx model.small.onnx` | int8 embeddings + fp16 weights |
+| Ambiguous food words | `node scripts/build-ambiguous.mjs` | `data/ambiguous.json` |
+| Score "did you mean" | `node scripts/nl/dym-eval.mjs data/dym/dev.jsonl <model dir>` | see `data/dym/README.md` |
+| Fit the correction weights | `python3 scripts/nl/dym-fit.py ...` | `src/suggest-model.json` |
 | Fit the router | `python train/router.py ...` | `src/router-model.json` |
 | Score the whole app | `node scripts/nl/app-preds.mjs <labels> <model dir>` then `npm run eval:nl -- <labels> --preds ...` | |
 

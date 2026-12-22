@@ -1,5 +1,5 @@
 // Learned router (train/router.py): decide whether to show the encoder's answer,
-// the parser's answer, or ask "did you mean ...?". The weights live in
+// the parser's answer, or neither ('ask'; see suggest.js). The weights live in
 // router-model.json and must be refit whenever the parser or the encoder changes.
 import model from './router-model.json' with { type: 'json' }
 import { gramsEachFor } from './sizes.js'
@@ -118,27 +118,5 @@ export function sameAnswer(enc, par) {
   return Math.round(enc.grams * 10) === Math.round(par.grams * 10)
 }
 
-// ─── "Did you mean" ──────────────────────────────────────────────────────────
-const MIN_SUGGESTION_P = 0.15
-
 // The model is sure there is no known ingredient here (its top label is "none").
 export const notFood = enc => !enc.shown && enc.topIngredients.every(x => x.p < 0.05) && enc.p[0] >= 0.9
-
-// Up to three options: the parser's answer when it is plausible (the router gives
-// it at least even odds, or the model also considers that ingredient), then the
-// model's likely ingredients at its amount. Unlikely options are left out, so
-// nonsense input ("a pinch of love") gets "couldn't parse" instead.
-export function suggestions(enc, par, d, byName, unitsByCanonical, text = '') {
-  const out = []
-  const add = (o) => { if (o.grams != null && !out.some(x => x.ingredient === o.ingredient)) out.push(o) }
-  const modelAgrees = enc.topIngredients.some(x => x.label === par.ingredient && x.p >= 0.05)
-  if (par.shown && par.ingredient && !notFood(enc) && (d.pPar >= 0.5 || modelAgrees)) add({ ...par })
-  if (enc.quantity != null) {
-    for (const { label, p } of enc.topIngredients) {
-      if (p < MIN_SUGGESTION_P) continue
-      add({ ingredient: label, quantity: enc.quantity, unit: enc.unit,
-            grams: gramsFor(byName.get(label), enc.quantity, enc.unit, unitsByCanonical, text) })
-    }
-  }
-  return out.slice(0, 3)
-}

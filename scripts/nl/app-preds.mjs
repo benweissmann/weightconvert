@@ -9,7 +9,8 @@ import * as ort from 'onnxruntime-node'
 import { Tokenizer } from '@huggingface/tokenizers'
 import { ROOT, ingredients, units, aliases } from './label.mjs'
 import { Encoder } from '../../src/encoder.js'
-import { route, gramsFor, unitTable, suggestions, parserView } from '../../src/router.js'
+import { route, gramsFor, unitTable, parserView } from '../../src/router.js'
+import { suggest, spellingIndex } from '../../src/suggest.js'
 
 const args = process.argv.slice(2)
 const pipeline = args.includes('--pipeline') ? args[args.indexOf('--pipeline') + 1] : ROOT + '/src/pipeline-a.js'
@@ -22,6 +23,7 @@ const encoder = new Encoder(ort, await ort.InferenceSession.create(modelFile),
   new Tokenizer(read('tokenizer.json'), read('tokenizer_config.json')), read('labels.json'))
 const unitsBy = unitTable(units)
 const byName = new Map(ingredients.map(i => [i.name, i]))
+const ctx = { byName, units, unitsByCanonical: unitsBy, index: spellingIndex(ingredients, aliases) }
 const canon = new Map(Object.entries(units.lookup).map(([k, u]) => [k, u.canonical]))
 
 for (const line of readFileSync(labelsPath, 'utf8').split('\n').filter(Boolean)) {
@@ -32,7 +34,7 @@ for (const line of readFileSync(labelsPath, 'utf8').split('\n').filter(Boolean))
   enc.grams = gramsFor(byName.get(enc.ingredient), enc.quantity, enc.unit, unitsBy, row.input)
   const d = route(row.input, enc, par)
   const pick = d.choice === 'enc' ? enc : d.choice === 'par' ? par : null
-  const options = d.choice === 'ask' ? suggestions(enc, par, d, byName, unitsBy, row.input).map(o => o.grams) : undefined
+  const options = suggest(row.input, r, pick, enc, ctx).suggest?.options.map(o => o.grams)
   console.log(JSON.stringify({ id: row.id, input: row.input, ingredient: pick?.ingredient ?? null, quantity: pick?.quantity ?? null,
     unit: pick?.unit ?? null, shown: pick != null, source: d.choice, options, conf: Number(d.prob.toFixed(5)) }))
 }
