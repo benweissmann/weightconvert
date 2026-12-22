@@ -26,7 +26,7 @@ const SURE = 0.9            // the model's probability for its ingredient
 const MAX_GRAMS = 20000     // a correction to more than this rests on a misread amount
 
 const NOISE = new Set(('a an the of some about around roughly like maybe please thanks um uh er hmm so just say worth that this ' +
-  'my your i need want got have with for in into stuff kind sort type any other plain regular').split(' '))
+  'my your i need needs want got have with for in into stuff kind sort type any other plain regular recipe says calls add use using').split(' '))
 const wordsOf = s => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[®™]/g, '')
   .split(/[^a-z0-9'&-]+/).filter(Boolean)
 const singular = w => w.length <= 3 ? w : w.endsWith('ies') ? w.slice(0, -3) + 'y'
@@ -82,8 +82,11 @@ export function ambiguousFor(phrase, text = phrase) {
 // "coconut, not sweetened" rules a reading out, and we do not work out which
 const NEGATED = /\b(?:not(?! sure)|no|without|except|isn't)\b/i
 const CONTAINERS = new Set('can tin bag box package pkg packet pack jar bottle block brick tub carton bar container case tube sleeve stick'.split(' '))
+const SCOOPS = new Set('scoop measure serving portion batch bowl cup'.split(' '))
+const isContainer = w => [w, w.replace(/s$/, ''), w.replace(/es$/, '')].some(x => CONTAINERS.has(x))
 const NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11,
-  twelve: 12, fourteen: 14, fifteen: 15, sixteen: 16, half: '1/2', third: '1/3', thirds: '1/3', quarter: '1/4', quarters: '1/4' }
+  twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, half: '1/2', third: '1/3', thirds: '1/3', quarter: '1/4', quarters: '1/4' }
+const BIG_NUMBER = /\b(?:twenty|thirty|fou?rty|fifty|sixty|seventy|eighty|ninety|hundred|thousand)\b/i
 const UNICODE = { '½': '1/2', '¼': '1/4', '¾': '3/4', '⅓': '1/3', '⅔': '2/3', '⅛': '1/8', '⅜': '3/8', '⅝': '5/8', '⅞': '7/8' }
 const NUM = String.raw`(?:\d+[ -]\d+/\d+|\d+/\d+|\d*\.\d+|\d+)`
 const FRACTION_TAIL = String.raw`(?:1/2|1/3|2/3|1/4|3/4|1/8|3/8|5/8|7/8)`
@@ -94,6 +97,7 @@ const value = s => {
 function digits(text) {
   return prepText(String(text)).toLowerCase()      // "T" is a tablespoon, "t" a teaspoon
     .replace(/[½¼¾⅓⅔⅛⅜⅝⅞]/g, (c, i, s) => (/\d/.test(s[i - 1] ?? '') ? ' ' : '') + UNICODE[c])
+    .replace(/\bone[ -](?=(half|third|quarter)\b)/g, '')
     .replace(/\bthree[ -]quarters?\b/g, '3/4').replace(/\btwo[ -]thirds?\b/g, '2/3')
     .replace(/\b(\w+) and an? (half|quarter|third)\b/g, (m, a, f) => (a in NUMBER_WORDS || /^\d+$/.test(a)) ? `${NUMBER_WORDS[a] ?? a} ${NUMBER_WORDS[f]}` : m)
     .replace(/[a-z]+/g, w => NUMBER_WORDS[w] ?? w)
@@ -112,7 +116,8 @@ export const amountLabel = (q, u) => `${niceNumber(q)} ${unitWord(u, q)}`.trim()
 
 // Possible readings [{ quantity, unit, label }] of the amount, most likely first, or null when there is only one.
 export function amountReadings(text, units) {
-  const t = digits(text)
+  if (BIG_NUMBER.test(text)) return null       // "twenty five grams" is one number, which the parser reads
+  let t = digits(text)
   const unitAt = s => {
     const m = /^\s*-?\s*(fl(?:uid)?\.? ?oz\.?|fluid ounces?|[a-z]+)\b/.exec(s)
     const u = m && (units.lookup[m[1]] ?? units.lookup[m[1].replace(/\.$/, '')] ?? units.lookup[m[1].replace(/s$/, '')])
@@ -132,7 +137,25 @@ export function amountReadings(text, units) {
     const m = new RegExp(pattern).exec(t)
     return m && !/\d/.test(t.slice(0, m.index)) && !/\d/.test(t.slice(m.index + m[0].length)) ? { m, after: t.slice(m.index + m[0].length) } : null
   }
+  // "2 1-cup scoops", "a 12 cup bag": the measure is the size of a thing, and the parser multiplies those
+  const sizeOf = (u, after) => {
+    const next = wordsOf(after.slice(after.indexOf(u.word) + u.word.length))[0] ?? ''
+    return isContainer(next) || SCOOPS.has(next.replace(/s$/, '')) ? next : null
+  }
+  // A slash can only get lost in typing: "fourteen tablespoons" is fourteen.
+  const typed = n => new RegExp(`(?<!\\d)${n}(?!\\d)`).test(text)
+  const isWeight = u => u.massG || u.canonical === 'fluid_ounce' || u.canonical === 'milliliter'
   let f
+
+  // "2-8 oz packages": two packages of 8 oz, though "a 2-3 lb bag" is a range
+  f = find(`(\\d+) ?[-–—] ?(${NUM})`)
+  if (f) {
+    const a = Number(f.m[1]), b = value(f.m[2]), u = unitAt(f.after), box = u && isWeight(u) && sizeOf(u, f.after)
+    if (box && a <= 24 && b >= 1 && (a === 1 || box.endsWith('s'))) {
+      const c = u.canonical
+      return read([[a * b, `${a} × ${amountLabel(b, c)}`], ...(a < b ? [[(a + b) / 2, `${a}–${niceNumber(b)} ${unitWord(c, b)}`]] : []), [b]], c, true)
+    }
+  }
 
   // "2 or 3 cups", "1-2 tbsp": the app answers with the middle; both ends are offered
   f = find(`(${NUM}) ?(?:-|–|—|to|or) ?(${NUM})`)
@@ -154,11 +177,22 @@ export function amountReadings(text, units) {
     return u ? read([[Number(whole) + value(rest)], [value(whole + rest), `${whole}${rest} ${unitWord(u.canonical, 2)}`]], u.canonical, true) : null
   }
 
-  // "13 cup": a lost slash, given away by the singular unit
-  f = find('(12|13|14|18|23|34)')
+  // "13 cup": a lost slash, given away by the singular unit. Twelve cups and any number of teaspoons are amounts
+  // in their own right, so there the line is taken at its word first (and nobody measures ⅓ tablespoon).
+  const SLASHLESS = '(12|13|14|18|23|34)'
+  f = find(SLASHLESS)
   if (f) {
     const u = unitAt(f.after), [n, d] = f.m[1]
-    return u && /^(cup|teaspoon|tablespoon)$/.test(u.word) ? read([[n / d], [Number(n + d)]], u.canonical, true) : null
+    if (!u || !/^(cup|teaspoon)$/.test(u.word) || !typed(f.m[1]) || sizeOf(u, f.after)) return null
+    const slip = u.word === 'cup' && f.m[1] !== '12'
+    return read(slip ? [[n / d], [Number(n + d)]] : [[Number(n + d)], [n / d]], u.canonical, slip)
+  }
+
+  // "2 12 cups": 2 1/2 with the slash lost
+  f = find(`(\\d) ${SLASHLESS}`)
+  if (f) {
+    const u = unitAt(f.after), [n, d] = f.m[2]
+    if (u && !isWeight(u) && typed(f.m[2])) return sizeOf(u, f.after) ? null : read([[Number(f.m[1]) + n / d], [Number(n + d)]], u.canonical)
   }
 
   // "1 1 2 cups": 1 1/2 dictated number by number
@@ -174,16 +208,18 @@ export function amountReadings(text, units) {
     const a = Number(f.m[1]), b = value(f.m[2]), u = unitAt(f.after)
     if (!u) return null
     const c = u.canonical
+    if (!isWeight(u) && sizeOf(u, f.after)) return null
     // "2 half cups" (said as such, not "two and a half"): two halves, or two and a half
     if (/^\d+\/\d+$/.test(f.m[2])) {
       const said = /\b(?:\d+|one|two|three|four|five|six)\s+(?:half|quarter|third|two[ -]thirds?|three[ -]quarters?)\b/i.test(text)
       return said && a > 1 ? read([[a * b, `${a} × ${amountLabel(b, c)}`], [a + b]], c) : null
     }
-    if (u.massG || c === 'fluid_ounce' || c === 'milliliter') {
+    if (isWeight(u)) {
       // "one 14 oz can", "two 8 oz packages": the parser reads these
-      if (a === 1 || wordsOf(t).some(w => CONTAINERS.has(w) || CONTAINERS.has(w.replace(/(?:es|s)$/, '')))) return null
+      if (a === 1 || wordsOf(t).some(isContainer)) return null
       return a <= 24 && b >= 1 ? read([[a * b, `${a} × ${amountLabel(b, c)}`], [b]], c) : null
     }
+    if (b === 1) return read([[a, `${a} × ${amountLabel(1, c)}`], [1]], c)
     // a third of a cup is common, a third of a tablespoon is not; "2 3 cups" is more often two to three
     const fraction = Number.isInteger(b) && a < b && [2, 3, 4, 8].includes(b) && (c !== 'tablespoon' || b === 2)
     const range = b > a && b - a <= 1
@@ -193,6 +229,8 @@ export function amountReadings(text, units) {
   }
 
   // "2 spoons of honey"
+  t = t.replace(/\b1\/2 an? (?=(?:\w+ )?spoon)/, '1/2 ')
+  if (!/\d/.test(t)) t = t.replace(/\ban? (?=(?:\w+ )?spoon)/, '1 ')
   f = find(`(${NUM})\\s+(?:big |small |heaped |heaping |level )?(?:spoons?|spoonfuls?|spoonsful)\\b`)
   if (f) return ['tablespoon', 'teaspoon'].map(unit => ({ quantity: value(f.m[1]), unit, label: amountLabel(value(f.m[1]), unit), corrects: false }))
   return null
@@ -253,6 +291,8 @@ export function spellingIndex(ingredients, aliases) {
   const uses = new Map()
   for (const a of Object.keys(aliases)) for (const w of new Set(wordsOf(a))) uses.set(w, (uses.get(w) ?? 0) + 1)
   for (const i of ingredients) for (const w of wordsOf(i.name)) uses.set(w, 99)
+  const own = new Set(ingredients.flatMap(i => wordsOf(i.name)).map(singular))
+  out.own = w => own.has(w)                // a word of one of our names
   out.known = w => uses.get(w) >= 4
   for (const [w, n] of [...uses]) uses.set(singular(w), Math.max(n, uses.get(singular(w)) ?? 0))
   out.clean = ({ text, ingredient }) => wordsOf(text).every(w => uses.get(w) >= 4 || uses.get(singular(w)) >= 4) ? text.split(/ ?\(/)[0].toLowerCase() : ingredient.split(/ ?[(;,]/)[0].toLowerCase()
@@ -311,15 +351,24 @@ export const likely = (c, hasModel) => correctionProb(c, hasModel) >= (hasModel 
 // Does the line hold a proper word that the entry does not account for? "celery salt" is not celery, "smoked
 // almonds" are not sliced almonds, and "blackberries" is not a slip for blueberries.
 function namesAnother(phrase, c, index) {
-  const has = wordsOf(`${c.text} ${c.ingredient}`).map(singular), whole = formOf(c.text).sound
+  const has = wordsOf(`${c.text} ${c.ingredient}`).map(singular), entry = formOf(c.text), split = wordsOf(phrase).length > entry.words.length
   return wordsOf(phrase).some(word => {
     const w = singular(word)
     if (NOISE.has(word) || has.includes(w)) return false
     if (OTHER_FOODS.has(word) || OTHER_FOODS.has(w)) return true
     if (DESCRIPTORS.has(word)) return true
     // a real word can still be what was heard ("all purpose flower"), or a piece of it ("semi leena")
-    return index.known(w) && !(sound(w).length > 2 && whole.includes(sound(w))) && !has.some(h => Math.max(similar(w, h), similar(sound(w), sound(h))) >= 0.7)
+    if (!index.known(w) || (split && sound(w).length > 2 && entry.sound.includes(sound(w)))) return false
+    return index.own(w) || !has.some(h => Math.max(similar(w, h), similar(sound(w), sound(h))) >= 0.7)
   })
+}
+
+// A correction corrects something: a word of the line that the entry spells otherwise. "hershey's cocoa" only says
+// more than "cocoa", and "garbanzos" only says less than "garbanzo flour".
+const bare = w => singular(w.replace(/[^a-z]/g, ''))
+function respells(phrase, fixed) {
+  const said = wordsOf(phrase).filter(w => !NOISE.has(w)).map(bare), entry = wordsOf(fixed).map(bare)
+  return said.some(w => !entry.includes(w)) && entry.some(w => !said.includes(w))
 }
 
 // A slip changes letters; when much more than that differs, the line said something the corrected word does not
@@ -352,9 +401,12 @@ export function suggest(text, result, shown, enc, ctx) {
     if (ingredient) {
       const options = readings.map(r => ({ ingredient, quantity: r.quantity, unit: r.unit, grams: grams(ingredient, r.quantity, r.unit), label: r.label }))
         .filter(o => o.grams != null).map(o => ({ ...o, also: [] }))
-      // An answer the parser gave must be among the options, unless it took a typing slip at its word.
-      const keeps = !shown || readings[0].corrects || options.some(o => differ(o.grams, shown.grams) <= SAME)
-      if (keeps && options.length > 1 && worthAsking(options)) return { suggest: { kind: 'amount', phrase: phrase || ingredient.toLowerCase(), options }, settled: null }
+      // The parser's answer must be among the options and leads them, unless it took a typing slip at its word.
+      // The model does not know about readings, so its answer does not count here.
+      const parsed = shown && shown !== enc && !readings[0].corrects ? shown : null
+      const at = parsed ? options.findIndex(o => differ(o.grams, parsed.grams) <= SAME) : 0
+      if (at > 0) options.unshift(...options.splice(at, 1))
+      if (at >= 0 && options.length > 1 && worthAsking(options)) return { suggest: { kind: 'amount', phrase: phrase.replace(/^([a-z]+) (?:of )?(?=\S)/, (m, w) => isContainer(w) ? '' : m) || ingredient.toLowerCase(), options }, settled: null }
     }
   }
 
@@ -403,10 +455,11 @@ export function suggest(text, result, shown, enc, ctx) {
     return literal ? { suggest: null, settled: { ingredient: result.ingredient, quantity: result.quantity, unit: canonical(result.unit), grams: result.grams, also: [] } } : none
   }
   if (fromModel && c.spelling === 1) return none
-  if (!respelt && NEGATED.test(text)) return none
-  if (!respelt && namesAnother(foodWords(text, ctx.units), c, ctx.index)) return none
-  if (respelt ? c.ingredient !== shown.ingredient : !likely(c, !!enc)) return none
+  const line = foodWords(text, ctx.units)
   const fixed = ctx.index.clean(c)
+  if (!respells(line, fixed) || !respells(line, c.text)) return none
+  if ((!respelt || fromModel) && (NEGATED.test(text) || namesAnother(line, c, ctx.index))) return none
+  if (respelt ? c.ingredient !== shown.ingredient : !likely(c, !!enc)) return none
   const again = sameWords(fixed, foodWords(text, ctx.units)) && ambiguousFor(fixed, `${fixed} ${text}`)
   if (again) { const r = ask(again, fixed); if (r?.suggest) return r }
   const g = respelt ? shown.grams : grams(c.ingredient, quantity, unit)

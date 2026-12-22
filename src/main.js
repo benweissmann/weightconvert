@@ -69,21 +69,27 @@ function startModel() {
   worker.onerror = (e) => {
     console.error('[main] worker error:', e.message)
     setModelStatus('failed', 'Model unavailable')
+    if (pendingId) { pendingId = null; parserOnly(pendingTurn) }
   }
   worker.onmessage = ({ data: msg }) => {
     if (msg.type === 'load:progress') {
       slmStatus.title = `Model: downloading ${Math.round(msg.progress * 100)}%`
     } else if (msg.type === 'load:done') {
       setModelStatus('ready', 'Model ready')
-      // answer again with the model, unless the user is already choosing between readings
-      if (input.value.trim() && !(reading?.touched && reading.line === lineOf(input.value))) runParse(input.value)
+      // Answer again with the model, unless the user is already choosing between readings or was told the answer
+      // aloud: what was heard and what is on screen stay the same. A dictated line without an answer still gets one.
+      const line = lineOf(input.value)
+      if (line && !(reading?.touched && reading.line === line) && dictated?.line !== line) runParse(input.value)
+      else if (line && dictated?.line === line && !dictated.answered) runParse(input.value, true)
     } else if (msg.type === 'load:error') {
       setModelStatus('failed', `Model unavailable: ${msg.error}`)
       console.warn('[model] load error:', msg.error)
     } else if (msg.type === 'parse:result' && msg.id === pendingId) {
+      pendingId = null
       decide(pendingTurn, msg.result)
     } else if (msg.type === 'parse:error' && msg.id === pendingId) {
       console.warn('[model] parse error:', msg.error)
+      pendingId = null
       parserOnly(pendingTurn)
     }
   }
@@ -93,16 +99,19 @@ function startModel() {
 // ─── Parse, route & render ────────────────────────────────────────────────────
 let lastGrams = null
 let checkingTimer = null
+let dictated = null    // { line, answered } of the last dictated line, while it is still the line
 
 const parserView = result => toParserView(result, canonicalUnit)
 
 function runParse(text, speakResult = false) {
+  clearTimeout(debounceTimer)      // typing just before dictating must not run the line again, silently
   clearTimeout(checkingTimer)
   if (!text.trim()) {
     showState('empty')
     pendingId = null
     return
   }
+  dictated = speakResult ? { line: lineOf(text), answered: false } : dictated?.line === lineOf(text) ? dictated : null
   const result = parse(text)
   const turn = { text, result, par: parserView(result), speak: speakResult }
 
@@ -124,8 +133,8 @@ function parserOnly({ text, result, par, speak }) {
   clearTimeout(checkingTimer)
   const s = suggest(text, result, par.shown ? par : null, null, suggestContext)
   if (s.suggest) showReading(s.suggest, 'det', speak, text)
-  else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak)
-  else if (par.shown) showAnswer(result, 'det', speak)
+  else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak, text)
+  else if (par.shown) showAnswer(result, 'det', speak, text)
   else showState('error', result)
 }
 
@@ -140,20 +149,25 @@ function decide(turn, enc) {
   renderModelSection(null, enc, d, s.suggest)
 
   if (s.suggest) showReading(s.suggest, s.suggest.kind === 'correction' || (d.choice === 'enc' && !d.agrees) ? 'enc' : 'det', speak, text)
-  else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak)
-  else if (d.choice === 'par' || d.agrees) showAnswer(result, 'det', speak)
-  else if (d.choice === 'enc') showAnswer(plainResult(enc), 'enc', speak)
+  else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak, text)
+  else if (d.choice === 'par' || d.agrees) showAnswer(result, 'det', speak, text)
+  else if (d.choice === 'enc') showAnswer(plainResult(enc), 'enc', speak, text)
   else showState('error', notFood(enc) ? null : result)
 }
 
 const plainResult = ({ quantity, unit, ingredient, grams }) => ({ quantity, unit, ingredient, grams, debug: {} })
 
-function showAnswer(result, source, speak) {
+function showAnswer(result, source, speak, text) {
+  if (said?.line === lineOf(text) && said.rejected && said.ingredient === result.ingredient) return showRejected(said.phrase)
   reading = null
   renderResult(result, source)
   const words = `${speakable(result.grams)} grams${result.ingredient ? ' of ' + result.ingredient : ''}`
   announce(words)
-  if (speak) speakText(words)
+  if (speak) sayAnswer(words)
+}
+function sayAnswer(words) {
+  if (dictated) dictated.answered = true
+  speakText(words)
 }
 
 // For screen readers: the weight is drawn large, but nothing else says that it changed.
@@ -176,7 +190,7 @@ function showChecking() {
 let reading = null   // { suggest, source, chosen, open, touched, line }
 // What the user already said about this line. It holds until the line itself changes, so that a trailing space or
 // the model's later answer does not undo it.
-let said = null      // { line, label } for a pick, { line, rejected: true } for "Not that"
+let said = null      // { line, label } for a pick, { line, rejected: true, phrase, ingredient } for "Not that"
 const lineOf = text => text.trim().replace(/\s+/g, ' ')   // case counts: T is a tablespoon
 
 function showReading(suggest, source, speak, text) {
@@ -188,17 +202,22 @@ function showReading(suggest, source, speak, text) {
   renderReading()
   const words = readingAloud(suggest, reading.chosen)
   announce(words)
-  if (speak) speakText(words)
+  if (speak) sayAnswer(words)
 }
 
+const SPOKEN = { 'fl oz': 'fluid ounce', oz: 'ounce', lb: 'pound', tbsp: 'tablespoon', tsp: 'teaspoon', g: 'gram', kg: 'kilogram', ml: 'milliliter' }
 function readingAloud({ kind, options }, i = 0) {
   const o = options[i]
   const grams = `${speakable(o.grams)} grams`
-  const label = o.label.replace('×', 'times').replace(/\boz\b/g, 'ounces').replace(/\blb\b/g, 'pounds').replace(/\btbsp\b/g, 'tablespoons').replace(/\btsp\b/g, 'teaspoons').replace('–', ' to ')
+  const label = o.label.replace('×', 'times').replace('–', ' to ').replace(/(\S+) (fl oz|oz|lb|tbsp|tsp|kg|g|ml)\b/g,
+    (m, n, u) => `${n} ${SPOKEN[u]}${/^(1|[⅛¼⅓⅜½⅔⅝¾⅞])$/.test(n) ? '' : 's'}`)
   return kind === 'correction' ? `${grams} of ${label}` : `${grams}, for ${label}`
 }
 
 function renderReading() {
+  // the buttons are drawn anew: keep the keyboard focus where it was
+  const focused = document.activeElement, pick = focused.dataset?.pick
+  const focus = focused.id === 'unsureWord' ? '#unsureWord' : readingMenu.contains(focused) ? pick == null ? '[data-reject]' : `[data-pick="${pick}"]` : null
   const { suggest: s, chosen, open, source } = reading
   const o = s.options[chosen]
   renderResult(plainResult(o), source)
@@ -215,6 +234,7 @@ function renderReading() {
   ingredientEl.hidden = parseTokens.hidden = true
   sentence.hidden = false
   readingMenu.hidden = !open
+  if (focus) (document.querySelector(open || focus === '#unsureWord' ? focus : '#unsureWord') ?? document.getElementById('unsureWord')).focus({ preventScroll: true })
 }
 
 const capitalise = s => s.charAt(0).toUpperCase() + s.slice(1)
@@ -236,12 +256,13 @@ readingMenu.addEventListener('click', e => {
     reading.chosen = Number(btn.dataset.pick)
     said = { line: reading.line, label: reading.suggest.options[reading.chosen].label }
     announce(readingAloud(reading.suggest, reading.chosen))
+    window.speechSynthesis?.cancel()     // it may still be saying the first answer
     setMenu(false)
     return
   }
   // "Not that": say so, and select the word in the input so that typing replaces it
   const { phrase } = reading.suggest
-  said = { line: reading.line, rejected: true }
+  said = { line: reading.line, rejected: true, phrase, ingredient: reading.suggest.options[0].ingredient }
   showRejected(phrase)
   const text = input.value.toLowerCase(), words = phrase.split(' ')
   const from = text.indexOf(words[0]), last = words[words.length - 1], to = text.lastIndexOf(last) + last.length
@@ -304,8 +325,8 @@ function renderResult(result, source = 'det') {
     requestAnimationFrame(() => requestAnimationFrame(() => {
       gramNumber.textContent = display
       gramNumber.classList.remove('flash')
-      lastGrams = newGrams
     }))
+    lastGrams = newGrams
   }
 
   ingredientEl.textContent = result.ingredient ?? ''

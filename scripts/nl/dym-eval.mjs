@@ -64,8 +64,9 @@ for (const line of readFileSync(file, 'utf8').split('\n').filter(Boolean)) {
     const ok = near(grams, row.readings[0].grams)
     bump(k, 'right', +ok); bump(k, 'right before', +near(before, row.readings[0].grams)); bump(k, 'asked', +!!s)
     bump(k, 'broken (right before, wrong now)', +(near(before, row.readings[0].grams) && !ok))
+    bump(k, 'nothing before, wrong now', +(before == null && grams != null && !ok))
     bump(k, 'wrong', +(grams != null && !ok)); bump(k, 'wrong before', +(before != null && !near(before, row.readings[0].grams)))
-    note = ok ? (s ? 'ok asked' : 'ok') : grams == null ? 'NOTHING' : 'WRONG'
+    note = ok ? (s ? 'ok asked' : 'ok') : grams == null ? 'NOTHING' : near(before, row.readings[0].grams) ? 'BROKEN' : before == null ? 'NEWWRONG' : 'WRONG'
   }
   if (note !== 'ok') list.push(`${k.padEnd(10)} ${note.padEnd(9)} [${row.input}] → ${s ? s.kind + ': ' + s.options.map(o => `${o.label} ${o.grams}`).join(' | ') : grams ?? '-'}   want ${row.readings.map(w => `${w.ingredient.slice(0, 30)} ${w.grams}`).join(' | ') || '-'}`)
 }
