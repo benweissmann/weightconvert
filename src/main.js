@@ -20,6 +20,7 @@ const canonicalUnit = u => u == null ? null : (units.lookup[u]?.canonical ?? u)
 // ─── Elements ─────────────────────────────────────────────────────────────────
 const input          = document.getElementById('ingredientInput')
 const micBtn         = document.getElementById('micBtn')
+const stage          = document.getElementById('stage')
 const stateEmpty     = document.getElementById('stateEmpty')
 const stateResult    = document.getElementById('stateResult')
 const stateError     = document.getElementById('stateError')
@@ -105,8 +106,10 @@ const parserView = result => toParserView(result, canonicalUnit)
 function runParse(text, speakResult = false) {
   clearTimeout(debounceTimer)      // typing just before dictating must not run the line again, silently
   clearTimeout(checkingTimer)
+  stage.scrollTop = 0              // the answer is at the top; a list or an open Details may have left it scrolled away
   if (!text.trim()) {
     showState('empty')
+    debugPanel.hidden = true       // it describes the line that is gone
     pendingId = null
     return
   }
@@ -118,7 +121,8 @@ function runParse(text, speakResult = false) {
   debugPanel.hidden = false
 
   if (modelState === 'ready') {
-    if (!turn.par.shown) checkingTimer = setTimeout(showChecking, 300)
+    // A slow model must not leave the weight of the previous line under the new one.
+    checkingTimer = setTimeout(showChecking, turn.par.shown ? 600 : 300)
     pendingId = `${Date.now()}-${Math.random()}`
     pendingTurn = turn
     worker.postMessage({ type: 'parse', id: pendingId, input: text })
@@ -151,7 +155,7 @@ function decide(turn, enc) {
   else if (s.settled) showAnswer(plainResult(s.settled), 'det', speak, text)
   else if (d.choice === 'par' || d.agrees) showAnswer(result, 'det', speak, text)
   else if (d.choice === 'enc') showAnswer(plainResult(enc), 'enc', speak, text)
-  else showState('error', notFood(enc) ? null : result)
+  else showState('error', result, notFood(enc))
 }
 
 const plainResult = ({ quantity, unit, ingredient, grams }) => ({ quantity, unit, ingredient, grams, debug: {} })
@@ -274,7 +278,14 @@ function showRejected(phrase) {
 }
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && reading?.open) setMenu(false) })
 
-function showState(name, failedResult) {
+const TRY_FLOUR = 'try <em>1 cup flour</em>'
+// Only suggest a line that works when typed.
+const tryCupOf = phrase => {
+  const line = `1 cup ${phrase}`
+  return toParserView(parse(line), canonicalUnit).shown ? `try <em>${escHtml(line)}</em>` : TRY_FLOUR
+}
+
+function showState(name, failedResult, unknownFood = false) {
   if (name !== 'result') renderSource(null)
   stateEmpty.hidden  = name !== 'empty'
   stateResult.hidden = name !== 'result'
@@ -284,7 +295,7 @@ function showState(name, failedResult) {
 
   // On error, show what we did find in the error state
   if (name === 'error' && !failedResult) {
-    showMessage(`Couldn't parse that —<br/> try <em>1 cup flour</em>`)
+    showMessage(`Couldn't parse that —<br/> ${TRY_FLOUR}`)
   } else if (name === 'error') {
     const phrase = failedResult.debug?.ingredientPhrase
     const det = phrase ? resolveIngredient(phrase) : null
@@ -292,20 +303,29 @@ function showState(name, failedResult) {
     if (why === 'multiple-ingredients') {
       showMessage(`That looks like more than one ingredient —<br/> try one at a time`)
     } else if (why === 'ambiguous-amount' || why === 'out-of-range') {
-      showMessage(`Not sure about the amount —<br/> try <em>1 cup flour</em>`)
+      showMessage(`Not sure about the amount —<br/> ${TRY_FLOUR}`)
+    } else if (!phrase && failedResult.quantity != null) {
+      showMessage(`${escHtml(amountLabel(failedResult.quantity, failedResult.unit))} of what?<br/> ${TRY_FLOUR}`)
+    } else if (unknownFood && !failedResult.signals?.matchTier) {
+      // Neither reader knows this food. Name it only when the line has an amount: "hello" is not a food.
+      showMessage(phrase && failedResult.quantity != null ? `No weight for <em>${escHtml(phrase.replace(/^an? /, ''))}</em> —<br/> not in the list yet` : `Couldn't parse that —<br/> ${TRY_FLOUR}`)
     } else if (why === 'unknown-unit') {
       showMessage(`Can't convert that unit —<br/> try cups, spoons, ounces or grams`)
     } else if (why === 'no-quantity' || why === 'no-unit') {
-      showMessage(phrase ? `How much <em>${escHtml(phrase)}</em>?<br/> try <em>1 cup ${escHtml(phrase)}</em>` : `Couldn't parse that —<br/> try <em>1 cup flour</em>`)
+      showMessage(!phrase ? `Couldn't parse that —<br/> ${TRY_FLOUR}`
+        : failedResult.quantity == null ? `How much <em>${escHtml(phrase)}</em>?<br/> ${tryCupOf(phrase)}`
+        : `Can't weigh <em>${escHtml(phrase)}</em> by count —<br/> ${tryCupOf(phrase)}`)
     } else if (failedResult.grams != null && why && phrase) {
       // The parser has a guess but declined to show it (unknown or ambiguous ingredient).
       showMessage(`Not sure what <em>${escHtml(phrase)}</em> is`)
-    } else if (det?.ingredient) {
+    } else if (det?.ingredient && failedResult.quantity != null && failedResult.unit == null) {
+      showMessage(`Can't weigh <em>${escHtml(phrase)}</em> by count —<br/> ${tryCupOf(phrase)}`)
+    } else if (det?.ingredient && !det.ingredient.gPerMl) {
       showMessage(`Couldn't compute weight —<br/> <em>${escHtml(det.ingredient.name)}</em> has no volume data`)
     } else if (phrase) {
       showMessage(`Couldn't parse <em>${escHtml(phrase)}</em>`)
     } else {
-      showMessage(`Couldn't parse that —<br/> try <em>1 cup flour</em>`)
+      showMessage(`Couldn't parse that —<br/> ${TRY_FLOUR}`)
     }
   }
 }
@@ -379,7 +399,10 @@ function renderDebugDeterministic(result) {
         let g = null
         if (d.unitMl && ing.gPerMl)        g = Math.round(result.quantity * d.unitMl * ing.gPerMl * 10) / 10
         else if (d.unitMassG)               g = Math.round(result.quantity * d.unitMassG * 10) / 10
-        else if (ing.perItem && ing.gramsEach) g = Math.round(result.quantity * gramsEachFor(ing, result.input) * 10) / 10
+        else if (ing.perItem) {
+          const each = gramsEachFor(ing, result.input)
+          if (each != null) g = Math.round(result.quantity * each * 10) / 10
+        }
         if (g !== null) gramsLabel = `<span class="candidate-grams">${g}g</span>`
       }
       return `<div class="candidate-row">
@@ -479,6 +502,7 @@ if (SR) {
   })
 } else {
   micBtn.hidden = true
+  document.querySelector('.prompt-hint').textContent = 'Type an ingredient'
 }
 
 // ─── Speech synthesis ─────────────────────────────────────────────────────────

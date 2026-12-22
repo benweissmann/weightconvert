@@ -52,11 +52,15 @@ export function conflictingEggSizes(text) {
   return !!m && SIZE_WORDS[m[1].toLowerCase()] !== SIZE_WORDS[m[2].toLowerCase()];
 }
 
+// King Arthur weighs a whole head of garlic (113 g). "3 cloves garlic" is not three heads.
+const GARLIC_HEAD = 'Garlic (cloves, in skin for roasting)';
+
 // Weight of one item of `row` in the size written in `text`; the row's own weight when no size applies;
-// null when the sizes written contradict each other.
+// null when the sizes written contradict each other, or the text counts something else than the row weighs.
 export function gramsEachFor(row, text) {
   if (!row?.perItem || !row.gramsEach) return null;
   if (SIZED_ROWS.has(row.name) && conflictingEggSizes(text)) return null;
+  if (row.name === GARLIC_HEAD && /\bcloves?\b/i.test(text) && !/\b(?:heads?|bulbs?)\b/i.test(text)) return null;
   const size = SIZED_ROWS.has(row.name) ? eggSize(text) : null;
   const whole = size ? WHOLE_BY_SIZE[size] : null;
   return whole ? row.gramsEach * whole / LARGE_EGG_G : row.gramsEach;
