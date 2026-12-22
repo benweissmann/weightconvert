@@ -26,6 +26,7 @@ const check = (line, kind, labels, ounces) => {
 // slips
 check('11/2 cups flour', 'slip', ['1½ cups', '11/2 cups, as typed'], [1.5, 5.5])
 check('flour 21/4 tsp', 'slip', ['2¼ tsp', '21/4 tsp, as typed'])
+check('sugar 13 cup', 'slip')
 check('13 cup sugar', 'slip', ['⅓ cup', '13 cup, as typed'], [0.333, 13])
 check('2 12 cups flour', 'slip', ['2½ cups', '12 cups'], [2.5, 12])
 // several readings, one clearly likeliest
@@ -53,7 +54,6 @@ check('2-400 ml cans coconut milk', 'hold')
 check('1-1.25 oz packet yeast', 'hold')
 check('1/2 to 34 cup sugar', 'hold')
 check('1 to 14 teaspoon salt', 'hold')
-check('butter 100-150 g', 'several')
 check('1 5 g salt', 'hold', ['1 × 5 g', '1½ g'], [5, 1.5])
 check('2 75 oz butter', 'hold', ['2 × 75 oz', '2¾ oz'])
 check('1 500 g flour', 'hold', ['1 × 500 g', '1500 g'], [500, 1500])
@@ -63,7 +63,7 @@ for (const line of ['1 1/2 cups flour', '1-1/2 cups flour', '2½ cups milk', 'tw
   '14 tablespoons butter', 'one half cup milk', '3 quarter cups milk', '2 8 oz packages cream cheese', '1 14.5 oz can pumpkin', '2 (8 oz) packages cream cheese',
   '2 or 3 eggs', '3-2 cups flour', '0-1 cup milk', '2 cups flour 3 eggs', '1 cup (120 g) flour', '2 cups plus 1 tbsp sugar', 'T55 450g', '1 2 cups flour',
   // numbers and words that belong to something else
-  'flour no 1 12 cups', 'flour type 1 34 cup', 'a spoon and a half of sugar', 'flour type 55 500 g', 'T 55 500 g flour', 'flour T 55 500 g', 'chocolate 70 200 g', '55 500 g flour', '1 050 g flour', '2 spoons (tsp) salt',
+  'milk 2 half cup', 'chocolate 70 - 100 g', 'flour number two - 3 cups', 'butter 100-150 g', 'flour 2 to 3 cups', 'flour no 1 12 cups', 'flour type 1 34 cup', 'a spoon and a half of sugar', 'flour type 55 500 g', 'T 55 500 g flour', 'flour T 55 500 g', 'chocolate 70 200 g', '55 500 g flour', '1 050 g flour', '2 spoons (tsp) salt',
   '1 to 11/2 cups flour', '1-2 cups plus a tablespoon flour', '2-3 cups and a half of flour', 'half a spoon of honey', 'half of 1 8 oz cream cheese',
   '1 0.25 oz envelope active dry yeast', '6 8 oz glasses milk', 'one third cup milk',
   '2 tea spoons salt', '2 heaping spoons sugar', 'flour', '', '2 cups']) check(line, null)

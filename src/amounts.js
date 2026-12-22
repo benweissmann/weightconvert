@@ -67,8 +67,8 @@ const PATTERNS = [
 
 export function unclearAmount(text, units) {
   const t = digits(String(text).replace(/[‐-―]/g, '-'), true).trim()
-  // The amount opens the line, but for words like "about", or closes it. Two loose numbers have to open it: the first
-  // may belong to the food ("flour type 55 500 g", "flour no 1 12 cups").
+  // The amount opens the line, but for words like "about", or closes it when it is a single number ("flour 11/2 cups").
+  // Of two numbers after a food, the first may belong to the food ("flour type 55 500 g", "milk 2 half cup").
   const opens = before => before.split(' ').every(w => !w || NOISE.has(w))
   // "2 spoons of honey": tablespoons, or teaspoons.
   const goesOn = rest => /^ *(?:and|or|plus|minus)\b/.test(rest)          // "2-3 cups plus a tablespoon"
@@ -81,7 +81,7 @@ export function unclearAmount(text, units) {
     const m = new RegExp(`^(\\D*?)(?<![\\w./-])(${pattern}) ?-?([a-z]+)\\b\\.?(\\D*)$`).exec(t)
     if (!m) continue
     const word = m[m.length - 2], rest = m[m.length - 1], unit = units.lookup[word]?.canonical
-    if (!unit || !(opens(m[1]) || (!rest.trim() && !/^\d+ [\d.]+$/.test(m[2]))) || goesOn(rest)) continue
+    if (!unit || !(opens(m[1]) || (!rest.trim() && !/[ -]/.test(m[2]))) || goesOn(rest)) continue
     const next = /^ *([a-z]+)/.exec(rest)?.[1] ?? '', one = next.replace(/(?<=x|ss)es$|s$/, '')
     const pack = PACKAGES.has(one) ? next === one ? 'one' : 'several' : null
     const found = read(m.slice(2), unit, word, pack)
