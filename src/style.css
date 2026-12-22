@@ -17,6 +17,7 @@
 
 /* ─── Reset ────────────────────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }   /* also where a class sets display */
 html {
   -webkit-text-size-adjust: 100%;
 }
@@ -29,6 +30,7 @@ body {
   color: var(--ink);
   font-family: var(--font-ui);
   font-weight: 300;
+  font-variant-numeric: lining-nums;   /* the display font's default 1 looks like a capital I */
 }
 
 /* ─── App shell ────────────────────────────────────────────────────────────── */
@@ -92,7 +94,7 @@ body {
 
 /* ─── Stage ────────────────────────────────────────────────────────────────── */
 .stage {
-  flex: 1;
+  flex: 1 1 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -121,11 +123,11 @@ body {
   font-weight: 400;
   color: var(--ink-faint);
   letter-spacing: 0.02em;
-}
-.prompt-example em {
-  font-style: normal;
-  color: var(--ink-muted);
-  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 4px 16px;
 }
 .example-chip {
   display: inline;
@@ -136,7 +138,7 @@ body {
   color: var(--ink-muted);
   border-bottom: 1px solid var(--border);
   cursor: pointer;
-  padding: 0;
+  padding: 6px 0 2px;
   transition: color 0.15s, border-color 0.15s;
 }
 .example-chip:hover {
@@ -192,7 +194,6 @@ body {
   gap: 6px;
   flex-wrap: wrap;
 }
-.parse-tokens[hidden] { display: none; }
 .token-chip {
   display: inline-flex;
   align-items: center;
@@ -243,7 +244,6 @@ body {
   line-height: 1.35;
   color: var(--ink);
   text-wrap: balance;
-  font-variant-numeric: lining-nums;
 }
 .sentence s {
   color: var(--ink-muted);
@@ -288,7 +288,9 @@ body {
   cursor: pointer;
 }
 .reading-menu button + button { border-top: 1px solid var(--border); }
-.reading-menu button:hover, .reading-menu [aria-pressed=true] { background: var(--accent-tint); }
+.reading-menu [aria-pressed=true] { background: var(--accent-tint); }
+/* unlike the chosen row, and not on touch screens, where it would stick to the row last tapped */
+@media (hover: hover) { .reading-menu button:not([aria-pressed=true]):hover { background: var(--bg); } }
 .reading-menu [aria-pressed=true] { font-weight: 500; }
 .reading-menu button:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
 .reading-menu b {
@@ -311,7 +313,9 @@ body {
 /* When open: panel scrolls internally so the summary (close button) is always
    visible at the top via position:sticky, even if content overflows. */
 .debug-panel[open] {
-  max-height: 60vh;
+  max-height: 60%;             /* of the app, which shrinks with the keyboard; vh does not */
+  flex-shrink: 1000;           /* short of room, the panel gives way before the answer above it does */
+  min-height: 44px;
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -557,4 +561,4 @@ body.keyboard-open .stage          { padding-top: 4px; padding-bottom: 4px; }
 body.keyboard-open .prompt-hint    { font-size: 1.2rem; }
 body.keyboard-open .gram-number    { font-size: clamp(48px, 14vw, 72px); }
 body.keyboard-open .ingredient-resolved { font-size: 1.1rem; }
-body.keyboard-open .debug-panel[open] { max-height: 40vh; }
+body.keyboard-open .debug-panel[open] { max-height: 40%; }
