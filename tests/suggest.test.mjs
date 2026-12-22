@@ -97,7 +97,10 @@ test('a lost slash is a typing slip, not a spoken number, and twelve is an amoun
 })
 test('a number of measured things is multiplied', () => {
   for (const line of ['two 1 cup scoops flour', '5 1 cup jars honey', '3 1 pint containers sour cream', '2 1 quart bottles milk', 'four 1 stick packs butter', 'two 1-cup bags chocolate chips']) assert.equal(ask(line).suggest, null, line)
-  assert.deepEqual(['2-8 oz packages cream cheese', '3-4 oz packages butter', '1-4 oz package butter'].map(l => grams(ask(l))[0]), [454, 340, 113])
+  assert.deepEqual(['2-8 oz packages cream cheese', '4 - 8 oz packages butter', '1-4 oz package butter'].map(l => grams(ask(l))[0]), [454, 907, 113])
+  for (const [a, b] of [[10, 12], [12, 16], [14, 16], [5, 6], [2, 3], [3, 4]]) for (const box of ['bags', 'packages', 'cans', 'bag']) {
+    assert.equal(ask(`${a}-${b} oz ${box} chocolate chips`).suggest.options[0].quantity, (a + b) / 2, `${a}-${b} ${box}`)
+  }
   assert.deepEqual(grams(ask('a 2-3 lb bag of flour'))[0], 1134)
 })
 test('the answer the parser shows leads the amounts', () => {
@@ -106,14 +109,33 @@ test('the answer the parser shows leads the amounts', () => {
     if (r.shown && r.suggest) assert(Math.abs(r.suggest.options[0].grams / r.shown.grams - 1) < 0.02, `${a} ${u}`)
   }
 })
-test('three one third cups is one cup', () => {
-  assert.deepEqual(grams(ask('three one third cups sugar')), [198, 660])
+test('"two one half cups" lost its "and"', () => {
+  assert.deepEqual(grams(ask('three one third cups sugar')), [660, 198])
   assert.equal(ask('one third cup sugar').suggest, null)
+})
+test('an amount question never hides another food', () => {
+  const foods = [['blackberries', 'Blueberries (fresh or frozen)'], ['celery salt', 'Celery (diced)'], ['whipped cream', 'Heavy cream'], ['cranberry juice', 'Cranberries (fresh or frozen)'], ['peanut brittle', 'Peanut butter'], ['soy nuts', 'Pine nuts'], ['apple chips', 'Pineapple (dried)'], ['coffee creamer', 'Cream (heavy cream, light cream, or half & half)'], ['ground ginger', 'Ginger (fresh, sliced)'], ['coconut, not sweetened', 'Coconut (sweetened, shredded)']]
+  for (const amount of ['2-3 cups', '1 or 2 cups', '2 half cups', 'a spoon of', '2 12 cups', '1-2 tsp']) for (const [food, label] of foods) {
+    const line = `${amount} ${food}`, e = enc(label, 0.95)
+    assert.equal(ask(line).suggest, null, line); assert.equal(suggest(line, parse(line), null, e, ctx).suggest, null, line)
+    // the model answers it all the same: then the food that was weighed is named
+    const shown = { ...e, grams: 100 }, r = suggest(line, parse(line), shown, shown, ctx).suggest
+    if (r) assert.equal(r.phrase, label.toLowerCase(), line)
+  }
+  // a food that the parser reads and the router took back
+  for (const line of ['2-3 cups hot sauce', '2 half cups hot sauce']) assert.equal(suggest(line, parse(line), null, { ...enc(null, 0.2), ingredient: null, shown: false, topIngredients: [], p: [0.99, 1, 1] }, ctx).suggest, null, line)
+  const r = suggest('2-3 cups shugar', parse('2-3 cups shugar'), null, enc('Sugar (granulated white)', 0.99), ctx).suggest
+  assert.deepEqual([r.struck, r.phrase], ['shugar', 'sugar'])
+})
+test('a number and the rest of a mixed number', () => {
+  for (const l of ['2 .5 cups flour', '2 1 half cups flour', '2 1 1/2 cups flour', 'two one half cups flour']) assert.equal(grams(ask(l))[0], 300, l)
+  assert.equal(grams(ask('1 1 half cups sugar'))[0], 297)
+  assert.equal(grams(ask('two one-half cups flour'))[0], 120)
 })
 test('a model answer outside the readings does not replace them', () => {
   const alone = ask('4 quarter cups sugar'), e = { ...enc('Sugar (granulated white)', 0.99), quantity: 0.25, unit: 'cup', grams: 49.5 }
   const r = suggest('4 quarter cups sugar', parse('4 quarter cups sugar'), e, e, ctx)
-  assert.deepEqual(r.suggest.options.map(o => o.grams), alone.suggest.options.map(o => o.grams))
+  assert.deepEqual(r.suggest.options.map(o => o.grams), [...alone.suggest.options.map(o => o.grams), 49.5])
 })
 test('numbers of two words are one number', () => { for (const l of ['twenty five grams of butter', 'a hundred and twenty five ml milk', 'thirty two ounces of flour']) assert.equal(ask(l).suggest, null, l) })
 test('a spoon', () => assert.deepEqual(['a spoon of sugar', 'half a spoon of salt', 'one spoon of honey'].map(l => ask(l).suggest?.options.length), [2, 2, 2]))

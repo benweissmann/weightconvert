@@ -9,7 +9,7 @@ fennel jicama kale kohlrabi kraut sauerkraut lettuce okra parsnip pea peas radis
 bean beans lentil dal edamame hummus tofu tempeh seitan falafel
 beef bacon chicken chorizo duck fish ham lamb meat pepperoni pork prosciutto salami salmon sausage shrimp steak suet tuna turkey anchovy crab
 broth stock soup stew gravy bouillon ketchup mustard relish salsa sriracha tabasco vinegar wine beer rum brandy whiskey vodka kahlua kombucha
-soda cola juice tea coffee eggnog lemonade water smoothie
+soda cola juice tea coffee creamer eggnog lemonade water smoothie
 allspice anise basil bay cardamom cayenne cilantro cinnamon clove coriander cumin curry dill ginger horseradish lavender lemongrass mace marjoram
 mint miso nutmeg oregano paprika parsley pepper rosemary saffron sage sumac tarragon thyme turmeric vanilla wasabi masala za'atar
 bagel baguette biscuit bread brioche brownie cake cracker crouton croissant muffin naan noodle pancake pasta pie pita pretzel ramen roll spaghetti
@@ -19,7 +19,7 @@ praline sherbet sorbet sprinkles syrup truffle ganache extract zest rind tartar
 brie camembert cheddar gouda halloumi paneer provolone kefir quark whey whipped whip clotted
 smoked roasted fried pickled pickling stuffed barbecue bbq dressing marinade seasoning spice rub dip spread
 bran couscous farro hominy kasha orzo risotto sago vermicelli wild
-protein collagen creatine psyllium
+soy acorn paper protein collagen creatine psyllium
 kidney cannellini garbanzo chickpea borlotti pinto lima soybean cowpea mung adzuki fava split navy
 penne rigatoni fusilli macaroni lasagna linguine fettuccine ravioli gnocchi farfalle ziti tortellini tagliatelle udon soba
 romaine iceberg watercress radicchio escarole cabbage broccolini leek shallot scallion chive caper gherkin olive jalapeno chipotle poblano habanero
@@ -27,9 +27,9 @@ pimento daikon celeriac cassava yuca taro lotus bamboo mushroom shiitake portobe
 nigella fenugreek asafoetida caraway cardamon savory chervil juniper annatto achiote lovage bouquet garni harissa chutney tzatziki pesto aioli
 sherry port vermouth cognac champagne cider gin tequila liqueur bitters espresso latte chai cocoa matcha
 venison veal rabbit goose quail liver tripe chorizo pancetta mortadella bologna jerky cod halibut tilapia trout sardine herring mackerel lobster
-oyster clam mussel scallop squid octopus caviar
+oyster clam mussel scallop squid octopus caviar roe
 emmental gruyere manchego roquefort stilton gorgonzola havarti colby asiago pecorino romano edam burrata
-cereal cornflake cheerio popcorn crisp chip nacho taco burrito quesadilla enchilada pizza sandwich burger doughnut donut eclair scone crepe strudel
+cereal cornflake cheerio popcorn saltine crisp chip nacho taco burrito quesadilla enchilada pizza sandwich burger doughnut donut eclair scone crepe strudel
 toffee butterscotch fudge gummy lollipop gumdrop m&m skittles nerds
 currant prune sultana medlar loganberry cloudberry acai pawpaw rambutan starfruit breadfruit satsuma kumquat yuzu
 `.trim().split(/\s+/))

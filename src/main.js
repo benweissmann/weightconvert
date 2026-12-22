@@ -80,7 +80,8 @@ function startModel() {
       // aloud: what was heard and what is on screen stay the same. A dictated line without an answer still gets one.
       const line = lineOf(input.value)
       if (line && !(reading?.touched && reading.line === line) && dictated?.line !== line) runParse(input.value)
-      else if (line && dictated?.line === line && !dictated.answered) runParse(input.value, true)
+      // (silently while the user is already dictating the next one: the microphone would hear it)
+      else if (line && dictated?.line === line && !dictated.answered) runParse(input.value, !micBtn.classList.contains('listening'))
     } else if (msg.type === 'load:error') {
       setModelStatus('failed', `Model unavailable: ${msg.error}`)
       console.warn('[model] load error:', msg.error)
@@ -160,6 +161,7 @@ const plainResult = ({ quantity, unit, ingredient, grams }) => ({ quantity, unit
 function showAnswer(result, source, speak, text) {
   if (said?.line === lineOf(text) && said.rejected && said.ingredient === result.ingredient) return showRejected(said.phrase)
   reading = null
+  if (sentence.contains(document.activeElement) || readingMenu.contains(document.activeElement)) input.focus({ preventScroll: true })
   renderResult(result, source)
   const words = `${speakable(result.grams)} grams${result.ingredient ? ' of ' + result.ingredient : ''}`
   announce(words)
@@ -206,12 +208,12 @@ function showReading(suggest, source, speak, text) {
 }
 
 const SPOKEN = { 'fl oz': 'fluid ounce', oz: 'ounce', lb: 'pound', tbsp: 'tablespoon', tsp: 'teaspoon', g: 'gram', kg: 'kilogram', ml: 'milliliter' }
-function readingAloud({ kind, options }, i = 0) {
+function readingAloud({ kind, options, phrase, struck }, i = 0) {
   const o = options[i]
   const grams = `${speakable(o.grams)} grams`
   const label = o.label.replace('×', 'times').replace('–', ' to ').replace(/(\S+) (fl oz|oz|lb|tbsp|tsp|kg|g|ml)\b/g,
     (m, n, u) => `${n} ${SPOKEN[u]}${/^(1|[⅛¼⅓⅜½⅔⅝¾⅞])$/.test(n) ? '' : 's'}`)
-  return kind === 'correction' ? `${grams} of ${label}` : `${grams}, for ${label}`
+  return kind === 'correction' ? `${grams} of ${label}` : `${grams}, for ${label}${struck ? ` of ${phrase}` : ''}`
 }
 
 function renderReading() {
@@ -224,7 +226,7 @@ function renderReading() {
   const word = `<button type="button" class="unsure-word" id="unsureWord" aria-expanded="${open}" aria-controls="readingMenu">${escHtml(o.label)}<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 5l4 4 4-4"/></svg></button>`
   const amount = escHtml(amountLabel(o.quantity, o.unit))
   sentence.innerHTML = s.kind === 'correction' ? `${amount} <s>${escHtml(s.phrase)}</s> ${word}`
-    : s.kind === 'amount' ? `${word} ${escHtml(s.phrase)}`
+    : s.kind === 'amount' ? `${word} ${s.struck ? `<s>${escHtml(s.struck)}</s> ` : ''}${escHtml(s.phrase)}`
     : `${amount} ${escHtml(s.phrase)}, ${word}`
   const row = (attrs, text, grams) => `<button type="button" ${attrs}><span>${escHtml(text)}</span>${grams == null ? '' : `<b>${displayGrams(grams)} g</b>`}</button>`
   // options of the same weight are one row, with all their names
@@ -247,6 +249,9 @@ function setMenu(open) {
   document.getElementById('unsureWord').focus({ preventScroll: true })
   if (open) readingMenu.scrollIntoView({ block: 'nearest' })
 }
+
+// a new line: the open list is about the old one
+function closeMenu() { if (reading?.open) { reading.open = false; renderReading() } }
 
 sentence.addEventListener('click', e => { if (e.target.closest('.unsure-word')) setMenu(!reading.open) })
 readingMenu.addEventListener('click', e => {
@@ -430,7 +435,7 @@ function renderModelSection(state, enc, d, asked) {
 // ─── Debounced input ──────────────────────────────────────────────────────────
 let debounceTimer
 input.addEventListener('input', () => {
-  if (reading?.open) { reading.open = false; renderReading() }   // the open list is about the old line
+  closeMenu()
   clearTimeout(debounceTimer)
   debounceTimer = setTimeout(() => runParse(input.value, false), 150)
 })
@@ -449,6 +454,7 @@ if (SR) {
     SR,
     onTranscript: (transcript) => {
       input.value = transcript
+      closeMenu()
       runParse(transcript, true)
     },
     onStateChange: (listening) => micBtn.classList.toggle('listening', listening),
