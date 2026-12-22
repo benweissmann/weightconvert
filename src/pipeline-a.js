@@ -5,8 +5,7 @@
  * Output: { quantity, unit, ingredient, grams, confidence, abstain, signals, debug }  (see parse())
  *
  * extract.js finds the amount and the ingredient mention; this file resolves names, computes grams and
- * turns the evidence into a confidence. (The original start-anchored parser lives in
- * scripts/legacy/parse-legacy.mjs, for comparison only.)
+ * turns the evidence into a confidence.
  */
 
 import { gramsEachFor, normalizeSizes } from './sizes.js';
@@ -616,9 +615,6 @@ export function parse(rawInput) {
       topCandidates,
       unitMl,
       unitMassG,
-      sourceRow: ingredient
-        ? { name: ingredient.name, grams: ingredient.grams, volume: ingredient.volume }
-        : null,
     },
   };
 }

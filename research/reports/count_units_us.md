@@ -1,6 +1,6 @@
 # Count units from US sources (2026-12-21)
 
-Fuzzy asked for US-centric data, so count units were rebuilt from US sources only. The Canadian (CNF) and Australian (AUSNUT) databases used in PR 2 are gone.
+Count units use US sources only: item sizes differ between countries. Built by `scripts/count_us.py`.
 
 ## Sources
 - Confirming: USDA SR Legacy, FNDDS and Foundation portions; US manufacturers (Fleischmann's, Red Star, Knox, Cabot, Land O'Lakes, Quaker, Hershey's, Sun-Maid, Eagle Brand); US nutrition labels for packaged goods (USDA Branded, Open Food Facts US).

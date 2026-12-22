@@ -4,7 +4,7 @@ import { cpSync, mkdirSync, existsSync, statSync, readFileSync } from 'fs'
 import { fileURLToPath } from 'url'
 
 const __dirname  = path.dirname(fileURLToPath(import.meta.url))
-// Encoder files: models/encoder/<version>/ (gitignored; see train/README or infra/RUNBOOK.md)
+// Encoder files: models/encoder/<version>/ (gitignored; see docs/MODEL.md)
 const modelDir   = path.join(__dirname, 'models')
 const distModel  = path.join(__dirname, 'dist', 'model')
 

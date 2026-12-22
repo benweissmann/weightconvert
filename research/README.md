@@ -14,8 +14,16 @@ Code that built the consensus rows in `data/ingredients.json`, `data/evidence/`,
 3. `scripts/build_matches.py` → `$WC_RAW/matched.parquet` (catalog matching, origin clusters, copy detection, outlier rows).
 4. `scripts/split.py` (already sealed: `split.json`), `scripts/crossfit.py` (out-of-fold validation), `scripts/source_copying.py`.
 5. `scripts/select_new.py` → `reports/selection.json`; `scripts/overrides.py` → `reports/override_candidates.json`.
-6. `scripts/publish.py` (writes repo data from a clean `main` copy of ingredients/aliases), then `scripts/apply_overrides.py`.
+6. `scripts/publish.py` adds the accepted rows to an `ingredients.json` and `aliases.json` that don't have them yet. It also writes `count-units.json` by an older rule, so always run the next step after it.
+7. `scripts/label_count_obs.py`, then `scripts/count_us.py`, which rewrites `count-units.json` from US sources only.
+8. `scripts/apply_overrides.py`, then `scripts/gen_report.py` for `reports/expansion.md`.
 
 `common.ka_table()` reads King Arthur values from rows with `origin: king-arthur`, and from `kaGPerMl` on override rows, so re-runs keep using King Arthur's original numbers.
 
-Reports: `reports/phase2-feasibility.md`, `reports/expansion.md`, `reports/source_copying.md`.
+Reports:
+- `reports/expansion.md`: the added rows, overrides and near misses
+- `reports/count_units_us.md`: weights of single items
+- `reports/source_copying.md`: which sources copy King Arthur or USDA
+- `reports/phase2-feasibility.md`: why ±5% agreement is out of reach for dry goods
+
+`CATALOG_BRIEF.md`, `LABEL_BRIEF.md` and `OBS_SCHEMA.md` are the instructions the name-matching catalog and the observation files were written to.

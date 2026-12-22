@@ -7,7 +7,7 @@
 //   node scripts/nl/eval-nl.mjs data/eval.jsonl --preds preds.jsonl   # {input|id, ingredient, quantity, unit, shown?}
 //   node scripts/nl/eval-nl.mjs data/eval.jsonl --json                # machine-readable summary
 //
-// Metrics (see docs/NL_EVAL.md):
+// Metrics:
 //   grams      grams within ±5% of the label (or correctly no answer for out-of-db rows)
 //   ingredient / quantity / unit   per-slot exact match
 //   conf-wrong a wrong answer that would be SHOWN as the main result (the number we drive to 0)

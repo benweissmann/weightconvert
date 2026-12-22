@@ -275,6 +275,7 @@ function showRejected(phrase) {
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && reading?.open) setMenu(false) })
 
 function showState(name, failedResult) {
+  if (name !== 'result') renderSource(null)
   stateEmpty.hidden  = name !== 'empty'
   stateResult.hidden = name !== 'result'
   stateError.hidden  = name !== 'error'
@@ -328,6 +329,7 @@ function renderResult(result, source = 'det') {
   }
 
   ingredientEl.textContent = result.ingredient ?? ''
+  renderSource(byName.get(result.ingredient))
   ingredientEl.hidden = parseTokens.hidden = false
   sentence.hidden = readingMenu.hidden = true
 
@@ -368,17 +370,6 @@ function renderDebugDeterministic(result) {
 
   debugGrid.innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${escHtml(v)}</dd>`).join('')
 
-  if (d.sourceRow) {
-    debugSource.innerHTML = `
-      <p>King Arthur source row</p>
-      <a href="https://www.kingarthurbaking.com/learn/ingredient-weight-chart" target="_blank" rel="noopener">
-        ${escHtml(d.sourceRow.volume)} ${escHtml(d.sourceRow.name)} = ${escHtml(String(d.sourceRow.grams))}g
-      </a>`
-    debugSource.hidden = false
-  } else {
-    debugSource.hidden = true
-  }
-
   const candidates = d.topCandidates ?? []
   if (candidates.length > 0) {
     debugCandidates.innerHTML = candidates.slice(0, 5).map(c => {
@@ -401,6 +392,22 @@ function renderDebugDeterministic(result) {
   } else {
     debugCandidates.hidden = true
   }
+}
+
+// Where the weight on screen comes from, whichever reader (or the user) picked the ingredient.
+function renderSource(row) {
+  debugSource.hidden = !row
+  if (!row) return
+  // Rows with an evidence file don't come from King Arthur: link the measurements behind them instead.
+  const [title, url] = row.evidence
+    ? [row.origin === 'override' ? 'Several sources, replacing King Arthur' : `Combined from ${row.sources} sources`,
+       `https://github.com/benweissmann/weightconvert/blob/main/data/${row.evidence}`]
+    : ['King Arthur source row', 'https://www.kingarthurbaking.com/learn/ingredient-weight-chart']
+  debugSource.innerHTML = `
+    <p>${escHtml(title)}</p>
+    <a href="${escHtml(url)}" target="_blank" rel="noopener">
+      ${escHtml(row.volume)} ${escHtml(row.name)} = ${escHtml(String(row.grams))}g
+    </a>`
 }
 
 function renderModelSection(state, enc, d, asked) {

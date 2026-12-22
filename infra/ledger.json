@@ -2,13 +2,7 @@
   "project": "weightconvert-ml",
   "region": "us-east-1",
   "budget_usd": 50.0,
-  "resources": {
-    "bucket": "weightconvert-ml-<account>-64741f",
-    "role": "weightconvert-ml-instance",
-    "instance_profile": "weightconvert-ml-instance",
-    "security_group": "sg-02d1888cdfc0e1ff2",
-    "vpc": "vpc-0ddd287e6f40eb961"
-  },
+  "resources": {},
   "runs": [
     {
       "run": "20261220-231348",
@@ -90,8 +84,23 @@
       "az": "us-east-1b",
       "launched": "2026-12-21T01:07:52+00:00",
       "max_hours": 1.0,
-      "ended": null,
-      "state": "shutting-down"
+      "ended": "2026-12-21T01:40:50+00:00",
+      "state": "terminated",
+      "end_reason": "User initiated"
+    },
+    {
+      "run": "20261221-014050",
+      "instance": "i-07b12dd848dba73f5",
+      "type": "g6.xlarge",
+      "job": "train/jobs/enc32-free.sh",
+      "market": "spot",
+      "usd_per_hour": 0.7307,
+      "az": "us-east-1c",
+      "launched": "2026-12-21T01:41:02+00:00",
+      "max_hours": 1.0,
+      "ended": "2026-12-21T02:07:27+00:00",
+      "state": "terminated",
+      "end_reason": "User initiated"
     }
   ],
   "events": [
@@ -161,7 +170,62 @@
       "run": "20261221-010745",
       "instance": "i-0c7d019d875371bcd",
       "usd_per_hour": 0.7502
+    },
+    {
+      "at": "2026-12-21T01:41:02+00:00",
+      "what": "launched instance",
+      "run": "20261221-014050",
+      "instance": "i-07b12dd848dba73f5",
+      "usd_per_hour": 0.7307
+    },
+    {
+      "at": "2026-12-21T02:48:46+00:00",
+      "what": "deleted security group",
+      "group": "sg-02d1888cdfc0e1ff2"
+    },
+    {
+      "at": "2026-12-21T02:48:47+00:00",
+      "what": "deleted instance profile",
+      "name": "weightconvert-ml-instance"
+    },
+    {
+      "at": "2026-12-21T02:48:47+00:00",
+      "what": "deleted role",
+      "role": "weightconvert-ml-instance"
+    },
+    {
+      "at": "2026-12-21T02:48:49+00:00",
+      "what": "deleted bucket",
+      "bucket": "weightconvert-ml-<account>-64741f"
+    },
+    {
+      "at": "2026-12-21T02:48:50+00:00",
+      "what": "teardown complete",
+      "remaining_tagged": [
+        "arn:aws:ec2:us-east-1:<account>:instance/i-038959cfd87460f05",
+        "arn:aws:ec2:us-east-1:<account>:instance/i-044c6d5bc37ca208f",
+        "arn:aws:ec2:us-east-1:<account>:instance/i-0c7d019d875371bcd",
+        "arn:aws:ec2:us-east-1:<account>:network-interface/eni-0e7e56878670edba9",
+        "arn:aws:ec2:us-east-1:<account>:network-interface/eni-0fc290aed5577d657",
+        "arn:aws:ec2:us-east-1:<account>:network-interface/eni-05c397a5535da8e1f",
+        "arn:aws:ec2:us-east-1:<account>:volume/vol-01e96776c6903f2ae",
+        "arn:aws:ec2:us-east-1:<account>:spot-instances-request/sir-fq8i3skh",
+        "arn:aws:ec2:us-east-1:<account>:instance/i-080aaac777f6e8dca",
+        "arn:aws:ec2:us-east-1:<account>:spot-instances-request/sir-ipfriknh",
+        "arn:aws:ec2:us-east-1:<account>:spot-instances-request/sir-i93g3xmh",
+        "arn:aws:ec2:us-east-1:<account>:network-interface/eni-09b5dd6de42db2ced",
+        "arn:aws:ec2:us-east-1:<account>:instance/i-05c5fd174037a8580",
+        "arn:aws:ec2:us-east-1:<account>:spot-instances-request/sir-jm1r2vzk",
+        "arn:aws:ec2:us-east-1:<account>:network-interface/eni-09a053733648ef7d4",
+        "arn:aws:ec2:us-east-1:<account>:instance/i-0eaccbb8fcc969737",
+        "arn:aws:ec2:us-east-1:<account>:spot-instances-request/sir-vw7g2mzg",
+        "arn:aws:ec2:us-east-1:<account>:network-interface/eni-08c28f1ccd27c6051",
+        "arn:aws:ec2:us-east-1:<account>:network-interface/eni-0c5ec22f651a2aa25",
+        "arn:aws:ec2:us-east-1:<account>:spot-instances-request/sir-qsxripth",
+        "arn:aws:ec2:us-east-1:<account>:spot-instances-request/sir-wqi82h2h"
+      ],
+      "spend_estimate_usd": 2.29
     }
   ],
-  "spend_estimate_usd": 1.73
+  "spend_estimate_usd": 2.29
 }
