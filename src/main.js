@@ -597,7 +597,8 @@ if (SR) {
 clearBtn.addEventListener('mousedown', e => e.preventDefault())
 clearBtn.addEventListener('click', () => {
   voice?.abort()                       // or what it hears would fill the line again
-  window.speechSynthesis?.cancel()     // it may still be saying the old answer
+  const synth = window.speechSynthesis
+  if (synth?.speaking || synth?.pending) synth.cancel()   // only then: see voice.js on iOS
   input.value = ''
   said = dictated = null
   runParse('')

@@ -494,6 +494,7 @@ body {
 }
 .input-wrap {
   display: flex;
+  min-height: 50px;            /* the same with and without the buttons */
   align-items: center;
   gap: 8px;
   background: #fff;
