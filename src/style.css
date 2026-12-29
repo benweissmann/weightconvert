@@ -522,6 +522,25 @@ body {
   color: var(--ink-faint);
 }
 
+.clear-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: -2px -4px -2px 0;    /* a full-size tap target without making the bar taller */
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink-muted);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+/* Only while there is something to clear, however the text got there (typed, dictated, an example). */
+.ingredient-input:placeholder-shown ~ .clear-btn { display: none; }
+@media (hover: hover) { .clear-btn:hover { color: var(--accent); } }
+.clear-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
+
 .mic-btn {
   display: flex;
   align-items: center;

@@ -20,6 +20,7 @@ const canonicalUnit = u => u == null ? null : (units.lookup[u]?.canonical ?? u)
 
 // ─── Elements ─────────────────────────────────────────────────────────────────
 const input          = document.getElementById('ingredientInput')
+const clearBtn       = document.getElementById('clearBtn')
 const micBtn         = document.getElementById('micBtn')
 const stage          = document.getElementById('stage')
 const stateEmpty     = document.getElementById('stateEmpty')
@@ -549,6 +550,7 @@ input.addEventListener('input', () => {
 })
 
 // ─── Speech recognition ───────────────────────────────────────────────────────
+let voice = null   // stays null where the browser has no speech recognition
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition
 if (SR) {
   const basePlaceholder = input.placeholder
@@ -558,7 +560,7 @@ if (SR) {
     input.placeholder = text
     hintTimer = setTimeout(() => { input.placeholder = basePlaceholder }, 3000)
   }
-  const voice = createVoiceInput({
+  voice = createVoiceInput({
     SR,
     onTranscript: (transcript) => {
       input.value = transcript
@@ -589,6 +591,18 @@ if (SR) {
   micBtn.hidden = true
   document.querySelector('.prompt-hint').textContent = 'Type an ingredient'
 }
+
+// ─── Clear button ─────────────────────────────────────────────────────────────
+// Pressing a button takes the focus off the input, which would close the phone's keyboard and move the bar mid-tap.
+clearBtn.addEventListener('mousedown', e => e.preventDefault())
+clearBtn.addEventListener('click', () => {
+  voice?.abort()                       // or what it hears would fill the line again
+  window.speechSynthesis?.cancel()     // it may still be saying the old answer
+  input.value = ''
+  said = dictated = null
+  runParse('')
+  input.focus()                        // iOS opens the keyboard only from inside the tap itself
+})
 
 // ─── Speech synthesis ─────────────────────────────────────────────────────────
 const speakable = grams => String(Math.round(grams * 10) / 10)
