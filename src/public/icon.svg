@@ -1,0 +1,13 @@
+<!-- The logo. favicon.ico (16 and 32 px) and apple-touch-icon.png (180 px, square corners) are drawn from it. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="44" fill="#F7F3ED"/>
+  <g fill="#B85C38" stroke="#B85C38" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="8" d="M58 36H122L117 86H63Z"/>
+    <path fill="none" stroke-width="10" d="M121 46H133A14 14 0 0 1 133 74H119"/>
+    <rect stroke="none" x="34" y="101" width="132" height="13" rx="6.5"/>
+    <path stroke-width="8" d="M60 126H140L151 166H49Z"/>
+    <path fill="none" stroke="#F7F3ED" stroke-width="5.5" d="M58 50H78M61 64H74M62 78H82"/>
+    <circle stroke="none" fill="#F7F3ED" cx="100" cy="146" r="18"/>
+    <path stroke-width="6" d="M100 146L109 135"/>
+  </g>
+</svg>
